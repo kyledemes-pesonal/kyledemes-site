@@ -1,0 +1,32 @@
+{
+ "das_mdpi": {
+  "2020": {
+   "all_das": 12696,
+   "mdpi": {
+    "n": 4647,
+    "das": 515
+   }
+  },
+  "2021": {
+   "all_das": 21888,
+   "mdpi": {
+    "n": 6620,
+    "das": 5056
+   }
+  }
+ },
+ "nih_fulltext_share": {
+  "2021": 61.6,
+  "2022": 71.0,
+  "2023": 90.6,
+  "2025": 72.1
+ },
+ "frdr_datasets": {
+  "total": 895,
+  "with_institution": 162
+ },
+ "borealis_works": {
+  "total": 25578,
+  "with_institution": 20104
+ }
+}

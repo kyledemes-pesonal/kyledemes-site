@@ -15,3 +15,6 @@ open-infrastructure:
 international-collaboration:
   name: International collaboration
   description: Who Canadian researchers work with abroad, on what, and how that lines up with what governments say they want.
+research-data:
+  name: Research data
+  description: Where researchers put their data, what funders ask for, and what the records show.

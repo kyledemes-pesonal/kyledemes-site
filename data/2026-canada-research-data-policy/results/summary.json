@@ -1,0 +1,31 @@
+{
+ "tri_vs_other_funded_ratio": {
+  "2015": 1.17,
+  "2020": 1.18,
+  "2025": 1.17
+ },
+ "zenodo_vs_borealis_2025": 9.4,
+ "tri_rank_gain_2015_2020": [
+  11,
+  16
+ ],
+ "field_adjusted_ca_rank_2025": 9,
+ "ca_only": {
+  "pct_2025": 9.3,
+  "rank_2025": 7,
+  "change_2020_2025": 4.7,
+  "median_change_others": 4.4,
+  "rank_change": 8
+ },
+ "ca_international": {
+  "pct_2025": 15.6,
+  "rank_2025": 10,
+  "change_2020_2025": 7.4,
+  "median_change_others": 8.5,
+  "rank_change": 12
+ },
+ "datasets_ca_2024_25": 24.2,
+ "datasets_median_others_2024_25": 45.0,
+ "datasets_ca_rank": 15,
+ "datasets_ca_rank_change": 15
+}
