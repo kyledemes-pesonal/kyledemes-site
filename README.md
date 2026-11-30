@@ -16,6 +16,10 @@ The "Get new field notes by email" box (`_includes/subscribe.html`, shown on the
 
 Page views go to Google Analytics in kyle@demes.ca's account (account "Kyle Demes", property "kyledemes.com", measurement ID `G-GCNYJ5PR3L`, Google tag `GTM-NV5GD5BN`). The tag sits in `_layouts/default.html` and loads only when `jekyll.environment` is `production`, which GitHub Pages sets, so local builds don't count. A successful sign-up in the email box also sends a `sign_up` event (method `field_notes_form`).
 
+## Search engines
+
+`sitemap.xml` lists every note and page (hand-written Liquid, no plugin; pages with `sitemap: false` and redirect stubs are left out) and `robots.txt` points crawlers to it; AI crawlers are not blocked. `_layouts/default.html` gives every page a canonical URL and Open Graph tags, uses a note's `excerpt` as its meta description, and adds `BlogPosting` structured data to notes. Google Search Console (URL-prefix property `https://kyledemes.com/`, kyle@demes.ca) is verified by `google5618d18e60814402.html` at the root: don't delete it. Bing (and the other IndexNow engines) get new URLs through IndexNow: the key file `92ac90330408f875f4a6961e01239ffe.txt` at the root proves the site is ours (don't delete it); after publishing a note, POST its URL to `https://api.indexnow.org/indexnow` with `key=92ac90330408f875f4a6961e01239ffe`. No Bing Webmaster Tools account yet.
+
 ## Tags
 
 Posts list themes by slug in the front matter (`tags: [open-access, funding-data]`). Each tag needs two things: an entry in `_data/tags.yml` (display name and one-line description) and a stub page at `notes/tags/<slug>/index.html` (copy an existing stub, change `tag:` and `title:`). GitHub Pages runs no tag plugin, so a tag without its stub has no page. `notes/tags/` lists every tag.
