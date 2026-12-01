@@ -1,0 +1,38 @@
+{
+ "agreement_rows": 8308,
+ "agreement_rows_with_cost": 0,
+ "agreement_rows_by_agreement": [
+  [
+   "sage2021crkn",
+   5811
+  ],
+  [
+   "sage2024crkn",
+   2497
+  ]
+ ],
+ "agreement_institutions": 89,
+ "agreement_years": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "agreement_rows_filed_under_crkn": 1,
+ "fee_rows": 929,
+ "fee_institutions": [
+  "University of Calgary"
+ ],
+ "fee_years": [
+  2008,
+  2016
+ ],
+ "york_rows": 240,
+ "york_distinct_dois": 220,
+ "york_years": [
+  2009,
+  2018
+ ],
+ "york_dois_in_fee_file": 0
+}

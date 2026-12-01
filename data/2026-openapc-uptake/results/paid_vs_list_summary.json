@@ -1,0 +1,281 @@
+{
+ "vat_check_2021_2025": {
+  "DEU": {
+   "articles": 39912,
+   "more_than_10pct_above": 10830,
+   "of_those_within_4pct_of_list_plus_vat": 0.516,
+   "all_within_4pct_of_list_plus_vat": 0.14,
+   "all_within_4pct_of_list": 0.12
+  },
+  "FRA": {
+   "articles": 22230,
+   "more_than_10pct_above": 1972,
+   "of_those_within_4pct_of_list_plus_vat": 0.365,
+   "all_within_4pct_of_list_plus_vat": 0.032,
+   "all_within_4pct_of_list": 0.289
+  },
+  "SWE": {
+   "articles": 7909,
+   "more_than_10pct_above": 739,
+   "of_those_within_4pct_of_list_plus_vat": 0.265,
+   "all_within_4pct_of_list_plus_vat": 0.025,
+   "all_within_4pct_of_list": 0.186
+  },
+  "FIN": {
+   "articles": 7788,
+   "more_than_10pct_above": 1132,
+   "of_those_within_4pct_of_list_plus_vat": 0.334,
+   "all_within_4pct_of_list_plus_vat": 0.049,
+   "all_within_4pct_of_list": 0.195
+  },
+  "AUT": {
+   "articles": 2374,
+   "more_than_10pct_above": 622,
+   "of_those_within_4pct_of_list_plus_vat": 0.494,
+   "all_within_4pct_of_list_plus_vat": 0.129,
+   "all_within_4pct_of_list": 0.155
+  },
+  "CHE": {
+   "articles": 10380,
+   "more_than_10pct_above": 2139,
+   "of_those_within_4pct_of_list_plus_vat": 0.218,
+   "all_within_4pct_of_list_plus_vat": 0.227,
+   "all_within_4pct_of_list": 0.189
+  },
+  "ITA": {
+   "articles": 4766,
+   "more_than_10pct_above": 1769,
+   "of_those_within_4pct_of_list_plus_vat": 0.536,
+   "all_within_4pct_of_list_plus_vat": 0.199,
+   "all_within_4pct_of_list": 0.144
+  },
+  "ESP": {
+   "articles": 2722,
+   "more_than_10pct_above": 496,
+   "of_those_within_4pct_of_list_plus_vat": 0.319,
+   "all_within_4pct_of_list_plus_vat": 0.058,
+   "all_within_4pct_of_list": 0.356
+  }
+ },
+ "fee_rows": 273181,
+ "matched": 271774,
+ "matched_same_doi": 271159,
+ "matched_merged_doi": 615,
+ "same_doi_apc_paid_equals_openapc": 271149,
+ "merged_doi_apc_paid_equals_openapc": 3,
+ "paid_2021_2025": {
+  "articles": 111289,
+  "median_pct": 97.45,
+  "p25_pct": 83.3,
+  "p75_pct": 107.56,
+  "share_more_than_10pct_below": 0.3567,
+  "share_within_10pct": 0.4391,
+  "share_more_than_10pct_above": 0.2042,
+  "share_list_price_for_pub_year": 0.8252,
+  "sum_paid_eur": 252874260,
+  "sum_list_eur": 270027132
+ },
+ "paid_2021_2025_list_price_for_pub_year": {
+  "articles": 91840,
+  "median_pct": 96.14,
+  "p25_pct": 82.17,
+  "p75_pct": 105.61,
+  "share_more_than_10pct_below": 0.3818,
+  "share_within_10pct": 0.4627,
+  "share_more_than_10pct_above": 0.1554,
+  "share_list_price_for_pub_year": 1.0,
+  "sum_paid_eur": 213664374,
+  "sum_list_eur": 232136635
+ },
+ "paid_2021_2025_list_price_not_for_pub_year": {
+  "articles": 19449,
+  "median_pct": 105.52,
+  "p25_pct": 91.25,
+  "p75_pct": 123.99,
+  "share_more_than_10pct_below": 0.2382,
+  "share_within_10pct": 0.3276,
+  "share_more_than_10pct_above": 0.4343,
+  "share_list_price_for_pub_year": 0.0,
+  "sum_paid_eur": 39209886,
+  "sum_list_eur": 37890496
+ },
+ "paid_2021_2025_gates_foundation": {
+  "articles": 5511,
+  "median_pct": 99.68,
+  "p25_pct": 94.46,
+  "p75_pct": 103.38,
+  "share_more_than_10pct_below": 0.1916,
+  "share_within_10pct": 0.6748,
+  "share_more_than_10pct_above": 0.1336,
+  "share_list_price_for_pub_year": 0.8463,
+  "sum_paid_eur": 14839714,
+  "sum_list_eur": 15364713
+ },
+ "paid_2021_2025_by_payer_country": {
+  "DEU": {
+   "articles": 39912,
+   "median_pct": 102.04,
+   "p25_pct": 83.73,
+   "p75_pct": 111.51,
+   "share_more_than_10pct_below": 0.3267,
+   "share_within_10pct": 0.402,
+   "share_more_than_10pct_above": 0.2713,
+   "share_list_price_for_pub_year": 0.8296,
+   "sum_paid_eur": 86884302,
+   "sum_list_eur": 89884711
+  },
+  "FRA": {
+   "articles": 22230,
+   "median_pct": 93.38,
+   "p25_pct": 79.75,
+   "p75_pct": 100.4,
+   "share_more_than_10pct_below": 0.404,
+   "share_within_10pct": 0.5072,
+   "share_more_than_10pct_above": 0.0887,
+   "share_list_price_for_pub_year": 0.8318,
+   "sum_paid_eur": 51986589,
+   "sum_list_eur": 59218565
+  },
+  "CHE": {
+   "articles": 10380,
+   "median_pct": 98.98,
+   "p25_pct": 86.15,
+   "p75_pct": 108.85,
+   "share_more_than_10pct_below": 0.3486,
+   "share_within_10pct": 0.4454,
+   "share_more_than_10pct_above": 0.2061,
+   "share_list_price_for_pub_year": 0.7747,
+   "sum_paid_eur": 27402303,
+   "sum_list_eur": 28237668
+  },
+  "SWE": {
+   "articles": 7909,
+   "median_pct": 89.24,
+   "p25_pct": 78.3,
+   "p75_pct": 98.96,
+   "share_more_than_10pct_below": 0.5255,
+   "share_within_10pct": 0.3811,
+   "share_more_than_10pct_above": 0.0934,
+   "share_list_price_for_pub_year": 0.7341,
+   "sum_paid_eur": 15089790,
+   "sum_list_eur": 17459748
+  },
+  "FIN": {
+   "articles": 7788,
+   "median_pct": 90.89,
+   "p25_pct": 81.52,
+   "p75_pct": 101.68,
+   "share_more_than_10pct_below": 0.4566,
+   "share_within_10pct": 0.398,
+   "share_more_than_10pct_above": 0.1454,
+   "share_list_price_for_pub_year": 0.8121,
+   "sum_paid_eur": 16344619,
+   "sum_list_eur": 18200405
+  },
+  "USA": {
+   "articles": 5594,
+   "median_pct": 99.64,
+   "p25_pct": 94.29,
+   "p75_pct": 103.31,
+   "share_more_than_10pct_below": 0.1943,
+   "share_within_10pct": 0.6736,
+   "share_more_than_10pct_above": 0.1321,
+   "share_list_price_for_pub_year": 0.8452,
+   "sum_paid_eur": 14991177,
+   "sum_list_eur": 15535714
+  },
+  "ITA": {
+   "articles": 4766,
+   "median_pct": 101.65,
+   "p25_pct": 82.62,
+   "p75_pct": 118.27,
+   "share_more_than_10pct_below": 0.3235,
+   "share_within_10pct": 0.3053,
+   "share_more_than_10pct_above": 0.3712,
+   "share_list_price_for_pub_year": 0.9016,
+   "sum_paid_eur": 11186105,
+   "sum_list_eur": 11547430
+  },
+  "ESP": {
+   "articles": 2722,
+   "median_pct": 98.8,
+   "p25_pct": 89.7,
+   "p75_pct": 106.17,
+   "share_more_than_10pct_below": 0.2546,
+   "share_within_10pct": 0.5632,
+   "share_more_than_10pct_above": 0.1822,
+   "share_list_price_for_pub_year": 0.9159,
+   "sum_paid_eur": 6319723,
+   "sum_list_eur": 6515901
+  },
+  "NLD": {
+   "articles": 2676,
+   "median_pct": 104.17,
+   "p25_pct": 88.47,
+   "p75_pct": 117.54,
+   "share_more_than_10pct_below": 0.2724,
+   "share_within_10pct": 0.3449,
+   "share_more_than_10pct_above": 0.3827,
+   "share_list_price_for_pub_year": 0.7941,
+   "sum_paid_eur": 6711352,
+   "sum_list_eur": 6748275
+  },
+  "AUT": {
+   "articles": 2374,
+   "median_pct": 98.32,
+   "p25_pct": 92.64,
+   "p75_pct": 111.3,
+   "share_more_than_10pct_below": 0.2376,
+   "share_within_10pct": 0.5004,
+   "share_more_than_10pct_above": 0.262,
+   "share_list_price_for_pub_year": 0.8736,
+   "sum_paid_eur": 5448121,
+   "sum_list_eur": 5583368
+  }
+ },
+ "published_2012_2018": {
+  "articles": 90017,
+  "median_pct": 66.55,
+  "p25_pct": 55.48,
+  "p75_pct": 80.96,
+  "share_more_than_10pct_below": 0.8426,
+  "share_within_10pct": 0.108,
+  "share_more_than_10pct_above": 0.0494,
+  "share_list_price_for_pub_year": 0.0,
+  "sum_paid_eur": 178086814,
+  "sum_list_eur": 262711560
+ },
+ "published_2012_2018_rows_with_list_price_for_pub_year": 0,
+ "published_2012_2018_journals_with_list_price": 4994,
+ "published_2012_2018_journals_with_one_list_price": 4979,
+ "published_2019_2025_share_with_list_price_for_pub_year": 0.818,
+ "journals_with_year_prices_latest_over_earliest_median": 1.242,
+ "hybrid_rows": 68963,
+ "hybrid_share_without_list_price": 0.2557,
+ "labelled_diamond": 4128,
+ "labelled_diamond_median_paid_eur": 961.0350000000001,
+ "labelled_diamond_journal_no_fee_on_record": 2712,
+ "labelled_diamond_journal_fee_zero": 439,
+ "labelled_diamond_top_journals": [
+  [
+   "OncoTarget",
+   484
+  ],
+  [
+   "Microbiology Resource Announcements",
+   204
+  ],
+  [
+   "Journal of High Energy Physics",
+   110
+  ],
+  [
+   "Genome Announcements",
+   106
+  ],
+  [
+   "Imaging Neuroscience",
+   70
+  ]
+ ]
+}

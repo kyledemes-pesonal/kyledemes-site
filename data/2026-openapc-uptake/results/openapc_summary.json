@@ -1,0 +1,42 @@
+{
+ "fee_articles": 273181,
+ "fee_institutions": 489,
+ "fee_total_eur": 568875822,
+ "fee_rows_without_doi": 601,
+ "agreement_rows_all": 268575,
+ "agreement_rows_opt_out": 4219,
+ "agreement_articles": 264356,
+ "agreement_articles_with_cost": 25219,
+ "agreement_institutions": 583,
+ "openapc_readme_headline_articles": 298400,
+ "openapc_readme_headline_eur": 628525987,
+ "gates_fee_articles": 12407,
+ "gates_years": [
+  2015,
+  2024
+ ],
+ "uk_fee_articles": 53452,
+ "uk_institutions": 71,
+ "uk_last_year": 2019,
+ "uk_agreement_rows": 15135,
+ "uk_agreement_last_year": 2019,
+ "hybrid_panel_institutions": 98,
+ "germany_2020_2024_articles": 131676,
+ "all_2020_2024_articles": 327994,
+ "europe_2020_2024_articles": 310190,
+ "contracts_institution_rows": 11197,
+ "contracts_with_cost_rows": 5050,
+ "contracts_with_cost_distinct_agreements": 91,
+ "contracts_with_cost_institutions": 143,
+ "contracts_with_cost_eur": 217028363,
+ "contracts_with_cost_rows_by_country": [
+  [
+   "DEU",
+   5049
+  ],
+  [
+   "FIN",
+   1
+  ]
+ ]
+}

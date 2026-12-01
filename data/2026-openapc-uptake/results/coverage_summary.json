@@ -1,0 +1,75 @@
+{
+ "rows": {
+  "rows": 537537,
+  "article_not_gold_hybrid": 10392,
+  "not_article": 41253,
+  "not_found": 1817,
+  "gold_hybrid_articles_rows": 484075
+ },
+ "reporters_2023": 254,
+ "median_share_all": 30.4,
+ "reporters_2023_outside_canada": 215,
+ "median_share_outside_canada": 40.8,
+ "median_share_by_country": {
+  "AUT": [
+   18,
+   39.5
+  ],
+  "BEL": [
+   1,
+   38.9
+  ],
+  "CAN": [
+   39,
+   4.6
+  ],
+  "CHE": [
+   21,
+   47.5
+  ],
+  "CZE": [
+   2,
+   35.3
+  ],
+  "DEU": [
+   74,
+   51.8
+  ],
+  "ESP": [
+   2,
+   41.8
+  ],
+  "FIN": [
+   13,
+   68.3
+  ],
+  "FRA": [
+   46,
+   9.1
+  ],
+  "HUN": [
+   1,
+   64.8
+  ],
+  "IRL": [
+   10,
+   40.0
+  ],
+  "ITA": [
+   7,
+   23.5
+  ],
+  "NLD": [
+   2,
+   15.6
+  ],
+  "SWE": [
+   18,
+   9.3
+  ]
+ },
+ "canada_reporters_with_fee_data": 1,
+ "gates_2023_articles": 1486,
+ "gates_2023_articles_with_us_author": 929,
+ "authorships_fetched_2023": 64936
+}

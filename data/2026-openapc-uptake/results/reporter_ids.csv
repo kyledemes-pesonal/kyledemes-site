@@ -1,0 +1,782 @@
+institution,country,ror,openalex_id
+Bamberg U,DEU,01c1w6d29,I94626330
+Bielefeld U,DEU,02hpadn98,I20121455
+Duisburg-Essen U,DEU,04mz5ra38,I62318514
+FU Berlin,DEU,046ak2485,I75951250
+GFZ-Potsdam,DEU,04z8jg394,I4210152878
+Konstanz U,DEU,0546hnb39,I189712700
+Leipzig U,DEU,03s7gtk40,I926574661
+MPG,DEU,0061msm67,I4210088280
+Regensburg U,DEU,01eezs655,I60668342
+TU Clausthal,DEU,04qb8nc58,I43980791
+Muenchen LMU,DEU,05591te55,I8204097
+Goettingen U,DEU,01y9bpm73,I74656192
+Heidelberg U,DEU,038t36y30,I223822909
+Hamburg TUHH,DEU,04bs1pb34,I884043246
+Bayreuth U,DEU,0234wmv40,I54009628
+KIT,DEU,04t3en479,I102335020
+INM - Leibniz-Institut für Neue Materialien,DEU,00g656d67,I4210091344
+MDC,DEU,04p5ggc03,I205582932
+TU Chemnitz,DEU,00a208s56,I2610724
+TU Dresden,DEU,042aqky30,I78650965
+Dortmund TU,DEU,01k97gp34,I200332995
+Bochum U,DEU,04tsk2644,I904495901
+Giessen U,DEU,033eqas34,I200763008
+FZJ - ZB,DEU,02nv7yv05,I171892758
+Kassel U,DEU,04zc7p361,I106157433
+TU Ilmenau,DEU,01weqhp73,I119449181
+TU Muenchen,DEU,02kkvpp62,I62916508
+Hannover U,DEU,0304hq317,I114112103
+Wuerzburg U,DEU,00fbnyb24,I25974101
+Leibniz-Fonds,DEU,,
+Potsdam U,DEU,03bnmw459,I176453806
+FWF - Austrian Science Fund,AUT,013tf3c58,I2800873102
+Bremen U,DEU,04ers2y35,I180437899
+Erlangen Nuernberg U,DEU,00f7hpc57,I181369854
+Wellcome Trust,GBR,029chgv08,I87048295
+Tuebingen U,DEU,03a1kwz48,I8087733
+Ulm U,DEU,032000t02,I196349391
+Freiburg U,DEU,0245cg223,I161046081
+TU Wien,AUT,04d836q62,I145847075
+HZDR,DEU,01zy2cs03,I2801798921
+Harvard U,USA,03vek6s52,I136199984
+Oldenburg U,DEU,033n9gh91,I129877168
+OpenAIRE,GRC,019kf3481,I4387155606
+University of Calgary,CAN,03yjb2x39,I168635309
+IPN - Leibniz Kiel,DEU,008n8dd57,I4210085968
+UFZ,DEU,000h6jb29,I137479271
+TiHo Hannover,DEU,015qjqf64,I189991
+Milano U,ITA,00wjc7c48,I189158943
+Virginia Tech,USA,02smfhw86,I859038795
+Münster U,DEU,00pd74e08,I22465464
+JGU Mainz,DEU,023b0x485,I197323543
+Universitat de Barcelona,ESP,021018s57,I71999127
+IST Austria,AUT,03gnh5541,I157556583
+TIB,DEU,04aj4c181,I2802635041
+Aberystwyth University,GBR,015m2p889,I16038530
+Aston University,GBR,05j0ve876,I169199633
+Bangor University,GBR,006jb1a24,I161548249
+Cardiff University,GBR,03kk7td41,I79510175
+Cranfield University,GBR,05cncd958,I82284825
+Goldsmiths,GBR,01khx4a30,I55521800
+Imperial College London,GBR,041kmwe10,I47508984
+Institute of Cancer Research,GBR,043jzw605,I142947616
+Keele University,GBR,00340yn33,I56007636
+King's College London,GBR,0220mzb33,I183935753
+LSE,GBR,0090zs177,I909854389
+LSHTM,GBR,00a0jsq62,I4210089966
+Lancaster University,GBR,04f2nsd36,I67415387
+Manchester Metropolitan University,GBR,02hstj355,I11983389
+Northumbria University,GBR,049e6bc10,I32394136
+Plymouth University,GBR,008n7pv89,I897542642
+"Queen Mary, University of London",GBR,026zzn846,I166337079
+Queen's University Belfast,GBR,00hswnk62,I126231945
+Royal Holloway,GBR,04g2vpn86,I184558857
+"St George's, University of London",GBR,040f08y74,I165862685
+Swansea University,GBR,053fq8t95,I39586589
+UCL,GBR,02jx3x895,I45129253
+University of Aberdeen,GBR,016476m91,I195460627
+University of Bath,GBR,002h8g185,I51601045
+University of Birmingham,GBR,03angcq70,I79619799
+University of Bristol,GBR,0524sp257,I36234482
+University of Cambridge,GBR,013meh722,I241749
+University of Durham,GBR,01v29qb04,I190082696
+University of Edinburgh,GBR,01nrxwf90,I98677209
+University of Exeter,GBR,03yghzc09,I23923803
+University of Glasgow,GBR,00vtgdb53,I7882870
+University of Huddersfield,GBR,05t1h8f27,I133837150
+University of Hull,GBR,04nkhwh30,I191240316
+University of Leicester,GBR,04h699437,I153648349
+University of Liverpool,GBR,04xs57h96,I146655781
+University of Loughborough,GBR,04vg4w365,I143804889
+University of Manchester,GBR,027m9bs27,I28407311
+University of Newcastle,GBR,01kj2bm70,I84884186
+University of Nottingham,GBR,01ee9ar58,I142263535
+University of Oxford,GBR,052gg0110,I40120149
+University of Portsmouth,GBR,03ykbk197,I63072094
+University of Reading,GBR,05v62cm79,I71052956
+University of Salford,GBR,01tmqtf75,I54459138
+University of Sheffield,GBR,05krs5044,I91136226
+University of Southampton,GBR,01ryk1543,I43439940
+University of St Andrews,GBR,02wn5qz54,I16835326
+University of Surrey,GBR,00ks66431,I28290843
+University of Sussex,GBR,00ayhx656,I162608824
+University of Warwick,GBR,01a77tt86,I39555362
+University of York,GBR,04m01e293,I52099693
+Chalmers University of Technology,SWE,040wg7k59,I66862912
+Dalarna University,SWE,000hdh770,I122274158
+Karolinska Institutet,SWE,056d84691,I28166907
+KTH Royal Institute of Technology,SWE,026vcq606,I86987016
+Linköping University,SWE,05ynxx418,I102134673
+Luleå University of Technology,SWE,016st3p78,I190632392
+Lund University,SWE,012a77v79,I187531555
+Malmö University,SWE,05wp7an13,I183111857
+Mälardalen University,SWE,033vfbz75,I82509713
+Stockholm School of Economics,SWE,01s5jzh92,I180242103
+Stockholm University,SWE,05f0yaq80,I161593684
+Swedish University of Agricultural Sciences,SWE,02yy8x990,I298625061
+Umeå University,SWE,05kb8h459,I90267481
+University of Gothenburg,SWE,01tm6cn81,I881427289
+Uppsala University,SWE,048a87296,I123387679
+Akershus University Hospital,NOR,0331wat71,I2800192669
+BI Norwegian Business School,NOR,03ez40v33,I181046868
+Bergen University College,NOR,05phns765,I179863766
+Fridtjof Nansen Institute,NOR,04ep2t954,I2802622306
+GenØk - Centre for Biosafety,NOR,027arfy53,I4210104611
+Harstad University College,NOR,,
+Innlandet Hospital Trust,NOR,02kn5wf75,I2269089
+Institute of Marine Research,NOR,05vg74d16,I2802153510
+Molde University College,NOR,00kxjcd28,I182204967
+NILU - Norwegian Institute for Air Research,NOR,00q7d9z06,I67061984
+Nansen Environmental and Remote Sensing Center,NOR,015th0q50,I4210101120
+Nord University,NOR,030mwrt98,I2802079931
+Norwegian Center for Studies on Violence and Traumatic Stress,NOR,01p618c36,I4210109409
+Norwegian Institute for Agricultural and Environmental Research,NOR,04aah1z61,I4210143403
+Norwegian Institute for Nature Research,NOR,04aha0598,I4210153706
+Norwegian Institute of Public Health,NOR,046nvst19,I1333353642
+Norwegian Institute of Water Research,NOR,03hrf8236,I2802939387
+Norwegian School of Sport Sciences,NOR,045016w83,I76283144
+Norwegian University of Life Sciences,NOR,04a1mvv97,I54108979
+Norwegian University of Science and Technology,NOR,05xg72x27,I204778367
+Oslo University Hospital,NOR,00j9c2840,I1281400175
+Oslo and Akershus university college,NOR,04q12yn84,I184531372
+SINTEF,NOR,01f677e56,I173888879
+Sørlandet Hospital Trust,NOR,,
+Uni Research,NOR,016tr2j79,I4210102807
+University College of Southeast Norway,NOR,05ecg5h20,I2801380234
+University of Agder,NOR,03x297z98,I200650556
+University of Bergen,NOR,03zga2b32,I4432739
+University of Oslo,NOR,01xtthb56,I184942183
+University of Stavanger,NOR,02qte9q33,I92008406
+University of Tromsø - The Arctic University of Norway,NOR,00wge5k78,I78037679
+Vestfold Hospital Trust,NOR,,
+Vestre Viken Hospital Trust,NOR,03wgsrq67,I2800481633
+TU Berlin,DEU,03v4gjf40,I4577782
+Trier U,DEU,02778hg05,I89864525
+Swiss National Science Foundation (SNSF),CHE,00yjd3n13,I87101506
+Osnabrück U,DEU,04qmmjx98,I170658231
+TU Braunschweig,DEU,010nsgg66,I94509681
+Stuttgart U,DEU,04vnq7t77,I100066346
+TU Darmstadt,DEU,05n911h24,I31512782
+GIGA,DEU,00681ts17,I167994656
+Fraunhofer-Gesellschaft Publishing Fund,DEU,,
+MLU Halle-Wittenberg,DEU,05gqaka33,I68956291
+Rhode Island U,USA,013ckk937,I17626003
+Aix-Marseille Université,FRA,035xkbk20,I21491767
+Université de Bourgogne,FRA,03k1bsr36,I177064439
+HCL - Hospices civils de Lyon,FRA,01502ca60,I4210100596
+INRIA - Institut National de Recherche en Informatique et en Automatique,FRA,02kvxyf05,I1326498283
+INSERM - Institut National de la Santé et de la Recherche Médicale,FRA,02vjkv261,I154526488
+Université de Lille I Sciences et technologies,FRA,,
+Université de Lille II Droit et Santé,FRA,,
+Université de Rennes,FRA,015m7wh34,I56067802
+Université de Toulon,FRA,02m9kbe37,I143002897
+Université Pierre et Marie Curie - Paris VI,FRA,,
+Université de Bordeaux,FRA,057qpr032,I15057530
+Université Grenoble Alpes,FRA,02rx3b187,I899635006
+Toulouse INP - Institut National Polytechnique de Toulouse,FRA,033p9g875,I205747304
+Université de Poitiers,FRA,04xhy8q59,I32881790
+University of Borås,SWE,01fdxwh83,I992397
+University West,SWE,0257kt353,I110263422
+Linnaeus University,SWE,00j9qag85,I223464139
+Örebro University,SWE,05kytsw45,I26437253
+Université de Lorraine,FRA,04vfs2w97,I90183372
+CNRS - Centre national de la recherche scientifique,FRA,00675rp98,I4210089144
+Université Clermont Auvergne,FRA,01a8ajp46,I198244214
+Indiana University - Purdue University Indianapolis (IUPUI),USA,05gxnyn08,I55769427
+Leibniz-IGB,DEU,01nftxb06,I4210116314
+Weierstrass Institute for Applied Analysis and Stochastics,DEU,00h1x4t21,I4210092021
+Université Paris Descartes - Paris V,FRA,,
+INRA - Institut National de la Recherche Agronomique,FRA,05y503v71,I1314251682
+ESPCI - Ecole supérieure de physique et de chimie industrielles,FRA,03zx86w41,I98910050
+Avignon Université,FRA,00mfpxb84,I198415970
+Université de Caen Normandie,FRA,051kpcy16,I98702875
+Université de Franche-Comté,FRA,03pcc9z86,I90843659
+Université Paris Diderot - Paris VII,FRA,,
+Université de Strasbourg,FRA,00pg6eq24,I68947357
+"University of Chemistry and Technology, Prague",CZE,05ggn0a85,I9073902
+Brunel University,GBR,00dn4t376,I59433898
+Edinburgh Napier University,GBR,03zjvnn91,I251738
+Glasgow Caledonian University,GBR,03dvm1235,I195939026
+Heriot-Watt University,GBR,04mghma93,I32062511
+Leeds Beckett University,GBR,02xsh5r57,I84027002
+Liverpool John Moores University,GBR,04zfme737,I63098007
+Liverpool School of Tropical Medicine,GBR,03svjbs84,I194839184
+The Open University,GBR,05mzfcs16,I204136569
+University of Dundee,GBR,03h2bxq36,I177639307
+University of East Anglia,GBR,026k5mg93,I1118541
+University of Kent,GBR,00xkeyj56,I20581793
+University of Leeds,GBR,024mrxd33,I130828816
+University of Strathclyde,GBR,00n3w3b69,I181647926
+University of the West of England,GBR,02nwg5t34,I178535277
+University of Ulster,GBR,01yp9g959,I138801177
+SOAS,GBR,04vrxay34,I31575130
+London South Bank University,GBR,02vwnat91,I28257850
+Oxford Brookes University,GBR,04v2twj65,I124261462
+Université d'Angers,FRA,04yrqp957,I49451733
+CIRAD - Centre de coopération internationale en recherche agronomique pour le développement,FRA,05kpkpg04,I131077856
+IRD - Institut de Recherche pour le Développement,FRA,05q3vnk25,I4210166444
+Université Claude Bernard - Lyon I,FRA,029brtt94,I100532134
+Nantes Université,FRA,03gnr7b55,I97188460
+"IFSTTAR - Institut Français des Sciences et Technologies des Transports, de l’aménagement et des Réseaux",FRA,,
+IRSTEA - Institut de Recherche en Sciences et Technologies pour l'Environnement et l'Agriculture,FRA,,
+Université d'Evry-Val-d'Essonne,FRA,00e96v939,I88467170
+Université de Technologie de Compiègne,FRA,04y5kwa70,I102516824
+Frankfurt U,DEU,04cvxnb49,I114090438
+MNHN - Muséum National d'Histoire Naturelle,FRA,03wkt5x30,I4210123595
+TH Wildau,DEU,00k62pe27,I38517508
+Charité - Universitätsmedizin Berlin,DEU,001w7jn25,I7877124
+La Rochelle Université,FRA,04mv1z119,I78744979
+Rostock U,DEU,03zdwsf69,I4665924
+Qatar National Library,QAT,02jv93662,I2800397007
+Université de La Réunion,FRA,005ypkf75,I24715933
+Mines Paris - Ecole nationale supérieure des Mines de Paris,FRA,04y8cs423,I70768539
+Université de Montpellier,FRA,051escj72,I19894307
+Marburg U,DEU,01rdrb571,I161103922
+Free University of Bozen-Bolzano,ITA,012ajp527,I171543936
+Greifswald U,DEU,00r1edq15,I36522303
+PIK-Potsdam,DEU,03e8s1d88,I60200437
+HU Berlin,DEU,01hcx6992,I39343248
+University of Debrecen,HUN,02xf66n48,I132735039
+Institut für Arbeitsmarkt- und Berufsforschung,DEU,02qcqwf93,I2607685603
+GEOMAR,DEU,02h2x0161,I34403800
+University of Jyväskylä,FIN,05n3dz165,I94722563
+CEA - Commissariat à l'énergie atomique et aux énergies alternatives,FRA,00jjx8s55,I2738703131
+Salzburg U,AUT,05gs8cd61,I182212641
+Swedish School of Sport and Health Sciences,SWE,046hach49,I4210136707
+University of Skövde,SWE,051mrsz47,I205158640
+Karlstad University,SWE,05s754026,I43968019
+Mannheim U,DEU,031bsb921,I177802217
+University of Turku,FIN,05vghhr25,I155660961
+University of Belgrade,SRB,02qsmb048,I4068193
+Tampere University,FIN,033003e23,I166825849
+Charles University,CZE,024d6js02,I21250087
+Bern University of Applied Sciences,CHE,02bnkt322,I130692619
+University of Eastern Finland,FIN,00cyydd11,I175532246
+Södertörns University,SWE,00d973h41,I129826125
+Laurea University of Applied Sciences,FIN,05h664633,I5188418
+Hanken School of Economics,FIN,026086s92,I5085271
+Passau U,DEU,05ydjnb78,I186354981
+DLR,DEU,04bwf3e34,I2898391981
+Institut Pasteur,FRA,0495fxg12,I157536573
+Bill & Melinda Gates Foundation,USA,0456r8d26,I1303444417
+Siegen U,DEU,02azyry73,I206895457
+VSB - Technical University of Ostrava,CZE,05x8mcb75,I142208455
+Saarland U,DEU,01jdpyv68,I91712215
+University of Zurich,CHE,02crff812,I202697423
+University of Liège,BEL,00afp2z80,I157674565
+Hochschule Luzern,CHE,04nd0xd48,I81007117
+Veneto Institute of Oncology IOV IRCCS,ITA,01xcjmy57,I4210109345
+HS Bielefeld,DEU,00edvg943,I203082224
+Pädagogische Hochschule Luzern,CHE,0235ynq74,I4210112078
+Universität Luzern,CHE,00kgrkn83,I161941770
+University of Bern,CHE,02k7v4d05,I118564535
+ETH Zurich,CHE,05a28rw58,I35440088
+University of Gävle,SWE,043fje207,I4210141702
+Kiel U,DEU,04v76ef78,I32021983
+Université de Reims Champagne-Ardenne,FRA,03hypw319,I96226040
+Bonn U,DEU,041nas322,I135140700
+Eawag - Swiss Federal Institute of Aquatic Science and Technology,CHE,00pc48d59,I63664421
+Empa - Swiss Federal Laboratories for Materials Science and Technology,CHE,02x681a42,I71824836
+ANSM - Agence Nationale de Sécurité des Médicaments et des produits de santé,FRA,01g80gk13,I4210108273
+ILL - Institut Laue-Langevin,FRA,01xtjs520,I4210113448
+ISARA - Institut Supérieur d'Agriculture et d'Agroalimentaire Rhône-Alpes,FRA,03xsqa235,I4210147398
+Université Paris-Est Marne-la-Vallée,FRA,,
+DIPF,DEU,0327sr118,I4210138519
+University of Basel,CHE,02s6k3f65,I1850255
+CNAM - Conservatoire national des arts et métiers,FRA,0175hh227,I124158823
+IMT Atlantique Bretagne - Pays de la Loire,FRA,030hj3061,I4210127572
+HS Düsseldorf,DEU,00ftx0026,I75356249
+Université des Antilles,FRA,02ryfmr77,I52585520
+ENSICAEN - Ecole nationale supérieure de Caen,FRA,01fpqqe90,I194210350
+Natural Resources Institute Finland,FIN,02hb7bm88,I3017910207
+University of Applied Sciences Savonia,FIN,0238fqd79,I229325710
+SAMK Satakunta University of Applied Sciences,FIN,008wzdf98,I185914950
+JAMK University of Applied Sciences,FIN,01dn2ng71,I19002584
+Haaga-Helia University of Applied Sciences,FIN,05cqf4668,I38186990
+VTT Technical Research Centre of Finland Ltd,FIN,04b181w54,I87653560
+Häme University of Applied Sciences,FIN,01eg9n443,I4210105644
+Université du Littoral Côte d'Opale,FRA,02gdcg342,I2802487185
+Université de Tours,FRA,02wwzvj46,I110017253
+Université Savoie Mont Blanc,FRA,04gqg1a07,I70900168
+Université Vincennes-Saint Denis - Paris VIII,FRA,04wez5e68,I48825208
+ONERA - Office National d'Etudes et de Recherches Aérospatiales - The French Aerospace Lab,FRA,005y2ap84,I2801658355
+Université de la Nouvelle-Calédonie,FRA,02jrgcx64,I102190016
+Le Mans Université,FRA,0406t3m57,I234216984
+LNE - Laboratoire National de Métrologie et d'Essais,FRA,01ph39d13,I4210107682
+Université de Lille,FRA,02kzqn938,I2279609970
+MHB Fontane,DEU,04839sh14,I4210145679
+HTW Dresden,DEU,05q5pk319,I4210165059
+Thomas Jefferson University,USA,00ysqcn41,I149251103
+ENS Lyon - Ecole normale supérieure de Lyon,FRA,04zmssz18,I113428412
+INSA Strasbourg - Institut National des Sciences Appliquées de Strasbourg,FRA,001nta019,I2801509770
+Université de Pau et des Pays de l'Adour - UPPA,FRA,01frn9647,I144889574
+Université de Bretagne Occidentale - UBO,FRA,01b8h3982,I161929037
+Université de Versailles Saint-Quentin-en-Yvelines,FRA,03mkjjy25,I195731000
+Université de Bretagne Sud - UBS,FRA,04ed7fw48,I2802204017
+Sorbonne Université,FRA,02en5vm52,I39804081
+INSA Lyon - Institut National des Sciences Appliquées de Lyon,FRA,050jn9y42,I48430043
+Aalto University,FIN,020hwjq30,I9927081
+ZHAW Zurich University of Applied Sciences,CHE,05pmsvm27,I858936495
+"WSL - Swiss Federal Institute for Forest, Snow and Landscape Research",CHE,04bs5yc70,I2800262456
+PSI - Paul Scherrer Institute,CHE,03eh3y714,I2802229908
+Zurich University of the Arts,CHE,05r0ap620,I64152125
+Johannes Kepler University Linz,AUT,052r2xn60,I121883995
+Paul-Drude-Institut für Festkörperelektronik,DEU,01mk1hj86,I4210116306
+Magdeburg U,DEU,00ggpsq73,I95793202
+AgroParisTech,FRA,02kbmgc12,I22248866
+ENGEES - Ecole nationale du Génie de l'Eau et de l'Environnement de Strasbourg,FRA,02jhjzd11,I4210120727
+ENSTA Bretagne - Ecole nationale supérieure de techniques avancées - Bretagne,FRA,059n54003,I4210148559
+Université de Haute-Alsace,FRA,04k8k6n84,I2800745255
+IFREMER - Institut Français de Recherche pour l'Exploitation de la Mer,FRA,044jxhp58,I154202486
+Université Le Havre Normandie,FRA,05v509s40,I141576021
+Université Panthéon-Sorbonne - Paris I,FRA,002t25c44,I51101395
+Université de Paris Ouest Nanterre La Défense - Paris X,FRA,013bkhk48,I40434647
+Université de Perpignan Via Domitia,FRA,03am2jy38,I151295451
+Sciences Po Paris - Institut d'Etudes Politiques de Paris,FRA,05fe7ax82,I205092303
+Université de technologie de Troyes,FRA,01qhqcj41,I140494188
+Université Gustave Eiffel,FRA,03x42jk29,I4210154111
+Centre Hospitalier Universitaire de Rennes,FRA,05qec5a53,I4210155724
+Université Polytechnique Hauts-de-France,FRA,02ezch769,I70348806
+"INRAE - Institut national de recherche pour l’agriculture, l’alimentation et l’environnement",FRA,003vg9w96,I4210088668
+ESRF - European Synchrotron Radiation Facility,FRA,02550n020,I2801997478
+Ecole centrale de Lyon,FRA,05s6rge65,I112936343
+Pädagogische Hochschule Zürich,CHE,01awgk221,I4210111868
+South-Eastern Finland University of Applied Sciences (Xamk),FIN,051v6v138,I4210153522
+Seinäjoki University of Applied Sciences,FIN,036je1b38,I175164238
+Lapin ammattikorkeakoulu (fi),FIN,047h64h89,I3131107225
+Halmstad University,SWE,03h0qfp10,I746986
+IFW Dresden,DEU,04zb59n70,I3018417779
+HS Hannover,DEU,03m2kj587,I140025399
+Université Côte d'Azur - UniCA,FRA,019tgvf94,I201841394
+IRSN - Institut de Radioprotection et de Sûreté Nucléaire,FRA,01ha22c77,I1293448361
+Bauhaus-Universität Weimar,DEU,033bb5z47,I51441396
+Universität Erfurt,DEU,03606hw36,I20431382
+Friedrich-Schiller-Universität Jena,DEU,05qpz1x62,I76198965
+University of Helsinki,FIN,040af2s02,I133731052
+HAW Hamburg,DEU,00fkqwx76,I70451448
+HHU Düsseldorf,DEU,024z2rq82,I44260953
+BTH Blekinge Institute of Technology,SWE,0093a8w51,I52719799
+Jönköping University,SWE,03t54am93,I94616838
+Catholic University of Eichstätt-Ingolstadt,DEU,00mx91s63,I199417121
+Université Jean Moulin - Lyon III,FRA,05b5c0584,I874609350
+EURECOM,FRA,00sse7z02,I1902872
+Birkbeck College,GBR,02mb95055,I98259816
+Malawi Liverpool Wellcome,MWI,03tebt685,I2799451200
+Mahidol University of Oxford Tropical Medicine Research Unit,THA,03fs9z545,I4210126604
+Oxford University Clinical Research Unit,VNM,05rehad94,I4210150114
+Royal Veterinary College,GBR,01wka8n18,I133836048
+SWP - German Institute for International and Security Affairs,DEU,05frkc804,I11074976
+University of Vaasa,FIN,03769b225,I79765343
+ENAC - Ecole Nationale de l'Aviation Civile,FRA,022zdgq74,I100296615
+Åbo Akademi University,FIN,029pk6x14,I130217899
+Finnish Environment Institute,FIN,013nat269,I2800424308
+Université de Rennes II Haute-Bretagne,FRA,01m84wm78,I3124938446
+Université de Nîmes,FRA,044t4x544,I66456633
+The National Defence University,FIN,01js4x705,I4210109212
+Ecole polytechnique,FRA,05hy3tk52,I142476485
+Université de Picardie Jules Verne,FRA,01gyxrk03,I4647051
+Université Paris-Dauphine - Paris IX,FRA,052bz7812,I56435720
+University of Oulu,FIN,03yj89h83,I98381234
+OA-Monofonds Brandenburg,DEU,,
+Pädagogische Hochschule Thurgau,CHE,04bf6dq94,I4210138261
+Knowledge Unlatched,DEU,00xgd4p18,I4210097633
+Anglia Ruskin University,GBR,0009t4v78,I51216347
+Bournemouth University,GBR,05wwcw481,I9300472
+Cardiff Metropolitan University,GBR,00bqvf857,I8408910
+City University London,GBR,04489at23,I180825142
+Edge Hill University,GBR,028ndzd53,I165525304
+Kingston University,GBR,05bbqza97,I205051169
+Natural History Museum,GBR,039zvsn29,I1336856363
+Nottingham Trent University,GBR,04xyxjd90,I52590639
+Robert Gordon University,GBR,04f0qj703,I522815984
+Scotland's Rural College,GBR,044e2ja82,I260719752
+Sheffield Hallam University,GBR,019wt1929,I71422933
+University of Abertay Dundee,GBR,04mwwnx67,I877506347
+University of Bedfordshire,GBR,0400avk24,I147554453
+University of Bradford,GBR,00vs8d940,I139894009
+University of Central Lancashire,GBR,010jbqd54,I185852735
+University of Chester,GBR,01drpwb22,I137265193
+University of Derby,GBR,02yhrrk59,I22128151
+University of Greenwich,GBR,00bmj0a71,I55060895
+University of Lincoln,GBR,03yeq9x20,I51532219
+University of Northampton,GBR,04jp2hx10,I35870678
+University of Stirling,GBR,045wgfr59,I12093191
+University of Westminster,GBR,04ycpbx82,I94951947
+University of West of Scotland,GBR,04w3d2v20,I868834043
+University of the Highlands and Islands,GBR,02s08xt61,I5857645
+University of Wales Trinity St David,GBR,05gkzcc88,I99434035
+Queen Margaret University,GBR,002g3cb31,I181656237
+Academic Medical Center (AMC),NLD,03t4gr691,I2802928900
+Delft University of Technology,NLD,02e2c7k09,I98358874
+Eindhoven University of Technology,NLD,02c2kyt77,I83019370
+Erasmus MC,NLD,018906e22,I2801952686
+Erasmus University,NLD,057w15z03,I913958620
+Leiden University,NLD,027bh9e22,I121797337
+Maastricht University,NLD,02jz4aj89,I34352273
+Radboud University,NLD,016xsfp80,I145872427
+Radboud University Medical Center,NLD,05wg1m734,I2802934949
+University Medical Center Utrecht,NLD,0575yy874,I3018483916
+University Medical Center Groningen (UMCG),NLD,03cv38k47,I1334415907
+University of Groningen,NLD,012p63287,I169381384
+University of Amsterdam,NLD,04dkp9463,I887064364
+University of Twente,NLD,006hf6230,I94624287
+Utrecht University,NLD,04pp8hn57,I193662353
+VU University Amsterdam,NLD,008xxew50,I865915315
+VU University Medical Center (VUmc),NLD,00q6h8f30,I911458345
+Wageningen University and Research Centre,NLD,04qw24q55,I913481162
+Maastricht University Medical Center (UMC+),NLD,02d9ce178,I2800191616
+Open University of The Netherlands,NLD,018dfmf50,I7876267
+Tilburg University,NLD,04b8v1s79,I193700539
+Netherlands Interdisciplinary Demographic Institute (NIDI),NLD,04kf5kc54,I4210154073
+Netherlands Institute of Ecology,NLD,01g25jp36,I4210107786
+Meertens Institute,NLD,05kaxyq51,I4210158762
+Leiden University Medical Center (LUMC),NLD,05xvt9f17,I2800006345
+Westerdijk Fungal Biodiversity Center (CBS),NLD,030a5r161,I4210113371
+International Institute of Social History (IISH),NLD,05dq4pp56,I932564295
+Academisch Centrum Tandheelkunde Amsterdam (ACTA),NLD,04x5wnb75,I2898155008
+Rathenau Institute,NLD,04crnd335,I2800109292
+Netherlands Institute for Neuroscience,NLD,05csn2x06,I1295801184
+Swedish Museum of Natural History,SWE,05k323c76,I2801711128
+Mid Sweden University,SWE,019k1pd13,I56475706
+Kristianstad University,SWE,00tkrft03,I193278943
+Medical Products Agency,SWE,0356c4a29,I1319126558
+Swedish Defence Research Agency,SWE,0470cgs30,I1291458624
+Swedish National Road and Transport Research Institute (VTI),SWE,04zmmpw58,I4210161337
+Swiss Federal University for Vocational Education and Training,CHE,00zg4za48,I4210097053
+Schwyz University of Teacher Education,CHE,00rqdn375,I4210095907
+Haute École Pédagogique BEJUNE,CHE,015pmkr43,I4210101117
+Medicines for Malaria Venture,CHE,00p9jf779,I54695851
+University of Teacher Education Zug,CHE,05ghhx264,I4210146564
+University of Applied Sciences of the Grisons,CHE,032ymzc07,I4210120439
+Haute École Pédagogique Fribourg,CHE,048gre751,I4210137605
+Graduate Institute of International and Development Studies,CHE,007ygn379,I951315
+University of Liechtenstein,LIE,01qjrx392,I184656255
+Pädagogische Hochschule Bern,CHE,05jf1ma54,I4210160491
+University of Lausanne,CHE,019whta54,I97565354
+University of Fribourg,CHE,022fs9h90,I154338468
+University of St.Gallen,CHE,0561a3s31,I202963720
+University of Neuchatel,CHE,00vasag41,I57825437
+University of Geneva,CHE,01swzsf04,I114457229
+Haute École Pédagogique du Canton de Vaud,CHE,01bvm0h13,I4210106586
+Swiss Ornithological Institute,CHE,03mcsbr76,I2799513111
+St.Gallen University of Teacher Education,CHE,05m37v666,I4210158813
+École Polytechnique Fédérale de Lausanne,CHE,02s376052,I5124864
+Università della Svizzera italiana,CHE,03c4atk17,I57201433
+Tampere University of Applied Sciences,FIN,00bwtjf83,I150589677
+VAMK University of Applied Sciences,FIN,00dde9829,I146978986
+Oulu University of Applied Sciences,FIN,03dvp8k55,I63586086
+Turku University of Applied Sciences,FIN,04s0yt949,I16231767
+VATT Institute for Economic Research,FIN,017qjec28,I4210101707
+Metropolia University of Applied Sciences,FIN,03hdaef25,I121486552
+University of Lapland,FIN,05jzt8766,I95220073
+Social Insurance Institution of Finland,FIN,057yw0190,I2799521863
+Finnish Food Authority,FIN,00dpnza76,I4210091895
+Medical University of Vienna,AUT,05n3x4p02,I76134821
+Paracelsus Medical University,AUT,03z3mg085,I27945538
+Vienna University of Economics and Business (WU),AUT,03yn8s215,I102248843
+Medical University of Graz,AUT,02n0bts35,I202276237
+University of Natural Resources and Life Sciences Vienna (BOKU),AUT,057ff4y42,I92869138
+University of Vienna,AUT,03prydq77,I129774422
+University of Graz,AUT,01faaaf77,I15766117
+Montanuniversität Leoben,AUT,02fhfw393,I182712176
+University of Klagenfurt,AUT,05q9m0937,I4210166741
+Graz University of Technology,AUT,00d7xrm67,I4092182
+International Institute for Applied Systems Analysis (IIASA),AUT,02wfhk785,I1317774081
+University of Veterinary Medicine Vienna,AUT,01w6qp003,I150540706
+Institute for Advanced Studies Vienna,AUT,05ag62t55,I4210156362
+FH Vorarlberg - University of Applied Sciences,AUT,031wyx077,I675453
+University of Applied Sciences Upper Austria,AUT,03jqp6d56,I4210136249
+FH St. Pölten - University of Applied Sciences,AUT,039a2re55,I25485817
+Danube University Krems University for Continuing Education,AUT,03ef4a036,I132976966
+FH Salzburg - University of Applied Sciences,AUT,0072dxg89,I4210087982
+FH Joanneum - University of Applied Sciences,AUT,03kkbqm48,I103365165
+University of Applied Sciences Burgenland,AUT,00t6gnv18,I4210094037
+Royal Botanic Gardens,GBR,00ynnr806,I2799614521
+Birmingham City University,GBR,00t67pt25,I12870472
+Institute Mittag-Leffler,SWE,02z85gz67,I4210119493
+Netherlands Institute for Advanced Study in the Humanities and Social Sciences (NIAS),NLD,04z3wz653,I55027601
+University Campus Suffolk,GBR,01cy0sz82,I127165138
+Carinthia University of Applied Sciences (CUAS),AUT,036w00e23,I4210127953
+FH Kufstein Tirol - University of Applied Sciences,AUT,04r1x2k35,I93485673
+FH Campus Wien - University of Applied Sciences,AUT,003f4pg83,I4210088715
+University of Applied Sciences Wiener Neustadt for Business and Engineering,AUT,03k7r0z51,I38523324
+University of Worcester,GBR,00v6s9648,I808010
+University of Roehampton,GBR,043071f54,I877107187
+Public Health Agency of Sweden,SWE,05x4m5564,I1320184640
+AC2T Research GmbH,AUT,012d0ge65,I4210100444
+Modul University Vienna (MUVIENNA),AUT,04v2brz27,I150545927
+RISE Research Institutes of Sweden,SWE,03nnxqz81,I2800664555
+The Swedish Environmental Protection Agency,SWE,02y7nf053,I4210123941
+Sophiahemmet University College,SWE,01aem0w72,I140508470
+Agroscope,CHE,04d8ztx87,I4210139035
+University of Applied Sciences and Arts Northwestern Switzerland,CHE,04mq2g308,I2972652528
+University of Applied Sciences and Arts of Southern Switzerland,CHE,05ep8g269,I15196421
+University of Applied Sciences and Arts Western Switzerland,CHE,01xkakk17,I173439891
+European Organization for Nuclear Research,CHE,01ggx4157,I67311998
+Forschungsinstitut für biologischen Landbau FiBL,CHE,039t93g49,I4210142250
+OST University of Applied Science of Eastern Switzerland,CHE,038mj2660,I4210129390
+University of Applied Sciences in Business Administration Zurich,CHE,02ejkey04,I197141962
+Finnish Meteorological Institute,FIN,05hppb561,I1285790362
+Arcada University of Applied Sciences,FIN,02s466x84,I198445264
+Finnish Institute of Occupational Health,FIN,030wyr187,I2801770344
+Geological Survey of Finland,FIN,03vjnqy43,I1333622710
+Lappeenranta-Lahti University of Technology LUT,FIN,0208vgz68,I63548447
+Finnish Institute for Health and Welfare,FIN,03tf0c761,I39624965
+Novia University of Applied Sciences,FIN,05e08rb26,I134461962
+Hubrecht Institute for Developmental Biology and Stem Cell Research,NLD,023qc4a07,I4210115206
+Ferdinand Porsche FernFH,AUT,04w0zef94,I4405261147
+FHWien der WKW (FHW),AUT,001gcc176,I4405252845
+University of Innsbruck and Medical University of Innsbruck,AUT,,
+University of Innsbruck,AUT,054pv6659,I190249584
+Medical University of Innsbruck,AUT,03pt86f80,I143397708
+Hannover U und TIB,DEU,,
+French institutions,FRA,,
+National Land Survey of Finland,FIN,05tkycb73,I4387155278
+Royal Netherlands Academy of Arts and Sciences Bureau (KNAW Bureau),NLD,043c0p156,I1322597698
+University Medical Center Hamburg-Eppendorf,DEU,01zgy1s35,I4210108711
+Consiglio Nazionale Delle Ricerche (CNR),ITA,04zaypm56,I4210155236
+EnvA - Ecole nationale vétérinaire d'Alfort,FRA,04k031t90,I17606148
+Marie Cederschiöld University,SWE,00ajvsd91,I75511499
+"ANSES - Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail",FRA,0471kz689,I4210138120
+EHESP - Ecole des hautes études en santé publique,FRA,01sc83v92,I165283593
+Université Paris Cité,FRA,05f82e368,I204730241
+RWTH Aachen,DEU,04xfq0f34,I887968799
+DESY,DEU,01js2sh04,I2801876189
+Hochschule Bonn-Rhein-Sieg,DEU,04m2anh63,I155417937
+TH Brandenburg,DEU,04qj3gf68,I4210146756
+TU Bergakademie Freiberg,DEU,031vc2293,I61893789
+Aachen FH,DEU,04tqgg260,I99977706
+Uniarts Helsinki,FIN,05anqtc62,I302099661
+Université Bordeaux Montaigne,FRA,03pbgwk21,I3130945570
+Università degli Studi di Modena e Reggio Emilia,ITA,02d4c4y02,I122346577
+Potsdam FH,DEU,012m9bp23,I2800638415
+LAB University of Applied Sciences,FIN,01qdmn762,I4210104975
+Université d'Orléans,FRA,014zrew76,I12449238
+Université Lumière - Lyon II,FRA,03rth4p18,I188626449
+IRS,DEU,01rkqb281,I4210117494
+Kalaidos University of Applied Sciences,CHE,049c2kr37,I3132934759
+University of Teacher Education in Special Needs,CHE,00w9q2c06,I4210086400
+Pädagogische Hochschule Graubünden,CHE,02fjgft97,I4210117930
+University of Galway,IRL,03bea9k73,I188760350
+University College Dublin,IRL,05m7pjf47,I100930933
+University of Limerick,IRL,00a0n9e72,I230495080
+Trinity College Dublin,IRL,02tyrky19,I205274468
+Technological University Dublin,IRL,04t0qbt32,I4210144925
+Dublin City University,IRL,04a1a1e81,I42934936
+University College Cork,IRL,03265fv13,I27577105
+Maynooth University,IRL,048nfjm95,I157286207
+Royal College of Surgeons in Ireland,IRL,01hxy9878,I142762351
+Teagasc,IRL,03sx84n71,I141766778
+Fachhochschule Südwestfalen,DEU,04t5phd24,I3130920692
+Leibniz-BIPS,DEU,02c22vc57,I4210113759
+DIfE,DEU,05xdczy51,I4210162705
+HS Reutlingen,DEU,00q644y50,I57589565
+HS Anhalt,DEU,0076zct58,I4210089758
+Leibniz-ZMT,DEU,019w00969,I2799883060
+Hertie School,DEU,0473a4773,I24830596
+Augsburg U,DEU,03p14d497,I179225836
+Leibniz-IPK,DEU,02skbsp27,I4210127902
+Leibniz-DPZ,DEU,02f99v835,I2801496451
+GESIS,DEU,018afyw53,I4210101898
+HS Kaiserslautern,DEU,05dkqa017,I73114660
+HS Furtwangen,DEU,02m11x738,I882953328
+GSI,DEU,02k8cbn47,I169556180
+Museum für Naturkunde Berlin,DEU,052d1a351,I1313606977
+HTWG Konstanz,DEU,051qw9f78,I9649716
+Fraunhofer-Gesellschaft,DEU,05hkkdn48,I4923324
+Leibniz-IZW,DEU,05nywn832,I4210154298
+ASH Berlin,DEU,04b404920,I3131365647
+Wuppertal U,DEU,00613ak93,I167360494
+Koeln U,DEU,00rcxh774,I180923762
+Leibniz-IÖR,DEU,02t26g637,I4210123355
+HS Neubrandenburg,DEU,03b9q7371,I4210132631
+Consejo Superior de Investigaciones Cientificas (CSIC),ESP,02gfc7t72,I134820265
+Technological University of the Shannon: Midlands Midwest,IRL,04efm0253,I4387152804
+Munster Technological University,IRL,013xpqh61,I4210100923
+Mary Immaculate College,IRL,009q3yg92,I4387155487
+"Institute of Art, Design + Technology",IRL,02dk7c653,I4210121656
+South East Technological University,IRL,03fgx6868,I4387156359
+Atlantic Technological University,IRL,0458dap48,I4387152698
+Dundalk Institute of Technology,IRL,01800zd49,I94876832
+Scuola Normale Superiore,ITA,03aydme10,I157210198
+University Hospital of Bern,CHE,01q9sj412,I2801112126
+Université de Limoges,FRA,02cp04407,I65806277
+Hohenheim U,DEU,00b1c9541,I110079840
+Haute Ecole Pédagogique du Valais,CHE,040gs8e06,I4210141884
+Research Institute of Molecular Pathology - IMP,AUT,02c5jsm26,I195525897
+Université Paris-Est Créteil Val de Marne - Paris XII,FRA,05ggc9x40,I197681013
+University Psychiatric Services Bern,CHE,04h670p07,I4210143388
+IMT Mines Alès,FRA,03e8rf594,I4210127738
+Zentralbibliothek Zürich,CHE,,
+European Chemicals Agency,FIN,01ayrdf49,I4387152251
+Finnish Defence Research Agency,FIN,02kpw7e71,I4387155790
+Université Sorbonne Nouvelle - Paris III - USN,FRA,03z6jp965,I182627622
+HafenCity Universität Hamburg,DEU,01fzsd381,I2801160284
+HAWK Hildesheim/Holzminden/Göttingen,DEU,00f5q5839,I4210089959
+TH Köln,DEU,014nnvj65,I102520234
+Université Toulouse - Jean Jaurès,FRA,04ezk3x31,I4210152422
+University of Milano-Bicocca,ITA,01ynf4891,I66752286
+Centre Hospitalier Universitaire d'Amiens,FRA,010567a58,I4210096553
+Centre Hospitalier Universitaire de Lille,FRA,02ppyfa04,I3018718406
+Diaconia University of Applied Sciences,FIN,04n5wkv72,I57175442
+Alfred-Wegener-Institut,DEU,032e6b942,I127251866
+University of Education Schwaebisch Gmuend,DEU,02g2sh456,I4210130087
+University of Education Freiburg,DEU,02rtsfd15,I4210122148
+University of Applied Sciences Mainz,DEU,02re32a17,I164387090
+Universität der Bundeswehr München,DEU,05kkv3f82,I40527276
+Brandenburg University of Technology Cottbus-Senftenberg,DEU,02wxx3e24,I51783024
+Darmstadt University of Applied Sciences,DEU,047wbd030,I107257983
+Fulda University of Applied Sciences,DEU,041bz9r75,I201850948
+Dublin Institute for Advanced Studies,IRL,051sx6d27,I1306486109
+TH Ingolstadt,DEU,02bxzcy64,I4210106192
+HS RheinMain,DEU,0378gm372,I4829542
+Forschungsinstitut für Nutztierbiologie,DEU,02n5r1g44,I4210119682
+Helmholtz Zentrum München,DEU,00cfam450,I3018134672
+Swiss Distance University Institute,CHE,03exthx58,I4210134521
+Leibniz-ZALF,DEU,01ygyzs83,I4210113030
+Regensburg University of Applied Sciences,DEU,04b9vrm74,I120163777
+Queen's University,CAN,02y72wh86,I204722609
+Acadia University,CAN,00839we02,I92688161
+Algoma University,CAN,0131d6623,I86519414
+Athabasca University,CAN,01y3xgc52,I86897205
+BC Children's Hospital,CAN,01xesb955,I4210113916
+Balsillie School of International Affairs,CAN,00dg2xc09,I72352591
+Bishop's University,CAN,051prj435,I113281461
+Brandon University,CAN,02qp25a50,I48890080
+Brock University,CAN,056am2717,I186803428
+Bruyère,CAN,05bznkw77,I4210145570
+Université Laval,CAN,04sjchr03,I43406934
+Canadian Research Knowledge Network,CAN,00s5kmw74,I4387152497
+Cape Breton University,CAN,052y05165,I10213569
+Carleton University,CAN,02qtvee93,I67031392
+Concordia University,CAN,0420zvk78,I60158472
+University of Waterloo,CAN,01aff2v68,I151746483
+Dalhousie University,CAN,01e6qks80,I129902397
+École Nationale d'Administration Publique,CAN,05wwfbb42,I31571312
+Université de Montréal,CAN,0161xgx34,I70931966
+École de technologie supérieure,CAN,0020snb74,I9736820
+HEC Montréal,CAN,05ww3wq27,I108192572
+University of Toronto,CAN,03dbr7087,I185261750
+Holland Bloorview Kids Rehabilitation Hospital,CAN,03qea8398,I2801420703
+Hospital for Sick Children,CAN,057q4rt57,I2801317318
+Institut national de la recherche scientifique,CAN,04td37d32,I39481719
+Institut Universitaire de Cardiologie et de Pneumologie de Québec,CAN,03gf7z214,I4210135357
+Western University,CAN,02grkyz14,I125749732
+Kwantlen Polytechnic University,CAN,04raxj885,I30108710
+Lakehead University,CAN,023p7mg82,I72541430
+Laurentian University,CAN,03rcwtr18,I52353378
+MacEwan University,CAN,003s89n44,I924318406
+McGill University,CAN,01pxwe438,I5023651
+McMaster University,CAN,02fa3aq29,I98251732
+Memorial University of Newfoundland,CAN,04haebc03,I130438778
+Mount Allison University,CAN,03grc6f14,I163902620
+Mount Royal University,CAN,04evsam41,I870124129
+Mount Saint Vincent University,CAN,03g3p3b82,I179301192
+Mount Sinai Hospital,CAN,05deks119,I1291836623
+Nipissing University,CAN,05k14ba46,I138900291
+Northern Ontario School of Medicine University,CAN,05yb43k62,I7899908
+OCAD University,CAN,059ncap70,I74753095
+University of Ontario Institute of Technology,CAN,016zre027,I39470171
+University of Ottawa,CAN,03c4mmv16,I153718931
+Polytechnique Montreal,CAN,05f8d4e86,I45683168
+Princess Margaret Cancer Centre,CAN,03zayce58,I2802654988
+Sunnybrook Health Science Centre,CAN,03wefcv03,I1323843004
+Royal Roads University,CAN,05w4ste42,I65595360
+Toronto Metropolitan University,CAN,05g13zd79,I530967
+St. Francis Xavier University,CAN,01wcaxs37,I197191942
+Saint Mary's University,CAN,010zh7098,I66890659
+Simon Fraser University,CAN,0213rcc28,I18014758
+St Jerome's University,CAN,05fwyj602,I118702644
+University of British Columbia,CAN,03rmrcq20,I141945490
+University of Winnipeg,CAN,02gdzyx04,I872945872
+Thompson Rivers University,CAN,01v9wj339,I160262251
+Toronto General Hospital,CAN,026pg9j08,I2801845744
+Toronto Rehabilitation Institute,CAN,00mxe0976,I2799838188
+Toronto Western Hospital,CAN,03qv8yq19,I2799337515
+Trent University,CAN,03ygmq230,I662221
+Trillium Health Partners,CAN,03v6a2j28,I2800336561
+Trinity Western University,CAN,01j2kd606,I24370400
+Université TÉLUQ,CAN,007y6q934,I200745827
+Université du Québec à Montréal,CAN,002rjbv21,I159129438
+Université du Québec à Rimouski,CAN,049jtt335,I182451676
+Université du Québec en Abitibi-Témiscamingue,CAN,02mqrrm75,I190270569
+Université du Québec à Trois-Rivières,CAN,02xrw9r68,I63341726
+Université de Moncton,CAN,029tnqt29,I154799132
+Université de Sherbrooke,CAN,00kybxq39,I135117807
+Université du Québec,CAN,010gxg263,I49663120
+Université du Québec à Chicoutimi,CAN,00y3hzd62,I104914703
+Université du Québec en Outaouais,CAN,011pqxa69,I33217400
+University Health Network,CAN,042xt5161,I1325899441
+University of Alberta,CAN,0160cpw27,I154425047
+University of Guelph,CAN,01r7awg59,I79817857
+University of Lethbridge,CAN,044j76961,I107949126
+University of Manitoba,CAN,02gfys938,I46247651
+University of New Brunswick,CAN,05nkf0n29,I106938459
+University of Northern British Columbia,CAN,025wzwv46,I151934421
+University of Prince Edward Island,CAN,02xh9x144,I22188714
+University of Regina,CAN,03dzc0485,I194028371
+University of Saskatchewan,CAN,010x8gc63,I32625721
+University of Victoria,CAN,04s5mat29,I212119943
+University of Windsor,CAN,01gw3d370,I74413500
+University of the Fraser Valley,CAN,04h6w7946,I170606269
+Vancouver Island University,CAN,033wcvv61,I28638086
+Wilfrid Laurier University,CAN,00fn7gb05,I75381157
+Women's College Hospital,CAN,03cw63y62,I2801816099
+York University,CAN,05fq50484,I192455969
+Nürtingen-Geislingen University of Applied Science,DEU,02rqsa469,I3129846546
+RPTU Kaiserslautern-Landau,DEU,01qrts582,I4387152675
+Munich University of Applied Sciences,DEU,012k1v959,I174004417
+University of Padua,ITA,00240q980,I138689650
+Leuphana University of Lüneburg,DEU,02w2y2t16,I113456305
+Kiel Institute for the World Economy,DEU,032yym934,I1308524038
+Hochschule Aalen,DEU,04gg60e72,I4210136950
+Leibniz-IOW,DEU,03xh9nq73,I2800614204
+Leibniz-IDS,DEU,00hvwkt50,I4210099471
+University of Ferrara,ITA,041zkgm14,I201324441
+City of Helsinki,FIN,03vdzkx92,I4388891872
+Centria University of Applied Sciences,FIN,02t9b8973,I103547593
+Finnish Medicines Agency,FIN,04mjpp490,I4210150926
+Centre Georges-François Leclerc (CGFL) - Centre régional de lutte contre le cancer du réseau UNICANCER,FRA,00pjqzf38,I4210094685
+Université de la Polynésie française,FRA,03ay59x86,I86908984
+Centre Hospitalier Universitaire d'Orléans,FRA,04yvax419,I4210144652
+EZUS - LYON,FRA,,
+Université de Montpellier - Paul Valéry,FRA,05pbb8783,I4405261681
+Université Marie et Louis Pasteur,FRA,04asdee31,I4405256580
+Centrale Nantes,FRA,03nh7d505,I100445878
+ENPC - École des Ponts ParisTech,FRA,02nwvxz07,I142631665
+INSA Toulouse - Institut National des Sciences Appliquées de Toulouse,FRA,01h8pf755,I196454796
+"INSEP - Institut National du Sport, de l'Expertise et de la Performance",FRA,03jczk481,I52435824
+Université de Toulouse,FRA,01ahyrz84,I4405258862
+Université Paris-Saclay - CentraleSupélec - ENS Paris-Saclay,FRA,03xjwb503,I277688954
+University of Teacher Education NMS Bern,CHE,04shhzf53,I4405257009
+Swedish Defence University,SWE,04mj8af82,I101466613
+AIT Austrian Institute of Technology,AUT,04knbh022,I132118926
+Universitäts- und Landesbibliothek Tirol,AUT,01s0je147,I4405259117
+Central European University,AUT,02zx40v98,I198945027
+Joanneum Research,AUT,049bdss47,I13402291
+Fachhochschule Technikum Wien,AUT,04jsx0x49,I121760703
+Österreichische Akademie der Wissenschaften,AUT,03anc3s24,I138211613
+Karl Landsteiner Privatuniversität für Gesundheitswissenschaften,AUT,04t79ze18,I4210149039
+Sigmund Freud Privatuniversität Wien,AUT,04hwbg047,I109570744
+Universität für Musik und darstellende Kunst Wien,AUT,000ymgt65,I173085932
+UMIT Tirol,AUT,02d0kps43,I4210114246
+Österreichisches Institut für Wirtschaftsforschung,AUT,0515pjs57,I1315541505
+Danube Private University,AUT,054ebrh70,I1292235266
+Verbund für Bildung und Kultur,AUT,,
+Management Center Innsbruck,AUT,021kg9v06,I41073452
+IMC University of Applied Sciences Krems,AUT,00eaycp31,I2800230563
+Hans-Bredow-Institute,DEU,021eps607,I245962754
+Jade University of Applied Sciences,DEU,02vvvm705,I10889393
+Medizinische Hochschule Hannover,DEU,00f2yqf98,I34809795
+Leibniz-FLI,DEU,039a53269,I4210127789
+Leibniz-IPB,DEU,01mzk5576,I4210110463
+Leibniz-LIN,DEU,01zwmgk08,I96578850
+Universitat Politècnica de València,ESP,01460j859,I60053951
+CAMPUS 02 Fachhochschule der Wirtschaft GmbH,AUT,02cms1514,I4210126885
+Fachhochschule des BFI Wien GmbH,AUT,01x98fq76,I4210109805
+FH Gesundheitsberufe OÖ GmbH,AUT,01jwm2188,I4210108027
+IT:U Interdisciplinary Transformation University,AUT,03jzk4720,I4403928435
+Vorarlberger Landesbibliothek,AUT,04ht9dx76,I4210137372
+INERIS - Institut National de l'Environnement Industriel et des Risques,FRA,034yrjf77,I4210127141
+IMTBS - Télécom SudParis & Institut Mines-Télécom Business School,FRA,00nsf1h45,I4387153326
