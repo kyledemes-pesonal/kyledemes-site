@@ -1,0 +1,317 @@
+{
+ "rows_found_pct": 99.7,
+ "rows_left_out_pct": 10.0,
+ "rows_not_found_pct": 0.35,
+ "gh_2023": 1575962,
+ "in_openapc_2023": 64883,
+ "with_price_2023": 28909,
+ "one_in_x_any": 24.3,
+ "one_in_x_priced": 54.5,
+ "priced_share_no_uk_by_year": {
+  "2014": 1.0,
+  "2015": 1.3,
+  "2016": 1.2,
+  "2017": 1.8,
+  "2018": 2.0,
+  "2019": 2.2,
+  "2020": 2.4,
+  "2021": 2.3,
+  "2022": 2.1,
+  "2023": 1.8,
+  "2024": 1.5
+ },
+ "priced_share_all_by_year": {
+  "2014": 2.2,
+  "2015": 2.6,
+  "2016": 2.8,
+  "2017": 3.5,
+  "2018": 3.3,
+  "2019": 2.7,
+  "2020": 2.4,
+  "2021": 2.3,
+  "2022": 2.1,
+  "2023": 1.8,
+  "2024": 1.5
+ },
+ "country_share_pct": {
+  "China": 0.0,
+  "United States": 0.43,
+  "Indonesia": 0.0,
+  "United Kingdom": 0.0,
+  "Germany": 30.0,
+  "Italy": 3.59,
+  "India": 0.0,
+  "Spain": 4.24,
+  "Australia": 0.0,
+  "Japan": 0.0,
+  "Canada": 3.3,
+  "France": 12.74,
+  "South Korea": 0.0,
+  "Netherlands": 1.31,
+  "Brazil": 0.0,
+  "Saudi Arabia": 0.0,
+  "Russia": 0.0,
+  "Egypt": 0.0,
+  "Poland": 0.0,
+  "Switzerland": 29.43,
+  "Sweden": 6.27,
+  "Austria": 29.3,
+  "Belgium": 1.26,
+  "Finland": 47.97,
+  "Czechia": 6.88,
+  "Ireland": 24.43,
+  "Hungary": 5.76,
+  "Liechtenstein": 14.29
+ },
+ "top20_none_count": 12,
+ "top20_none": [
+  [
+   "China",
+   276403
+  ],
+  [
+   "Indonesia",
+   126650
+  ],
+  [
+   "United Kingdom",
+   107433
+  ],
+  [
+   "India",
+   54617
+  ],
+  [
+   "Australia",
+   49954
+  ],
+  [
+   "Japan",
+   48504
+  ],
+  [
+   "South Korea",
+   39167
+  ],
+  [
+   "Brazil",
+   35468
+  ],
+  [
+   "Saudi Arabia",
+   31051
+  ],
+  [
+   "Russia",
+   30926
+  ],
+  [
+   "Egypt",
+   30673
+  ],
+  [
+   "Poland",
+   28326
+  ]
+ ],
+ "top20_none_any_reporter_pct": {
+  "China": 0.63,
+  "Indonesia": 0.08,
+  "United Kingdom": 3.98,
+  "India": 1.35,
+  "Australia": 2.53,
+  "Japan": 1.55,
+  "South Korea": 0.75,
+  "Brazil": 1.75,
+  "Saudi Arabia": 0.95,
+  "Russia": 1.22,
+  "Egypt": 1.09,
+  "Poland": 2.13
+ },
+ "corresponding_pct_2023": 83.8,
+ "reporters": {
+  "reporters_2023": 255,
+  "median_share_all": 30.1,
+  "reporters_2023_outside_canada": 215,
+  "median_share_outside_canada": 40.6,
+  "median_share_by_country": {
+   "AUT": [
+    18,
+    39.3
+   ],
+   "BEL": [
+    1,
+    38.9
+   ],
+   "CAN": [
+    40,
+    4.6
+   ],
+   "CHE": [
+    21,
+    47.1
+   ],
+   "CZE": [
+    2,
+    35.0
+   ],
+   "DEU": [
+    74,
+    51.4
+   ],
+   "ESP": [
+    2,
+    41.5
+   ],
+   "FIN": [
+    13,
+    68.2
+   ],
+   "FRA": [
+    46,
+    9.1
+   ],
+   "HUN": [
+    1,
+    65.0
+   ],
+   "IRL": [
+    10,
+    40.2
+   ],
+   "ITA": [
+    7,
+    23.6
+   ],
+   "NLD": [
+    2,
+    15.7
+   ],
+   "SWE": [
+    18,
+    9.2
+   ]
+  }
+ },
+ "gates_2023": [
+  1489,
+  931
+ ],
+ "matched": 271736,
+ "matched_merged": 615,
+ "same_doi_apc_paid_equals_openapc": 271110,
+ "merged_apc_paid_equals_openapc": 3,
+ "recent": {
+  "articles": 112108,
+  "median_pct": 97.45,
+  "p25_pct": 83.28,
+  "p75_pct": 107.55,
+  "share_more_than_10pct_below": 0.3571,
+  "share_within_10pct": 0.4388,
+  "share_more_than_10pct_above": 0.2042,
+  "share_list_price_for_pub_year": 0.8192,
+  "sum_paid_eur": 254184125,
+  "sum_list_eur": 271491742
+ },
+ "gates_within10": 0.6733,
+ "publishers": {
+  "MDPI": [
+   44.6,
+   47.5,
+   7.9,
+   99.9
+  ],
+  "Frontiers": [
+   43.1,
+   37.5,
+   19.4,
+   99.5
+  ],
+  "Springer Nature": [
+   57.6,
+   27.2,
+   15.1,
+   99.3
+  ],
+  "Elsevier": [
+   43.4,
+   36.6,
+   20.1,
+   98.7
+  ],
+  "PLOS": [
+   56.4,
+   9.6,
+   34.0,
+   99.9
+  ],
+  "Copernicus": [
+   27.7,
+   18.7,
+   53.6,
+   0.0
+  ],
+  "Oxford University Press": [
+   50.1,
+   29.1,
+   20.8,
+   97.0
+  ],
+  "Wiley": [
+   42.9,
+   44.0,
+   13.0,
+   98.5
+  ],
+  "IEEE": [
+   33.1,
+   45.4,
+   21.6,
+   99.4
+  ],
+  "Taylor & Francis": [
+   34.9,
+   25.7,
+   39.5,
+   0.3
+  ],
+  "BMJ": [
+   26.8,
+   17.2,
+   56.0,
+   0.0
+  ],
+  "American Chemical Society": [
+   34.0,
+   51.2,
+   14.8,
+   97.9
+  ]
+ },
+ "pre2019_median": 65.77,
+ "share_2019_2025_with_year_price": 0.8133,
+ "chart2_medians": {
+  "2012": 60,
+  "2013": 63,
+  "2014": 65,
+  "2015": 63,
+  "2016": 65,
+  "2017": 66,
+  "2018": 69,
+  "2019": 91,
+  "2020": 93,
+  "2021": 96,
+  "2022": 94,
+  "2023": 99,
+  "2024": 100,
+  "2025": 101
+ },
+ "chart2_n": 246893,
+ "hybrid_no_list_pct": 25.3,
+ "diamond": [
+  3165,
+  829.19,
+  2724
+ ],
+ "vat_de_above_at_list_plus_vat": 0.517
+}

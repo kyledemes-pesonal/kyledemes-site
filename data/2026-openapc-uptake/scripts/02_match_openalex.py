@@ -41,7 +41,7 @@ if os.path.exists(OUT):
 todo = [d for d in dois if d not in done]
 print('DOIs', len(dois), 'to ask', len(todo), flush=True)
 bad = []
-with open(OUT, 'a') as out, cf.ThreadPoolExecutor(6) as ex:
+with open(OUT, 'a') as out, cf.ThreadPoolExecutor(12) as ex:
     for i, (batch, res, rejected) in enumerate(ex.map(fetch, [todo[i:i + 50] for i in range(0, len(todo), 50)])):
         for w in res:
             out.write(json.dumps(slim(w)) + '\n')

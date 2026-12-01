@@ -1,6 +1,6 @@
 # Who tells us what open access actually costs? Data and scripts
 
-The numbers and charts behind the field note on OpenAPC: who reports the open access fees they pay, how much of the record that covers, and how fees paid compare with the list prices OpenAlex holds. OpenAPC data come from the [OpenAPC repository](https://github.com/OpenAPC/openapc-de/tree/fb5cb04781440755c89bfe74188ce09c6842fdfe/data) at commit `fb5cb04` (downloaded 29 November 2026; Open Database License). OpenAlex data come from the [OpenAlex API](https://api.openalex.org) (CC0), pulled on 29 November and 1 December 2026. `MANIFEST.md` maps every number and chart in the post to its script and file.
+The numbers and charts behind the field note on OpenAPC: who reports the open access fees they pay, how much of the record that covers, and how fees paid compare with the list prices OpenAlex holds. OpenAPC data come from the [OpenAPC repository](https://github.com/OpenAPC/openapc-de/tree/fb5cb04781440755c89bfe74188ce09c6842fdfe/data) at commit `fb5cb04` (downloaded 29 November 2026; Open Database License). OpenAlex data come from the [OpenAlex API](https://api.openalex.org) (CC0), pulled on 1 December 2026. (The post's first version, published earlier on 1 December, used OpenAlex data pulled on 29 November; OpenAlex's fee data changed overnight, so the numbers were refreshed. Those earlier files are in this repository's history.) `MANIFEST.md` maps every number and chart in the post to its script and file.
 
 ## Definitions
 
@@ -40,6 +40,7 @@ python3 07_authorships_2023.py     # author countries and corresponding institut
 python3 08_paid_vs_list.py         # fee paid vs list price
 python3 09_coverage.py             # coverage by year, country and reporter
 python3 10_canada.py               # Canadian records in OpenAPC
+python3 post_numbers.py            # every OpenAlex-dependent number in the post, from results/
 ```
 
 Python 3.9 or later, standard library only. `common.py` holds paths, the API helper, DOI cleaning and currency conversion. OpenAlex updates daily, so a later run will differ a little.
