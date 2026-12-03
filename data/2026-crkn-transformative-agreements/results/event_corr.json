@@ -1,0 +1,248 @@
+{
+ "event": {
+  "-6": {
+   "pts": 2.64,
+   "papers": 11807,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  },
+  "-5": {
+   "pts": 0.9,
+   "papers": 12723,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  },
+  "-4": {
+   "pts": 0.67,
+   "papers": 14480,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  },
+  "-3": {
+   "pts": 1.04,
+   "papers": 14926,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  },
+  "-2": {
+   "pts": -1.26,
+   "papers": 14011,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  },
+  "-1": {
+   "pts": 0.34,
+   "papers": 13737,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  },
+  "0": {
+   "pts": 1.01,
+   "papers": 13675,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  },
+  "1": {
+   "pts": 2.47,
+   "papers": 14220,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP"
+   ]
+  },
+  "2": {
+   "pts": 5.89,
+   "papers": 4679,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley"
+   ]
+  },
+  "3": {
+   "pts": 2.54,
+   "papers": 910,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP"
+   ]
+  },
+  "4": {
+   "pts": -0.59,
+   "papers": 591,
+   "publishers": [
+    "SAGE"
+   ]
+  }
+ },
+ "placebo_3y_early": {
+  "-6": {
+   "pts": -2.35,
+   "papers": 8913,
+   "publishers": [
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  },
+  "-5": {
+   "pts": -0.07,
+   "papers": 10035,
+   "publishers": [
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  },
+  "-4": {
+   "pts": 0.82,
+   "papers": 11316,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  },
+  "-3": {
+   "pts": 0.89,
+   "papers": 12299,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  },
+  "-2": {
+   "pts": 0.09,
+   "papers": 13206,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  },
+  "-1": {
+   "pts": -0.51,
+   "papers": 14926,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  },
+  "0": {
+   "pts": -0.4,
+   "papers": 14273,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  },
+  "1": {
+   "pts": -2.45,
+   "papers": 13312,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  },
+  "2": {
+   "pts": 0.18,
+   "papers": 12838,
+   "publishers": [
+    "SAGE",
+    "Cambridge UP",
+    "IOP",
+    "Wiley",
+    "Elsevier",
+    "Oxford UP",
+    "RSC"
+   ]
+  }
+ }
+}

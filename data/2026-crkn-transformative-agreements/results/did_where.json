@@ -1,0 +1,100 @@
+{
+ "SAGE": {
+  "led": {
+   "deal_pct": 2.2,
+   "control_pct": -2.9,
+   "did_pct": 5.3
+  },
+  "any": {
+   "deal_pct": 1.9,
+   "control_pct": -0.7,
+   "did_pct": 2.6
+  },
+  "canadian_led_pre_per_year": 2810,
+  "placebo_led_did_pct": 4.4
+ },
+ "Cambridge UP": {
+  "led": {
+   "deal_pct": 0.0,
+   "control_pct": -2.9,
+   "did_pct": 3.0
+  },
+  "any": {
+   "deal_pct": -6.4,
+   "control_pct": -0.6,
+   "did_pct": -5.9
+  },
+  "canadian_led_pre_per_year": 1018,
+  "placebo_led_did_pct": 9.5
+ },
+ "IOP": {
+  "led": {
+   "deal_pct": 7.4,
+   "control_pct": -2.9,
+   "did_pct": 10.7
+  },
+  "any": {
+   "deal_pct": 9.4,
+   "control_pct": -0.6,
+   "did_pct": 10.1
+  },
+  "canadian_led_pre_per_year": 346,
+  "placebo_led_did_pct": -5.1
+ },
+ "Wiley": {
+  "led": {
+   "deal_pct": 8.1,
+   "control_pct": -2.4,
+   "did_pct": 10.7
+  },
+  "any": {
+   "deal_pct": 4.4,
+   "control_pct": -0.2,
+   "did_pct": 4.7
+  },
+  "canadian_led_pre_per_year": 6057,
+  "placebo_led_did_pct": -1.3
+ },
+ "Elsevier": {
+  "led": {
+   "deal_pct": 3.4,
+   "control_pct": -2.0,
+   "did_pct": 5.5
+  },
+  "any": {
+   "deal_pct": 3.1,
+   "control_pct": -0.4,
+   "did_pct": 3.5
+  },
+  "canadian_led_pre_per_year": 14114,
+  "placebo_led_did_pct": -1.1
+ },
+ "Oxford UP": {
+  "led": {
+   "deal_pct": 4.3,
+   "control_pct": -2.0,
+   "did_pct": 6.4
+  },
+  "any": {
+   "deal_pct": 3.0,
+   "control_pct": -0.4,
+   "did_pct": 3.5
+  },
+  "canadian_led_pre_per_year": 2134,
+  "placebo_led_did_pct": -3.1
+ },
+ "RSC": {
+  "led": {
+   "deal_pct": -7.8,
+   "control_pct": -3.6,
+   "did_pct": -4.4
+  },
+  "any": {
+   "deal_pct": 0.0,
+   "control_pct": -1.8,
+   "did_pct": 1.9
+  },
+  "canadian_led_pre_per_year": 544,
+  "placebo_led_did_pct": 22.1
+ }
+}

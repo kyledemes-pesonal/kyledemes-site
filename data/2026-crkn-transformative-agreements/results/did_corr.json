@@ -1,0 +1,215 @@
+{
+ "definition": "mixed Canada+abroad corresponding papers left out; controls Springer Nature, Taylor & Francis, ACS",
+ "SAGE": {
+  "start": 2021,
+  "pre": [
+   2018,
+   2020
+  ],
+  "post": [
+   2021,
+   2023
+  ],
+  "journals_deal": 147,
+  "journals_control": 780,
+  "papers_deal": 3965,
+  "within_journal_change_deal_pts": 0.05,
+  "within_journal_change_control_pts": -1.17,
+  "did_pts": 1.22,
+  "ci95": [
+   -2.28,
+   4.7
+  ],
+  "deal_pre": 42.5,
+  "deal_pre_n": 2992,
+  "deal_post": 42.0,
+  "deal_post_n": 3461,
+  "control_pre": 34.9,
+  "control_pre_n": 18279,
+  "control_post": 33.3,
+  "control_post_n": 19985
+ },
+ "Cambridge UP": {
+  "start": 2022,
+  "pre": [
+   2019,
+   2021
+  ],
+  "post": [
+   2022,
+   2024
+  ],
+  "journals_deal": 40,
+  "journals_control": 796,
+  "papers_deal": 1446,
+  "within_journal_change_deal_pts": 5.44,
+  "within_journal_change_control_pts": -1.82,
+  "did_pts": 7.25,
+  "ci95": [
+   1.48,
+   12.55
+  ],
+  "deal_pre": 41.3,
+  "deal_pre_n": 1052,
+  "deal_post": 45.5,
+  "deal_post_n": 977,
+  "control_pre": 34.6,
+  "control_pre_n": 19598,
+  "control_post": 32.3,
+  "control_post_n": 19625
+ },
+ "IOP": {
+  "start": 2022,
+  "pre": [
+   2019,
+   2021
+  ],
+  "post": [
+   2022,
+   2024
+  ],
+  "journals_deal": 21,
+  "journals_control": 796,
+  "papers_deal": 682,
+  "within_journal_change_deal_pts": 3.42,
+  "within_journal_change_control_pts": -1.82,
+  "did_pts": 5.23,
+  "ci95": [
+   -2.18,
+   10.98
+  ],
+  "deal_pre": 33.0,
+  "deal_pre_n": 437,
+  "deal_post": 34.8,
+  "deal_post_n": 400,
+  "control_pre": 34.6,
+  "control_pre_n": 19598,
+  "control_post": 32.3,
+  "control_post_n": 19625
+ },
+ "Wiley": {
+  "start": 2023,
+  "pre": [
+   2020,
+   2022
+  ],
+  "post": [
+   2023,
+   2025
+  ],
+  "journals_deal": 492,
+  "journals_control": 808,
+  "papers_deal": 20614,
+  "within_journal_change_deal_pts": -0.01,
+  "within_journal_change_control_pts": -2.82,
+  "did_pts": 2.81,
+  "ci95": [
+   0.8,
+   4.77
+  ],
+  "deal_pre": 32.9,
+  "deal_pre_n": 12036,
+  "deal_post": 32.6,
+  "deal_post_n": 12471,
+  "control_pre": 34.1,
+  "control_pre_n": 20191,
+  "control_post": 31.1,
+  "control_post_n": 19704
+ },
+ "Elsevier": {
+  "start": 2024,
+  "pre": [
+   2021,
+   2023
+  ],
+  "post": [
+   2024,
+   2025
+  ],
+  "journals_deal": 898,
+  "journals_control": 653,
+  "papers_deal": 41647,
+  "within_journal_change_deal_pts": -0.89,
+  "within_journal_change_control_pts": -2.44,
+  "did_pts": 1.55,
+  "ci95": [
+   -0.15,
+   3.26
+  ],
+  "deal_pre": 31.0,
+  "deal_pre_n": 28291,
+  "deal_post": 30.0,
+  "deal_post_n": 19377,
+  "control_pre": 33.3,
+  "control_pre_n": 19985,
+  "control_post": 30.8,
+  "control_post_n": 13427
+ },
+ "Oxford UP": {
+  "start": 2024,
+  "pre": [
+   2021,
+   2023
+  ],
+  "post": [
+   2024,
+   2025
+  ],
+  "journals_deal": 116,
+  "journals_control": 653,
+  "papers_deal": 5491,
+  "within_journal_change_deal_pts": -0.28,
+  "within_journal_change_control_pts": -2.44,
+  "did_pts": 2.16,
+  "ci95": [
+   -0.52,
+   4.8
+  ],
+  "deal_pre": 32.7,
+  "deal_pre_n": 3639,
+  "deal_post": 31.9,
+  "deal_post_n": 2642,
+  "control_pre": 33.3,
+  "control_pre_n": 19985,
+  "control_post": 30.8,
+  "control_post_n": 13427
+ },
+ "RSC": {
+  "start": 2025,
+  "pre": [
+   2022,
+   2024
+  ],
+  "post": [
+   2025,
+   2025
+  ],
+  "journals_deal": 10,
+  "journals_control": 349,
+  "papers_deal": 346,
+  "within_journal_change_deal_pts": -4.55,
+  "within_journal_change_control_pts": -1.06,
+  "did_pts": -3.49,
+  "ci95": [
+   -12.54,
+   5.21
+  ],
+  "deal_pre": 41.6,
+  "deal_pre_n": 560,
+  "deal_post": 38.3,
+  "deal_post_n": 141,
+  "control_pre": 32.3,
+  "control_pre_n": 19625,
+  "control_post": 30.5,
+  "control_post_n": 6869
+ },
+ "_pooled": {
+  "did_pts": 1.58,
+  "ci95": [
+   0.39,
+   2.72
+  ],
+  "journals_deal": 1724,
+  "papers_deal": 74191
+ }
+}

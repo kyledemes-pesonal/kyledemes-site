@@ -1,0 +1,854 @@
+{
+ "SAGE": {
+  "2014": {
+   "ca_n": 1949,
+   "ca_hyb_pct": 2.4,
+   "for_n": 345,
+   "for_hyb_pct": 3.2,
+   "ca_hyb_papers": 46,
+   "intl_known": 705
+  },
+  "2015": {
+   "ca_n": 1935,
+   "ca_hyb_pct": 3.0,
+   "for_n": 397,
+   "for_hyb_pct": 3.8,
+   "ca_hyb_papers": 59,
+   "intl_known": 802
+  },
+  "2016": {
+   "ca_n": 2391,
+   "ca_hyb_pct": 2.4,
+   "for_n": 547,
+   "for_hyb_pct": 6.0,
+   "ca_hyb_papers": 58,
+   "intl_known": 1108
+  },
+  "2017": {
+   "ca_n": 2291,
+   "ca_hyb_pct": 3.4,
+   "for_n": 509,
+   "for_hyb_pct": 7.1,
+   "ca_hyb_papers": 77,
+   "intl_known": 982
+  },
+  "2018": {
+   "ca_n": 2255,
+   "ca_hyb_pct": 3.5,
+   "for_n": 510,
+   "for_hyb_pct": 7.8,
+   "ca_hyb_papers": 78,
+   "intl_known": 1050
+  },
+  "2019": {
+   "ca_n": 2133,
+   "ca_hyb_pct": 4.4,
+   "for_n": 571,
+   "for_hyb_pct": 9.6,
+   "ca_hyb_papers": 94,
+   "intl_known": 1105
+  },
+  "2020": {
+   "ca_n": 2520,
+   "ca_hyb_pct": 7.6,
+   "for_n": 640,
+   "for_hyb_pct": 17.3,
+   "ca_hyb_papers": 191,
+   "intl_known": 1266
+  },
+  "2021": {
+   "ca_n": 2544,
+   "ca_hyb_pct": 64.9,
+   "for_n": 661,
+   "for_hyb_pct": 20.4,
+   "ca_hyb_papers": 1650,
+   "intl_known": 1317
+  },
+  "2022": {
+   "ca_n": 2405,
+   "ca_hyb_pct": 68.5,
+   "for_n": 685,
+   "for_hyb_pct": 21.3,
+   "ca_hyb_papers": 1648,
+   "intl_known": 1307
+  },
+  "2023": {
+   "ca_n": 2185,
+   "ca_hyb_pct": 73.1,
+   "for_n": 660,
+   "for_hyb_pct": 32.6,
+   "ca_hyb_papers": 1598,
+   "intl_known": 1261
+  },
+  "2024": {
+   "ca_n": 2226,
+   "ca_hyb_pct": 76.8,
+   "for_n": 663,
+   "for_hyb_pct": 34.5,
+   "ca_hyb_papers": 1709,
+   "intl_known": 1273
+  },
+  "2025": {
+   "ca_n": 2538,
+   "ca_hyb_pct": 78.9,
+   "for_n": 703,
+   "for_hyb_pct": 39.1,
+   "ca_hyb_papers": 2003,
+   "intl_known": 1385
+  },
+  "2026": {
+   "ca_n": 2286,
+   "ca_hyb_pct": 76.7,
+   "for_n": 648,
+   "for_hyb_pct": 39.4,
+   "ca_hyb_papers": 1753,
+   "intl_known": 1270
+  }
+ },
+ "Cambridge UP": {
+  "2014": {
+   "ca_n": 786,
+   "ca_hyb_pct": 1.3,
+   "for_n": 132,
+   "for_hyb_pct": 7.6,
+   "ca_hyb_papers": 10,
+   "intl_known": 282
+  },
+  "2015": {
+   "ca_n": 676,
+   "ca_hyb_pct": 3.3,
+   "for_n": 128,
+   "for_hyb_pct": 4.7,
+   "ca_hyb_papers": 22,
+   "intl_known": 272
+  },
+  "2016": {
+   "ca_n": 708,
+   "ca_hyb_pct": 3.5,
+   "for_n": 151,
+   "for_hyb_pct": 4.0,
+   "ca_hyb_papers": 25,
+   "intl_known": 299
+  },
+  "2017": {
+   "ca_n": 682,
+   "ca_hyb_pct": 3.8,
+   "for_n": 145,
+   "for_hyb_pct": 7.6,
+   "ca_hyb_papers": 26,
+   "intl_known": 311
+  },
+  "2018": {
+   "ca_n": 727,
+   "ca_hyb_pct": 5.4,
+   "for_n": 149,
+   "for_hyb_pct": 8.1,
+   "ca_hyb_papers": 39,
+   "intl_known": 316
+  },
+  "2019": {
+   "ca_n": 802,
+   "ca_hyb_pct": 5.9,
+   "for_n": 177,
+   "for_hyb_pct": 9.6,
+   "ca_hyb_papers": 47,
+   "intl_known": 363
+  },
+  "2020": {
+   "ca_n": 858,
+   "ca_hyb_pct": 11.7,
+   "for_n": 220,
+   "for_hyb_pct": 20.0,
+   "ca_hyb_papers": 100,
+   "intl_known": 422
+  },
+  "2021": {
+   "ca_n": 876,
+   "ca_hyb_pct": 15.0,
+   "for_n": 220,
+   "for_hyb_pct": 37.3,
+   "ca_hyb_papers": 131,
+   "intl_known": 442
+  },
+  "2022": {
+   "ca_n": 789,
+   "ca_hyb_pct": 70.8,
+   "for_n": 163,
+   "for_hyb_pct": 55.8,
+   "ca_hyb_papers": 559,
+   "intl_known": 376
+  },
+  "2023": {
+   "ca_n": 847,
+   "ca_hyb_pct": 76.6,
+   "for_n": 185,
+   "for_hyb_pct": 60.5,
+   "ca_hyb_papers": 649,
+   "intl_known": 401
+  },
+  "2024": {
+   "ca_n": 807,
+   "ca_hyb_pct": 78.4,
+   "for_n": 184,
+   "for_hyb_pct": 72.3,
+   "ca_hyb_papers": 633,
+   "intl_known": 392
+  },
+  "2025": {
+   "ca_n": 932,
+   "ca_hyb_pct": 82.0,
+   "for_n": 252,
+   "for_hyb_pct": 73.8,
+   "ca_hyb_papers": 764,
+   "intl_known": 512
+  },
+  "2026": {
+   "ca_n": 809,
+   "ca_hyb_pct": 80.3,
+   "for_n": 189,
+   "for_hyb_pct": 77.2,
+   "ca_hyb_papers": 650,
+   "intl_known": 429
+  }
+ },
+ "IOP": {
+  "2014": {
+   "ca_n": 149,
+   "ca_hyb_pct": 2.0,
+   "for_n": 35,
+   "for_hyb_pct": 2.9,
+   "ca_hyb_papers": 3,
+   "intl_known": 68
+  },
+  "2015": {
+   "ca_n": 207,
+   "ca_hyb_pct": 2.4,
+   "for_n": 73,
+   "for_hyb_pct": 8.2,
+   "ca_hyb_papers": 5,
+   "intl_known": 141
+  },
+  "2016": {
+   "ca_n": 276,
+   "ca_hyb_pct": 6.5,
+   "for_n": 72,
+   "for_hyb_pct": 16.7,
+   "ca_hyb_papers": 18,
+   "intl_known": 175
+  },
+  "2017": {
+   "ca_n": 224,
+   "ca_hyb_pct": 4.5,
+   "for_n": 69,
+   "for_hyb_pct": 14.5,
+   "ca_hyb_papers": 10,
+   "intl_known": 149
+  },
+  "2018": {
+   "ca_n": 242,
+   "ca_hyb_pct": 6.2,
+   "for_n": 87,
+   "for_hyb_pct": 6.9,
+   "ca_hyb_papers": 15,
+   "intl_known": 190
+  },
+  "2019": {
+   "ca_n": 213,
+   "ca_hyb_pct": 4.7,
+   "for_n": 82,
+   "for_hyb_pct": 26.8,
+   "ca_hyb_papers": 10,
+   "intl_known": 167
+  },
+  "2020": {
+   "ca_n": 260,
+   "ca_hyb_pct": 10.0,
+   "for_n": 107,
+   "for_hyb_pct": 15.0,
+   "ca_hyb_papers": 26,
+   "intl_known": 199
+  },
+  "2021": {
+   "ca_n": 191,
+   "ca_hyb_pct": 12.0,
+   "for_n": 104,
+   "for_hyb_pct": 27.9,
+   "ca_hyb_papers": 23,
+   "intl_known": 178
+  },
+  "2022": {
+   "ca_n": 165,
+   "ca_hyb_pct": 66.1,
+   "for_n": 88,
+   "for_hyb_pct": 38.6,
+   "ca_hyb_papers": 109,
+   "intl_known": 140
+  },
+  "2023": {
+   "ca_n": 172,
+   "ca_hyb_pct": 72.7,
+   "for_n": 75,
+   "for_hyb_pct": 49.3,
+   "ca_hyb_papers": 125,
+   "intl_known": 136
+  },
+  "2024": {
+   "ca_n": 206,
+   "ca_hyb_pct": 81.6,
+   "for_n": 98,
+   "for_hyb_pct": 54.1,
+   "ca_hyb_papers": 168,
+   "intl_known": 179
+  },
+  "2025": {
+   "ca_n": 135,
+   "ca_hyb_pct": 80.7,
+   "for_n": 48,
+   "for_hyb_pct": 60.4,
+   "ca_hyb_papers": 109,
+   "intl_known": 103
+  },
+  "2026": {
+   "ca_n": 208,
+   "ca_hyb_pct": 84.1,
+   "for_n": 84,
+   "for_hyb_pct": 52.4,
+   "ca_hyb_papers": 175,
+   "intl_known": 149
+  }
+ },
+ "Wiley": {
+  "2014": {
+   "ca_n": 4963,
+   "ca_hyb_pct": 3.6,
+   "for_n": 1650,
+   "for_hyb_pct": 7.6,
+   "ca_hyb_papers": 180,
+   "intl_known": 3195
+  },
+  "2015": {
+   "ca_n": 5072,
+   "ca_hyb_pct": 3.7,
+   "for_n": 1897,
+   "for_hyb_pct": 8.0,
+   "ca_hyb_papers": 187,
+   "intl_known": 3497
+  },
+  "2016": {
+   "ca_n": 5325,
+   "ca_hyb_pct": 4.1,
+   "for_n": 1951,
+   "for_hyb_pct": 10.1,
+   "ca_hyb_papers": 220,
+   "intl_known": 3640
+  },
+  "2017": {
+   "ca_n": 5018,
+   "ca_hyb_pct": 3.8,
+   "for_n": 2037,
+   "for_hyb_pct": 9.8,
+   "ca_hyb_papers": 193,
+   "intl_known": 3798
+  },
+  "2018": {
+   "ca_n": 5330,
+   "ca_hyb_pct": 5.4,
+   "for_n": 2264,
+   "for_hyb_pct": 13.3,
+   "ca_hyb_papers": 290,
+   "intl_known": 4191
+  },
+  "2019": {
+   "ca_n": 5299,
+   "ca_hyb_pct": 6.7,
+   "for_n": 2536,
+   "for_hyb_pct": 15.0,
+   "ca_hyb_papers": 355,
+   "intl_known": 4490
+  },
+  "2020": {
+   "ca_n": 5417,
+   "ca_hyb_pct": 8.2,
+   "for_n": 2750,
+   "for_hyb_pct": 24.9,
+   "ca_hyb_papers": 443,
+   "intl_known": 4899
+  },
+  "2021": {
+   "ca_n": 5103,
+   "ca_hyb_pct": 11.5,
+   "for_n": 2768,
+   "for_hyb_pct": 28.9,
+   "ca_hyb_papers": 586,
+   "intl_known": 4655
+  },
+  "2022": {
+   "ca_n": 4744,
+   "ca_hyb_pct": 14.4,
+   "for_n": 2564,
+   "for_hyb_pct": 41.9,
+   "ca_hyb_papers": 685,
+   "intl_known": 4431
+  },
+  "2023": {
+   "ca_n": 4729,
+   "ca_hyb_pct": 68.2,
+   "for_n": 2547,
+   "for_hyb_pct": 50.4,
+   "ca_hyb_papers": 3227,
+   "intl_known": 4338
+  },
+  "2024": {
+   "ca_n": 5136,
+   "ca_hyb_pct": 81.1,
+   "for_n": 2798,
+   "for_hyb_pct": 51.9,
+   "ca_hyb_papers": 4164,
+   "intl_known": 4753
+  },
+  "2025": {
+   "ca_n": 5975,
+   "ca_hyb_pct": 83.7,
+   "for_n": 3060,
+   "for_hyb_pct": 61.0,
+   "ca_hyb_papers": 5001,
+   "intl_known": 5304
+  },
+  "2026": {
+   "ca_n": 4751,
+   "ca_hyb_pct": 84.8,
+   "for_n": 2452,
+   "for_hyb_pct": 60.0,
+   "ca_hyb_papers": 4029,
+   "intl_known": 4259
+  }
+ },
+ "Elsevier": {
+  "2014": {
+   "ca_n": 10604,
+   "ca_hyb_pct": 3.7,
+   "for_n": 3869,
+   "for_hyb_pct": 7.3,
+   "ca_hyb_papers": 388,
+   "intl_known": 6999
+  },
+  "2015": {
+   "ca_n": 11209,
+   "ca_hyb_pct": 4.1,
+   "for_n": 4375,
+   "for_hyb_pct": 7.1,
+   "ca_hyb_papers": 455,
+   "intl_known": 7897
+  },
+  "2016": {
+   "ca_n": 11810,
+   "ca_hyb_pct": 4.0,
+   "for_n": 4763,
+   "for_hyb_pct": 7.3,
+   "ca_hyb_papers": 477,
+   "intl_known": 8718
+  },
+  "2017": {
+   "ca_n": 12384,
+   "ca_hyb_pct": 4.2,
+   "for_n": 5231,
+   "for_hyb_pct": 8.0,
+   "ca_hyb_papers": 524,
+   "intl_known": 9524
+  },
+  "2018": {
+   "ca_n": 12409,
+   "ca_hyb_pct": 4.4,
+   "for_n": 5577,
+   "for_hyb_pct": 8.5,
+   "ca_hyb_papers": 550,
+   "intl_known": 10024
+  },
+  "2019": {
+   "ca_n": 12390,
+   "ca_hyb_pct": 5.1,
+   "for_n": 6065,
+   "for_hyb_pct": 10.0,
+   "ca_hyb_papers": 635,
+   "intl_known": 10573
+  },
+  "2020": {
+   "ca_n": 13317,
+   "ca_hyb_pct": 6.7,
+   "for_n": 6949,
+   "for_hyb_pct": 13.0,
+   "ca_hyb_papers": 893,
+   "intl_known": 12128
+  },
+  "2021": {
+   "ca_n": 12760,
+   "ca_hyb_pct": 9.2,
+   "for_n": 6805,
+   "for_hyb_pct": 17.0,
+   "ca_hyb_papers": 1174,
+   "intl_known": 11725
+  },
+  "2022": {
+   "ca_n": 11253,
+   "ca_hyb_pct": 10.7,
+   "for_n": 6418,
+   "for_hyb_pct": 19.8,
+   "ca_hyb_papers": 1208,
+   "intl_known": 10843
+  },
+  "2023": {
+   "ca_n": 10823,
+   "ca_hyb_pct": 12.1,
+   "for_n": 6307,
+   "for_hyb_pct": 23.0,
+   "ca_hyb_papers": 1305,
+   "intl_known": 10637
+  },
+  "2024": {
+   "ca_n": 11286,
+   "ca_hyb_pct": 58.0,
+   "for_n": 6738,
+   "for_hyb_pct": 29.1,
+   "ca_hyb_papers": 6545,
+   "intl_known": 11359
+  },
+  "2025": {
+   "ca_n": 11891,
+   "ca_hyb_pct": 64.3,
+   "for_n": 6835,
+   "for_hyb_pct": 32.6,
+   "ca_hyb_papers": 7649,
+   "intl_known": 11657
+  },
+  "2026": {
+   "ca_n": 10972,
+   "ca_hyb_pct": 65.9,
+   "for_n": 6025,
+   "for_hyb_pct": 35.7,
+   "ca_hyb_papers": 7230,
+   "intl_known": 10302
+  }
+ },
+ "Oxford UP": {
+  "2014": {
+   "ca_n": 1535,
+   "ca_hyb_pct": 5.5,
+   "for_n": 483,
+   "for_hyb_pct": 13.3,
+   "ca_hyb_papers": 84,
+   "intl_known": 986
+  },
+  "2015": {
+   "ca_n": 1641,
+   "ca_hyb_pct": 4.9,
+   "for_n": 550,
+   "for_hyb_pct": 14.5,
+   "ca_hyb_papers": 80,
+   "intl_known": 1085
+  },
+  "2016": {
+   "ca_n": 1390,
+   "ca_hyb_pct": 6.9,
+   "for_n": 549,
+   "for_hyb_pct": 16.4,
+   "ca_hyb_papers": 96,
+   "intl_known": 977
+  },
+  "2017": {
+   "ca_n": 1592,
+   "ca_hyb_pct": 6.5,
+   "for_n": 628,
+   "for_hyb_pct": 17.5,
+   "ca_hyb_papers": 103,
+   "intl_known": 1181
+  },
+  "2018": {
+   "ca_n": 1688,
+   "ca_hyb_pct": 7.7,
+   "for_n": 762,
+   "for_hyb_pct": 19.3,
+   "ca_hyb_papers": 130,
+   "intl_known": 1345
+  },
+  "2019": {
+   "ca_n": 1718,
+   "ca_hyb_pct": 8.3,
+   "for_n": 704,
+   "for_hyb_pct": 25.0,
+   "ca_hyb_papers": 143,
+   "intl_known": 1293
+  },
+  "2020": {
+   "ca_n": 1784,
+   "ca_hyb_pct": 13.2,
+   "for_n": 912,
+   "for_hyb_pct": 25.9,
+   "ca_hyb_papers": 235,
+   "intl_known": 1548
+  },
+  "2021": {
+   "ca_n": 1670,
+   "ca_hyb_pct": 14.9,
+   "for_n": 821,
+   "for_hyb_pct": 28.7,
+   "ca_hyb_papers": 249,
+   "intl_known": 1405
+  },
+  "2022": {
+   "ca_n": 1449,
+   "ca_hyb_pct": 16.4,
+   "for_n": 775,
+   "for_hyb_pct": 39.7,
+   "ca_hyb_papers": 237,
+   "intl_known": 1295
+  },
+  "2023": {
+   "ca_n": 1420,
+   "ca_hyb_pct": 21.6,
+   "for_n": 854,
+   "for_hyb_pct": 42.3,
+   "ca_hyb_papers": 307,
+   "intl_known": 1389
+  },
+  "2024": {
+   "ca_n": 1401,
+   "ca_hyb_pct": 57.7,
+   "for_n": 849,
+   "for_hyb_pct": 42.4,
+   "ca_hyb_papers": 809,
+   "intl_known": 1350
+  },
+  "2025": {
+   "ca_n": 1636,
+   "ca_hyb_pct": 66.7,
+   "for_n": 951,
+   "for_hyb_pct": 47.0,
+   "ca_hyb_papers": 1092,
+   "intl_known": 1603
+  },
+  "2026": {
+   "ca_n": 1417,
+   "ca_hyb_pct": 68.6,
+   "for_n": 704,
+   "for_hyb_pct": 53.0,
+   "ca_hyb_papers": 972,
+   "intl_known": 1173
+  }
+ },
+ "RSC": {
+  "2014": {
+   "ca_n": 565,
+   "ca_hyb_pct": 8.0,
+   "for_n": 138,
+   "for_hyb_pct": 13.8,
+   "ca_hyb_papers": 45,
+   "intl_known": 347
+  },
+  "2015": {
+   "ca_n": 613,
+   "ca_hyb_pct": 11.3,
+   "for_n": 159,
+   "for_hyb_pct": 11.9,
+   "ca_hyb_papers": 69,
+   "intl_known": 423
+  },
+  "2016": {
+   "ca_n": 608,
+   "ca_hyb_pct": 15.0,
+   "for_n": 159,
+   "for_hyb_pct": 15.1,
+   "ca_hyb_papers": 91,
+   "intl_known": 408
+  },
+  "2017": {
+   "ca_n": 587,
+   "ca_hyb_pct": 4.4,
+   "for_n": 151,
+   "for_hyb_pct": 7.3,
+   "ca_hyb_papers": 26,
+   "intl_known": 403
+  },
+  "2018": {
+   "ca_n": 516,
+   "ca_hyb_pct": 3.7,
+   "for_n": 125,
+   "for_hyb_pct": 8.0,
+   "ca_hyb_papers": 19,
+   "intl_known": 347
+  },
+  "2019": {
+   "ca_n": 508,
+   "ca_hyb_pct": 3.9,
+   "for_n": 178,
+   "for_hyb_pct": 14.6,
+   "ca_hyb_papers": 20,
+   "intl_known": 408
+  },
+  "2020": {
+   "ca_n": 497,
+   "ca_hyb_pct": 5.4,
+   "for_n": 172,
+   "for_hyb_pct": 12.8,
+   "ca_hyb_papers": 27,
+   "intl_known": 409
+  },
+  "2021": {
+   "ca_n": 468,
+   "ca_hyb_pct": 6.2,
+   "for_n": 137,
+   "for_hyb_pct": 21.9,
+   "ca_hyb_papers": 29,
+   "intl_known": 344
+  },
+  "2022": {
+   "ca_n": 408,
+   "ca_hyb_pct": 10.8,
+   "for_n": 109,
+   "for_hyb_pct": 13.8,
+   "ca_hyb_papers": 44,
+   "intl_known": 277
+  },
+  "2023": {
+   "ca_n": 435,
+   "ca_hyb_pct": 8.7,
+   "for_n": 105,
+   "for_hyb_pct": 23.8,
+   "ca_hyb_papers": 38,
+   "intl_known": 292
+  },
+  "2024": {
+   "ca_n": 390,
+   "ca_hyb_pct": 10.0,
+   "for_n": 113,
+   "for_hyb_pct": 25.7,
+   "ca_hyb_papers": 39,
+   "intl_known": 261
+  },
+  "2025": {
+   "ca_n": 332,
+   "ca_hyb_pct": 77.4,
+   "for_n": 87,
+   "for_hyb_pct": 49.4,
+   "ca_hyb_papers": 257,
+   "intl_known": 202
+  },
+  "2026": {
+   "ca_n": 279,
+   "ca_hyb_pct": 91.0,
+   "for_n": 37,
+   "for_hyb_pct": 48.6,
+   "ca_hyb_papers": 254,
+   "intl_known": 109
+  }
+ },
+ "Control publishers": {
+  "2014": {
+   "ca_n": 9680,
+   "ca_hyb_pct": 4.7,
+   "for_n": 2938,
+   "for_hyb_pct": 7.6,
+   "ca_hyb_papers": 456,
+   "intl_known": 0
+  },
+  "2015": {
+   "ca_n": 9648,
+   "ca_hyb_pct": 5.1,
+   "for_n": 3041,
+   "for_hyb_pct": 8.7,
+   "ca_hyb_papers": 491,
+   "intl_known": 0
+  },
+  "2016": {
+   "ca_n": 9987,
+   "ca_hyb_pct": 4.8,
+   "for_n": 3244,
+   "for_hyb_pct": 10.3,
+   "ca_hyb_papers": 484,
+   "intl_known": 0
+  },
+  "2017": {
+   "ca_n": 9941,
+   "ca_hyb_pct": 5.5,
+   "for_n": 3444,
+   "for_hyb_pct": 11.7,
+   "ca_hyb_papers": 542,
+   "intl_known": 0
+  },
+  "2018": {
+   "ca_n": 9710,
+   "ca_hyb_pct": 5.1,
+   "for_n": 3638,
+   "for_hyb_pct": 12.0,
+   "ca_hyb_papers": 500,
+   "intl_known": 0
+  },
+  "2019": {
+   "ca_n": 10273,
+   "ca_hyb_pct": 5.0,
+   "for_n": 3995,
+   "for_hyb_pct": 12.9,
+   "ca_hyb_papers": 509,
+   "intl_known": 0
+  },
+  "2020": {
+   "ca_n": 10518,
+   "ca_hyb_pct": 6.1,
+   "for_n": 4263,
+   "for_hyb_pct": 16.2,
+   "ca_hyb_papers": 642,
+   "intl_known": 0
+  },
+  "2021": {
+   "ca_n": 10696,
+   "ca_hyb_pct": 9.5,
+   "for_n": 4552,
+   "for_hyb_pct": 22.5,
+   "ca_hyb_papers": 1015,
+   "intl_known": 0
+  },
+  "2022": {
+   "ca_n": 9821,
+   "ca_hyb_pct": 11.2,
+   "for_n": 4492,
+   "for_hyb_pct": 24.5,
+   "ca_hyb_papers": 1096,
+   "intl_known": 0
+  },
+  "2023": {
+   "ca_n": 9206,
+   "ca_hyb_pct": 13.7,
+   "for_n": 4281,
+   "for_hyb_pct": 30.8,
+   "ca_hyb_papers": 1262,
+   "intl_known": 0
+  },
+  "2024": {
+   "ca_n": 9369,
+   "ca_hyb_pct": 14.9,
+   "for_n": 4517,
+   "for_hyb_pct": 33.4,
+   "ca_hyb_papers": 1392,
+   "intl_known": 0
+  },
+  "2025": {
+   "ca_n": 9549,
+   "ca_hyb_pct": 16.1,
+   "for_n": 4777,
+   "for_hyb_pct": 38.0,
+   "ca_hyb_papers": 1541,
+   "intl_known": 0
+  },
+  "2026": {
+   "ca_n": 9160,
+   "ca_hyb_pct": 17.0,
+   "for_n": 4635,
+   "for_hyb_pct": 43.4,
+   "ca_hyb_papers": 1558,
+   "intl_known": 0
+  }
+ },
+ "_summary": {
+  "ca_led_hybrid_2025": 16875,
+  "intl_known_2025": 20766
+ }
+}
