@@ -1,0 +1,301 @@
+set	id	label	reason
+S	W4310154576	Y	longwall coal mine ventilation
+S	W2277237379	Y	bioleaching of copper concentrate
+S	W3215695797	Y	uranium deposit ore fluids
+S	W2732834520	Y	coal seam extraction subsidence
+S	W2806183566	Y	diamond mine kimberlite waste
+S	W4311350326	Y	tin-tantalum ore processing
+S	W3212995020	Y	gold cyanide leach wastewater metals
+S	W4237301853	N	regional gravity lineaments, no deposit focus
+S	W3096569775	Y	mineral raw material beneficiation
+S	W3183284121	Y	tungsten skarn mining district
+S	W4411817127	N	materials synthesis, solid solutions
+S	W4381929721	N	recycling hard-metal waste, no ore
+S	W4398217067	Y	botanical mineral exploration
+S	W7235187856	Y	illegal gold mining
+S	W4412063078	Y	illegal mining law, human rights
+S	W4289531479	Y	illegal coal mining law enforcement
+S	W4387523280	U	social licence, no sector stated
+S	W4307267006	Y	rare earth mineral flotation
+S	W4319049322	Y	zinc flotation tailing grade
+S	W4408220899	Y	HPGR comminution modelling
+S	W2982111627	Y	coal mine roadway support
+S	W4396227574	Y	platinum reef deposits
+S	W3127758610	Y	Pb-Zn ore deposit mineragraphy
+S	W3093322843	Y	Co-Ni arsenides in deposit
+S	W2948548332	Y	manganese mine mineralization
+S	W4401833270	Y	coal miner lung health
+S	W4406808498	Y	ore bodies of Mo-W deposit
+S	W2928991199	Y	scheelite flotation
+S	W3121012411	Y	coal working face pressure
+S	W4390766295	Y	REE mineralization, Mountain Pass
+S	W2865054754	Y	underground mining geomechanics
+S	W4409965572	Y	nickel deposits research review
+S	W4411910475	Y	small-scale gold miners
+S	W7126696763	Y	Fe-Ti-V ore deposits
+S	W4399760561	Y	molybdenite ore mineral isotopes
+S	W3092025318	Y	mining waste, gold area
+S	W4284964769	Y	nickel cobalt laterite ore extraction
+S	W4400509681	Y	coal mining area soils
+S	W4391262470	Y	nickel laterite deposits
+S	W4400700259	N	thin film materials synthesis
+S	W2222116251	Y	porphyry Cu deposit genesis
+S	W4387810449	Y	titanium ore processing review
+S	W3126492667	Y	coal fines flotation
+S	W3176968235	Y	gold deposit mineralization
+S	W4388580743	Y	copper ore flotation mineralogy
+S	W4283754229	Y	mineral prospectivity mapping
+S	W4293258811	Y	deep roadway support, mining
+S	W3175145613	Y	coal-gangue sorting
+S	W2749190149	Y	alloying metal supply
+S	W2907028642	Y	chalcopyrite bioleaching
+S	W2586561663	Y	W-Mo deposit fluids
+S	W2768976029	Y	tungsten deposit granite genesis
+S	W3011482846	Y	scheelite flotation collector
+S	W3038377477	N	scrap metal recycling
+S	W3016266511	Y	gold veins, Vetas
+S	W2608808233	Y	VMS deposit alteration mapping
+S	W2785193314	Y	coal mine rockburst
+S	W2896033111	Y	coal mining risk
+S	W4413401102	N	regional tectonics thermochronology
+S	W4400485916	Y	underground coal utilization, coal resource
+S	W4409480449	Y	zinc concentrate hydrometallurgy
+S	W3127545459	Y	coal seam goaf strata
+S	W3036524537	Y	hydrometallurgical slurry equipment wear
+S	W2793387316	Y	rare earth ore deposits
+S	W4393203167	Y	diamond mine processed kimberlite
+S	W2931508865	N	power-plant fly ash, cement firm
+S	W2587583133	N	shredder residue, vehicle recycling
+S	W2962728513	Y	underground coal mining risk
+S	W2953545807	Y	vanadium heap leaching project
+S	W3201251160	Y	Mo polymetallic deposit geology
+S	W7120738409	Y	mining sustainability
+S	W4392575889	Y	iron ore tailings
+S	W4410048215	Y	coal pillar reinforcement
+S	W3047562083	Y	Zn-Pb deposit genesis
+S	W4410897742	Y	mining rock pressure roof
+S	W4376139953	Y	gold-antimony concentrate processing
+S	W4410590852	Y	mine rehabilitation and closure
+S	W2913915601	Y	placer gold deposit
+S	W3043633673	Y	mine haulage operator fatigue
+S	W4405950023	N	waste plastics flotation
+S	W4205141198	Y	artisanal gold mining mercury
+S	W2941617903	Y	lignite flotation
+S	W4213069768	Y	sphalerite flotation
+S	W3100704354	Y	gangue backfill mining
+S	W4400950219	Y	underground mine hoist power
+S	W4361276307	Y	skarn ore district models
+S	W3009464959	N	generic instrument, no mining stated
+S	W2307693291	N	truck drivers, not mining
+S	W4406944091	Y	longwall shearer coal cutting
+S	W4386604511	Y	coal mining workers health
+S	W4416997536	Y	mineral exploration prediction
+S	W4390598423	Y	coal and gas outbursts
+S	W2974714077	Y	iron ore roasting beneficiation
+S	W3198973451	Y	coal mine history
+S	W2968602644	Y	smithsonite flotation
+S	W2810000934	N	mantle petrology, no deposit
+S	W4242069858	Y	mining regional law
+S	W4316038954	Y	uranium deposit genesis
+S	W4402765445	Y	tailings backfill
+S	W3010860467	Y	coal miner pneumoconiosis
+S	W2982271306	Y	blasted rock fragmentation
+S	W4403094191	Y	gold mine tailings reuse
+S	W2916817608	Y	small-scale gold mining wastewater
+S	W2921882309	Y	sublevel caving mines
+S	W2868545028	Y	calcite flotation grinding
+S	W4282570429	Y	porphyry Cu-Au exploration
+S	W2913869889	Y	bioleaching bacteria, sulfide ores
+S	W2614736885	Y	mine-area water radon
+S	W7117568442	Y	longwall rock pressure
+S	W4310984440	Y	sand mining impact
+S	W4403428816	N	battery waste, no ore
+S	W3016859349	Y	coal refuse waste reuse
+S	W4416829639	N	engineering education
+S	W4286859925	N	gold in economy, not mining
+S	W4213129804	Y	ion-adsorption rare earth deposit
+S	W3020947403	Y	coal-rock interface identification
+S	W4377833138	Y	coal mining occupational risks
+S	W4405364154	Y	deep sea mining
+S	W2891042999	Y	tailings reservoir dynamics
+S	W2474314425	N	lichen remote sensing
+S	W3041914736	Y	copper flotation
+S	W4386226635	Y	gold deposit geochronology
+S	W3154870837	N	bubble column, wastewater process
+S	W4285502101	Y	gold deposits province
+S	W4399754834	Y	potash flotation collector degradation
+S	W2981440658	Y	acid mine drainage treatment
+S	W4393171144	U	title gives no subject
+S	W2926181126	Y	coal flotation
+S	W3009503012	Y	skarn mineralization zircon
+S	W3040368801	Y	Cu-Au cyanidation
+S	W2557846509	N	phosphor materials
+S	W7166935038	Y	mineworkers
+S	W4412430727	N	gasification slag, not mining
+S	W4312449334	N	laser crystal materials
+S	W4401949156	Y	underground mine communication
+S	W2765305504	N	ceramics materials
+S	W3023900867	U	soil cover, context not stated
+S	W4409872389	Y	coal miners risk behaviour
+S	W4389839410	Y	epithermal prospect pyrite
+S	W2745317443	U	sulphate guidelines, sector unclear
+S	W2584998114	Y	former people's mining area land use
+S	W4234392351	Y	iron ore mining project
+S	W2990748344	Y	coal gangue mercury
+S	W7217786223	Y	gold veins ore field
+S	W4411353464	N	generic gravity inversion method
+S	W4281295743	U	river sediment, source unstated
+S	W7216989081	Y	mining law sanctions
+S	W4309445148	Y	gold concentrate cyanidation
+S	W4413296507	Y	lepidolite flotation
+S	W2765473480	Y	underground coal miners boots
+T	W2802780095	N	coal seam gas, gas extraction
+T	W4283521836	Y	artisanal gold mercury trade
+T	W2236858416	Y	coal flotation
+T	W4413932565	Y	nickel mining company
+T	W4284900255	Y	mining site plant tolerance
+T	W4200398090	Y	coal mine electrical equipment
+T	W2257300988	Y	rare earth tailings
+T	W2990915674	Y	coal mining area soils
+T	W4415284034	Y	mining-affected waters
+T	W3047251598	N	data mining
+T	W3161062302	Y	mining industry innovation culture
+T	W3119512293	Y	mining companies reporting
+T	W2890386057	Y	mining area recovery
+T	W2890518508	N	paleontology, quarry as locality
+T	W2803463492	Y	mining and metallurgy history
+T	W2891710018	N	data mining
+T	W4387432778	N	gene cluster mining
+T	W3045177739	Y	mining basin restoration
+T	W3215526350	Y	mine water inrush
+T	W2805998960	Y	mining economy, copper
+T	W2753623534	Y	copper ore particle characterization
+T	W4391497762	Y	mining hydraulic support
+T	W4394693196	Y	abandoned bauxite mining sites
+T	W2990713083	Y	illegal mining monitoring
+T	W2613337471	Y	quarry water treatment
+T	W3011077470	Y	coal flotation
+T	W3121443317	Y	coal seam gas extraction, mine
+T	W3013415855	Y	lunar ice deposit resource model
+T	W4416403177	Y	coal seam overburden failure
+T	W4403614770	N	geothermal scaling, not mining
+T	W4414400659	Y	aluminum industry tailings mud
+T	W3215940002	Y	mining history
+T	W2297691966	Y	ore petrography
+T	W2588552471	Y	metallogenic systems
+T	W4401541191	Y	coal mine methane explosion
+T	W3133324692	N	data mining
+T	W3012301616	Y	abandoned mine minerals
+T	W4400858652	Y	fluorite flotation
+T	W4401282161	Y	coal mine dust
+T	W4224308085	N	data mining
+T	W2963441246	Y	iron ore chute wear
+T	W4415088701	Y	coal mine methane
+T	W4408388411	Y	soil near mining enterprise
+T	W2798106182	Y	coal tailings dewatering
+T	W3005651185	Y	chalcopyrite flotation
+T	W4402993801	Y	abandoned coal mine water
+T	W3196024633	Y	coal mine belt system
+T	W2356078881	Y	surface coal mine slope
+T	W3133302368	N	graph data mining
+T	W4401994470	Y	coal tailings reuse
+T	W2774764953	Y	mining conflicts
+T	W2911014696	N	data mining
+T	W4389089601	Y	mine tailings moisture
+T	W3158113939	Y	coal mine roadway support
+T	W2797288242	Y	mine water corrosion
+T	W4238829860	N	data mining
+T	W4392024092	Y	mining asset impairments
+T	W4399119524	Y	mining region tailings use
+T	W3195125338	Y	coal mine revegetation
+T	W4412794509	Y	coal mine geomechanics
+T	W4401982311	Y	spodumene tailings reuse
+T	W2602118494	N	text mining
+T	W2940941417	Y	mining and SDGs
+T	W2800495750	N	data mining
+T	W2997356466	Y	coal mining emissions
+T	W4310368220	Y	tailings dam monitoring
+T	W4290635514	N	paleontology, quarry as locality
+T	W4400039212	Y	mining safety risk
+T	W3118611386	Y	miners pneumoconiosis treatment
+T	W4390458124	Y	iron ore district rock masses
+T	W2971343969	Y	coal flotation
+T	W3135934095	Y	coal pillar backfill mining
+T	W4205482327	Y	ore deposit geochemistry
+T	W4206838627	N	data mining
+T	W4408005534	Y	mining truck energy
+T	W4391233240	Y	gold-silver mining district
+T	W3121176711	Y	porphyry copper deposit
+T	W4411588721	Y	metallogeny of ophiolite
+T	W4407007653	Y	cut-and-fill mining
+T	W4384935377	Y	thin seam coal mining
+T	W4386938783	Y	mining dam collapse governance
+T	W3035856404	Y	quarry monitoring
+T	W3112087433	Y	stone mining worker noise
+T	W4400202238	Y	artisanal mining entrepreneurship
+T	W2590534917	N	process mining
+T	W2804089185	Y	mine tailings cover
+T	W4320169766	Y	mining sustainability reporting
+T	W3143380482	N	crypto mining farm
+T	W4409291416	Y	mining region soil metals
+T	W2980941527	Y	tailings paste backfill
+T	W4409601374	Y	marble mining waste
+T	W4376454691	Y	mining geophysics
+T	W7214155487	Y	mining dump truck
+T	W4396929911	Y	coal mining emissions
+T	W4413210090	Y	degraded mining soils
+T	W4385062326	Y	underground mining positioning
+T	W4409277194	Y	pyrochlore flotation
+T	W4312384024	N	image feature mining
+T	W4200454007	Y	ancient mining area soils
+T	W4213116440	Y	oil sands tailings toxicity
+T	W4390104296	N	wind forecasting data mining
+T	W4409234808	N	data mining
+T	W4388794217	N	data mining
+T	W4281750982	Y	iron ore beneficiation
+T	W3208159753	Y	abandoned mining impacts
+T	W7220791531	Y	illegal mining law case
+T	W4403433405	Y	critical minerals supply
+T	W3047812488	Y	mining water, tailings
+T	W4206220134	N	data mining
+T	W3037568594	Y	undersea coal mine drilling
+T	W2587948051	Y	mining company legal strategy
+T	W4403623076	Y	mining investment economics
+T	W2901349700	Y	ore tailings backfill mixtures
+T	W4396657175	Y	mining method selection
+T	W2994024573	Y	low-grade iron ore processing
+T	W4400988648	Y	mining machinery
+T	W4410767683	Y	uranium mine wastewater
+T	W3193315633	Y	mine tailings coastal impact
+T	W2618700632	N	clinical pathway mining
+T	W2732835992	Y	underground copper ore mining
+T	W2916671496	Y	mining companies tax
+T	W2997382157	N	urban ores, e-waste smelting
+T	W3192074691	N	cosmetic wastewater flotation
+T	W4390448445	N	wastewater flotation, no ore
+T	W4387794808	Y	fluorite flotation collector
+T	W4392191345	Y	coking coal flotation
+T	W4363677985	Y	iron tailings reuse
+T	W2995170823	Y	mining projects governance
+T	W2950102396	Y	spodumene flotation
+T	W4409445667	Y	open pit mining automation
+T	W2749677983	Y	coal mine ventilation
+T	W3158552706	N	power-plant coal ash
+T	W2980050858	Y	Cu-Ni ore flotation
+T	W4413808836	Y	lead-zinc tailings reuse
+T	W3176865724	Y	coal seam gas drainage
+T	W3155726456	N	sports data mining
+T	W2270265535	Y	copper deposit genesis
+T	W3136761908	Y	mineral deposits mining territories
+T	W7148872116	Y	mining environmental impacts
+T	W4410434028	N	pharmacovigilance data mining
+T	W4392157300	Y	apatite flotation pulp
+T	W2276641853	N	software mining
+T	W4385876346	Y	coal mine water barrier pillars
+T	W3041502357	Y	mining in New Caledonia
+T	W2522785406	Y	mining-induced seismicity
+T	W4210759806	Y	mining sites health aid
+T	W4362612271	N	bioinformatics data mining
+T	W2604783006	N	data mining
+T	W4404251173	Y	iron ore district minerals
+T	W4410289153	N	landfill mining, not ore

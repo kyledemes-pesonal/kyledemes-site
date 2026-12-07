@@ -1,0 +1,184 @@
+{
+ "CA|British Columbia": {
+  "n": 1111,
+  "p1_2016_20": 548,
+  "p2_2021_25": 563,
+  "institutions": 727,
+  "institutions_in_country": 6191
+ },
+ "CA|Ontario": {
+  "n": 3098,
+  "p1_2016_20": 1491,
+  "p2_2021_25": 1607,
+  "institutions": 2161,
+  "institutions_in_country": 6191
+ },
+ "CA|Quebec": {
+  "n": 1892,
+  "p1_2016_20": 921,
+  "p2_2021_25": 971,
+  "institutions": 1106,
+  "institutions_in_country": 6191
+ },
+ "CA|Alberta": {
+  "n": 1237,
+  "p1_2016_20": 627,
+  "p2_2021_25": 610,
+  "institutions": 497,
+  "institutions_in_country": 6191
+ },
+ "CA|Saskatchewan": {
+  "n": 443,
+  "p1_2016_20": 200,
+  "p2_2021_25": 243,
+  "institutions": 161,
+  "institutions_in_country": 6191
+ },
+ "AU|Western Australia": {
+  "n": 2315,
+  "p1_2016_20": 1250,
+  "p2_2021_25": 1065,
+  "institutions": 305,
+  "institutions_in_country": 4226
+ },
+ "AU|Queensland": {
+  "n": 2197,
+  "p1_2016_20": 1128,
+  "p2_2021_25": 1069,
+  "institutions": 504,
+  "institutions_in_country": 4226
+ },
+ "AU|New South Wales": {
+  "n": 2409,
+  "p1_2016_20": 1162,
+  "p2_2021_25": 1247,
+  "institutions": 1169,
+  "institutions_in_country": 4226
+ },
+ "ZA|Gauteng": {
+  "n": 2261,
+  "p1_2016_20": 1030,
+  "p2_2021_25": 1231,
+  "institutions": 245,
+  "institutions_in_country": 592
+ },
+ "CL|Santiago Metropolitan": {
+  "n": 1031,
+  "p1_2016_20": 481,
+  "p2_2021_25": 550,
+  "institutions": 202,
+  "institutions_in_country": 321
+ },
+ "CL|Antofagasta": {
+  "n": 444,
+  "p1_2016_20": 182,
+  "p2_2021_25": 262,
+  "institutions": 6,
+  "institutions_in_country": 321
+ },
+ "US|Colorado": {
+  "n": 981,
+  "p1_2016_20": 446,
+  "p2_2021_25": 535,
+  "institutions": 806,
+  "institutions_in_country": 35756
+ },
+ "US|Arizona": {
+  "n": 510,
+  "p1_2016_20": 243,
+  "p2_2021_25": 267,
+  "institutions": 493,
+  "institutions_in_country": 35756
+ },
+ "US|Nevada": {
+  "n": 276,
+  "p1_2016_20": 135,
+  "p2_2021_25": 141,
+  "institutions": 152,
+  "institutions_in_country": 35756
+ },
+ "SE|Norrbotten": {
+  "n": 640,
+  "p1_2016_20": 282,
+  "p2_2021_25": 358,
+  "institutions": 32,
+  "institutions_in_country": 1749
+ },
+ "DE|Saxony": {
+  "n": 1040,
+  "p1_2016_20": 470,
+  "p2_2021_25": 570,
+  "institutions": 274,
+  "institutions_in_country": 6359
+ },
+ "AT|Styria": {
+  "n": 398,
+  "p1_2016_20": 184,
+  "p2_2021_25": 214,
+  "institutions": 77,
+  "institutions_in_country": 900
+ },
+ "FI|North Ostrobothnia": {
+  "n": 338,
+  "p1_2016_20": 122,
+  "p2_2021_25": 216,
+  "institutions": 26,
+  "institutions_in_country": 900
+ },
+ "PL|Lesser Poland": {
+  "n": 1380,
+  "p1_2016_20": 702,
+  "p2_2021_25": 678,
+  "institutions": 134,
+  "institutions_in_country": 1349
+ },
+ "PL|Silesia": {
+  "n": 1630,
+  "p1_2016_20": 926,
+  "p2_2021_25": 704,
+  "institutions": 155,
+  "institutions_in_country": 1349
+ },
+ "BR|Minas Gerais": {
+  "n": 2015,
+  "p1_2016_20": 801,
+  "p2_2021_25": 1214,
+  "institutions": 139,
+  "institutions_in_country": 2240
+ },
+ "PE|Lima": {
+  "n": 0,
+  "p1_2016_20": 0,
+  "p2_2021_25": 0,
+  "institutions": 0,
+  "institutions_in_country": 243
+ },
+ "RU|Sverdlovsk Oblast": {
+  "n": 1893,
+  "p1_2016_20": 772,
+  "p2_2021_25": 1121,
+  "institutions": 56,
+  "institutions_in_country": 2187
+ },
+ "CN|Hunan": {
+  "n": 6308,
+  "p1_2016_20": 2271,
+  "p2_2021_25": 4037,
+  "institutions": 247,
+  "institutions_in_country": 8298
+ },
+ "CN|Jiangsu": {
+  "n": 10158,
+  "p1_2016_20": 3650,
+  "p2_2021_25": 6508,
+  "institutions": 526,
+  "institutions_in_country": 8298
+ },
+ "CN|Beijing": {
+  "n": 23495,
+  "p1_2016_20": 7526,
+  "p2_2021_25": 15969,
+  "institutions": 831,
+  "institutions_in_country": 8298
+ }
+}

@@ -1,0 +1,497 @@
+{
+ "world_U": 212826,
+ "parts": {
+  "S": 106896,
+  "T": 54571,
+  "P": 115486,
+  "J": 27243,
+  "K": 137789,
+  "U": 212826
+ },
+ "world_no_institution_pct": 25.5,
+ "countries_top8": [
+  [
+   "CN",
+   58505
+  ],
+  [
+   "RU",
+   13270
+  ],
+  [
+   "US",
+   10073
+  ],
+  [
+   "ID",
+   9554
+  ],
+  [
+   "AU",
+   9135
+  ],
+  [
+   "CA",
+   7332
+  ],
+  [
+   "IN",
+   5768
+  ],
+  [
+   "BR",
+   5551
+  ]
+ ],
+ "canada": 7332,
+ "canada_rank": 6,
+ "regions_n": 25,
+ "regions_left_out": [
+  "PE|Lima"
+ ],
+ "bc_region_rank": 15,
+ "bc_region": 1111,
+ "ontario": 3098,
+ "bc_vs_ontario_pct": 35.9,
+ "beijing": 23495,
+ "regions": [
+  [
+   "CN|Beijing",
+   23495
+  ],
+  [
+   "CN|Jiangsu",
+   10158
+  ],
+  [
+   "CN|Hunan",
+   6308
+  ],
+  [
+   "CA|Ontario",
+   3098
+  ],
+  [
+   "AU|New South Wales",
+   2409
+  ],
+  [
+   "AU|Western Australia",
+   2315
+  ],
+  [
+   "ZA|Gauteng",
+   2261
+  ],
+  [
+   "AU|Queensland",
+   2197
+  ],
+  [
+   "BR|Minas Gerais",
+   2015
+  ],
+  [
+   "RU|Sverdlovsk Oblast",
+   1893
+  ],
+  [
+   "CA|Quebec",
+   1892
+  ],
+  [
+   "PL|Silesia",
+   1630
+  ],
+  [
+   "PL|Lesser Poland",
+   1380
+  ],
+  [
+   "CA|Alberta",
+   1237
+  ],
+  [
+   "CA|British Columbia",
+   1111
+  ],
+  [
+   "DE|Saxony",
+   1040
+  ],
+  [
+   "CL|Santiago Metropolitan",
+   1031
+  ],
+  [
+   "US|Colorado",
+   981
+  ],
+  [
+   "SE|Norrbotten",
+   640
+  ],
+  [
+   "US|Arizona",
+   510
+  ],
+  [
+   "CL|Antofagasta",
+   444
+  ],
+  [
+   "CA|Saskatchewan",
+   443
+  ],
+  [
+   "AT|Styria",
+   398
+  ],
+  [
+   "FI|North Ostrobothnia",
+   338
+  ],
+  [
+   "US|Nevada",
+   276
+  ]
+ ],
+ "bc": 1111,
+ "bc_p1": 548,
+ "bc_p2": 563,
+ "bc_share_pct": 0.52,
+ "bc_share_by_part_pct": {
+  "P": 0.48,
+  "J": 1.27,
+  "keywords": 0.64
+ },
+ "world_growth_pct": 26.2,
+ "areas": {
+  "carbon_mineralization": {
+   "focus": 21.41,
+   "bc": 19,
+   "bc_p1": 14,
+   "bc_p2": 5,
+   "world": 170,
+   "world_growth_pct": 74,
+   "bc_top10": "4 of 16",
+   "bc_top10_pct": 25
+  },
+  "cold_north": {
+   "focus": 3.88,
+   "bc": 23,
+   "bc_p1": 12,
+   "bc_p2": 11,
+   "world": 1135,
+   "world_growth_pct": 35,
+   "bc_top10": "2 of 18",
+   "bc_top10_pct": 11
+  },
+  "ore_sorting_geomet": {
+   "focus": 5.05,
+   "bc": 28,
+   "bc_p1": 8,
+   "bc_p2": 20,
+   "world": 1062,
+   "world_growth_pct": 20,
+   "bc_top10": "3 of 24",
+   "bc_top10_pct": 12
+  },
+  "indigenous": {
+   "focus": 4.13,
+   "bc": 34,
+   "bc_p1": 9,
+   "bc_p2": 25,
+   "world": 1576,
+   "world_growth_pct": 29,
+   "bc_top10": "7 of 21",
+   "bc_top10_pct": 33
+  },
+  "tailings_safety": {
+   "focus": 4.34,
+   "bc": 40,
+   "bc_p1": 10,
+   "bc_p2": 30,
+   "world": 1765,
+   "world_growth_pct": 88,
+   "bc_top10": "10 of 25",
+   "bc_top10_pct": 40
+  },
+  "social_licence_community": {
+   "focus": 2.93,
+   "bc": 147,
+   "bc_p1": 71,
+   "bc_p2": 76,
+   "world": 9617,
+   "world_growth_pct": 60,
+   "bc_top10": "49 of 114",
+   "bc_top10_pct": 43
+  },
+  "copper_porphyry": {
+   "focus": 2.01,
+   "bc": 218,
+   "bc_p1": 120,
+   "bc_p2": 98,
+   "world": 20818,
+   "world_growth_pct": 18,
+   "bc_top10": "29 of 189",
+   "bc_top10_pct": 15
+  },
+  "decarbonization": {
+   "focus": 1.91,
+   "bc": 68,
+   "bc_p1": 27,
+   "bc_p2": 41,
+   "world": 6809,
+   "world_growth_pct": 103,
+   "bc_top10": "10 of 50",
+   "bc_top10_pct": 20
+  },
+  "gold": {
+   "focus": 1.94,
+   "bc": 169,
+   "bc_p1": 96,
+   "bc_p2": 73,
+   "world": 16677,
+   "world_growth_pct": 26,
+   "bc_top10": "33 of 146",
+   "bc_top10_pct": 23
+  },
+  "biomining_microbes": {
+   "focus": 1.45,
+   "bc": 56,
+   "bc_p1": 29,
+   "bc_p2": 27,
+   "world": 7418,
+   "world_growth_pct": 17,
+   "bc_top10": "11 of 44",
+   "bc_top10_pct": 25
+  },
+  "ai_digital": {
+   "focus": 1.48,
+   "bc": 57,
+   "bc_p1": 9,
+   "bc_p2": 48,
+   "world": 7357,
+   "world_growth_pct": 253,
+   "bc_top10": "9 of 34",
+   "bc_top10_pct": 26
+  },
+  "closure_reclamation": {
+   "focus": 1.5,
+   "bc": 54,
+   "bc_p1": 19,
+   "bc_p2": 35,
+   "world": 6875,
+   "world_growth_pct": 73,
+   "bc_top10": "14 of 42",
+   "bc_top10_pct": 33
+  },
+  "critical_minerals": {
+   "focus": 1.29,
+   "bc": 119,
+   "bc_p1": 60,
+   "bc_p2": 59,
+   "world": 17666,
+   "world_growth_pct": 68,
+   "bc_top10": "20 of 94",
+   "bc_top10_pct": 21
+  },
+  "rock_seismicity": {
+   "focus": 0.75,
+   "bc": 14,
+   "bc_p1": 7,
+   "bc_p2": 7,
+   "world": 3589,
+   "world_growth_pct": 99,
+   "bc_top10": "3 of 12",
+   "bc_top10_pct": 25
+  },
+  "coal": {
+   "focus": 0.54,
+   "bc": 113,
+   "bc_p1": 49,
+   "bc_p2": 64,
+   "world": 39971,
+   "world_growth_pct": 55,
+   "bc_top10": "21 of 85",
+   "bc_top10_pct": 25
+  },
+  "deep_sea": {
+   "focus": 3.73,
+   "bc": 27,
+   "bc_p1": 12,
+   "bc_p2": 15,
+   "world": 1387,
+   "world_growth_pct": 158,
+   "bc_top10": "17 of 21",
+   "bc_top10_pct": 81
+  },
+  "selenium_water_quality": {
+   "focus": 1.99,
+   "bc": 35,
+   "bc_p1": 18,
+   "bc_p2": 17,
+   "world": 3376,
+   "world_growth_pct": 47,
+   "bc_top10": "4 of 29",
+   "bc_top10_pct": 14
+  }
+ },
+ "areas_under_50": 6,
+ "areas_under_35": 5,
+ "bc_top10_pct": 21.8,
+ "bc_top10": "196 of 901",
+ "world_top10_pct_all": 9.9,
+ "world_top10_pct_with_institution": 13.3,
+ "bc_top10_expected_from_field_mix_pct": 13.9,
+ "n": 1111,
+ "ubc_pct": 71.5,
+ "uvic": 63,
+ "sfu": 64,
+ "unbc": 40,
+ "ubc_articles": 794,
+ "ubc_keevil_or_mdru": 294,
+ "ubc_keevil_or_mdru_pct": 37.0,
+ "company_pct": 19.5,
+ "world_company_pct_with_institution": 5.8,
+ "company_ratio_vs_world_with_institution": 3.37,
+ "companies_bc": [
+  [
+   "Teck (Canada)",
+   30
+  ],
+  [
+   "SRK Consulting (Canada)",
+   28
+  ],
+  [
+   "BGC Engineering (Canada)",
+   20
+  ],
+  [
+   "Goldcorp (Canada)",
+   19
+  ],
+  [
+   "Klohn Crippen Berger (Canada)",
+   12
+  ],
+  [
+   "Teck Metals Ltd (Canada)",
+   10
+  ],
+  [
+   "Lorax Environmental Services (Canada)",
+   9
+  ],
+  [
+   "FPX Nickel (Canada)",
+   6
+  ]
+ ],
+ "other_canada_pct": 26.8,
+ "external_canada": [
+  [
+   "University of Alberta",
+   67
+  ],
+  [
+   "University of Waterloo",
+   32
+  ],
+  [
+   "Queen's University",
+   31
+  ],
+  [
+   "Geological Survey of Canada",
+   29
+  ],
+  [
+   "University of Saskatchewan",
+   27
+  ],
+  [
+   "McGill University",
+   19
+  ]
+ ],
+ "intl_pct": 55.0,
+ "countries_by_period": {
+  "2021-25": [
+   [
+    "CN",
+    110
+   ],
+   [
+    "US",
+    65
+   ],
+   [
+    "AU",
+    50
+   ],
+   [
+    "GB",
+    19
+   ],
+   [
+    "ZA",
+    16
+   ],
+   [
+    "DE",
+    16
+   ]
+  ],
+  "2016-20": [
+   [
+    "US",
+    74
+   ],
+   [
+    "CN",
+    71
+   ],
+   [
+    "AU",
+    43
+   ],
+   [
+    "GB",
+    30
+   ],
+   [
+    "DE",
+    20
+   ],
+   [
+    "BR",
+    19
+   ]
+  ]
+ },
+ "external_top_cn": [
+  [
+   "University of Science and Technology Beijing",
+   54
+  ],
+  [
+   "China University of Mining and Technology - Beijing",
+   38
+  ],
+  [
+   "China University of Mining and Technology",
+   34
+  ],
+  [
+   "Northeastern University",
+   20
+  ],
+  [
+   "State Key Laboratory of Coal Resources and Safe Mining",
+   14
+  ]
+ ]
+}

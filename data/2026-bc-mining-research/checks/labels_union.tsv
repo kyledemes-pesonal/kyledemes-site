@@ -1,0 +1,195 @@
+set	id	label	reason
+Ponly	W4243215629	Y	mine geological environment remote sensing
+Ponly	W7216560705	Y	mine informatization and intelligence
+Ponly	W2890750739	Y	copper ore pre-beneficiation
+Ponly	W4401686710	Y	cemented backfill
+Ponly	W2779842202	Y	ore processing parameters
+Ponly	W2769814924	Y	mining plant health and safety training
+Ponly	W2890322114	N	shot blasting surface treatment simulation
+Ponly	W2737937041	N	nanobubble molecular dynamics
+Ponly	W4405771725	Y	non-ferrous mine equipment installation
+Ponly	W4412450086	N	railway tunnel, no mine
+Ponly	W3026176599	U	title uninformative
+Ponly	W2800951087	Y	conflict minerals policy and supply chain
+Ponly	W4313397608	N	dissolved gas in solid media, not mining
+Ponly	W4210345944	Y	coal mining methane geology
+Ponly	W4403255560	Y	coal mine methane model
+Ponly	W3029888914	N	acidophile microbes, no mining named
+Ponly	W3097207290	N	general tunnel support, no mine
+Ponly	W4406091189	Y	mineral raw material separation
+Ponly	W2942870590	Y	deep gold mine rock fracturing
+Ponly	W3130466944	Y	mine roadway support
+Ponly	W2937729790	Y	gob stability in deep mines
+Ponly	W4318827930	N	regional geochemical baseline, no deposit
+Ponly	W4255523159	Y	mine shaft freezing
+Ponly	W4396858602	Y	tailings storage design
+Ponly	W3113830209	N	oil and gas potential forecasting
+Ponly	W2922924789	N	salt dome geomorphology, no mining
+Ponly	W7123485012	N	generic industrial lifting safety
+Ponly	W3081574384	Y	roadway broken rock zone prediction
+Ponly	W7216809005	N	electric-discharge dispersion, not mining named
+Ponly	W4297882767	Y	centrifugal concentration of mineral raw materials
+Ponly	W4389849037	U	stepped fault stress, context unclear
+Ponly	W3155477679	Y	coal dust wetting
+Ponly	W2981562327	Y	mining conflicts in Peru
+Ponly	W4401196803	N	chemical industry safety
+Ponly	W4282014481	Y	comminution with CO2 cycles
+Ponly	W4408136804	Y	uranium mining legacy remediation
+Ponly	W3121350092	Y	coal gangue and caving support
+Ponly	W4404167073	Y	coal extraction machine rehabilitation
+Ponly	W3096168332	Y	ball mill classification, comminution
+Ponly	W7118058421	Y	backfilling mined-out space excavator
+Ponly	W3011097857	Y	acid mine drainage dams
+Ponly	W4416267567	Y	microbes in mining areas, Cu Mn
+Ponly	W7117389869	N	oil and gas industrial safety
+Ponly	W2796950820	N	grain crusher, agricultural
+Ponly	W7151682782	Y	explosive atmospheres underground mines
+Ponly	W2947224076	Y	Fe-Ti utilization from ore
+Ponly	W7216381505	Y	mine geological structure analysis
+Ponly	W4411165138	Y	mining area land disputes Africa
+Ponly	W3011149797	Y	spiral classifier sand modelling
+Ponly	W2940709244	Y	mine working junction geomechanics
+Ponly	W3012041398	Y	ore deposit localization remote sensing
+Ponly	W2749560227	U	safety info system, industry unclear
+Ponly	W3116387215	Y	PGE exploration pXRF, Pilanesberg
+Ponly	W2919949644	Y	deep open pit transport
+Ponly	W2760547773	Y	chalcopyrite pyrite flotation
+Ponly	W3096220644	U	Bolivia fair share, resource unclear
+Ponly	W4321513339	Y	coal grinding capacity
+Ponly	W2997296857	Y	artisanal mining women Mongolia
+Ponly	W4226391499	Y	stream sediment geochemistry, exploration
+Ponly	W3196465820	Y	phosphorite ore activation solubility
+Ponly	W4406376741	Y	mineral value addition policy
+Ponly	W3036382612	N	pile bearing capacity, geotechnical
+Ponly	W7112538128	Y	blasthole charging devices
+Ponly	W2794730575	Y	grinding mill comparison
+Ponly	W7214598174	N	shield tunnel rock pressure
+Ponly	W2513101363	Y	brown coal mining accident risk
+Ponly	W3205128616	Y	coal dust surfactant wetting
+Ponly	W4390659118	Y	sensor-based ore sorting
+Ponly	W4297106684	Y	green mine management China
+Ponly	W2913055118	Y	molybdenum concentrate roasting
+Ponly	W4394883367	Y	coal strip mine excavator power
+Ponly	W3185950900	Y	copper polymetallic mine roadway support
+Ponly	W4294796057	Y	coal face floor grouting
+Ponly	W2522658664	Y	coal mine heat hazard design
+Ponly	W2801272704	Y	magnetite recovery from ore
+Ponly	W3207474936	N	oil well sand screens
+Ponly	W3199176295	Y	caving working face support (pinyin)
+Ponly	W2339783485	Y	coal mine ventilation and safety
+Ponly	W2982582511	N	fruit bark flour
+Ponly	W4389122830	Y	mine shaft sinking
+Ponly	W2883559152	Y	flotation frother bubble behaviour
+Ponly	W2802014295	N	generic rock mass stability, no mine
+Ponly	W2891006901	Y	kimberlite haulage trucks
+Ponly	W7125389963	Y	mine excavator productivity
+Ponly	W2968414685	Y	lithium supply and policy
+Ponly	W7216039424	Y	pit haul road dump truck
+Ponly	W3188876577	Y	acid-forming coal overburden
+Ponly	W2713354999	N	statistical modelling, not mining
+Ponly	W3019539829	N	ophiolite mapping, general geology
+Ponly	W7117219318	Y	underground mining geotechnology
+Ponly	W2528797841	Y	hydraulic particle classifier processing
+Ponly	W2780126426	Y	deposit surface deformation monitoring
+Ponly	W2892812069	Y	air classifier in mill, comminution
+Ponly	W2555352423	Y	induced seismicity in mines
+Ponly	W4402925322	Y	iron ore deposit induced seismicity
+Ponly	W2895107286	Y	aggregate processing energy
+Ponly	W4284896344	Y	pit overburden volume
+Ponly	W3133693902	U	atlas of materials, purpose unclear
+Ponly	W4400697324	N	geothermal potential, not mining
+Ponly	W2911261642	N	LNG safety
+Ponly	W2773670973	N	microbubble biomedical
+Ponly	W2999449979	Y	coal goaf spontaneous combustion, methane
+Ponly	W4394926087	N	gas tunnel construction, no mine
+Ponly	W7116600060	Y	tailings storage soils
+Ponly	W3166029272	Y	mining operations system
+Jonly	W4408576950	N	macro finance, not mining specific
+Jonly	W4231991813	N	ferroalloy refining, not ore extraction
+Jonly	W3214754889	Y	vanadium solution hydrometallurgy
+Jonly	W3003814570	Y	mineral mining geodynamics
+Jonly	W4409978725	Y	REE recovery pre-concentration
+Jonly	W4367396896	N	adsorbent material synthesis
+Jonly	W2900635323	U	coal permeability, mining vs gas unclear
+Jonly	W4402416636	Y	shearer drum cutting loads
+Jonly	W3132266667	Y	Ru transport, ore-forming fluids
+Jonly	W3134074596	Y	coal mine filling material
+Jonly	W4391753967	N	salt rock mechanics, no mine
+Jonly	W4306404034	N	ice drilling
+Jonly	W2790324792	Y	potash mine pit lake
+Jonly	W2361484695	Y	carbonatite REE mineralization
+Jonly	W3123129481	N	REE mobility petrology, no deposit
+Jonly	W4383268162	Y	mine overburden reuse
+Jonly	W3034318689	Y	EITI extractive governance
+Jonly	W4409762789	Y	Sn polymetallic deposit
+Jonly	W4392650401	Y	geology and CO2 on mining efficiency
+Jonly	W4386565879	Y	molybdenum ore-forming system
+Jonly	W4414071184	Y	surface mine slope failure
+Jonly	W2322136694	Y	xenotime concentrate processing
+Jonly	W3115243990	Y	coal pillar bump
+Jonly	W2560258466	U	kaolinite flocs, context unclear
+Jonly	W2950817734	Y	draglines diamond ore mining
+Jonly	W3087866563	Y	lithium extraction from brine
+Jonly	W4230285213	Y	lignite mine slope stability
+Jonly	W3169281199	N	energy transition regime, not mining
+Jonly	W2913863702	Y	downstream processing mining policy
+Jonly	W4404443215	N	marine REE mud, no mining
+Jonly	W2726402490	N	archaeological geochemistry
+Jonly	W2611170290	Y	mineralogy in mineral mining
+Jonly	W3007233714	Y	kimberlite diamond field minerals
+Jonly	W2952146589	Y	ore deposit mining systems
+Jonly	W4252968709	N	hydraulic fracturing modelling, no mine
+Jonly	W2967377972	Y	personal dust monitors for miners
+Jonly	W4213140377	Y	REE in coal refuse
+Jonly	W3136763536	Y	REE solvent extraction
+Jonly	W2773226975	Y	iron ore pelletizing plant
+Jonly	W2611126427	Y	oil sands mine reclamation overburden
+Jonly	W3194102725	Y	coal fines briquetting
+Jonly	W4400227513	N	geopolymer materials synthesis
+Jonly	W2898717844	Y	mining waste reuse review
+Jonly	W2793192096	U	CSR models, industry unclear
+Jonly	W4416416169	N	pegmatite petrology, no deposit
+Jonly	W4405852784	Y	open-pit limit optimization
+Jonly	W4390297975	Y	chrome ore pellets
+Jonly	W2606319254	Y	mining excavator pick force
+Jonly	W2768192253	N	aluminium foam parts
+Jonly	W4392683623	Y	ore spontaneous combustion
+Jonly	W2412018265	N	Cr(VI) resin sorption, general
+Jonly	W4410943278	Y	flotation collector analysis
+Jonly	W4360978134	N	rock mechanics lab, no mine
+Jonly	W4221090952	N	coal paleoclimate geochemistry
+Jonly	W4416046093	Y	vanadium extraction and purification
+Jonly	W3130228274	Y	particle bubble adhesion flotation
+Jonly	W3110736568	Y	iron ore deposit genesis
+Jonly	W2971898691	Y	iron deposit petrology
+Jonly	W4410396962	Y	gold mining process water treatment
+Jonly	W4200018932	N	adsorbent for gallium, materials
+Jonly	W3128484772	Y	rock bursts and induced seismicity
+Jonly	W2315757052	Y	mining production inventory economics
+Jonly	W4292731375	Y	mineral economics phosphorus
+Jonly	W4380032007	Y	coal fragmentation technology
+Jonly	W4378450016	N	oil gas pipeline easements
+Jonly	W3109239513	Y	mining host communities SDGs
+Jonly	W2972316541	N	oilfield radial drilling
+Jonly	W4411427479	Y	opencast mining unconventional resources
+Jonly	W2921106598	Y	black shale metal mineralization
+Jonly	W2557691338	U	annual report, no content
+Jonly	W2951173775	Y	ascharite mineral flotation surface
+Jonly	W4416993066	N	TBM tunnels, no mine
+Jonly	W4390654588	Y	Vale mining operations Africa
+Jonly	W4403168807	N	aquifer geochemistry, no mining
+Jonly	W2613878676	N	photovoltaic scrap recycling
+Jonly	W4236720279	U	SEG conference, field ambiguous
+Jonly	W3127476755	N	e-waste leach solution recovery
+Jonly	W4387352639	Y	rock salt mine instability impacts
+Jonly	W2581906501	Y	metal mining asset valuation
+Jonly	W2622835792	N	soil toxic elements, no mining
+Jonly	W3111514350	Y	Ni-Cr oxidized ore extraction
+Jonly	W4394578553	Y	mining company occupational safety
+Jonly	W2793692248	Y	porphyry gold deposit
+Jonly	W2606583519	Y	magnetic separation of minerals
+Jonly	W4392153832	Y	Norilsk ore deposits emplacement
+Jonly	W4390400451	U	rock particle size, mining link unclear
+Jonly	W2946694419	Y	mining-affected river water treatment
+Jonly	W3023554593	Y	aquifer over coal seams, mine water
+Jonly	W2914034735	Y	mining governance consultants

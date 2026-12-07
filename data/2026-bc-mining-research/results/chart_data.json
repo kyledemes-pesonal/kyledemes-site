@@ -1,0 +1,601 @@
+{
+ "chart1_regions": [
+  {
+   "key": "CN|Beijing",
+   "region": "Beijing, China",
+   "n": 23495,
+   "p1": 7526,
+   "p2": 15969,
+   "institutions": 831,
+   "rank": 1
+  },
+  {
+   "key": "CN|Jiangsu",
+   "region": "Jiangsu, China",
+   "n": 10158,
+   "p1": 3650,
+   "p2": 6508,
+   "institutions": 526,
+   "rank": 2
+  },
+  {
+   "key": "CN|Hunan",
+   "region": "Hunan, China",
+   "n": 6308,
+   "p1": 2271,
+   "p2": 4037,
+   "institutions": 247,
+   "rank": 3
+  },
+  {
+   "key": "CA|Ontario",
+   "region": "Ontario, Canada",
+   "n": 3098,
+   "p1": 1491,
+   "p2": 1607,
+   "institutions": 2161,
+   "rank": 4
+  },
+  {
+   "key": "AU|New South Wales",
+   "region": "New South Wales, Australia",
+   "n": 2409,
+   "p1": 1162,
+   "p2": 1247,
+   "institutions": 1169,
+   "rank": 5
+  },
+  {
+   "key": "AU|Western Australia",
+   "region": "Western Australia, Australia",
+   "n": 2315,
+   "p1": 1250,
+   "p2": 1065,
+   "institutions": 305,
+   "rank": 6
+  },
+  {
+   "key": "ZA|Gauteng",
+   "region": "Gauteng (Johannesburg), South Africa",
+   "n": 2261,
+   "p1": 1030,
+   "p2": 1231,
+   "institutions": 245,
+   "rank": 7
+  },
+  {
+   "key": "AU|Queensland",
+   "region": "Queensland, Australia",
+   "n": 2197,
+   "p1": 1128,
+   "p2": 1069,
+   "institutions": 504,
+   "rank": 8
+  },
+  {
+   "key": "BR|Minas Gerais",
+   "region": "Minas Gerais, Brazil",
+   "n": 2015,
+   "p1": 801,
+   "p2": 1214,
+   "institutions": 139,
+   "rank": 9
+  },
+  {
+   "key": "RU|Sverdlovsk Oblast",
+   "region": "Sverdlovsk (Urals), Russia",
+   "n": 1893,
+   "p1": 772,
+   "p2": 1121,
+   "institutions": 56,
+   "rank": 10
+  },
+  {
+   "key": "CA|Quebec",
+   "region": "Quebec, Canada",
+   "n": 1892,
+   "p1": 921,
+   "p2": 971,
+   "institutions": 1106,
+   "rank": 11
+  },
+  {
+   "key": "PL|Silesia",
+   "region": "Silesia, Poland",
+   "n": 1630,
+   "p1": 926,
+   "p2": 704,
+   "institutions": 155,
+   "rank": 12
+  },
+  {
+   "key": "PL|Lesser Poland",
+   "region": "Lesser Poland (Krakow), Poland",
+   "n": 1380,
+   "p1": 702,
+   "p2": 678,
+   "institutions": 134,
+   "rank": 13
+  },
+  {
+   "key": "CA|Alberta",
+   "region": "Alberta, Canada",
+   "n": 1237,
+   "p1": 627,
+   "p2": 610,
+   "institutions": 497,
+   "rank": 14
+  },
+  {
+   "key": "CA|British Columbia",
+   "region": "British Columbia, Canada",
+   "n": 1111,
+   "p1": 548,
+   "p2": 563,
+   "institutions": 727,
+   "rank": 15
+  },
+  {
+   "key": "DE|Saxony",
+   "region": "Saxony (Freiberg), Germany",
+   "n": 1040,
+   "p1": 470,
+   "p2": 570,
+   "institutions": 274,
+   "rank": 16
+  },
+  {
+   "key": "CL|Santiago Metropolitan",
+   "region": "Santiago, Chile",
+   "n": 1031,
+   "p1": 481,
+   "p2": 550,
+   "institutions": 202,
+   "rank": 17
+  },
+  {
+   "key": "US|Colorado",
+   "region": "Colorado, United States",
+   "n": 981,
+   "p1": 446,
+   "p2": 535,
+   "institutions": 806,
+   "rank": 18
+  },
+  {
+   "key": "SE|Norrbotten",
+   "region": "Norrbotten (Luleå), Sweden",
+   "n": 640,
+   "p1": 282,
+   "p2": 358,
+   "institutions": 32,
+   "rank": 19
+  },
+  {
+   "key": "US|Arizona",
+   "region": "Arizona, United States",
+   "n": 510,
+   "p1": 243,
+   "p2": 267,
+   "institutions": 493,
+   "rank": 20
+  },
+  {
+   "key": "CL|Antofagasta",
+   "region": "Antofagasta, Chile",
+   "n": 444,
+   "p1": 182,
+   "p2": 262,
+   "institutions": 6,
+   "rank": 21
+  },
+  {
+   "key": "CA|Saskatchewan",
+   "region": "Saskatchewan, Canada",
+   "n": 443,
+   "p1": 200,
+   "p2": 243,
+   "institutions": 161,
+   "rank": 22
+  },
+  {
+   "key": "AT|Styria",
+   "region": "Styria (Leoben), Austria",
+   "n": 398,
+   "p1": 184,
+   "p2": 214,
+   "institutions": 77,
+   "rank": 23
+  },
+  {
+   "key": "FI|North Ostrobothnia",
+   "region": "North Ostrobothnia (Oulu), Finland",
+   "n": 338,
+   "p1": 122,
+   "p2": 216,
+   "institutions": 26,
+   "rank": 24
+  },
+  {
+   "key": "US|Nevada",
+   "region": "Nevada, United States",
+   "n": 276,
+   "p1": 135,
+   "p2": 141,
+   "institutions": 152,
+   "rank": 25
+  },
+  {
+   "key": "PE|Lima",
+   "region": "Lima, Peru",
+   "n": 0,
+   "p1": 0,
+   "p2": 0,
+   "institutions": 0,
+   "rank": 26
+  }
+ ],
+ "chart2_areas": [
+  {
+   "area": "Storing carbon in mine waste",
+   "theme": "carbon_mineralization",
+   "focus": 21.41,
+   "focus_low": 12.88,
+   "focus_high": 33.44,
+   "focus_2016_20": 38.78,
+   "focus_2021_25": 9.76,
+   "bc": 19,
+   "bc_p1": 14,
+   "bc_p2": 5,
+   "world": 170,
+   "world_growth_pct": 74,
+   "bc_company": 4,
+   "bc_top10": "4 of 16"
+  },
+  {
+   "area": "Ore sorting and geometallurgy",
+   "theme": "ore_sorting_geomet",
+   "focus": 5.05,
+   "focus_low": 3.36,
+   "focus_high": 7.3,
+   "focus_2016_20": 2.84,
+   "focus_2021_25": 7.28,
+   "bc": 28,
+   "bc_p1": 8,
+   "bc_p2": 20,
+   "world": 1062,
+   "world_growth_pct": 20,
+   "bc_company": 7,
+   "bc_top10": "3 of 24"
+  },
+  {
+   "area": "Tailings dam safety",
+   "theme": "tailings_safety",
+   "focus": 4.34,
+   "focus_low": 3.1,
+   "focus_high": 5.91,
+   "focus_2016_20": 2.8,
+   "focus_2021_25": 5.49,
+   "bc": 40,
+   "bc_p1": 10,
+   "bc_p2": 30,
+   "world": 1765,
+   "world_growth_pct": 88,
+   "bc_company": 17,
+   "bc_top10": "10 of 25"
+  },
+  {
+   "area": "Indigenous peoples",
+   "theme": "indigenous",
+   "focus": 4.13,
+   "focus_low": 2.86,
+   "focus_high": 5.78,
+   "focus_2016_20": 2.25,
+   "focus_2021_25": 5.93,
+   "bc": 34,
+   "bc_p1": 9,
+   "bc_p2": 25,
+   "world": 1576,
+   "world_growth_pct": 29,
+   "bc_company": 1,
+   "bc_top10": "7 of 21"
+  },
+  {
+   "area": "Northern and cold-climate mining",
+   "theme": "cold_north",
+   "focus": 3.88,
+   "focus_low": 2.46,
+   "focus_high": 5.83,
+   "focus_2016_20": 4.27,
+   "focus_2021_25": 3.56,
+   "bc": 23,
+   "bc_p1": 12,
+   "bc_p2": 11,
+   "world": 1135,
+   "world_growth_pct": 35,
+   "bc_company": 3,
+   "bc_top10": "2 of 18"
+  },
+  {
+   "area": "Deep-sea mining",
+   "theme": "deep_sea",
+   "focus": 3.73,
+   "focus_low": 2.46,
+   "focus_high": 5.43,
+   "focus_2016_20": 5.32,
+   "focus_2021_25": 3.16,
+   "bc": 27,
+   "bc_p1": 12,
+   "bc_p2": 15,
+   "world": 1387,
+   "world_growth_pct": 158,
+   "bc_company": 1,
+   "bc_top10": "17 of 21"
+  },
+  {
+   "area": "Social licence and communities",
+   "theme": "social_licence_community",
+   "focus": 2.93,
+   "focus_low": 2.47,
+   "focus_high": 3.44,
+   "focus_2016_20": 3.3,
+   "focus_2021_25": 2.71,
+   "bc": 147,
+   "bc_p1": 71,
+   "bc_p2": 76,
+   "world": 9617,
+   "world_growth_pct": 60,
+   "bc_company": 4,
+   "bc_top10": "49 of 114"
+  },
+  {
+   "area": "Copper and porphyry deposits",
+   "theme": "copper_porphyry",
+   "focus": 2.01,
+   "focus_low": 1.75,
+   "focus_high": 2.29,
+   "focus_2016_20": 2.16,
+   "focus_2021_25": 1.83,
+   "bc": 218,
+   "bc_p1": 120,
+   "bc_p2": 98,
+   "world": 20818,
+   "world_growth_pct": 18,
+   "bc_company": 27,
+   "bc_top10": "29 of 189"
+  },
+  {
+   "area": "Selenium and water quality",
+   "theme": "selenium_water_quality",
+   "focus": 1.99,
+   "focus_low": 1.38,
+   "focus_high": 2.76,
+   "focus_2016_20": 2.26,
+   "focus_2021_25": 1.78,
+   "bc": 35,
+   "bc_p1": 18,
+   "bc_p2": 17,
+   "world": 3376,
+   "world_growth_pct": 47,
+   "bc_company": 14,
+   "bc_top10": "4 of 29"
+  },
+  {
+   "area": "Gold",
+   "theme": "gold",
+   "focus": 1.94,
+   "focus_low": 1.66,
+   "focus_high": 2.26,
+   "focus_2016_20": 2.23,
+   "focus_2021_25": 1.66,
+   "bc": 169,
+   "bc_p1": 96,
+   "bc_p2": 73,
+   "world": 16677,
+   "world_growth_pct": 26,
+   "bc_company": 18,
+   "bc_top10": "33 of 146"
+  },
+  {
+   "area": "Decarbonizing mines",
+   "theme": "decarbonization",
+   "focus": 1.91,
+   "focus_low": 1.49,
+   "focus_high": 2.43,
+   "focus_2016_20": 2.06,
+   "focus_2021_25": 1.9,
+   "bc": 68,
+   "bc_p1": 27,
+   "bc_p2": 41,
+   "world": 6809,
+   "world_growth_pct": 103,
+   "bc_company": 7,
+   "bc_top10": "10 of 50"
+  },
+  {
+   "area": "Closure and reclamation",
+   "theme": "closure_reclamation",
+   "focus": 1.5,
+   "focus_low": 1.13,
+   "focus_high": 1.96,
+   "focus_2016_20": 1.3,
+   "focus_2021_25": 1.69,
+   "bc": 54,
+   "bc_p1": 19,
+   "bc_p2": 35,
+   "world": 6875,
+   "world_growth_pct": 73,
+   "bc_company": 3,
+   "bc_top10": "14 of 42"
+  },
+  {
+   "area": "AI and digital mining",
+   "theme": "ai_digital",
+   "focus": 1.48,
+   "focus_low": 1.12,
+   "focus_high": 1.92,
+   "focus_2016_20": 0.95,
+   "focus_2021_25": 1.77,
+   "bc": 57,
+   "bc_p1": 9,
+   "bc_p2": 48,
+   "world": 7357,
+   "world_growth_pct": 253,
+   "bc_company": 18,
+   "bc_top10": "9 of 34"
+  },
+  {
+   "area": "Microbes and bioleaching",
+   "theme": "biomining_microbes",
+   "focus": 1.45,
+   "focus_low": 1.09,
+   "focus_high": 1.88,
+   "focus_2016_20": 1.45,
+   "focus_2021_25": 1.43,
+   "bc": 56,
+   "bc_p1": 29,
+   "bc_p2": 27,
+   "world": 7418,
+   "world_growth_pct": 17,
+   "bc_company": 8,
+   "bc_top10": "11 of 44"
+  },
+  {
+   "area": "Critical minerals",
+   "theme": "critical_minerals",
+   "focus": 1.29,
+   "focus_low": 1.07,
+   "focus_high": 1.54,
+   "focus_2016_20": 1.56,
+   "focus_2021_25": 1.12,
+   "bc": 119,
+   "bc_p1": 60,
+   "bc_p2": 59,
+   "world": 17666,
+   "world_growth_pct": 68,
+   "bc_company": 13,
+   "bc_top10": "20 of 94"
+  },
+  {
+   "area": "Rockbursts and mine seismicity",
+   "theme": "rock_seismicity",
+   "focus": 0.75,
+   "focus_low": 0.41,
+   "focus_high": 1.25,
+   "focus_2016_20": 1.0,
+   "focus_2021_25": 0.62,
+   "bc": 14,
+   "bc_p1": 7,
+   "bc_p2": 7,
+   "world": 3589,
+   "world_growth_pct": 99,
+   "bc_company": 1,
+   "bc_top10": "3 of 12"
+  },
+  {
+   "area": "Coal",
+   "theme": "coal",
+   "focus": 0.54,
+   "focus_low": 0.45,
+   "focus_high": 0.65,
+   "focus_2016_20": 0.54,
+   "focus_2021_25": 0.55,
+   "bc": 113,
+   "bc_p1": 49,
+   "bc_p2": 64,
+   "world": 39971,
+   "world_growth_pct": 55,
+   "bc_company": 17,
+   "bc_top10": "21 of 85"
+  }
+ ],
+ "headline": {
+  "world_U_2016_2025": 212826,
+  "parts": {
+   "S": 106896,
+   "T": 54571,
+   "P": 115486,
+   "J": 27243,
+   "K": 137789
+  },
+  "world_with_institution_pct": 74.5,
+  "canada": 7332,
+  "top_countries": [
+   [
+    "https://openalex.org/countries/CN",
+    58505
+   ],
+   [
+    "https://openalex.org/countries/RU",
+    13270
+   ],
+   [
+    "https://openalex.org/countries/US",
+    10073
+   ],
+   [
+    "https://openalex.org/countries/ID",
+    9554
+   ],
+   [
+    "https://openalex.org/countries/AU",
+    9135
+   ],
+   [
+    "https://openalex.org/countries/CA",
+    7332
+   ],
+   [
+    "https://openalex.org/countries/IN",
+    5768
+   ],
+   [
+    "https://openalex.org/countries/BR",
+    5551
+   ]
+  ],
+  "bc_2016_2025": 1111,
+  "bc_2016_20": 548,
+  "bc_2021_25": 563,
+  "bc_share_pct": 0.52,
+  "bc_share_2016_20_pct": 0.58,
+  "bc_share_2021_25_pct": 0.47,
+  "world_growth_pct": 26,
+  "bc_share_by_part_pct": {
+   "P": 0.48,
+   "J": 1.27,
+   "keywords": 0.64
+  },
+  "bc_top10_pct_2016_2023": 21.8,
+  "bc_top10_expected_from_field_mix_pct": 13.9,
+  "world_top10_pct_2016_2023": 9.9,
+  "world_top10_pct_with_institution": 13.3,
+  "ubc_pct": 71.5,
+  "company_pct": 19.5,
+  "world_company_pct_with_institution": 5.8,
+  "intl_pct": 55.0,
+  "other_canada_pct": 26.8,
+  "partner_country_output": {
+   "CN": {
+    "p1": 18430,
+    "p2": 40075
+   },
+   "US": {
+    "p1": 4925,
+    "p2": 5148
+   },
+   "AU": {
+    "p1": 4817,
+    "p2": 4318
+   },
+   "GB": {
+    "p1": 2163,
+    "p2": 2239
+   },
+   "CA": {
+    "p1": 3530,
+    "p2": 3802
+   }
+  }
+ }
+}

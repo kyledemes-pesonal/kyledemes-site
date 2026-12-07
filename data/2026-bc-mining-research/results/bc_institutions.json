@@ -1,0 +1,9349 @@
+[
+{
+"id": "I141945490",
+"name": "University of British Columbia",
+"type": "education",
+"works": 424243,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490"
+]
+},
+{
+"id": "I18014758",
+"name": "Simon Fraser University",
+"type": "education",
+"works": 92056,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I18014758"
+]
+},
+{
+"id": "I212119943",
+"name": "University of Victoria",
+"type": "education",
+"works": 83822,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I212119943"
+]
+},
+{
+"id": "I1289530486",
+"name": "BC Cancer Agency",
+"type": "healthcare",
+"works": 18555,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1289530486"
+]
+},
+{
+"id": "I4405260628",
+"name": "University of British Columbia, Okanagan Campus",
+"type": "education",
+"works": 17442,
+"region": "British Columbia",
+"city": "Kelowna",
+"lineage": [
+"I141945490",
+"I4405260628"
+]
+},
+{
+"id": "I2801362399",
+"name": "St. Paul's Hospital",
+"type": "healthcare",
+"works": 13472,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I2801362399"
+]
+},
+{
+"id": "I2802832906",
+"name": "Vancouver General Hospital",
+"type": "healthcare",
+"works": 12131,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141074466",
+"I2799475292",
+"I2802832906"
+]
+},
+{
+"id": "I4210153200",
+"name": "BC Children's Hospital",
+"type": "healthcare",
+"works": 11556,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210153200"
+]
+},
+{
+"id": "I151934421",
+"name": "University of Northern British Columbia",
+"type": "education",
+"works": 10875,
+"region": "British Columbia",
+"city": "Prince George",
+"lineage": [
+"I151934421"
+]
+},
+{
+"id": "I1304378839",
+"name": "TRIUMF",
+"type": "facility",
+"works": 10707,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1304378839"
+]
+},
+{
+"id": "I123576224",
+"name": "Herzberg Institute of Astrophysics",
+"type": "facility",
+"works": 6319,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I123576224",
+"I4210159778"
+]
+},
+{
+"id": "I4405258907",
+"name": "BC Children's Hospital Research Institute",
+"type": "education",
+"works": 4905,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210153200",
+"I4405258907"
+]
+},
+{
+"id": "I160262251",
+"name": "Thompson Rivers University",
+"type": "education",
+"works": 4519,
+"region": "British Columbia",
+"city": "Kamloops",
+"lineage": [
+"I160262251"
+]
+},
+{
+"id": "I2802940977",
+"name": "BC Centre for Disease Control",
+"type": "healthcare",
+"works": 3957,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1308729876",
+"I156965999",
+"I2802940977"
+]
+},
+{
+"id": "I4405268566",
+"name": "Centre for Heart Lung Innovation",
+"type": "healthcare",
+"works": 3923,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1301114164",
+"I141945490",
+"I4405268566"
+]
+},
+{
+"id": "I4405293172",
+"name": "BC Cancer Research Institute",
+"type": "healthcare",
+"works": 3640,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1289530486",
+"I4405293172"
+]
+},
+{
+"id": "I4405292047",
+"name": "Michael Smith Laboratories",
+"type": "facility",
+"works": 3414,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405292047"
+]
+},
+{
+"id": "I4405288717",
+"name": "Institute of Ocean Sciences",
+"type": "facility",
+"works": 3247,
+"region": "British Columbia",
+"city": "Sidney",
+"lineage": [
+"I1319689352",
+"I2802286613",
+"I4405288717"
+]
+},
+{
+"id": "I4210162161",
+"name": "Child and Family Research Institute",
+"type": "facility",
+"works": 2939,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210162161"
+]
+},
+{
+"id": "I4405272127",
+"name": "BC Centre for Excellence in HIV/AIDS",
+"type": "healthcare",
+"works": 2917,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405272127"
+]
+},
+{
+"id": "I4210150180",
+"name": "Vancouver Coastal Health Research Institute",
+"type": "facility",
+"works": 2770,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141074466",
+"I4210150180"
+]
+},
+{
+"id": "I4405292734",
+"name": "Pacific Biological Station",
+"type": "facility",
+"works": 2592,
+"region": "British Columbia",
+"city": "Nanaimo",
+"lineage": [
+"I1319689352",
+"I2802286613",
+"I4405292734"
+]
+},
+{
+"id": "I4210128534",
+"name": "International Collaboration On Repair Discoveries",
+"type": "facility",
+"works": 2590,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4210128534"
+]
+},
+{
+"id": "I28638086",
+"name": "Vancouver Island University",
+"type": "education",
+"works": 2557,
+"region": "British Columbia",
+"city": "Nanaimo",
+"lineage": [
+"I28638086"
+]
+},
+{
+"id": "I170606269",
+"name": "University of the Fraser Valley",
+"type": "education",
+"works": 2541,
+"region": "British Columbia",
+"city": "Abbotsford",
+"lineage": [
+"I170606269"
+]
+},
+{
+"id": "I4210136948",
+"name": "Centre for Advancing Health Outcomes",
+"type": "facility",
+"works": 2519,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4210133496",
+"I4210136948"
+]
+},
+{
+"id": "I141074466",
+"name": "Vancouver Coastal Health",
+"type": "healthcare",
+"works": 2488,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141074466"
+]
+},
+{
+"id": "I4405261103",
+"name": "Vancouver Prostate Centre",
+"type": "healthcare",
+"works": 2438,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405261103"
+]
+},
+{
+"id": "I4405270147",
+"name": "Djavad Mowafaghian Centre for Brain Health",
+"type": "facility",
+"works": 2419,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405270147"
+]
+},
+{
+"id": "I4405292932",
+"name": "Terry Fox Laboratory",
+"type": "healthcare",
+"works": 2215,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1289530486",
+"I4405292932"
+]
+},
+{
+"id": "I1301114164",
+"name": "Providence Health Care",
+"type": "healthcare",
+"works": 2136,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1301114164"
+]
+},
+{
+"id": "I65595360",
+"name": "Royal Roads University",
+"type": "education",
+"works": 2117,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I65595360"
+]
+},
+{
+"id": "I4405291033",
+"name": "Centre for Molecular Medicine and Therapeutics",
+"type": "facility",
+"works": 2076,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291033"
+]
+},
+{
+"id": "I24370400",
+"name": "Trinity Western University",
+"type": "education",
+"works": 2025,
+"region": "British Columbia",
+"city": "Langley",
+"lineage": [
+"I24370400"
+]
+},
+{
+"id": "I4210097923",
+"name": "Government of British Columbia",
+"type": "government",
+"works": 1957,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210097923"
+]
+},
+{
+"id": "I4390039282",
+"name": "Summerland Research and Development Centre",
+"type": "facility",
+"works": 1913,
+"region": "British Columbia",
+"city": "Summerland",
+"lineage": [
+"I1331897569",
+"I2802286613",
+"I4390039282"
+]
+},
+{
+"id": "I4210131853",
+"name": "Ministry of Forests",
+"type": "government",
+"works": 1881,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210131853"
+]
+},
+{
+"id": "I2799294000",
+"name": "Dominion Astrophysical Observatory",
+"type": "facility",
+"works": 1879,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I2799294000",
+"I4210159778"
+]
+},
+{
+"id": "I1287378978",
+"name": "University of British Columbia Hospital",
+"type": "healthcare",
+"works": 1868,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1287378978",
+"I141074466",
+"I141945490",
+"I2799475292"
+]
+},
+{
+"id": "I4210133112",
+"name": "Canada's Michael Smith Genome Sciences Centre",
+"type": "other",
+"works": 1801,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210133112"
+]
+},
+{
+"id": "I4210121225",
+"name": "Children's & Women's Health Centre of British Columbia",
+"type": "healthcare",
+"works": 1753,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210121225"
+]
+},
+{
+"id": "I2799475292",
+"name": "Vancouver Hospital and Health Sciences Centre",
+"type": "healthcare",
+"works": 1751,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141074466",
+"I2799475292"
+]
+},
+{
+"id": "I174167972",
+"name": "British Columbia Institute of Technology",
+"type": "education",
+"works": 1680,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I174167972"
+]
+},
+{
+"id": "I178133122",
+"name": "Fraser Health",
+"type": "healthcare",
+"works": 1621,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I1308729876",
+"I178133122"
+]
+},
+{
+"id": "I4210164805",
+"name": "B.C. Women's Hospital & Health Centre",
+"type": "healthcare",
+"works": 1538,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210164805"
+]
+},
+{
+"id": "I30108710",
+"name": "Kwantlen Polytechnic University",
+"type": "education",
+"works": 1478,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I30108710"
+]
+},
+{
+"id": "I4405266127",
+"name": "Centre for Blood Research",
+"type": "healthcare",
+"works": 1470,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405266127"
+]
+},
+{
+"id": "I4405288924",
+"name": "Stewart Blusson Quantum Matter Institute",
+"type": "facility",
+"works": 1374,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405288924"
+]
+},
+{
+"id": "I4387155864",
+"name": "Hakai Institute",
+"type": "nonprofit",
+"works": 1283,
+"region": "British Columbia",
+"city": "Campbell River",
+"lineage": [
+"I4210087486",
+"I4387155864"
+]
+},
+{
+"id": "I4210099955",
+"name": "Institute of Particle Physics",
+"type": "nonprofit",
+"works": 1250,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210099955"
+]
+},
+{
+"id": "I135364568",
+"name": "New York Institute of Technology",
+"type": "education",
+"works": 1233,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I135364568",
+"I4210104314"
+]
+},
+{
+"id": "I4405280308",
+"name": "Centre for Aging SMART",
+"type": "facility",
+"works": 1232,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405280308"
+]
+},
+{
+"id": "I4210100522",
+"name": "British Columbia Centre on Substance Use",
+"type": "nonprofit",
+"works": 1203,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210100522"
+]
+},
+{
+"id": "I1301826503",
+"name": "Royal British Columbia Museum",
+"type": "archive",
+"works": 1179,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I1301826503"
+]
+},
+{
+"id": "I1279684262",
+"name": "Island Health",
+"type": "healthcare",
+"works": 1176,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I1279684262",
+"I1308729876"
+]
+},
+{
+"id": "I13328022",
+"name": "Royal Columbian Hospital",
+"type": "healthcare",
+"works": 1095,
+"region": "British Columbia",
+"city": "New Westminster",
+"lineage": [
+"I1308729876",
+"I13328022",
+"I178133122"
+]
+},
+{
+"id": "I4405287072",
+"name": "Centre for Clinical Epidemiology & Evaluation",
+"type": "facility",
+"works": 1064,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141074466",
+"I4210150180",
+"I4405287072"
+]
+},
+{
+"id": "I156965999",
+"name": "Provincial Health Services Authority",
+"type": "government",
+"works": 1059,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1308729876",
+"I156965999"
+]
+},
+{
+"id": "I198387804",
+"name": "Okanagan College",
+"type": "education",
+"works": 1018,
+"region": "British Columbia",
+"city": "Kelowna",
+"lineage": [
+"I198387804"
+]
+},
+{
+"id": "I2802443542",
+"name": "GF Strong Rehabilitation Centre",
+"type": "healthcare",
+"works": 993,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141074466",
+"I2802443542"
+]
+},
+{
+"id": "I4405274529",
+"name": "UBC Centre for Health Services and Policy Research",
+"type": "education",
+"works": 991,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405274529"
+]
+},
+{
+"id": "I118189293",
+"name": "BC Hydro (Canada)",
+"type": "company",
+"works": 960,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I118189293"
+]
+},
+{
+"id": "I4210142429",
+"name": "Women's Health Research Institute",
+"type": "facility",
+"works": 939,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210142429"
+]
+},
+{
+"id": "I214977574",
+"name": "University Canada West",
+"type": "education",
+"works": 905,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I214977574"
+]
+},
+{
+"id": "I4405286984",
+"name": "BC Cancer \u2013 Victoria",
+"type": "healthcare",
+"works": 897,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I1289530486",
+"I4405286984"
+]
+},
+{
+"id": "I4405289254",
+"name": "Kinsmen Laboratory of Neurological Research",
+"type": "facility",
+"works": 873,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405289254"
+]
+},
+{
+"id": "I4405270242",
+"name": "Canadian Institute for Substance Use Research",
+"type": "facility",
+"works": 854,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I212119943",
+"I4405270242"
+]
+},
+{
+"id": "I177567560",
+"name": "Douglas College",
+"type": "education",
+"works": 828,
+"region": "British Columbia",
+"city": "New Westminster",
+"lineage": [
+"I177567560"
+]
+},
+{
+"id": "I2801382319",
+"name": "Royal Jubilee Hospital",
+"type": "healthcare",
+"works": 770,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I1279684262",
+"I1308729876",
+"I2801382319"
+]
+},
+{
+"id": "I4210133496",
+"name": "Providence Research",
+"type": "facility",
+"works": 737,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210133496"
+]
+},
+{
+"id": "I4405287691",
+"name": "BC Cancer \u2013 Kelowna",
+"type": "healthcare",
+"works": 737,
+"region": "British Columbia",
+"city": "Kelowna",
+"lineage": [
+"I1289530486",
+"I4405287691"
+]
+},
+{
+"id": "I4405289001",
+"name": "Norman B. Keevil Institute of Mining Engineering",
+"type": "education",
+"works": 720,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405289001"
+]
+},
+{
+"id": "I4405286052",
+"name": "Institute on Aging & Lifelong Health",
+"type": "facility",
+"works": 655,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I212119943",
+"I4405286052"
+]
+},
+{
+"id": "I2802902549",
+"name": "Bamfield Marine Sciences Centre",
+"type": "education",
+"works": 641,
+"region": "British Columbia",
+"city": "Ucluelet",
+"lineage": [
+"I141945490",
+"I154425047",
+"I168635309",
+"I18014758",
+"I212119943",
+"I2802902549"
+]
+},
+{
+"id": "I4405285982",
+"name": "BC Cancer \u2013 Surrey",
+"type": "healthcare",
+"works": 632,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I1289530486",
+"I4405285982"
+]
+},
+{
+"id": "I4405291880",
+"name": "Pacific Parkinson's Research Centre",
+"type": "facility",
+"works": 613,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405291880"
+]
+},
+{
+"id": "I4405287306",
+"name": "BioProducts Institute",
+"type": "facility",
+"works": 599,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405287306"
+]
+},
+{
+"id": "I198014706",
+"name": "Capilano University",
+"type": "education",
+"works": 592,
+"region": "British Columbia",
+"city": "North Vancouver",
+"lineage": [
+"I198014706"
+]
+},
+{
+"id": "I4405291189",
+"name": "Beaty Biodiversity Museum",
+"type": "archive",
+"works": 579,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405291189"
+]
+},
+{
+"id": "I2800668805",
+"name": "Surrey Memorial Hospital",
+"type": "healthcare",
+"works": 569,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I2800668805"
+]
+},
+{
+"id": "I104778310",
+"name": "Interior Health",
+"type": "healthcare",
+"works": 555,
+"region": "British Columbia",
+"city": "Kelowna",
+"lineage": [
+"I104778310"
+]
+},
+{
+"id": "I4210087158",
+"name": "Ministry of Environment",
+"type": "government",
+"works": 554,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210087158"
+]
+},
+{
+"id": "I39466443",
+"name": "Langara College",
+"type": "education",
+"works": 531,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I39466443"
+]
+},
+{
+"id": "I4405292323",
+"name": "4D LABS",
+"type": "facility",
+"works": 531,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I18014758",
+"I4405292323"
+]
+},
+{
+"id": "I4210107703",
+"name": "BGC Engineering (Canada)",
+"type": "company",
+"works": 525,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210107703"
+]
+},
+{
+"id": "I4210148922",
+"name": "Arthritis Research Centre of Canada",
+"type": "nonprofit",
+"works": 484,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210148922"
+]
+},
+{
+"id": "I4210087826",
+"name": "Ballard Power Systems (Canada)",
+"type": "company",
+"works": 479,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210087826"
+]
+},
+{
+"id": "I822440",
+"name": "Okanagan University College",
+"type": "education",
+"works": 466,
+"region": "British Columbia",
+"city": "Kelowna",
+"lineage": [
+"I141945490",
+"I822440"
+]
+},
+{
+"id": "I2800978909",
+"name": "Kelowna General Hospital",
+"type": "healthcare",
+"works": 464,
+"region": "British Columbia",
+"city": "Kelowna",
+"lineage": [
+"I104778310",
+"I2800978909"
+]
+},
+{
+"id": "I15125932",
+"name": "Regent College",
+"type": "education",
+"works": 453,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I15125932"
+]
+},
+{
+"id": "I1308729876",
+"name": "Ministry of Health",
+"type": "government",
+"works": 430,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I1308729876"
+]
+},
+{
+"id": "I309607013",
+"name": "Emily Carr University of Art and Design",
+"type": "education",
+"works": 425,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I309607013"
+]
+},
+{
+"id": "I4210123364",
+"name": "BC Mental Health & Substance Use Services",
+"type": "healthcare",
+"works": 424,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210123364"
+]
+},
+{
+"id": "I4210154670",
+"name": "Shaughnessy Hospital",
+"type": "healthcare",
+"works": 424,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210154670"
+]
+},
+{
+"id": "I4390039335",
+"name": "Agassiz Research and Development Centre",
+"type": "facility",
+"works": 417,
+"region": "British Columbia",
+"city": "Agassiz",
+"lineage": [
+"I1331897569",
+"I2802286613",
+"I4390039335"
+]
+},
+{
+"id": "I4210118024",
+"name": "Canadian Quantum Research Center",
+"type": "facility",
+"works": 404,
+"region": "British Columbia",
+"city": "Vernon Lake",
+"lineage": [
+"I4210118024"
+]
+},
+{
+"id": "I4210119776",
+"name": "Lions Gate Hospital",
+"type": "healthcare",
+"works": 387,
+"region": "British Columbia",
+"city": "North Vancouver",
+"lineage": [
+"I141074466",
+"I4210119776"
+]
+},
+{
+"id": "I1319925670",
+"name": "Praxis Spinal Cord Institute",
+"type": "nonprofit",
+"works": 372,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1319925670"
+]
+},
+{
+"id": "I4210132243",
+"name": "Victoria General Hospital",
+"type": "healthcare",
+"works": 368,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I1279684262",
+"I1308729876",
+"I4210132243"
+]
+},
+{
+"id": "I4210136721",
+"name": "Sunny Hill Health Centre for Children",
+"type": "healthcare",
+"works": 367,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210136721"
+]
+},
+{
+"id": "I4210163064",
+"name": "Columbia College",
+"type": "education",
+"works": 367,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210163064"
+]
+},
+{
+"id": "I4210131562",
+"name": "Ministry of Agriculture",
+"type": "government",
+"works": 358,
+"region": "British Columbia",
+"city": "Duncan",
+"lineage": [
+"I4210131562"
+]
+},
+{
+"id": "I4405288443",
+"name": "Northern Health",
+"type": "healthcare",
+"works": 354,
+"region": "British Columbia",
+"city": "Prince George",
+"lineage": [
+"I4405288443"
+]
+},
+{
+"id": "I1309087048",
+"name": "D-Wave Systems (Canada)",
+"type": "company",
+"works": 327,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I1309087048"
+]
+},
+{
+"id": "I128807351",
+"name": "Camosun College",
+"type": "education",
+"works": 323,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I128807351"
+]
+},
+{
+"id": "I2801388136",
+"name": "Stemcell Technologies",
+"type": "company",
+"works": 319,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I2801388136"
+]
+},
+{
+"id": "I2802200126",
+"name": "Ocean Networks Canada Society",
+"type": "facility",
+"works": 317,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I212119943",
+"I2802200126"
+]
+},
+{
+"id": "I2800559042",
+"name": "Riverview Hospital",
+"type": "healthcare",
+"works": 316,
+"region": "British Columbia",
+"city": "Coquitlam",
+"lineage": [
+"I2800559042"
+]
+},
+{
+"id": "I4405288202",
+"name": "BC Injury Research and Prevention Unit",
+"type": "facility",
+"works": 308,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405288202"
+]
+},
+{
+"id": "I2802850869",
+"name": "Pacific Institute for the Mathematical Sciences",
+"type": "facility",
+"works": 302,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I2802850869"
+]
+},
+{
+"id": "I4210139002",
+"name": "Powertech Labs (Canada)",
+"type": "company",
+"works": 300,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4210139002"
+]
+},
+{
+"id": "I4405288458",
+"name": "Centre for Gender and Sexual Health Equity",
+"type": "facility",
+"works": 296,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405288458"
+]
+},
+{
+"id": "I4387154919",
+"name": "Pacific Centre for Isotopic and Geochemical Research",
+"type": "other",
+"works": 295,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4387154919"
+]
+},
+{
+"id": "I4210156167",
+"name": "Vancouver Aquarium",
+"type": "nonprofit",
+"works": 290,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210156167"
+]
+},
+{
+"id": "I4405291544",
+"name": "Pacific Climate Impacts Consortium",
+"type": "facility",
+"works": 288,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I212119943",
+"I4405291544"
+]
+},
+{
+"id": "I1323992350",
+"name": "Asia Pacific Foundation of Canada",
+"type": "nonprofit",
+"works": 285,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1323992350"
+]
+},
+{
+"id": "I4210109166",
+"name": "Canadian Sport Centre Pacific",
+"type": "other",
+"works": 276,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210109166"
+]
+},
+{
+"id": "I232906412",
+"name": "Quest University Canada",
+"type": "education",
+"works": 275,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I232906412"
+]
+},
+{
+"id": "I4210130134",
+"name": "Prevention of Organ Failure",
+"type": "nonprofit",
+"works": 273,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210130134"
+]
+},
+{
+"id": "I4210132220",
+"name": "Genome British Columbia",
+"type": "nonprofit",
+"works": 261,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210132220"
+]
+},
+{
+"id": "I2800934870",
+"name": "Telus (Canada)",
+"type": "company",
+"works": 257,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I2800934870"
+]
+},
+{
+"id": "I4405272732",
+"name": "SRK Consulting (Canada)",
+"type": "company",
+"works": 253,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405272732"
+]
+},
+{
+"id": "I4405286044",
+"name": "BC Cancer \u2013 Prince George (Centre for the North)",
+"type": "healthcare",
+"works": 249,
+"region": "British Columbia",
+"city": "Prince George",
+"lineage": [
+"I1289530486",
+"I4405286044"
+]
+},
+{
+"id": "I4405290674",
+"name": "Mineral Deposit Research Unit",
+"type": "facility",
+"works": 248,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290674"
+]
+},
+{
+"id": "I4405292417",
+"name": "Liu Institute for Global Issues",
+"type": "facility",
+"works": 243,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405292417"
+]
+},
+{
+"id": "I4210092122",
+"name": "BC Research (Canada)",
+"type": "facility",
+"works": 241,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210092122"
+]
+},
+{
+"id": "I4405286508",
+"name": "BC Emergency Health Services",
+"type": "healthcare",
+"works": 236,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1308729876",
+"I156965999",
+"I4405286508"
+]
+},
+{
+"id": "I4405287757",
+"name": "UVic-Genome BC Proteomics Centre",
+"type": "facility",
+"works": 233,
+"region": "British Columbia",
+"city": "Saanich",
+"lineage": [
+"I212119943",
+"I4405287757"
+]
+},
+{
+"id": "I4210145271",
+"name": "Raincoast Conservation Foundation",
+"type": "facility",
+"works": 232,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210145271"
+]
+},
+{
+"id": "I220249241",
+"name": "Fraser Institute",
+"type": "nonprofit",
+"works": 228,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I220249241"
+]
+},
+{
+"id": "I4405291791",
+"name": "W. Maurice Young Centre for Applied Ethics",
+"type": "facility",
+"works": 225,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405291791"
+]
+},
+{
+"id": "I2799324594",
+"name": "Teck (Canada)",
+"type": "company",
+"works": 220,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I2799324594"
+]
+},
+{
+"id": "I4405272505",
+"name": "BC Renal",
+"type": "government",
+"works": 213,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1308729876",
+"I156965999",
+"I4405272505"
+]
+},
+{
+"id": "I2799368139",
+"name": "Richmond Hospital",
+"type": "healthcare",
+"works": 211,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I141074466",
+"I2799368139"
+]
+},
+{
+"id": "I4405292668",
+"name": "Royal Roads Military College",
+"type": "education",
+"works": 211,
+"region": "British Columbia",
+"city": "Colwood",
+"lineage": [
+"I4405292668",
+"I65595360"
+]
+},
+{
+"id": "I4210109318",
+"name": "Michael Smith Health Research BC",
+"type": "nonprofit",
+"works": 206,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210109318"
+]
+},
+{
+"id": "I4210105699",
+"name": "Automotive Fuel Cell Cooperation (Canada)",
+"type": "company",
+"works": 205,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210105699"
+]
+},
+{
+"id": "I4405291312",
+"name": "Edwin S.H. Leong Centre for Healthy Aging",
+"type": "facility",
+"works": 204,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405291312"
+]
+},
+{
+"id": "I4210097592",
+"name": "British Columbia Centre of Excellence for Women's Health",
+"type": "nonprofit",
+"works": 200,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210097592"
+]
+},
+{
+"id": "I4210116899",
+"name": "Community Based Research Centre",
+"type": "nonprofit",
+"works": 200,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210116899"
+]
+},
+{
+"id": "I2800673973",
+"name": "Royal Inland Hospital",
+"type": "healthcare",
+"works": 195,
+"region": "British Columbia",
+"city": "Kamloops",
+"lineage": [
+"I104778310",
+"I2800673973"
+]
+},
+{
+"id": "I4405291127",
+"name": "National Core for Neuroethics",
+"type": "facility",
+"works": 188,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405291127"
+]
+},
+{
+"id": "I4210149081",
+"name": "Acuitas Therapeutics (Canada)",
+"type": "company",
+"works": 184,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210149081"
+]
+},
+{
+"id": "I2802647910",
+"name": "Burnaby Hospital",
+"type": "healthcare",
+"works": 181,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I2802647910"
+]
+},
+{
+"id": "I4403928297",
+"name": "Vancouver School of Theology",
+"type": "education",
+"works": 179,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4403928297"
+]
+},
+{
+"id": "I4210136984",
+"name": "Pacific Salmon Foundation",
+"type": "other",
+"works": 177,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210136984"
+]
+},
+{
+"id": "I4405287003",
+"name": "UBC MRI Research Centre",
+"type": "facility",
+"works": 175,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405287003"
+]
+},
+{
+"id": "I1283617152",
+"name": "Centre for Drug Research and Development",
+"type": "facility",
+"works": 165,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1283617152"
+]
+},
+{
+"id": "I4210158523",
+"name": "Vancouver Spine Surgery Institute",
+"type": "healthcare",
+"works": 160,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210158523"
+]
+},
+{
+"id": "I4391012546",
+"name": "Commonwealth of Learning",
+"type": "government",
+"works": 152,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4391012546"
+]
+},
+{
+"id": "I4210163176",
+"name": "Pancreas Centre (Canada)",
+"type": "company",
+"works": 146,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210163176"
+]
+},
+{
+"id": "I861081372",
+"name": "Selkirk College",
+"type": "education",
+"works": 146,
+"region": "British Columbia",
+"city": "Castlegar",
+"lineage": [
+"I861081372"
+]
+},
+{
+"id": "I4405262592",
+"name": "Justice Institute of British Columbia",
+"type": "education",
+"works": 145,
+"region": "British Columbia",
+"city": "New Westminster",
+"lineage": [
+"I4405262592"
+]
+},
+{
+"id": "I4210127345",
+"name": "Xenon Pharmaceuticals (Canada)",
+"type": "company",
+"works": 143,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210127345"
+]
+},
+{
+"id": "I2800580567",
+"name": "Workers Compensation Board of British Columbia",
+"type": "government",
+"works": 142,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I2800580567"
+]
+},
+{
+"id": "I4387154962",
+"name": "1QBit",
+"type": "company",
+"works": 139,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4387154962"
+]
+},
+{
+"id": "I4210100817",
+"name": "Vancouver Infectious Diseases Centre",
+"type": "healthcare",
+"works": 137,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210100817"
+]
+},
+{
+"id": "I4210155046",
+"name": "ASL Environmental Sciences (Canada)",
+"type": "company",
+"works": 135,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210155046"
+]
+},
+{
+"id": "I4405290882",
+"name": "Institute of Asian Research",
+"type": "education",
+"works": 135,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405290882"
+]
+},
+{
+"id": "I4405292481",
+"name": "UBC Botanical Garden",
+"type": "facility",
+"works": 135,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405292481"
+]
+},
+{
+"id": "I4405289476",
+"name": "MEA Forensic Engineers & Scientists (Canada)",
+"type": "company",
+"works": 133,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4405289476"
+]
+},
+{
+"id": "I4210098574",
+"name": "Zymeworks (Canada)",
+"type": "company",
+"works": 132,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210098574"
+]
+},
+{
+"id": "I4405266928",
+"name": "Centre for Menstrual Cycle and Ovulation Research",
+"type": "other",
+"works": 128,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405266928"
+]
+},
+{
+"id": "I4405270851",
+"name": "First Nations Health Authority",
+"type": "healthcare",
+"works": 128,
+"region": "British Columbia",
+"city": "West Vancouver",
+"lineage": [
+"I4405270851"
+]
+},
+{
+"id": "I4210122186",
+"name": "Redlen Technologies (Canada)",
+"type": "company",
+"works": 125,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210122186"
+]
+},
+{
+"id": "I4405289883",
+"name": "Kalamalka Forestry Centre",
+"type": "facility",
+"works": 122,
+"region": "British Columbia",
+"city": "Vernon",
+"lineage": [
+"I4405289883"
+]
+},
+{
+"id": "I4405288125",
+"name": "Nanaimo Regional General Hospital",
+"type": "healthcare",
+"works": 120,
+"region": "British Columbia",
+"city": "Nanaimo",
+"lineage": [
+"I1279684262",
+"I1308729876",
+"I4405288125"
+]
+},
+{
+"id": "I4210144001",
+"name": "Crosslight Software (Canada)",
+"type": "company",
+"works": 119,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210144001"
+]
+},
+{
+"id": "I4210143237",
+"name": "QLT (Canada)",
+"type": "company",
+"works": 111,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210143237"
+]
+},
+{
+"id": "I4405270384",
+"name": "City of Vancouver",
+"type": "government",
+"works": 110,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405270384"
+]
+},
+{
+"id": "I2802388269",
+"name": "Electronic Arts (Canada)",
+"type": "company",
+"works": 107,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I2802388269",
+"I4210113251"
+]
+},
+{
+"id": "I4405292582",
+"name": "Occupational Health and Safety Agency for Healthcare in BC",
+"type": "nonprofit",
+"works": 105,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405292582"
+]
+},
+{
+"id": "I4405286491",
+"name": "Can-SOLVE CKD Network",
+"type": "nonprofit",
+"works": 104,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405286491"
+]
+},
+{
+"id": "I143662934",
+"name": "Vancouver Community College",
+"type": "education",
+"works": 103,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I143662934"
+]
+},
+{
+"id": "I4387153203",
+"name": "Public Knowledge Project",
+"type": "other",
+"works": 99,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I18014758",
+"I4387153203"
+]
+},
+{
+"id": "I4405289235",
+"name": "Peter Wall Institute for Advanced Studies",
+"type": "education",
+"works": 99,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405289235"
+]
+},
+{
+"id": "I4405290141",
+"name": "Rural Coordination Centre of BC",
+"type": "nonprofit",
+"works": 98,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290141"
+]
+},
+{
+"id": "I4210125109",
+"name": "Aurinia (Canada)",
+"type": "company",
+"works": 95,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210125109"
+]
+},
+{
+"id": "I2799951140",
+"name": "College of New Caledonia",
+"type": "education",
+"works": 93,
+"region": "British Columbia",
+"city": "Prince George",
+"lineage": [
+"I2799951140"
+]
+},
+{
+"id": "I4210165915",
+"name": "Klohn Crippen Berger (Canada)",
+"type": "company",
+"works": 93,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210165915"
+]
+},
+{
+"id": "I4405285228",
+"name": "Canuck Place Children's Hospice",
+"type": "healthcare",
+"works": 93,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405285228"
+]
+},
+{
+"id": "I4405289656",
+"name": "MPR Teltech (Canada)",
+"type": "company",
+"works": 92,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405289656"
+]
+},
+{
+"id": "I4210121969",
+"name": "Kinexus Bioinformatics Corporation (Canada)",
+"type": "company",
+"works": 90,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210121969"
+]
+},
+{
+"id": "I2799385661",
+"name": "Capital Regional District",
+"type": "government",
+"works": 87,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I2799385661"
+]
+},
+{
+"id": "I4405287887",
+"name": "Forensic Psychiatric Services Commission",
+"type": "government",
+"works": 85,
+"region": "British Columbia",
+"city": "Port Coquitlam",
+"lineage": [
+"I1308729876",
+"I156965999",
+"I4405287887"
+]
+},
+{
+"id": "I2801085844",
+"name": "North Pacific Marine Science Organization",
+"type": "government",
+"works": 84,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I2801085844"
+]
+},
+{
+"id": "I2801953985",
+"name": "Spinal Cord Injury BC",
+"type": "nonprofit",
+"works": 84,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I2801953985"
+]
+},
+{
+"id": "I4405288592",
+"name": "Queen Alexandra Centre for Children's Health",
+"type": "healthcare",
+"works": 84,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I1279684262",
+"I1308729876",
+"I4405288592"
+]
+},
+{
+"id": "I886582847",
+"name": "Western Forest Products",
+"type": "company",
+"works": 84,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I886582847"
+]
+},
+{
+"id": "I4405290349",
+"name": "Axys Analytical Services (Canada)",
+"type": "company",
+"works": 83,
+"region": "British Columbia",
+"city": "Sidney",
+"lineage": [
+"I4405290349"
+]
+},
+{
+"id": "I4405266018",
+"name": "Foundry Vancouver-Granville",
+"type": "healthcare",
+"works": 81,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1301114164",
+"I4405266018"
+]
+},
+{
+"id": "I4405290153",
+"name": "Office of the Provincial Health Officer",
+"type": "government",
+"works": 81,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I1308729876",
+"I4405290153"
+]
+},
+{
+"id": "I4210103032",
+"name": "Victoria Heart Institute Foundation",
+"type": "nonprofit",
+"works": 80,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210103032"
+]
+},
+{
+"id": "I4210130941",
+"name": "Delta-Q Technologies (Canada)",
+"type": "company",
+"works": 80,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210130941"
+]
+},
+{
+"id": "I4210138472",
+"name": "Three-Speed Logic (Canada)",
+"type": "company",
+"works": 80,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210138472"
+]
+},
+{
+"id": "I4405290042",
+"name": "PMC-Sierra (Canada)",
+"type": "company",
+"works": 80,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405290042"
+]
+},
+{
+"id": "I4210114564",
+"name": "Pacific Centre for Reproductive Medicine",
+"type": "healthcare",
+"works": 78,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210114564"
+]
+},
+{
+"id": "I4405288483",
+"name": "Westport Fuel Systems (Canada)",
+"type": "company",
+"works": 78,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405288483"
+]
+},
+{
+"id": "I4405291131",
+"name": "Vancouver Island Technology Park",
+"type": "facility",
+"works": 78,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405291131"
+]
+},
+{
+"id": "I4405293076",
+"name": "Chilliwack General Hospital",
+"type": "healthcare",
+"works": 78,
+"region": "British Columbia",
+"city": "Chilliwack",
+"lineage": [
+"I1308729876",
+"I178133122",
+"I4405293076"
+]
+},
+{
+"id": "I2800395026",
+"name": "Penticton Regional Hospital",
+"type": "healthcare",
+"works": 77,
+"region": "British Columbia",
+"city": "Penticton",
+"lineage": [
+"I104778310",
+"I2800395026"
+]
+},
+{
+"id": "I4210086322",
+"name": "Kintama (Canada)",
+"type": "company",
+"works": 77,
+"region": "British Columbia",
+"city": "Nanaimo",
+"lineage": [
+"I4210086322"
+]
+},
+{
+"id": "I4210157851",
+"name": "General Fusion (Canada)",
+"type": "company",
+"works": 76,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210157851"
+]
+},
+{
+"id": "I4210094865",
+"name": "Pacific Institute for Climate Solutions",
+"type": "facility",
+"works": 74,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I141945490",
+"I151934421",
+"I18014758",
+"I212119943",
+"I4210094865"
+]
+},
+{
+"id": "I4210150288",
+"name": "AXYS Technologies (Canada)",
+"type": "company",
+"works": 73,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210150288"
+]
+},
+{
+"id": "I50721301",
+"name": "North Island College",
+"type": "education",
+"works": 73,
+"region": "British Columbia",
+"city": "Courtenay",
+"lineage": [
+"I50721301"
+]
+},
+{
+"id": "I4405285060",
+"name": "BC Transplant",
+"type": "healthcare",
+"works": 72,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1308729876",
+"I156965999",
+"I4405285060"
+]
+},
+{
+"id": "I4405290617",
+"name": "Ecofish Research (Canada)",
+"type": "company",
+"works": 69,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290617"
+]
+},
+{
+"id": "I188246651",
+"name": "Neil Squire Society",
+"type": "nonprofit",
+"works": 68,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I188246651"
+]
+},
+{
+"id": "I4405289577",
+"name": "ESSA Technologies (Canada)",
+"type": "company",
+"works": 68,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405289577"
+]
+},
+{
+"id": "I4405288386",
+"name": "Victoria Hospice",
+"type": "healthcare",
+"works": 67,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405288386"
+]
+},
+{
+"id": "I4210124219",
+"name": "Read Jones Christoffersen (Canada)",
+"type": "company",
+"works": 64,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210124219"
+]
+},
+{
+"id": "I4392738247",
+"name": "Syreon Corporation (Canada)",
+"type": "company",
+"works": 62,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4392738247"
+]
+},
+{
+"id": "I4210122212",
+"name": "Buckland & Taylor (Canada)",
+"type": "company",
+"works": 61,
+"region": "British Columbia",
+"city": "North Vancouver",
+"lineage": [
+"I4210122212"
+]
+},
+{
+"id": "I4210134010",
+"name": "Lumerical Solutions (Canada)",
+"type": "company",
+"works": 61,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210134010"
+]
+},
+{
+"id": "I4387153388",
+"name": "Gwaii Haanas National Park Reserve and Haida Heritage Site",
+"type": "archive",
+"works": 60,
+"region": "British Columbia",
+"city": "Gwaii Haanas National Park Reserve and Haida Heritage Site",
+"lineage": [
+"I125932930",
+"I4387153388"
+]
+},
+{
+"id": "I4405285815",
+"name": "Cardiac Services BC",
+"type": "government",
+"works": 60,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1308729876",
+"I156965999",
+"I4405285815"
+]
+},
+{
+"id": "I4405278453",
+"name": "Goldcorp (Canada)",
+"type": "company",
+"works": 59,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405278453",
+"I48560098"
+]
+},
+{
+"id": "I4405289257",
+"name": "Vancouver Area Network of Drug Users",
+"type": "nonprofit",
+"works": 59,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405289257"
+]
+},
+{
+"id": "I4405291049",
+"name": "Kinetek Pharmaceuticals (Canada)",
+"type": "company",
+"works": 59,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210143237",
+"I4405291049"
+]
+},
+{
+"id": "I2802581347",
+"name": "Vernon Jubilee Hospital",
+"type": "healthcare",
+"works": 58,
+"region": "British Columbia",
+"city": "Vernon",
+"lineage": [
+"I104778310",
+"I2802581347"
+]
+},
+{
+"id": "I4210103992",
+"name": "Mira Geoscience (Canada)",
+"type": "company",
+"works": 57,
+"region": "British Columbia",
+"city": "North Vancouver",
+"lineage": [
+"I4210103992"
+]
+},
+{
+"id": "I4405288106",
+"name": "Hatfield Consultants (Canada)",
+"type": "company",
+"works": 57,
+"region": "British Columbia",
+"city": "North Vancouver",
+"lineage": [
+"I4405288106"
+]
+},
+{
+"id": "I4405289704",
+"name": "Fast + Epp (Canada)",
+"type": "company",
+"works": 57,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405289704"
+]
+},
+{
+"id": "I4210093710",
+"name": "Lungpacer Medical (Canada)",
+"type": "company",
+"works": 56,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210093710"
+]
+},
+{
+"id": "I4210159381",
+"name": "Celator Pharmaceuticals (Canada)",
+"type": "company",
+"works": 56,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210159381"
+]
+},
+{
+"id": "I4210144896",
+"name": "International Institute for Child Rights and Development",
+"type": "nonprofit",
+"works": 55,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210144896"
+]
+},
+{
+"id": "I4405288514",
+"name": "Augurex Life Sciences (Canada)",
+"type": "company",
+"works": 55,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405288514"
+]
+},
+{
+"id": "I4405292181",
+"name": "Ocean Wise Conservation Association",
+"type": "nonprofit",
+"works": 55,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405292181"
+]
+},
+{
+"id": "I4210093641",
+"name": "BC Centre for Aquatic Health Sciences",
+"type": "nonprofit",
+"works": 54,
+"region": "British Columbia",
+"city": "Campbell River",
+"lineage": [
+"I4210093641"
+]
+},
+{
+"id": "I4210096700",
+"name": "Mitacs",
+"type": "nonprofit",
+"works": 54,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210096700"
+]
+},
+{
+"id": "I4405273561",
+"name": "McCreary Centre Society",
+"type": "nonprofit",
+"works": 54,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405273561"
+]
+},
+{
+"id": "I4405289968",
+"name": "Contextual Genomics (Canada)",
+"type": "company",
+"works": 54,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405289968"
+]
+},
+{
+"id": "I3132154619",
+"name": "Coast Mountain College",
+"type": "education",
+"works": 53,
+"region": "British Columbia",
+"city": "Terrace",
+"lineage": [
+"I3132154619"
+]
+},
+{
+"id": "I4210094500",
+"name": "Terry Fox Research Institute",
+"type": "facility",
+"works": 53,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210094500"
+]
+},
+{
+"id": "I2802568079",
+"name": "Peace Arch Hospital",
+"type": "healthcare",
+"works": 52,
+"region": "British Columbia",
+"city": "White Rock",
+"lineage": [
+"I2802568079"
+]
+},
+{
+"id": "I4400573251",
+"name": "Corpus Christi College",
+"type": "education",
+"works": 52,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4400573251"
+]
+},
+{
+"id": "I2801489588",
+"name": "E-One Moli Energy (Canada)",
+"type": "company",
+"works": 51,
+"region": "British Columbia",
+"city": "Maple Ridge",
+"lineage": [
+"I2801489588"
+]
+},
+{
+"id": "I4210108174",
+"name": "Abbotsford Veterinary Clinic",
+"type": "healthcare",
+"works": 51,
+"region": "British Columbia",
+"city": "Abbotsford",
+"lineage": [
+"I4210108174"
+]
+},
+{
+"id": "I4210115510",
+"name": "Nautilus Environmental",
+"type": "company",
+"works": 51,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210115510"
+]
+},
+{
+"id": "I4210102974",
+"name": "Surgical Specialties (Canada)",
+"type": "company",
+"works": 50,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210102974",
+"I4210138703"
+]
+},
+{
+"id": "I4210154358",
+"name": "Down Syndrome Research Foundation",
+"type": "other",
+"works": 50,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210154358"
+]
+},
+{
+"id": "I4210166876",
+"name": "Yellow Island Aquaculture (Canada)",
+"type": "company",
+"works": 50,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210166876"
+]
+},
+{
+"id": "I4405288700",
+"name": "Abbotsford Regional Hospital and Cancer Centre",
+"type": "healthcare",
+"works": 50,
+"region": "British Columbia",
+"city": "Abbotsford British Columbia",
+"lineage": [
+"I4405288700"
+]
+},
+{
+"id": "I4200000001",
+"name": "OpenAlex",
+"type": "nonprofit",
+"works": 47,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4200000001"
+]
+},
+{
+"id": "I4210094899",
+"name": "International Submarine Engineering (Canada)",
+"type": "company",
+"works": 47,
+"region": "British Columbia",
+"city": "Coquitlam",
+"lineage": [
+"I4210094899"
+]
+},
+{
+"id": "I4210109368",
+"name": "NORAM (Canada)",
+"type": "company",
+"works": 47,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210109368"
+]
+},
+{
+"id": "I4210117179",
+"name": "Decipher Biosciences (Canada)",
+"type": "company",
+"works": 47,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210117179"
+]
+},
+{
+"id": "I4210139800",
+"name": "Arbutus Biopharma (Canada)",
+"type": "company",
+"works": 47,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210139800"
+]
+},
+{
+"id": "I4405266004",
+"name": "BC Centre for Palliative Care",
+"type": "nonprofit",
+"works": 47,
+"region": "British Columbia",
+"city": "New Westminster",
+"lineage": [
+"I4405266004"
+]
+},
+{
+"id": "I4405275641",
+"name": "Contraception & Abortion Research Team \u2013 Groupe de recherche sur l\u2019avortement et la contraception",
+"type": "other",
+"works": 47,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405275641"
+]
+},
+{
+"id": "I4405289990",
+"name": "Perinatal Services BC",
+"type": "government",
+"works": 47,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1308729876",
+"I156965999",
+"I4405289990"
+]
+},
+{
+"id": "I4405276673",
+"name": "Carrier Sekani Family Services",
+"type": "healthcare",
+"works": 46,
+"region": "British Columbia",
+"city": "Prince George",
+"lineage": [
+"I4405276673"
+]
+},
+{
+"id": "I4210115631",
+"name": "AbCellera (Canada)",
+"type": "company",
+"works": 45,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210115631"
+]
+},
+{
+"id": "I4210125125",
+"name": "Cardiome (Canada)",
+"type": "company",
+"works": 45,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210125125"
+]
+},
+{
+"id": "I4405285971",
+"name": "Health Initiative for Men",
+"type": "nonprofit",
+"works": 45,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405285971"
+]
+},
+{
+"id": "I71063693",
+"name": "Pacific Salmon Commission",
+"type": "government",
+"works": 45,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I71063693"
+]
+},
+{
+"id": "I4210100487",
+"name": "3v Geomatics (Canada)",
+"type": "company",
+"works": 44,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210100487"
+]
+},
+{
+"id": "I4405290876",
+"name": "BC SUPPORT Unit",
+"type": "other",
+"works": 44,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210109318",
+"I4405290876"
+]
+},
+{
+"id": "I4405291025",
+"name": "Lorax Environmental Services (Canada)",
+"type": "company",
+"works": 43,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291025"
+]
+},
+{
+"id": "I4405292329",
+"name": "Olive Fertility Centre",
+"type": "healthcare",
+"works": 43,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405292329"
+]
+},
+{
+"id": "I4210089520",
+"name": "Geoscience BC",
+"type": "nonprofit",
+"works": 42,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210089520"
+]
+},
+{
+"id": "I4405286068",
+"name": "Health Quality BC",
+"type": "government",
+"works": 42,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405286068"
+]
+},
+{
+"id": "I4210148369",
+"name": "Critical Systems Labs",
+"type": "company",
+"works": 41,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210148369"
+]
+},
+{
+"id": "I4387154165",
+"name": "David Suzuki Foundation",
+"type": "nonprofit",
+"works": 41,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4387154165"
+]
+},
+{
+"id": "I4405269546",
+"name": "Ministry of Children and Family Development",
+"type": "government",
+"works": 41,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405269546"
+]
+},
+{
+"id": "I4405290553",
+"name": "Jim Pattison Outpatient Care and Surgery Centre",
+"type": "healthcare",
+"works": 41,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405290553"
+]
+},
+{
+"id": "I4210086130",
+"name": "Tri Y Environmental Research Institute (Canada)",
+"type": "company",
+"works": 40,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210086130"
+]
+},
+{
+"id": "I4210086755",
+"name": "Alpha Technologies (Canada)",
+"type": "company",
+"works": 40,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210086755"
+]
+},
+{
+"id": "I4401200370",
+"name": "Council of the Haida Nation",
+"type": "government",
+"works": 40,
+"region": "British Columbia",
+"city": "Haida Gwaii",
+"lineage": [
+"I4401200370"
+]
+},
+{
+"id": "I4405292375",
+"name": "Phero Tech (Canada)",
+"type": "company",
+"works": 40,
+"region": "British Columbia",
+"city": "Delta",
+"lineage": [
+"I4405292375"
+]
+},
+{
+"id": "I4210128690",
+"name": "Precision Nanosystems (Canada)",
+"type": "company",
+"works": 39,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210128690"
+]
+},
+{
+"id": "I4210158628",
+"name": "PHS Community Services Society",
+"type": "nonprofit",
+"works": 39,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210158628"
+]
+},
+{
+"id": "I4405292006",
+"name": "British Columbia Ministry of Transportation and Transit",
+"type": "government",
+"works": 39,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210097923",
+"I4405292006"
+]
+},
+{
+"id": "I4210142243",
+"name": "Canadian Institute of Public Health Inspectors",
+"type": "healthcare",
+"works": 38,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210142243"
+]
+},
+{
+"id": "I4405288621",
+"name": "Teck Metals Ltd (Canada)",
+"type": "company",
+"works": 38,
+"region": "British Columbia",
+"city": "Trail",
+"lineage": [
+"I2799324594",
+"I4405288621"
+]
+},
+{
+"id": "I2800498558",
+"name": "Mount Revelstoke National Park",
+"type": "archive",
+"works": 37,
+"region": "British Columbia",
+"city": "Revelstoke",
+"lineage": [
+"I125932930",
+"I2800498558"
+]
+},
+{
+"id": "I4405288214",
+"name": "HealthTech Connex (Canada)",
+"type": "company",
+"works": 37,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405288214"
+]
+},
+{
+"id": "I4210087486",
+"name": "Tula Foundation",
+"type": "nonprofit",
+"works": 36,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210087486"
+]
+},
+{
+"id": "I4210127228",
+"name": "Spectra Energy (Canada)",
+"type": "company",
+"works": 36,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210127228",
+"I4405271185"
+]
+},
+{
+"id": "I4405287263",
+"name": "Doctors of BC",
+"type": "nonprofit",
+"works": 35,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405287263"
+]
+},
+{
+"id": "I4405287731",
+"name": "British Columbia Conservation Foundation",
+"type": "nonprofit",
+"works": 34,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405287731"
+]
+},
+{
+"id": "I4405291706",
+"name": "Dynamic Structures (Canada)",
+"type": "company",
+"works": 34,
+"region": "British Columbia",
+"city": "Port Coquitlam",
+"lineage": [
+"I4405291706"
+]
+},
+{
+"id": "I4405292506",
+"name": "Intel (Canada)",
+"type": "company",
+"works": 34,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1343180700",
+"I4405292506"
+]
+},
+{
+"id": "I4210120273",
+"name": "Freshwater Fisheries Society of BC",
+"type": "nonprofit",
+"works": 33,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210120273"
+]
+},
+{
+"id": "I4210127544",
+"name": "NanoMedicines Innovation Network",
+"type": "other",
+"works": 33,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210127544"
+]
+},
+{
+"id": "I4387155774",
+"name": "Pacific Rim National Park Reserve",
+"type": "archive",
+"works": 33,
+"region": "British Columbia",
+"city": "Regional District of Alberni-Clayoquot",
+"lineage": [
+"I125932930",
+"I4387155774"
+]
+},
+{
+"id": "I4405272408",
+"name": "British Columbia Energy Regulator",
+"type": "government",
+"works": 33,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405272408"
+]
+},
+{
+"id": "I2802961670",
+"name": "College of the Rockies",
+"type": "education",
+"works": 32,
+"region": "British Columbia",
+"city": "Cranbrook",
+"lineage": [
+"I2802961670"
+]
+},
+{
+"id": "I4405290031",
+"name": "Northwest Mettech (Canada)",
+"type": "company",
+"works": 32,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405290031"
+]
+},
+{
+"id": "I4387154365",
+"name": "North Pacific Anadromous Fish Commission",
+"type": "other",
+"works": 31,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4387154365"
+]
+},
+{
+"id": "I4405269517",
+"name": "Pacific Institute on Pathogens, Pandemics and Society",
+"type": "education",
+"works": 31,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I18014758",
+"I4405269517"
+]
+},
+{
+"id": "I4210136670",
+"name": "Council of Prairie and Pacific University Libraries",
+"type": "other",
+"works": 30,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210136670"
+]
+},
+{
+"id": "I4405288256",
+"name": "Langley Memorial Hospital",
+"type": "healthcare",
+"works": 30,
+"region": "British Columbia",
+"city": "Langley",
+"lineage": [
+"I1308729876",
+"I178133122",
+"I4405288256"
+]
+},
+{
+"id": "I4405289804",
+"name": "Okanagan Nation Alliance",
+"type": "government",
+"works": 30,
+"region": "British Columbia",
+"city": "Westbank",
+"lineage": [
+"I4405289804"
+]
+},
+{
+"id": "I4210164447",
+"name": "Ministry of Education and Child Care",
+"type": "government",
+"works": 29,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210164447"
+]
+},
+{
+"id": "I4405270615",
+"name": "Vancouver Fraser Port Authority",
+"type": "government",
+"works": 29,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405270615"
+]
+},
+{
+"id": "I4405290805",
+"name": "City of Surrey",
+"type": "government",
+"works": 29,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405290805"
+]
+},
+{
+"id": "I4405291045",
+"name": "Aspect Biosystems (Canada)",
+"type": "company",
+"works": 29,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291045"
+]
+},
+{
+"id": "I4210087301",
+"name": "SignalChem (Canada)",
+"type": "company",
+"works": 28,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210087301"
+]
+},
+{
+"id": "I4210121828",
+"name": "Canadian Association of Nurses in Oncology",
+"type": "other",
+"works": 28,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210121828"
+]
+},
+{
+"id": "I4210122841",
+"name": "Coanda Research and Development Corporation (Canada)",
+"type": "company",
+"works": 28,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210122841"
+]
+},
+{
+"id": "I4405265062",
+"name": "Pain BC",
+"type": "nonprofit",
+"works": 28,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405265062"
+]
+},
+{
+"id": "I4405292224",
+"name": "North Coast Cetacean Society",
+"type": "nonprofit",
+"works": 28,
+"region": "British Columbia",
+"city": "Alert Bay",
+"lineage": [
+"I4405292224"
+]
+},
+{
+"id": "I4210099236",
+"name": "Kootenay Association for Science & Technology",
+"type": "nonprofit",
+"works": 27,
+"region": "British Columbia",
+"city": "Rossland",
+"lineage": [
+"I4210099236"
+]
+},
+{
+"id": "I4210104808",
+"name": "Conetec Investigations",
+"type": "company",
+"works": 27,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210104808"
+]
+},
+{
+"id": "I4210120863",
+"name": "Canadian Society of Church History",
+"type": "other",
+"works": 27,
+"region": "British Columbia",
+"city": "Langley",
+"lineage": [
+"I4210120863"
+]
+},
+{
+"id": "I4210125449",
+"name": "Institute of Indigenous Peoples' Health",
+"type": "facility",
+"works": 27,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I176337269",
+"I4210125449"
+]
+},
+{
+"id": "I4210161038",
+"name": "Analogic (Canada)",
+"type": "company",
+"works": 27,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I160014373",
+"I4210161038"
+]
+},
+{
+"id": "I4400008933",
+"name": "Avalanche Canada",
+"type": "nonprofit",
+"works": 27,
+"region": "British Columbia",
+"city": "Revelstoke",
+"lineage": [
+"I4400008933"
+]
+},
+{
+"id": "I4405286020",
+"name": "College of Physicians and Surgeons of British Columbia",
+"type": "other",
+"works": 27,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405286020"
+]
+},
+{
+"id": "I4405292872",
+"name": "Northern Lights College",
+"type": "education",
+"works": 27,
+"region": "British Columbia",
+"city": "Dawson Creek",
+"lineage": [
+"I4405292872"
+]
+},
+{
+"id": "I4210135340",
+"name": "Acsenda School of Management",
+"type": "education",
+"works": 26,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210135340"
+]
+},
+{
+"id": "I4210145755",
+"name": "OceanWorks International (Canada)",
+"type": "company",
+"works": 26,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210145755"
+]
+},
+{
+"id": "I4210150423",
+"name": "International Society for Cellular Therapy",
+"type": "nonprofit",
+"works": 26,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210150423"
+]
+},
+{
+"id": "I4405290771",
+"name": "Viridae Clinical Sciences (Canada)",
+"type": "company",
+"works": 26,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290771"
+]
+},
+{
+"id": "I4405292048",
+"name": "Media and Graphics Interdisciplinary Centre",
+"type": "facility",
+"works": 26,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405292048"
+]
+},
+{
+"id": "I4405292547",
+"name": "Azimuth Consulting Group (Canada)",
+"type": "company",
+"works": 26,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405292547"
+]
+},
+{
+"id": "I4210165069",
+"name": "British Columbia Lung Association",
+"type": "nonprofit",
+"works": 25,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210165069"
+]
+},
+{
+"id": "I4388891788",
+"name": "Canadian Statistical Sciences Institute",
+"type": "facility",
+"works": 25,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I18014758",
+"I4388891788"
+]
+},
+{
+"id": "I4405270132",
+"name": "Xillix Technologies Corporation (Canada)",
+"type": "company",
+"works": 25,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4405270132"
+]
+},
+{
+"id": "I4405273648",
+"name": "Alzheimer Society of BC and Yukon",
+"type": "nonprofit",
+"works": 25,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I2803059816",
+"I4405273648"
+]
+},
+{
+"id": "I4210099992",
+"name": "Broadcom (Canada)",
+"type": "company",
+"works": 24,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210099992",
+"I4210127325"
+]
+},
+{
+"id": "I4210121031",
+"name": "Laskeek Bay Conservation Society",
+"type": "nonprofit",
+"works": 24,
+"region": "British Columbia",
+"city": "Skidegate",
+"lineage": [
+"I4210121031"
+]
+},
+{
+"id": "I4210162454",
+"name": "Dynamic Systems Analysis (Canada)",
+"type": "company",
+"works": 24,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210162454"
+]
+},
+{
+"id": "I4405262194",
+"name": "Maternal Infant Child and Youth Research Network",
+"type": "nonprofit",
+"works": 24,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405262194"
+]
+},
+{
+"id": "I4405289154",
+"name": "Cascade Institute",
+"type": "nonprofit",
+"works": 24,
+"region": "British Columbia",
+"city": "Colwood",
+"lineage": [
+"I4405289154",
+"I65595360"
+]
+},
+{
+"id": "I4210094184",
+"name": "Dr. Peter AIDS Foundation",
+"type": "nonprofit",
+"works": 23,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210094184"
+]
+},
+{
+"id": "I4210159698",
+"name": "British Columbia Academic Health Science Network",
+"type": "nonprofit",
+"works": 23,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210159698"
+]
+},
+{
+"id": "I4387155867",
+"name": "Vancouver Film School",
+"type": "education",
+"works": 23,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4387155867"
+]
+},
+{
+"id": "I4405269359",
+"name": "FortisBC (Canada)",
+"type": "company",
+"works": 23,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405269359"
+]
+},
+{
+"id": "I4405290041",
+"name": "Rescan Environmental Services (Canada)",
+"type": "company",
+"works": 23,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290041"
+]
+},
+{
+"id": "I4210094992",
+"name": "InStream Fisheries Research (Canada)",
+"type": "company",
+"works": 22,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210094992"
+]
+},
+{
+"id": "I4210106599",
+"name": "Positive Living Society of British Columbia",
+"type": "nonprofit",
+"works": 22,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210106599"
+]
+},
+{
+"id": "I4210125792",
+"name": "Advanced Applied Physics Solutions",
+"type": "facility",
+"works": 22,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210125792"
+]
+},
+{
+"id": "I4387152987",
+"name": "Gulf Islands National Park Reserve",
+"type": "archive",
+"works": 22,
+"region": "British Columbia",
+"city": "Capital Regional District",
+"lineage": [
+"I125932930",
+"I4387152987"
+]
+},
+{
+"id": "I4405258169",
+"name": "ISURA",
+"type": "nonprofit",
+"works": 22,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405258169"
+]
+},
+{
+"id": "I4405285716",
+"name": "HeartLife Foundation",
+"type": "nonprofit",
+"works": 22,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405285716"
+]
+},
+{
+"id": "I4405288659",
+"name": "College of Registered Nurses of British Columbia",
+"type": "nonprofit",
+"works": 22,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405288659"
+]
+},
+{
+"id": "I4405289389",
+"name": "Pharmaceutical, Laboratory and Blood Services Division",
+"type": "government",
+"works": 22,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I1308729876",
+"I4405289389"
+]
+},
+{
+"id": "I4405291530",
+"name": "Forsite Consultants Ltd (Canada)",
+"type": "company",
+"works": 22,
+"region": "British Columbia",
+"city": "Salmon Arm",
+"lineage": [
+"I4405291530"
+]
+},
+{
+"id": "I4405291628",
+"name": "BioMark Diagnostics (Canada)",
+"type": "company",
+"works": 22,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4405291628"
+]
+},
+{
+"id": "I4405292177",
+"name": "Morris J. Wosk Centre for Dialogue",
+"type": "facility",
+"works": 22,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I18014758",
+"I4405292177"
+]
+},
+{
+"id": "I4210091686",
+"name": "Skeena Fisheries Commission",
+"type": "government",
+"works": 21,
+"region": "British Columbia",
+"city": "Kispiox",
+"lineage": [
+"I4210091686"
+]
+},
+{
+"id": "I4210122743",
+"name": "Kerr Wood Leidal Associates (Canada)",
+"type": "company",
+"works": 21,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210122743"
+]
+},
+{
+"id": "I4210124193",
+"name": "British Columbia Blueberry Council",
+"type": "government",
+"works": 21,
+"region": "British Columbia",
+"city": "Abbotsford",
+"lineage": [
+"I4210124193"
+]
+},
+{
+"id": "I4210157785",
+"name": "ViVitro Labs (Canada)",
+"type": "company",
+"works": 21,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210157785"
+]
+},
+{
+"id": "I4405267034",
+"name": "Seva Canada Society",
+"type": "nonprofit",
+"works": 21,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405267034"
+]
+},
+{
+"id": "I4405278669",
+"name": "St. Mark's College",
+"type": "education",
+"works": 21,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405278669"
+]
+},
+{
+"id": "I4405290108",
+"name": "Raincoast Research Society",
+"type": "nonprofit",
+"works": 21,
+"region": "British Columbia",
+"city": "Sointula",
+"lineage": [
+"I4405290108"
+]
+},
+{
+"id": "I14477843",
+"name": "Microsemi (Canada)",
+"type": "company",
+"works": 20,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I14477843",
+"I4210110187"
+]
+},
+{
+"id": "I2802878716",
+"name": "Nuu Chah Nulth Tribal Council",
+"type": "other",
+"works": 20,
+"region": "British Columbia",
+"city": "Port Alberni",
+"lineage": [
+"I2802878716"
+]
+},
+{
+"id": "I4210089201",
+"name": "Langley Environmental Partners Society",
+"type": "nonprofit",
+"works": 20,
+"region": "British Columbia",
+"city": "Langley",
+"lineage": [
+"I4210089201"
+]
+},
+{
+"id": "I4210132154",
+"name": "BC Cancer Foundation",
+"type": "nonprofit",
+"works": 20,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210132154"
+]
+},
+{
+"id": "I4210163326",
+"name": "Dolby (Canada)",
+"type": "company",
+"works": 20,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210093996",
+"I4210163326"
+]
+},
+{
+"id": "I4405281453",
+"name": "Emergency Care BC",
+"type": "healthcare",
+"works": 20,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1308729876",
+"I156965999",
+"I4405281453"
+]
+},
+{
+"id": "I4405286801",
+"name": "Splatsin",
+"type": "government",
+"works": 20,
+"region": "British Columbia",
+"city": "Enderby",
+"lineage": [
+"I4405286801"
+]
+},
+{
+"id": "I4405288863",
+"name": "Biologica Environmental Services (Canada)",
+"type": "company",
+"works": 20,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405288863"
+]
+},
+{
+"id": "I4405289057",
+"name": "Integral Ecology Group (Canada)",
+"type": "company",
+"works": 20,
+"region": "British Columbia",
+"city": "Duncan",
+"lineage": [
+"I4405289057"
+]
+},
+{
+"id": "I4405290613",
+"name": "Nicola Valley Institute of Technology",
+"type": "education",
+"works": 20,
+"region": "British Columbia",
+"city": "Merritt",
+"lineage": [
+"I4405290613"
+]
+},
+{
+"id": "I2800788909",
+"name": "Sierra Wireless (Canada)",
+"type": "company",
+"works": 19,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I2800788909"
+]
+},
+{
+"id": "I4210090049",
+"name": "Arcadis (Canada)",
+"type": "company",
+"works": 19,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210090049",
+"I4210137495"
+]
+},
+{
+"id": "I4210119302",
+"name": "Membrane Reactor Technologies (Canada)",
+"type": "company",
+"works": 19,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210119302"
+]
+},
+{
+"id": "I4405267426",
+"name": "Cassie and Friends Society",
+"type": "nonprofit",
+"works": 19,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405267426"
+]
+},
+{
+"id": "I4405290884",
+"name": "Fluvial Systems Research (Canada)",
+"type": "company",
+"works": 19,
+"region": "British Columbia",
+"city": "White Rock",
+"lineage": [
+"I4405290884"
+]
+},
+{
+"id": "I4405293016",
+"name": "Bold Therapeutics (Canada)",
+"type": "company",
+"works": 19,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405293016"
+]
+},
+{
+"id": "I4210114840",
+"name": "Artron Bioresearch (Canada)",
+"type": "company",
+"works": 18,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210114840"
+]
+},
+{
+"id": "I4210135144",
+"name": "Peregrine Diamonds (Canada)",
+"type": "company",
+"works": 18,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210135144"
+]
+},
+{
+"id": "I4405259830",
+"name": "Paragon Testing Enterprises (Canada)",
+"type": "company",
+"works": 18,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405259830"
+]
+},
+{
+"id": "I4405269340",
+"name": "SkeenaWild Conservation Trust",
+"type": "nonprofit",
+"works": 18,
+"region": "British Columbia",
+"city": "Terrace",
+"lineage": [
+"I4405269340"
+]
+},
+{
+"id": "I4405286643",
+"name": "Unlocking the Gates Services Society",
+"type": "nonprofit",
+"works": 18,
+"region": "British Columbia",
+"city": "Maple Ridge",
+"lineage": [
+"I4405286643"
+]
+},
+{
+"id": "I4405288591",
+"name": "Evasc Medical Systems (Canada)",
+"type": "company",
+"works": 18,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405288591"
+]
+},
+{
+"id": "I4405289187",
+"name": "AVI Health and Community Services",
+"type": "nonprofit",
+"works": 18,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405289187"
+]
+},
+{
+"id": "I4405289644",
+"name": "CanAssist",
+"type": "facility",
+"works": 18,
+"region": "British Columbia",
+"city": "Saanich",
+"lineage": [
+"I212119943",
+"I4405289644"
+]
+},
+{
+"id": "I4405290760",
+"name": "Forbes Medi-Tech (Canada)",
+"type": "company",
+"works": 18,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290760"
+]
+},
+{
+"id": "I2799530222",
+"name": "Summit Pacific College",
+"type": "education",
+"works": 17,
+"region": "British Columbia",
+"city": "Abbotsford",
+"lineage": [
+"I2799530222"
+]
+},
+{
+"id": "I2800277717",
+"name": "Columbia Bible College",
+"type": "education",
+"works": 17,
+"region": "British Columbia",
+"city": "Abbotsford",
+"lineage": [
+"I2800277717"
+]
+},
+{
+"id": "I4210087288",
+"name": "Anglo American (Canada)",
+"type": "company",
+"works": 17,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210087288",
+"I4210112432"
+]
+},
+{
+"id": "I4210092249",
+"name": "Cermaq (Canada)",
+"type": "company",
+"works": 17,
+"region": "British Columbia",
+"city": "Campbell River",
+"lineage": [
+"I4210092249"
+]
+},
+{
+"id": "I4210154895",
+"name": "Tasktop Technologies (Canada)",
+"type": "company",
+"works": 17,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210154895"
+]
+},
+{
+"id": "I4405279011",
+"name": "International Society of Oncology Pharmacy Practitioners",
+"type": "nonprofit",
+"works": 17,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405279011"
+]
+},
+{
+"id": "I4405288790",
+"name": "Coastal and Ocean Resources (Canada)",
+"type": "company",
+"works": 17,
+"region": "British Columbia",
+"city": "Sidney",
+"lineage": [
+"I4405288790"
+]
+},
+{
+"id": "I4405292459",
+"name": "Stavros Niarchos Foundation Centre for Hellenic Studies",
+"type": "education",
+"works": 17,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I18014758",
+"I4405292459"
+]
+},
+{
+"id": "I4405292787",
+"name": "Archipelago Marine Research (Canada)",
+"type": "company",
+"works": 17,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405292787"
+]
+},
+{
+"id": "I2802626098",
+"name": "Eagle Ridge Hospital",
+"type": "healthcare",
+"works": 16,
+"region": "British Columbia",
+"city": "Port Moody",
+"lineage": [
+"I2802626098"
+]
+},
+{
+"id": "I4210150081",
+"name": "Canadian MPS Society for Mucopolysaccharide and Related Diseases",
+"type": "other",
+"works": 16,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210150081"
+]
+},
+{
+"id": "I4405289959",
+"name": "Advanced Cyclotron Systems (Canada)",
+"type": "company",
+"works": 16,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4405289959"
+]
+},
+{
+"id": "I2800446563",
+"name": "Squamish Nation",
+"type": "government",
+"works": 15,
+"region": "British Columbia",
+"city": "North Vancouver",
+"lineage": [
+"I2800446563"
+]
+},
+{
+"id": "I4210101238",
+"name": "Contech (Canada)",
+"type": "company",
+"works": 15,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210101238"
+]
+},
+{
+"id": "I4210104403",
+"name": "iCo Therapeutics (Canada)",
+"type": "company",
+"works": 15,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210104403"
+]
+},
+{
+"id": "I4210125996",
+"name": "Boucher Institute of Naturopathic Medicine",
+"type": "education",
+"works": 15,
+"region": "British Columbia",
+"city": "New Westminster",
+"lineage": [
+"I149634359",
+"I4210125996"
+]
+},
+{
+"id": "I4210162250",
+"name": "Vancouver Native Health Society",
+"type": "other",
+"works": 15,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210162250"
+]
+},
+{
+"id": "I4405286583",
+"name": "United Way British Columbia",
+"type": "nonprofit",
+"works": 15,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405286583"
+]
+},
+{
+"id": "I4405289893",
+"name": "Vancouver/Richmond Health Board",
+"type": "government",
+"works": 15,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141074466",
+"I4405289893"
+]
+},
+{
+"id": "I4405291514",
+"name": "Coastal First Nations-Great Bear Initiative",
+"type": "nonprofit",
+"works": 15,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291514"
+]
+},
+{
+"id": "I4405292967",
+"name": "Kootenay Lake Hospital",
+"type": "healthcare",
+"works": 15,
+"region": "British Columbia",
+"city": "Nelson",
+"lineage": [
+"I104778310",
+"I4405292967"
+]
+},
+{
+"id": "I3129535883",
+"name": "Coquitlam College",
+"type": "education",
+"works": 14,
+"region": "British Columbia",
+"city": "Coquitlam",
+"lineage": [
+"I3129535883"
+]
+},
+{
+"id": "I4210146883",
+"name": "Rare Disease Foundation",
+"type": "nonprofit",
+"works": 14,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210146883"
+]
+},
+{
+"id": "I4405268476",
+"name": "Sport for Life",
+"type": "nonprofit",
+"works": 14,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405268476"
+]
+},
+{
+"id": "I4405289262",
+"name": "Neuromed Pharmaceuticals (Canada)",
+"type": "company",
+"works": 14,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405289262"
+]
+},
+{
+"id": "I4405290013",
+"name": "Delta Controls (Canada)",
+"type": "company",
+"works": 14,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405290013"
+]
+},
+{
+"id": "I4210107101",
+"name": "Kryton International (Canada)",
+"type": "company",
+"works": 13,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210107101"
+]
+},
+{
+"id": "I4210138751",
+"name": "NeuroDevNet",
+"type": "facility",
+"works": 13,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210138751"
+]
+},
+{
+"id": "I4210164008",
+"name": "Canadian Institute for the Relief of Pain and Disability",
+"type": "other",
+"works": 13,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210164008"
+]
+},
+{
+"id": "I4405267009",
+"name": "AIM Medical Imaging",
+"type": "healthcare",
+"works": 13,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405267009"
+]
+},
+{
+"id": "I4405276702",
+"name": "Canadian Institute of Ecology and Evolution",
+"type": "funder",
+"works": 13,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405276702"
+]
+},
+{
+"id": "I4405287784",
+"name": "Diamondex Resources (Canada)",
+"type": "company",
+"works": 13,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405287784"
+]
+},
+{
+"id": "I4405288980",
+"name": "Ministry of Mental Health and Addictions",
+"type": "government",
+"works": 13,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405288980"
+]
+},
+{
+"id": "I4405289418",
+"name": "Vital Mechanics Research (Canada)",
+"type": "company",
+"works": 13,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405289418"
+]
+},
+{
+"id": "I4405289539",
+"name": "Crystar Research (Canada)",
+"type": "company",
+"works": 13,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405289539"
+]
+},
+{
+"id": "I4405289761",
+"name": "Fenix Advanced Materials (Canada)",
+"type": "company",
+"works": 13,
+"region": "British Columbia",
+"city": "Trail",
+"lineage": [
+"I4405289761"
+]
+},
+{
+"id": "I4405289931",
+"name": "WISH Drop-In Centre",
+"type": "nonprofit",
+"works": 13,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405289931"
+]
+},
+{
+"id": "I4405291344",
+"name": "Cuprous Pharmaceuticals (Canada)",
+"type": "company",
+"works": 13,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291344"
+]
+},
+{
+"id": "I4405292054",
+"name": "EcoSafe Natural Products (Canada)",
+"type": "company",
+"works": 13,
+"region": "British Columbia",
+"city": "Saanichton",
+"lineage": [
+"I4405292054"
+]
+},
+{
+"id": "I4210120916",
+"name": "Inflazyme (Canada)",
+"type": "company",
+"works": 12,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210120916"
+]
+},
+{
+"id": "I4210153102",
+"name": "Ondine (Canada)",
+"type": "company",
+"works": 12,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210153102"
+]
+},
+{
+"id": "I4210153675",
+"name": "Applied Biological Materials (Canada)",
+"type": "company",
+"works": 12,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210153675"
+]
+},
+{
+"id": "I4405273180",
+"name": "Sonic Incytes (Canada)",
+"type": "company",
+"works": 12,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405273180"
+]
+},
+{
+"id": "I4405287947",
+"name": "Marmot Recovery Foundation",
+"type": "nonprofit",
+"works": 12,
+"region": "British Columbia",
+"city": "Nanaimo",
+"lineage": [
+"I4405287947"
+]
+},
+{
+"id": "I4405289102",
+"name": "Pivot Legal Society",
+"type": "nonprofit",
+"works": 12,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405289102"
+]
+},
+{
+"id": "I4405290372",
+"name": "Dream Photonics (Canada)",
+"type": "company",
+"works": 12,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290372"
+]
+},
+{
+"id": "I4405290709",
+"name": "Canadian Genetic Diseases Network",
+"type": "nonprofit",
+"works": 12,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290709"
+]
+},
+{
+"id": "I4405290891",
+"name": "Ascent Systems Technologies (Canada)",
+"type": "company",
+"works": 12,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290891"
+]
+},
+{
+"id": "I4405291680",
+"name": "City of Abbotsford",
+"type": "government",
+"works": 12,
+"region": "British Columbia",
+"city": "Abbotsford British Columbia",
+"lineage": [
+"I4405291680"
+]
+},
+{
+"id": "I4210106185",
+"name": "Convergent Manufacturing Technologies (Canada)",
+"type": "company",
+"works": 11,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210106185"
+]
+},
+{
+"id": "I4210110526",
+"name": "Canadian Society of Intestinal Research",
+"type": "nonprofit",
+"works": 11,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210110526"
+]
+},
+{
+"id": "I4210120184",
+"name": "Welichem Biotech (Canada)",
+"type": "company",
+"works": 11,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210120184"
+]
+},
+{
+"id": "I4210125347",
+"name": "Grieg Seafood (Canada)",
+"type": "company",
+"works": 11,
+"region": "British Columbia",
+"city": "Campbell River",
+"lineage": [
+"I4210100354",
+"I4210125347"
+]
+},
+{
+"id": "I4210133892",
+"name": "Response Biomedical (Canada)",
+"type": "company",
+"works": 11,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210133892"
+]
+},
+{
+"id": "I4210148543",
+"name": "Recon Instruments (Canada)",
+"type": "company",
+"works": 11,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1343180700",
+"I4210148543"
+]
+},
+{
+"id": "I4210151432",
+"name": "Ayogo (Canada)",
+"type": "company",
+"works": 11,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210151432"
+]
+},
+{
+"id": "I4210156840",
+"name": "Northern Lipids (Canada)",
+"type": "company",
+"works": 11,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210156840"
+]
+},
+{
+"id": "I4210160258",
+"name": "First Quantum Minerals (Canada)",
+"type": "company",
+"works": 11,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210160258"
+]
+},
+{
+"id": "I4392738262",
+"name": "Kids Brain Health Network",
+"type": "nonprofit",
+"works": 11,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4392738262"
+]
+},
+{
+"id": "I4405286111",
+"name": "Canadian Mental Health Association, BC Division",
+"type": "nonprofit",
+"works": 11,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I2799540639",
+"I4405286111"
+]
+},
+{
+"id": "I4405287403",
+"name": "Centre for Indigenous Research and Community-Led Engagement",
+"type": "facility",
+"works": 11,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I212119943",
+"I4405287403"
+]
+},
+{
+"id": "I4405288367",
+"name": "Kintec Footlabs (Canada)",
+"type": "company",
+"works": 11,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405288367"
+]
+},
+{
+"id": "I4405289144",
+"name": "FPX Nickel (Canada)",
+"type": "company",
+"works": 11,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405289144"
+]
+},
+{
+"id": "I4405289402",
+"name": "Alex Fraser Research Forest",
+"type": "facility",
+"works": 11,
+"region": "British Columbia",
+"city": "Williams Lake",
+"lineage": [
+"I141945490",
+"I4405289402"
+]
+},
+{
+"id": "I4405290342",
+"name": "Cowichan Tribes",
+"type": "government",
+"works": 11,
+"region": "British Columbia",
+"city": "Duncan",
+"lineage": [
+"I4405290342"
+]
+},
+{
+"id": "I4405290978",
+"name": "Performance BioFilaments (Canada)",
+"type": "company",
+"works": 11,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290978"
+]
+},
+{
+"id": "I4405291479",
+"name": "EDI Environmental Dynamics Inc (Canada)",
+"type": "company",
+"works": 11,
+"region": "British Columbia",
+"city": "Prince George",
+"lineage": [
+"I4405291479"
+]
+},
+{
+"id": "I4405291653",
+"name": "Vancouver Art Therapy Institute",
+"type": "education",
+"works": 11,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291653"
+]
+},
+{
+"id": "I4210112847",
+"name": "Science World at Telus World of Science",
+"type": "archive",
+"works": 10,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210112847"
+]
+},
+{
+"id": "I4210113916",
+"name": "BC Children's Hospital Foundation",
+"type": "nonprofit",
+"works": 10,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210113916"
+]
+},
+{
+"id": "I4210141588",
+"name": "Canadian Agricultural Economics Society",
+"type": "other",
+"works": 10,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210141588"
+]
+},
+{
+"id": "I4210149286",
+"name": "Terramera (Canada)",
+"type": "company",
+"works": 10,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210149286"
+]
+},
+{
+"id": "I4387152100",
+"name": "Glacier National Park",
+"type": "archive",
+"works": 10,
+"region": "British Columbia",
+"city": "Glacier National Park of Canada",
+"lineage": [
+"I125932930",
+"I4387152100"
+]
+},
+{
+"id": "I4399657937",
+"name": "Cascadia Seaweed (Canada)",
+"type": "company",
+"works": 10,
+"region": "British Columbia",
+"city": "Sidney",
+"lineage": [
+"I4399657937"
+]
+},
+{
+"id": "I4402554213",
+"name": "Canadian Scientific Submersible Facility",
+"type": "facility",
+"works": 10,
+"region": "British Columbia",
+"city": "North Saanich",
+"lineage": [
+"I4402554213"
+]
+},
+{
+"id": "I4405269174",
+"name": "Watershed Watch Salmon Society",
+"type": "nonprofit",
+"works": 10,
+"region": "British Columbia",
+"city": "Port Coquitlam",
+"lineage": [
+"I4405269174"
+]
+},
+{
+"id": "I4405283251",
+"name": "YouthCO HIV & Hep C Society",
+"type": "nonprofit",
+"works": 10,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405283251"
+]
+},
+{
+"id": "I4405287727",
+"name": "Greenlight Innovation (Canada)",
+"type": "company",
+"works": 10,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405287727"
+]
+},
+{
+"id": "I4405288055",
+"name": "Dayton & Knight (Canada)",
+"type": "company",
+"works": 10,
+"region": "British Columbia",
+"city": "North Vancouver",
+"lineage": [
+"I4405288055"
+]
+},
+{
+"id": "I4405289918",
+"name": "Inception Sciences Canada (Canada)",
+"type": "company",
+"works": 10,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405289918"
+]
+},
+{
+"id": "I4405290309",
+"name": "Molecular You (Canada)",
+"type": "company",
+"works": 10,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290309"
+]
+},
+{
+"id": "I4405290369",
+"name": "E.S. Cropconsult Ltd (Canada)",
+"type": "company",
+"works": 10,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405290369"
+]
+},
+{
+"id": "I4405291177",
+"name": "Limnotek Research and Development (Canada)",
+"type": "company",
+"works": 10,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291177"
+]
+},
+{
+"id": "I4405291298",
+"name": "British Columbia Nurses' Union",
+"type": "nonprofit",
+"works": 10,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405291298"
+]
+},
+{
+"id": "I4405291669",
+"name": "BRI Biopharmaceutical Research Inc. (Canada)",
+"type": "company",
+"works": 10,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291669"
+]
+},
+{
+"id": "I4405291954",
+"name": "New Leaf Management (Canada)",
+"type": "company",
+"works": 10,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291954"
+]
+},
+{
+"id": "I4405292755",
+"name": "City of Victoria",
+"type": "government",
+"works": 10,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405292755"
+]
+},
+{
+"id": "I4405292923",
+"name": "Eupraxia Pharmaceuticals (Canada)",
+"type": "company",
+"works": 10,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405292923"
+]
+},
+{
+"id": "I4405293170",
+"name": "Nanwakolas Council",
+"type": "nonprofit",
+"works": 10,
+"region": "British Columbia",
+"city": "Campbell River",
+"lineage": [
+"I4405293170"
+]
+},
+{
+"id": "I2799927434",
+"name": "Ksyen Regional Hospital",
+"type": "healthcare",
+"works": 9,
+"region": "British Columbia",
+"city": "Terrace",
+"lineage": [
+"I2799927434"
+]
+},
+{
+"id": "I4210091649",
+"name": "BC Wheelchair Sports Association",
+"type": "other",
+"works": 9,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210091649"
+]
+},
+{
+"id": "I4210098724",
+"name": "Society for Neuroeconomics",
+"type": "other",
+"works": 9,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210098724"
+]
+},
+{
+"id": "I4210122030",
+"name": "Canfor Pulp Products (Canada)",
+"type": "company",
+"works": 9,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210122030"
+]
+},
+{
+"id": "I4210131951",
+"name": "AIDS Vancouver",
+"type": "nonprofit",
+"works": 9,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210131951"
+]
+},
+{
+"id": "I4210136698",
+"name": "MetaOptima Technology (Canada)",
+"type": "company",
+"works": 9,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210136698"
+]
+},
+{
+"id": "I4210140654",
+"name": "Catalyst Paper (Canada)",
+"type": "company",
+"works": 9,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210140654"
+]
+},
+{
+"id": "I4210155279",
+"name": "Mowi (Canada)",
+"type": "company",
+"works": 9,
+"region": "British Columbia",
+"city": "Campbell River",
+"lineage": [
+"I4210120563",
+"I4210155279"
+]
+},
+{
+"id": "I4210159853",
+"name": "Process Simulations Limited (Canada)",
+"type": "company",
+"works": 9,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210159853"
+]
+},
+{
+"id": "I4210164174",
+"name": "Fuseforward (Canada)",
+"type": "company",
+"works": 9,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210164174"
+]
+},
+{
+"id": "I4405267696",
+"name": "Endocrine Research Society",
+"type": "nonprofit",
+"works": 9,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405267696"
+]
+},
+{
+"id": "I4405269891",
+"name": "Scleroderma Association of British Columbia",
+"type": "nonprofit",
+"works": 9,
+"region": "British Columbia",
+"city": "North Vancouver",
+"lineage": [
+"I4405269891"
+]
+},
+{
+"id": "I4405288944",
+"name": "Canadian Space Health Research Network",
+"type": "nonprofit",
+"works": 9,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405288944"
+]
+},
+{
+"id": "I4405289190",
+"name": "IKOMED Technologies (Canada)",
+"type": "company",
+"works": 9,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405289190"
+]
+},
+{
+"id": "I4405290179",
+"name": "Angstrom Power (Canada)",
+"type": "company",
+"works": 9,
+"region": "British Columbia",
+"city": "North Vancouver",
+"lineage": [
+"I4405290179"
+]
+},
+{
+"id": "I4405290983",
+"name": "Open Ocean Robotics (Canada)",
+"type": "company",
+"works": 9,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405290983"
+]
+},
+{
+"id": "I4405291650",
+"name": "Biolinx Environmental Research (Canada)",
+"type": "company",
+"works": 9,
+"region": "British Columbia",
+"city": "Sidney",
+"lineage": [
+"I4405291650"
+]
+},
+{
+"id": "I4405292072",
+"name": "Vecima Networks (Canada)",
+"type": "company",
+"works": 9,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405292072"
+]
+},
+{
+"id": "I4405292207",
+"name": "CopperTree Analytics (Canada)",
+"type": "company",
+"works": 9,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405292207"
+]
+},
+{
+"id": "I4405292353",
+"name": "Sun-Rype Products (Canada)",
+"type": "company",
+"works": 9,
+"region": "British Columbia",
+"city": "Kelowna",
+"lineage": [
+"I4405292353"
+]
+},
+{
+"id": "I4405292949",
+"name": "Safe Software (Canada)",
+"type": "company",
+"works": 9,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405292949"
+]
+},
+{
+"id": "I4405293235",
+"name": "Foundry Spatial (Canada)",
+"type": "company",
+"works": 9,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405293235"
+]
+},
+{
+"id": "I4210091868",
+"name": "Nexterra (Canada)",
+"type": "company",
+"works": 8,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210091868"
+]
+},
+{
+"id": "I4210114717",
+"name": "dPoint Technologies (Canada)",
+"type": "company",
+"works": 8,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210114717"
+]
+},
+{
+"id": "I4210115163",
+"name": "Vancouver Biotech (Canada)",
+"type": "company",
+"works": 8,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210115163"
+]
+},
+{
+"id": "I4210130143",
+"name": "Council of Forest Industries",
+"type": "other",
+"works": 8,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210130143"
+]
+},
+{
+"id": "I4210165131",
+"name": "Frontier Geosciences (Canada)",
+"type": "company",
+"works": 8,
+"region": "British Columbia",
+"city": "North Vancouver",
+"lineage": [
+"I4210165131"
+]
+},
+{
+"id": "I4405263520",
+"name": "Pearson Coal Petrography",
+"type": "education",
+"works": 8,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405263520"
+]
+},
+{
+"id": "I4405289152",
+"name": "Qu Biologics (Canada)",
+"type": "company",
+"works": 8,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405289152"
+]
+},
+{
+"id": "I4405289438",
+"name": "UBC Dairy Education and Research Centre",
+"type": "facility",
+"works": 8,
+"region": "British Columbia",
+"city": "Agassiz",
+"lineage": [
+"I141945490",
+"I4405289438"
+]
+},
+{
+"id": "I4405289792",
+"name": "Telescope Innovations (Canada)",
+"type": "company",
+"works": 8,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405289792"
+]
+},
+{
+"id": "I4405289838",
+"name": "RDH Building Science (Canada)",
+"type": "company",
+"works": 8,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405289838"
+]
+},
+{
+"id": "I4405291842",
+"name": "Comox Valley Project Watershed Society",
+"type": "nonprofit",
+"works": 8,
+"region": "British Columbia",
+"city": "Courtenay",
+"lineage": [
+"I4405291842"
+]
+},
+{
+"id": "I4405291991",
+"name": "Enbala Power Networks (Canada)",
+"type": "company",
+"works": 8,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291991"
+]
+},
+{
+"id": "I4405292662",
+"name": "Westport Power (Canada)",
+"type": "company",
+"works": 8,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405292662"
+]
+},
+{
+"id": "I4405293060",
+"name": "Huu-ay-aht First Nations",
+"type": "government",
+"works": 8,
+"region": "British Columbia",
+"city": "Port Alberni",
+"lineage": [
+"I4405293060"
+]
+},
+{
+"id": "I4210093793",
+"name": "En'owkin Centre",
+"type": "other",
+"works": 7,
+"region": "British Columbia",
+"city": "Penticton",
+"lineage": [
+"I4210093793"
+]
+},
+{
+"id": "I4210111556",
+"name": "Fusion Genomics (Canada)",
+"type": "company",
+"works": 7,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210111556"
+]
+},
+{
+"id": "I4210121954",
+"name": "American Society for Apheresis",
+"type": "other",
+"works": 7,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210121954"
+]
+},
+{
+"id": "I4210126090",
+"name": "ImmuneChem (Canada)",
+"type": "company",
+"works": 7,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210126090"
+]
+},
+{
+"id": "I4210128650",
+"name": "MedGenesis Therapeutix (Canada)",
+"type": "company",
+"works": 7,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210128650"
+]
+},
+{
+"id": "I4210147693",
+"name": "TerraBioGen (Canada)",
+"type": "company",
+"works": 7,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210147693"
+]
+},
+{
+"id": "I4210153990",
+"name": "Incisive Genetics (Canada)",
+"type": "company",
+"works": 7,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210153990"
+]
+},
+{
+"id": "I4387155166",
+"name": "Kootenay National Park",
+"type": "archive",
+"works": 7,
+"region": "British Columbia",
+"city": "Kootenay National Park",
+"lineage": [
+"I125932930",
+"I4387155166"
+]
+},
+{
+"id": "I4405284488",
+"name": "Cascade Catalysts, Inc. (Canada)",
+"type": "company",
+"works": 7,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405284488"
+]
+},
+{
+"id": "I4405285806",
+"name": "Canadian Association for Neuroscience",
+"type": "nonprofit",
+"works": 7,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405285806"
+]
+},
+{
+"id": "I4405286893",
+"name": "Soonats\u2019ooneh Community Health Centre",
+"type": "healthcare",
+"works": 7,
+"region": "British Columbia",
+"city": "Prince George",
+"lineage": [
+"I4405286893"
+]
+},
+{
+"id": "I4405287946",
+"name": "M\u00e9tis Nation British Columbia",
+"type": "nonprofit",
+"works": 7,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405287946"
+]
+},
+{
+"id": "I4405288842",
+"name": "Shuswap Lake General Hospital",
+"type": "healthcare",
+"works": 7,
+"region": "British Columbia",
+"city": "Salmon Arm",
+"lineage": [
+"I104778310",
+"I4405288842"
+]
+},
+{
+"id": "I4405289396",
+"name": "Ministry of Healthy Living and Sport",
+"type": "government",
+"works": 7,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405289396"
+]
+},
+{
+"id": "I4405290048",
+"name": "EWOS Canada (Canada)",
+"type": "company",
+"works": 7,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405290048"
+]
+},
+{
+"id": "I4405291041",
+"name": "IonsGate Preclinical Services (Canada)",
+"type": "company",
+"works": 7,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291041"
+]
+},
+{
+"id": "I4405291249",
+"name": "JGKB Photonics (Canada)",
+"type": "company",
+"works": 7,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405291249"
+]
+},
+{
+"id": "I4405291809",
+"name": "Glotman-Simpson Consulting Engineers (Canada)",
+"type": "company",
+"works": 7,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291809"
+]
+},
+{
+"id": "I4210093380",
+"name": "Linnaeus Plant Sciences (Canada)",
+"type": "company",
+"works": 6,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210093380"
+]
+},
+{
+"id": "I4210096840",
+"name": "ImmunoPrecise (Canada)",
+"type": "company",
+"works": 6,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210096840"
+]
+},
+{
+"id": "I4210098698",
+"name": "Ostara Nutrient Recovery Technologies (Canada)",
+"type": "company",
+"works": 6,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210098698"
+]
+},
+{
+"id": "I4210104044",
+"name": "Kardium (Canada)",
+"type": "company",
+"works": 6,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210104044"
+]
+},
+{
+"id": "I4210120661",
+"name": "Imperial Metals (Canada)",
+"type": "company",
+"works": 6,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210120661"
+]
+},
+{
+"id": "I4210129162",
+"name": "Graymont (Canada)",
+"type": "company",
+"works": 6,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210129162"
+]
+},
+{
+"id": "I4210133384",
+"name": "Cosmedica",
+"type": "other",
+"works": 6,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210133384"
+]
+},
+{
+"id": "I4210140136",
+"name": "MineSense Technologies (Canada)",
+"type": "company",
+"works": 6,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210140136"
+]
+},
+{
+"id": "I4210147417",
+"name": "Culex Environmental",
+"type": "other",
+"works": 6,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210147417"
+]
+},
+{
+"id": "I4210148331",
+"name": "Pacific AIDS Network",
+"type": "other",
+"works": 6,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210148331"
+]
+},
+{
+"id": "I4210150916",
+"name": "Alterra Power (Canada)",
+"type": "company",
+"works": 6,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210150916"
+]
+},
+{
+"id": "I4210151166",
+"name": "ZincNyx Energy Solutions (Canada)",
+"type": "company",
+"works": 6,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210151166"
+]
+},
+{
+"id": "I4210159496",
+"name": "Big Little Science Centre",
+"type": "nonprofit",
+"works": 6,
+"region": "British Columbia",
+"city": "Kamloops",
+"lineage": [
+"I4210159496"
+]
+},
+{
+"id": "I4210166590",
+"name": "BC Innovation Council",
+"type": "other",
+"works": 6,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210166590"
+]
+},
+{
+"id": "I4405283844",
+"name": "British Columbia College of Nurses and Midwives",
+"type": "nonprofit",
+"works": 6,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405283844"
+]
+},
+{
+"id": "I4405285840",
+"name": "Centre for Health and Environment Research",
+"type": "facility",
+"works": 6,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4405285840"
+]
+},
+{
+"id": "I4405287720",
+"name": "Rio Tinto Exploration Canada (Canada)",
+"type": "company",
+"works": 6,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405287720"
+]
+},
+{
+"id": "I4405287850",
+"name": "Wood Pellet Association of Canada",
+"type": "nonprofit",
+"works": 6,
+"region": "British Columbia",
+"city": "Revelstoke",
+"lineage": [
+"I4405287850"
+]
+},
+{
+"id": "I4405288613",
+"name": "East Kootenay Regional Hospital",
+"type": "healthcare",
+"works": 6,
+"region": "British Columbia",
+"city": "Cranbrook",
+"lineage": [
+"I104778310",
+"I4405288613"
+]
+},
+{
+"id": "I4405289978",
+"name": "Pacific Blue Cross",
+"type": "nonprofit",
+"works": 6,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405289978"
+]
+},
+{
+"id": "I4405290192",
+"name": "Giga Metals Corporation (Canada)",
+"type": "company",
+"works": 6,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290192"
+]
+},
+{
+"id": "I4405290207",
+"name": "Aleza Lake Research Forest",
+"type": "facility",
+"works": 6,
+"region": "British Columbia",
+"city": "Prince George",
+"lineage": [
+"I151934421",
+"I4405290207"
+]
+},
+{
+"id": "I4405292332",
+"name": "CORE Energy Recovery Solutions (Canada)",
+"type": "company",
+"works": 6,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405292332"
+]
+},
+{
+"id": "I4405292726",
+"name": "Hodgson Orthopedic Group (Canada)",
+"type": "company",
+"works": 6,
+"region": "British Columbia",
+"city": "Coquitlam",
+"lineage": [
+"I4405292726"
+]
+},
+{
+"id": "I4405293038",
+"name": "Options for Sexual Health",
+"type": "nonprofit",
+"works": 6,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405293038"
+]
+},
+{
+"id": "I4210086922",
+"name": "Applied Bio-nomics (Canada)",
+"type": "company",
+"works": 5,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210086922"
+]
+},
+{
+"id": "I4210096281",
+"name": "Ministry of Advanced Education",
+"type": "government",
+"works": 5,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210096281"
+]
+},
+{
+"id": "I4210096426",
+"name": "Kemetco Research (Canada)",
+"type": "company",
+"works": 5,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210096426"
+]
+},
+{
+"id": "I4210111386",
+"name": "Motion Metrics International (Canada)",
+"type": "company",
+"works": 5,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210111386"
+]
+},
+{
+"id": "I4210113164",
+"name": "Mood Disorders Association of British Columbia",
+"type": "nonprofit",
+"works": 5,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210113164"
+]
+},
+{
+"id": "I4210116046",
+"name": "Kodak (Canada)",
+"type": "company",
+"works": 5,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210116046",
+"I4210159451"
+]
+},
+{
+"id": "I4210119523",
+"name": "CLEARink (Canada)",
+"type": "company",
+"works": 5,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210119523"
+]
+},
+{
+"id": "I4210128024",
+"name": "IDELIX Software (Canada)",
+"type": "company",
+"works": 5,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210128024"
+]
+},
+{
+"id": "I4210128447",
+"name": "Alectos (Canada)",
+"type": "company",
+"works": 5,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210128447"
+]
+},
+{
+"id": "I4210145495",
+"name": "Future Vehicle Technologies (Canada)",
+"type": "company",
+"works": 5,
+"region": "British Columbia",
+"city": "Maple Ridge",
+"lineage": [
+"I4210145495"
+]
+},
+{
+"id": "I4210148599",
+"name": "Seastar Chemicals (Canada)",
+"type": "company",
+"works": 5,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210148599"
+]
+},
+{
+"id": "I4210149514",
+"name": "Carbon Engineering (Canada)",
+"type": "company",
+"works": 5,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210149514"
+]
+},
+{
+"id": "I4405285885",
+"name": "Canadian Society of Palliative Medicine",
+"type": "nonprofit",
+"works": 5,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405285885"
+]
+},
+{
+"id": "I4405287653",
+"name": "Indigenous Physicians Association of Canada",
+"type": "nonprofit",
+"works": 5,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405287653"
+]
+},
+{
+"id": "I4405288713",
+"name": "Mangrove Water Technologies (Canada)",
+"type": "company",
+"works": 5,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405288713"
+]
+},
+{
+"id": "I4405289737",
+"name": "Westbank First Nation",
+"type": "government",
+"works": 5,
+"region": "British Columbia",
+"city": "Westbank",
+"lineage": [
+"I4405289737"
+]
+},
+{
+"id": "I4405290174",
+"name": "Malcolm Knapp Research Forest",
+"type": "facility",
+"works": 5,
+"region": "British Columbia",
+"city": "Maple Ridge",
+"lineage": [
+"I141945490",
+"I4405290174"
+]
+},
+{
+"id": "I4405290513",
+"name": "Lil'wat Nation",
+"type": "government",
+"works": 5,
+"region": "British Columbia",
+"city": "Mount Currie",
+"lineage": [
+"I4405290513"
+]
+},
+{
+"id": "I4405290610",
+"name": "Abound Energy (Canada)",
+"type": "company",
+"works": 5,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4405290610"
+]
+},
+{
+"id": "I4405292032",
+"name": "Mid-Main Community Health Centre",
+"type": "healthcare",
+"works": 5,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405292032"
+]
+},
+{
+"id": "I1316630387",
+"name": "Adidas (Canada)",
+"type": "company",
+"works": 4,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I1316630387",
+"I4210105838"
+]
+},
+{
+"id": "I2908203050",
+"name": "Stanley Park Ecology Society",
+"type": "nonprofit",
+"works": 4,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I2908203050"
+]
+},
+{
+"id": "I4210092863",
+"name": "Tolko (Canada)",
+"type": "company",
+"works": 4,
+"region": "British Columbia",
+"city": "Vernon",
+"lineage": [
+"I4210092863"
+]
+},
+{
+"id": "I4210093183",
+"name": "Colligo (Canada)",
+"type": "company",
+"works": 4,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210093183"
+]
+},
+{
+"id": "I4210095430",
+"name": "Innovative Targeting Solutions (Canada)",
+"type": "company",
+"works": 4,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210095430"
+]
+},
+{
+"id": "I4210103555",
+"name": "College of Pharmacists of British Columbia",
+"type": "nonprofit",
+"works": 4,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210103555"
+]
+},
+{
+"id": "I4210109009",
+"name": "Wilp Wilxo\u2019oskwhl Nisga\u2019a Institute",
+"type": "nonprofit",
+"works": 4,
+"region": "British Columbia",
+"city": "Gitwinksihlkw",
+"lineage": [
+"I4210109009"
+]
+},
+{
+"id": "I4210112167",
+"name": "EaglePicher (Canada)",
+"type": "company",
+"works": 4,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4210112167"
+]
+},
+{
+"id": "I4210128390",
+"name": "Galdos Systems (Canada)",
+"type": "company",
+"works": 4,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210128390"
+]
+},
+{
+"id": "I4210131634",
+"name": "Achieve Life Sciences (Canada)",
+"type": "company",
+"works": 4,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210131634"
+]
+},
+{
+"id": "I4210137723",
+"name": "Canadian Avalanche Association",
+"type": "nonprofit",
+"works": 4,
+"region": "British Columbia",
+"city": "Revelstoke",
+"lineage": [
+"I4210137723"
+]
+},
+{
+"id": "I4210139448",
+"name": "Inimex Pharmaceuticals (Canada)",
+"type": "company",
+"works": 4,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210139448"
+]
+},
+{
+"id": "I4388891801",
+"name": "MakeWay",
+"type": "nonprofit",
+"works": 4,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4388891801"
+]
+},
+{
+"id": "I4405267497",
+"name": "bioLytical Laboratories Inc. (Canada)",
+"type": "company",
+"works": 4,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4405267497"
+]
+},
+{
+"id": "I4405279028",
+"name": "Willow Clinic",
+"type": "healthcare",
+"works": 4,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405279028"
+]
+},
+{
+"id": "I4405282371",
+"name": "Heart and Stroke Foundation of B.C. and Yukon",
+"type": "funder",
+"works": 4,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I273727760",
+"I4405282371"
+]
+},
+{
+"id": "I4405284232",
+"name": "ANKORS",
+"type": "nonprofit",
+"works": 4,
+"region": "British Columbia",
+"city": "Nelson",
+"lineage": [
+"I4405284232"
+]
+},
+{
+"id": "I4405287925",
+"name": "Community Living British Columbia",
+"type": "government",
+"works": 4,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405287925"
+]
+},
+{
+"id": "I4405288401",
+"name": "R\u00e9soSant\u00e9 Colombie-Britannique",
+"type": "nonprofit",
+"works": 4,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405288401"
+]
+},
+{
+"id": "I4405289037",
+"name": "Ideon Technologies (Canada)",
+"type": "company",
+"works": 4,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405289037"
+]
+},
+{
+"id": "I4405289693",
+"name": "Kutenai Art Therapy Institute",
+"type": "education",
+"works": 4,
+"region": "British Columbia",
+"city": "Nelson",
+"lineage": [
+"I4405289693"
+]
+},
+{
+"id": "I4405290536",
+"name": "Kinsol Research (Canada)",
+"type": "company",
+"works": 4,
+"region": "British Columbia",
+"city": "Duncan",
+"lineage": [
+"I4405290536"
+]
+},
+{
+"id": "I4405290929",
+"name": "LM Forest Resource Solutions (Canada)",
+"type": "company",
+"works": 4,
+"region": "British Columbia",
+"city": "Smithers",
+"lineage": [
+"I4405290929"
+]
+},
+{
+"id": "I4405291075",
+"name": "Coastal Genomics (Canada)",
+"type": "company",
+"works": 4,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405291075"
+]
+},
+{
+"id": "I4405291365",
+"name": "MTT Innovation Inc. (Canada)",
+"type": "company",
+"works": 4,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291365"
+]
+},
+{
+"id": "I4405292508",
+"name": "Ktunaxa Nation Council",
+"type": "government",
+"works": 4,
+"region": "British Columbia",
+"city": "Cranbrook",
+"lineage": [
+"I4405292508"
+]
+},
+{
+"id": "I4405292761",
+"name": "AltumView Systems (Canada)",
+"type": "company",
+"works": 4,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405292761"
+]
+},
+{
+"id": "I4210086938",
+"name": "iProgen Biotech (Canada)",
+"type": "company",
+"works": 3,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210086938"
+]
+},
+{
+"id": "I4210093540",
+"name": "Mountain Equipment Co-op (Canada)",
+"type": "company",
+"works": 3,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210093540"
+]
+},
+{
+"id": "I4210095715",
+"name": "Kemira (Canada)",
+"type": "company",
+"works": 3,
+"region": "British Columbia",
+"city": "Delta",
+"lineage": [
+"I4210095715",
+"I43695068"
+]
+},
+{
+"id": "I4210095900",
+"name": "Kamloops Art Gallery",
+"type": "archive",
+"works": 3,
+"region": "British Columbia",
+"city": "Kamloops",
+"lineage": [
+"I4210095900"
+]
+},
+{
+"id": "I4210101539",
+"name": "Aker Arctic (Canada)",
+"type": "company",
+"works": 3,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210101539",
+"I4210129631"
+]
+},
+{
+"id": "I4210103688",
+"name": "Positive Living North",
+"type": "nonprofit",
+"works": 3,
+"region": "British Columbia",
+"city": "Prince George",
+"lineage": [
+"I4210103688"
+]
+},
+{
+"id": "I4210110842",
+"name": "BC Non-Profit Housing Association",
+"type": "nonprofit",
+"works": 3,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210110842"
+]
+},
+{
+"id": "I4210112206",
+"name": "Habitat Acquisition Trust",
+"type": "nonprofit",
+"works": 3,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210112206"
+]
+},
+{
+"id": "I4210112284",
+"name": "Massage Therapists Association of British Columbia",
+"type": "nonprofit",
+"works": 3,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210112284"
+]
+},
+{
+"id": "I4210113184",
+"name": "Korle Bu Neuroscience Foundation",
+"type": "nonprofit",
+"works": 3,
+"region": "British Columbia",
+"city": "Langley Township",
+"lineage": [
+"I4210113184"
+]
+},
+{
+"id": "I4210115923",
+"name": "H. R. MacMillan Space Centre",
+"type": "archive",
+"works": 3,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210115923"
+]
+},
+{
+"id": "I4210120686",
+"name": "Chai-Na-Ta (Canada)",
+"type": "company",
+"works": 3,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210120686"
+]
+},
+{
+"id": "I4210124876",
+"name": "Vernon Seed Orchard Company (Canada)",
+"type": "company",
+"works": 3,
+"region": "British Columbia",
+"city": "Vernon",
+"lineage": [
+"I4210124876"
+]
+},
+{
+"id": "I4210145289",
+"name": "Vancouver Foundation",
+"type": "nonprofit",
+"works": 3,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210145289"
+]
+},
+{
+"id": "I4210147518",
+"name": "Rick Hansen Foundation",
+"type": "nonprofit",
+"works": 3,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210147518"
+]
+},
+{
+"id": "I4210151400",
+"name": "BioFine International (Canada)",
+"type": "company",
+"works": 3,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210151400"
+]
+},
+{
+"id": "I4210162278",
+"name": "Terry Fox Foundation",
+"type": "nonprofit",
+"works": 3,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210162278"
+]
+},
+{
+"id": "I4210163581",
+"name": "TimberWest Forest (Canada)",
+"type": "company",
+"works": 3,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210163581"
+]
+},
+{
+"id": "I4210165176",
+"name": "Tantalus Systems (Canada)",
+"type": "company",
+"works": 3,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210165176"
+]
+},
+{
+"id": "I4210166597",
+"name": "Native Mental Health Association of Canada",
+"type": "nonprofit",
+"works": 3,
+"region": "British Columbia",
+"city": "Chilliwack",
+"lineage": [
+"I4210166597"
+]
+},
+{
+"id": "I4405270665",
+"name": "CH.I.L.D. Foundation",
+"type": "nonprofit",
+"works": 3,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405270665"
+]
+},
+{
+"id": "I4405273486",
+"name": "Canadian Association of Pharmacy in Oncology",
+"type": "nonprofit",
+"works": 3,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405273486"
+]
+},
+{
+"id": "I4405285927",
+"name": "British Columbia Pharmacy Association",
+"type": "nonprofit",
+"works": 3,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405285927"
+]
+},
+{
+"id": "I4405286854",
+"name": "Canada India Network Society",
+"type": "nonprofit",
+"works": 3,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405286854"
+]
+},
+{
+"id": "I4405287992",
+"name": "Indigenous Physical Activity and Cultural Circle",
+"type": "nonprofit",
+"works": 3,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405287992"
+]
+},
+{
+"id": "I4405289243",
+"name": "Lignol Innovations (Canada)",
+"type": "company",
+"works": 3,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405289243"
+]
+},
+{
+"id": "I4405289379",
+"name": "Hydra Energy (Canada)",
+"type": "company",
+"works": 3,
+"region": "British Columbia",
+"city": "Delta",
+"lineage": [
+"I4405289379"
+]
+},
+{
+"id": "I4405292792",
+"name": "UMA Engineering (Canada)",
+"type": "company",
+"works": 3,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405292792"
+]
+},
+{
+"id": "I4210090071",
+"name": "Canfor (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210090071"
+]
+},
+{
+"id": "I4210091543",
+"name": "Credo Interactive (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210091543"
+]
+},
+{
+"id": "I4210092642",
+"name": "Ministry of Tourism, Sport and the Arts",
+"type": "government",
+"works": 2,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210092642"
+]
+},
+{
+"id": "I4210095545",
+"name": "Canadian Centre for Community Renewal",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Port Alberni",
+"lineage": [
+"I4210095545"
+]
+},
+{
+"id": "I4210096485",
+"name": "West Fraser (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210096485"
+]
+},
+{
+"id": "I4210099185",
+"name": "S2G Biochem (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210099185"
+]
+},
+{
+"id": "I4210099690",
+"name": "Aurel Systems (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210099690"
+]
+},
+{
+"id": "I4210102049",
+"name": "Neova Technologies Inc.",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Abbotsford",
+"lineage": [
+"I4210102049"
+]
+},
+{
+"id": "I4210105044",
+"name": "Global Relay (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210105044"
+]
+},
+{
+"id": "I4210105513",
+"name": "SWITCH Materials (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210105513"
+]
+},
+{
+"id": "I4210110408",
+"name": "Biogate Laboratories (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210110408"
+]
+},
+{
+"id": "I4210111204",
+"name": "Canadian Society for Italian Studies",
+"type": "other",
+"works": 2,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210111204"
+]
+},
+{
+"id": "I4210112402",
+"name": "Arius3D (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210112402"
+]
+},
+{
+"id": "I4210117511",
+"name": "RealNetworks (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I1324540951",
+"I4210117511"
+]
+},
+{
+"id": "I4210120301",
+"name": "Instream Energy Systems (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210120301"
+]
+},
+{
+"id": "I4210124254",
+"name": "Forest Genetics Council of British Columbia",
+"type": "government",
+"works": 2,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210124254"
+]
+},
+{
+"id": "I4210126959",
+"name": "Canadian Astronomical Society",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210126959"
+]
+},
+{
+"id": "I4210128259",
+"name": "Kalesnikoff Lumber (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Castlegar",
+"lineage": [
+"I4210128259"
+]
+},
+{
+"id": "I4210129394",
+"name": "Canadian Asian Studies Association",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210129394"
+]
+},
+{
+"id": "I4210131700",
+"name": "College of Veterinarians of British Columbia",
+"type": "education",
+"works": 2,
+"region": "British Columbia",
+"city": "North Vancouver",
+"lineage": [
+"I4210131700"
+]
+},
+{
+"id": "I4210132272",
+"name": "CTS Forex (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210132272"
+]
+},
+{
+"id": "I4210132771",
+"name": "eSenso (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210132771"
+]
+},
+{
+"id": "I4210136529",
+"name": "Plentyoffish Media (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210136529"
+]
+},
+{
+"id": "I4210139589",
+"name": "Galiano Conservancy Association",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Galiano Island",
+"lineage": [
+"I4210139589"
+]
+},
+{
+"id": "I4210140668",
+"name": "GeoAdvice Engineering (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Port Moody",
+"lineage": [
+"I4210140668"
+]
+},
+{
+"id": "I4210156690",
+"name": "Central City Brewers and Distillers (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4210156690"
+]
+},
+{
+"id": "I4210159813",
+"name": "British Columbia Salmon Farmers Association",
+"type": "other",
+"works": 2,
+"region": "British Columbia",
+"city": "Campbell River",
+"lineage": [
+"I4210159813"
+]
+},
+{
+"id": "I4210162003",
+"name": "Reach Technologies (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210162003"
+]
+},
+{
+"id": "I4387152211",
+"name": "T'Sou-ke First Nation",
+"type": "government",
+"works": 2,
+"region": "British Columbia",
+"city": "Sooke",
+"lineage": [
+"I4387152211"
+]
+},
+{
+"id": "I4387152871",
+"name": "Yoho National Park",
+"type": "archive",
+"works": 2,
+"region": "British Columbia",
+"city": "Yoho National Park of Canada",
+"lineage": [
+"I125932930",
+"I4387152871"
+]
+},
+{
+"id": "I4401726845",
+"name": "Exergetic Systems (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Saltspring Island",
+"lineage": [
+"I4401726845"
+]
+},
+{
+"id": "I4405262976",
+"name": "Canadian Integrated Ocean Observing System, Pacific Region",
+"type": "other",
+"works": 2,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I212119943",
+"I2802200126",
+"I4405262976"
+]
+},
+{
+"id": "I4405267599",
+"name": "Entheon Biomedical Corp. (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405267599"
+]
+},
+{
+"id": "I4405268651",
+"name": "Habitat Conservation Trust Foundation",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405268651"
+]
+},
+{
+"id": "I4405269096",
+"name": "Lotte and John Hecht Memorial Foundation",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405269096"
+]
+},
+{
+"id": "I4405269176",
+"name": "Comox Valley Healthcare Foundation",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Courtenay",
+"lineage": [
+"I4405269176"
+]
+},
+{
+"id": "I4405269512",
+"name": "SFU Community Trust Endowment Fund",
+"type": "funder",
+"works": 2,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405269512"
+]
+},
+{
+"id": "I4405269896",
+"name": "Liber Ero Foundation",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405269896"
+]
+},
+{
+"id": "I4405273512",
+"name": "Victoria Foundation",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405273512"
+]
+},
+{
+"id": "I4405279757",
+"name": "BC Cherry Association",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Kelowna",
+"lineage": [
+"I4405279757"
+]
+},
+{
+"id": "I4405286125",
+"name": "Sher Pride",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Delta",
+"lineage": [
+"I4405286125"
+]
+},
+{
+"id": "I4405287812",
+"name": "BC Association of Clinical Counsellors",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405287812"
+]
+},
+{
+"id": "I4405288546",
+"name": "Hydrogen in Motion (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405288546"
+]
+},
+{
+"id": "I4405288617",
+"name": "M\u00e9tis Community Services Society of BC",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Kelowna",
+"lineage": [
+"I4405288617"
+]
+},
+{
+"id": "I4405289971",
+"name": "Partnership for Women's Health Research Canada",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405289971"
+]
+},
+{
+"id": "I4405290796",
+"name": "Active Aging Society",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290796"
+]
+},
+{
+"id": "I4405290801",
+"name": "biOasis Technologies (Canada)",
+"type": "company",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290801"
+]
+},
+{
+"id": "I4405291624",
+"name": "Living Positive Resource Centre",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Kelowna",
+"lineage": [
+"I4405291624"
+]
+},
+{
+"id": "I4405293211",
+"name": "ME|FM Society of BC",
+"type": "nonprofit",
+"works": 2,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405293211"
+]
+},
+{
+"id": "I4210089437",
+"name": "The Philippine Women Centre of BC",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210089437"
+]
+},
+{
+"id": "I4210090166",
+"name": "St. Paul\u2019s Foundation",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210090166"
+]
+},
+{
+"id": "I4210090651",
+"name": "British Columbia Dairy Association",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210090651"
+]
+},
+{
+"id": "I4210096175",
+"name": "Joint Preservation Centre of BC",
+"type": "other",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210096175"
+]
+},
+{
+"id": "I4210100362",
+"name": "Society for Canadian Women in Science and Technology",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210100362"
+]
+},
+{
+"id": "I4210103185",
+"name": "BC Studies",
+"type": "other",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210103185"
+]
+},
+{
+"id": "I4210103724",
+"name": "Pacbrake (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4210103724"
+]
+},
+{
+"id": "I4210106690",
+"name": "EnWave Corporation (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210106690"
+]
+},
+{
+"id": "I4210107962",
+"name": "Sun Gro Horticulture (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210107962"
+]
+},
+{
+"id": "I4210108677",
+"name": "International Society of Electrophysiology and Kinesiology",
+"type": "other",
+"works": 1,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210108677"
+]
+},
+{
+"id": "I4210108969",
+"name": "Alpine Helicopters (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "West Kelowna",
+"lineage": [
+"I4210108969"
+]
+},
+{
+"id": "I4210115522",
+"name": "British Columbia Environmental and Occupational Health Research Network",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210115522"
+]
+},
+{
+"id": "I4210117463",
+"name": "Palcan Energy Corporation (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210117463"
+]
+},
+{
+"id": "I4210119084",
+"name": "Pacific Insight Electronics (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Nelson",
+"lineage": [
+"I4210119084"
+]
+},
+{
+"id": "I4210119603",
+"name": "Wavefront Wireless Commercialization Centre",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210119603"
+]
+},
+{
+"id": "I4210121271",
+"name": "Vancouver Enterprise Forum",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210121271"
+]
+},
+{
+"id": "I4210126269",
+"name": "Capcom Vancouver (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210126269"
+]
+},
+{
+"id": "I4210129214",
+"name": "Quaternion Aerospace (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210129214"
+]
+},
+{
+"id": "I4210131424",
+"name": "South Okanagan General Hospital",
+"type": "healthcare",
+"works": 1,
+"region": "British Columbia",
+"city": "Oliver",
+"lineage": [
+"I4210131424"
+]
+},
+{
+"id": "I4210138758",
+"name": "SeaStar Solutions (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210138758"
+]
+},
+{
+"id": "I4210140444",
+"name": "Mavi Innovations (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210140444"
+]
+},
+{
+"id": "I4210141041",
+"name": "IPAC Chemicals (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210141041"
+]
+},
+{
+"id": "I4210141536",
+"name": "Saltworks Technologies (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210141536"
+]
+},
+{
+"id": "I4210142202",
+"name": "Tetra Society of North America",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210142202"
+]
+},
+{
+"id": "I4210145124",
+"name": "Allied Vision Technologies (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210145124"
+]
+},
+{
+"id": "I4210145163",
+"name": "iQmetrix (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210145163"
+]
+},
+{
+"id": "I4210146505",
+"name": "Vitalus Nutrition (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Abbotsford",
+"lineage": [
+"I4210146505"
+]
+},
+{
+"id": "I4210147570",
+"name": "PRT Growing Services (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210147570"
+]
+},
+{
+"id": "I4210148101",
+"name": "DigiBC (Canada)",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210148101"
+]
+},
+{
+"id": "I4210151798",
+"name": "Metaara Medical Technologies (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210151798"
+]
+},
+{
+"id": "I4210155118",
+"name": "Ministry of Technology, Innovation & Citizens' Services",
+"type": "government",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210155118"
+]
+},
+{
+"id": "I4210156103",
+"name": "Prostate Centre\u2019s Translational Research Initiative for Accelerated Discovery and Development",
+"type": "facility",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210156103",
+"I4405261103"
+]
+},
+{
+"id": "I4210158172",
+"name": "Ruby Lake Lagoon Nature Reserve Society",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Madeira Park",
+"lineage": [
+"I4210158172"
+]
+},
+{
+"id": "I4210160652",
+"name": "Rocky Mountain Bicycles (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210160652"
+]
+},
+{
+"id": "I4405270466",
+"name": "BCCDC Foundation for Public Health",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405270466"
+]
+},
+{
+"id": "I4405271657",
+"name": "Phoenix Foundation",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Grand Forks",
+"lineage": [
+"I4405271657"
+]
+},
+{
+"id": "I4405272051",
+"name": "Dementia Justice Canada",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405272051"
+]
+},
+{
+"id": "I4405272186",
+"name": "I'm a HIPpy Foundation",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405272186"
+]
+},
+{
+"id": "I4405272665",
+"name": "Clayoquot Biosphere Trust",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Tofino",
+"lineage": [
+"I4405272665"
+]
+},
+{
+"id": "I4405275370",
+"name": "The Laurier Institution",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405275370"
+]
+},
+{
+"id": "I4405275604",
+"name": "BC Housing",
+"type": "government",
+"works": 1,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405275604"
+]
+},
+{
+"id": "I4405283114",
+"name": "Community Action Initiative",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405283114"
+]
+},
+{
+"id": "I4405286717",
+"name": "Institute for Health System Transformation & Sustainability",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405286717"
+]
+},
+{
+"id": "I4405287754",
+"name": "British Columbia Association of Community Response Networks",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Langley",
+"lineage": [
+"I4405287754"
+]
+},
+{
+"id": "I4405287994",
+"name": "Council of Senior Citizens' Organizations of BC",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Langley",
+"lineage": [
+"I4405287994"
+]
+},
+{
+"id": "I4405288281",
+"name": "Healing Our Spirit BC Aboriginal HIV/AIDS Society",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405288281"
+]
+},
+{
+"id": "I4405289672",
+"name": "Pediatric Outcome imProvement through COordination of Research Networks",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405262194",
+"I4405289672"
+]
+},
+{
+"id": "I4405290908",
+"name": "First Nations Technology Council",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290908"
+]
+},
+{
+"id": "I4405291155",
+"name": "Vard Marine Inc. (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210120171",
+"I4405291155"
+]
+},
+{
+"id": "I4405291343",
+"name": "Jetti Resources (Canada)",
+"type": "company",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291343"
+]
+},
+{
+"id": "I4405291976",
+"name": "Aboriginal Head Start Association of British Columbia",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Duncan",
+"lineage": [
+"I4405291976"
+]
+},
+{
+"id": "I4405292865",
+"name": "BC Women's Health Foundation",
+"type": "nonprofit",
+"works": 1,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405292865"
+]
+},
+{
+"id": "I4210088036",
+"name": "Mantra Energy Alternatives (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4210088036"
+]
+},
+{
+"id": "I4210088814",
+"name": "IVL Audio (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210088814"
+]
+},
+{
+"id": "I4210088929",
+"name": "Arrow Lakes Hospital",
+"type": "healthcare",
+"works": 0,
+"region": "British Columbia",
+"city": "Nakusp",
+"lineage": [
+"I104778310",
+"I4210088929"
+]
+},
+{
+"id": "I4210090018",
+"name": "Loud Crow Interactive",
+"type": "other",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210090018"
+]
+},
+{
+"id": "I4210090907",
+"name": "MycoLogic (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210090907"
+]
+},
+{
+"id": "I4210090950",
+"name": "Allocadia (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210090950"
+]
+},
+{
+"id": "I4210091718",
+"name": "Optigo Networks (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210091718"
+]
+},
+{
+"id": "I4210093695",
+"name": "Neovasc Tiara (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210093695"
+]
+},
+{
+"id": "I4210093744",
+"name": "Gorman Bros Lumber (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "West Kelowna",
+"lineage": [
+"I4210093744"
+]
+},
+{
+"id": "I4210094234",
+"name": "Brighten Optics (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210094234"
+]
+},
+{
+"id": "I4210094299",
+"name": "BI Pure Water (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4210094299"
+]
+},
+{
+"id": "I4210095111",
+"name": "Okanagan Science Centre",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vernon",
+"lineage": [
+"I4210095111"
+]
+},
+{
+"id": "I4210095639",
+"name": "Polymer Research Technologies (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "North Vancouver",
+"lineage": [
+"I4210095639"
+]
+},
+{
+"id": "I4210096230",
+"name": "Student Biotechnology Network",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210096230"
+]
+},
+{
+"id": "I4210096329",
+"name": "Inventys Thermal Technologies (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210096329"
+]
+},
+{
+"id": "I4210097129",
+"name": "Disabled Sailing Association of British Columbia",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210097129"
+]
+},
+{
+"id": "I4210097998",
+"name": "StemSoft Software (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210097998"
+]
+},
+{
+"id": "I4210098091",
+"name": "Top Notch Building Maintenance (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Delta",
+"lineage": [
+"I4210098091"
+]
+},
+{
+"id": "I4210100833",
+"name": "Island Timberlands (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Nanaimo",
+"lineage": [
+"I4210100833"
+]
+},
+{
+"id": "I4210104405",
+"name": "Remotely Operated Platform for Ocean Sciences",
+"type": "facility",
+"works": 0,
+"region": "British Columbia",
+"city": "North Saanich",
+"lineage": [
+"I4210104405",
+"I4402554213"
+]
+},
+{
+"id": "I4210105763",
+"name": "Zaber Technologies (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210105763"
+]
+},
+{
+"id": "I4210106393",
+"name": "A Thinking Ape (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210106393"
+]
+},
+{
+"id": "I4210106726",
+"name": "Skunkwerks Software (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210106726"
+]
+},
+{
+"id": "I4210107607",
+"name": "Blue-O Technology (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210107607"
+]
+},
+{
+"id": "I4210108143",
+"name": "Altum Pharmaceuticals (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210108143"
+]
+},
+{
+"id": "I4210108736",
+"name": "Pacific Alzheimer Research Foundation",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210108736"
+]
+},
+{
+"id": "I4210109031",
+"name": "British Columbia Rehabilitation Foundation",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210109031"
+]
+},
+{
+"id": "I4210110132",
+"name": "Canadian Electric Vehicles (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Parksville",
+"lineage": [
+"I4210110132"
+]
+},
+{
+"id": "I4210110891",
+"name": "Tentnology (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4210110891"
+]
+},
+{
+"id": "I4210112871",
+"name": "Sanotron",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210112871"
+]
+},
+{
+"id": "I4210112913",
+"name": "Lu\u2019ma Native Housing Society",
+"type": "other",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210112913"
+]
+},
+{
+"id": "I4210115064",
+"name": "Science Fair Foundation of BC",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210115064"
+]
+},
+{
+"id": "I4210115647",
+"name": "Muprime Technology (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210115647"
+]
+},
+{
+"id": "I4210117219",
+"name": "Verisante Technology (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210117219"
+]
+},
+{
+"id": "I4210117335",
+"name": "Surrey Board of Trade",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4210117335"
+]
+},
+{
+"id": "I4210119952",
+"name": "Invoke Labs (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210119952"
+]
+},
+{
+"id": "I4210120509",
+"name": "Canada West Ski Areas Association",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Kelowna",
+"lineage": [
+"I4210120509"
+]
+},
+{
+"id": "I4210120877",
+"name": "Clayburn Refractories (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Abbotsford",
+"lineage": [
+"I4210120877"
+]
+},
+{
+"id": "I4210121098",
+"name": "Canadian Bee Research Fund",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210121098",
+"I4210157354"
+]
+},
+{
+"id": "I4210121640",
+"name": "BC Greenhouse Growers Association",
+"type": "other",
+"works": 0,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4210121640"
+]
+},
+{
+"id": "I4210123284",
+"name": "Diacon (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210123284"
+]
+},
+{
+"id": "I4210125000",
+"name": "WestGen (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Langley Township",
+"lineage": [
+"I4210125000"
+]
+},
+{
+"id": "I4210125951",
+"name": "T2 Systems (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210125951"
+]
+},
+{
+"id": "I4210126092",
+"name": "Mike Wiegele Helicopter Skiing (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Kamloops",
+"lineage": [
+"I4210126092"
+]
+},
+{
+"id": "I4210127174",
+"name": "British Columbia Dental Hygienists' Association",
+"type": "other",
+"works": 0,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210127174"
+]
+},
+{
+"id": "I4210127323",
+"name": "Molly Towell Perinatal Research Foundation",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210127323"
+]
+},
+{
+"id": "I4210127489",
+"name": "Premium Brands Holdings (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210127489"
+]
+},
+{
+"id": "I4210128280",
+"name": "Ministry of Jobs, Economic Recovery and Innovation",
+"type": "government",
+"works": 0,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210097923",
+"I4210128280"
+]
+},
+{
+"id": "I4210128978",
+"name": "British Columbia Easter Seals Society for Children with Disabilities",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210128978"
+]
+},
+{
+"id": "I4210129959",
+"name": "Evident Point (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210129959"
+]
+},
+{
+"id": "I4210132333",
+"name": "Interior Lumber Manufacturers Association",
+"type": "other",
+"works": 0,
+"region": "British Columbia",
+"city": "Kelowna",
+"lineage": [
+"I4210132333"
+]
+},
+{
+"id": "I4210132698",
+"name": "Neurio Technology (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210132698"
+]
+},
+{
+"id": "I4210133458",
+"name": "Neoleukin Therapeutics (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210133458",
+"I4210160331"
+]
+},
+{
+"id": "I4210135497",
+"name": "UBC Properties Trust",
+"type": "other",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I141945490",
+"I4210135497"
+]
+},
+{
+"id": "I4210136095",
+"name": "YMCA of Greater Vancouver",
+"type": "other",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210136095"
+]
+},
+{
+"id": "I4210136694",
+"name": "Friends For Life",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210136694"
+]
+},
+{
+"id": "I4210139626",
+"name": "Area 'A' Crab Association",
+"type": "other",
+"works": 0,
+"region": "British Columbia",
+"city": "Prince Rupert",
+"lineage": [
+"I4210139626"
+]
+},
+{
+"id": "I4210141260",
+"name": "Polaris Motion (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210141260"
+]
+},
+{
+"id": "I4210141320",
+"name": "Wireless 2000 RF & UWB Technologies (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210141320"
+]
+},
+{
+"id": "I4210142956",
+"name": "M.A. Turbo Engine (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210142956"
+]
+},
+{
+"id": "I4210143889",
+"name": "Industrial Plankton",
+"type": "facility",
+"works": 0,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210143889"
+]
+},
+{
+"id": "I4210144096",
+"name": "Horse Council BC",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Aldergrove",
+"lineage": [
+"I4210144096"
+]
+},
+{
+"id": "I4210144688",
+"name": "Radisys (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210144688"
+]
+},
+{
+"id": "I4210146928",
+"name": "TSO Logic (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210146928"
+]
+},
+{
+"id": "I4210148765",
+"name": "British Columbia Arts Council",
+"type": "government",
+"works": 0,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210148765"
+]
+},
+{
+"id": "I4210149984",
+"name": "Hannah's Heroes Foundation",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210149984"
+]
+},
+{
+"id": "I4210150863",
+"name": "HiretheWorld (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210150863"
+]
+},
+{
+"id": "I4210152993",
+"name": "British Columbia Broiler Hatching Egg Commission",
+"type": "other",
+"works": 0,
+"region": "British Columbia",
+"city": "Abbotsford",
+"lineage": [
+"I4210152993"
+]
+},
+{
+"id": "I4210153411",
+"name": "Viva Pharmaceutical (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210153411"
+]
+},
+{
+"id": "I4210154126",
+"name": "Phoenix Technologies (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210154126"
+]
+},
+{
+"id": "I4210154260",
+"name": "Prime Focus World",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210154260"
+]
+},
+{
+"id": "I4210155523",
+"name": "Canadian Hydrogen and Fuel Cell Association",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210155523"
+]
+},
+{
+"id": "I4210155674",
+"name": "West Coast Trollers Association",
+"type": "other",
+"works": 0,
+"region": "British Columbia",
+"city": "West Vancouver",
+"lineage": [
+"I4210155674"
+]
+},
+{
+"id": "I4210156802",
+"name": "Woodmere Nursery (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Smithers",
+"lineage": [
+"I4210156802"
+]
+},
+{
+"id": "I4210157545",
+"name": "SST Wireless (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Delta",
+"lineage": [
+"I4210157545"
+]
+},
+{
+"id": "I4210158422",
+"name": "HeliCat Canada",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Revelstoke",
+"lineage": [
+"I4210158422"
+]
+},
+{
+"id": "I4210160525",
+"name": "ParetoLogic (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4210160525"
+]
+},
+{
+"id": "I4210160547",
+"name": "Exploration Place Museum and Science Centre",
+"type": "archive",
+"works": 0,
+"region": "British Columbia",
+"city": "Prince George",
+"lineage": [
+"I4210160547"
+]
+},
+{
+"id": "I4210160933",
+"name": "Diacarbon Energy (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4210160933"
+]
+},
+{
+"id": "I4210161127",
+"name": "Cattle Industry Development Council",
+"type": "other",
+"works": 0,
+"region": "British Columbia",
+"city": "Kamloops",
+"lineage": [
+"I4210161127"
+]
+},
+{
+"id": "I4210163003",
+"name": "Finning (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210163003"
+]
+},
+{
+"id": "I4210163021",
+"name": "Vanderpol's Eggs (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Abbotsford",
+"lineage": [
+"I4210163021"
+]
+},
+{
+"id": "I4210163508",
+"name": "Dynamotive Energy Systems (Canada)",
+"type": "company",
+"works": 0,
+"region": "British Columbia",
+"city": "Richmond",
+"lineage": [
+"I4210163508"
+]
+},
+{
+"id": "I4210163519",
+"name": "British Columbia Mobility Opportunities Society",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4210163519"
+]
+},
+{
+"id": "I4389425448",
+"name": "British Columbia Scholarship Society",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4389425448"
+]
+},
+{
+"id": "I4399598456",
+"name": "PacifiCan",
+"type": "government",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I2802286613",
+"I4399598456"
+]
+},
+{
+"id": "I4401200383",
+"name": "NorthEast Pacific Deep-sea Exploration Project",
+"type": "other",
+"works": 0,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I1319689352",
+"I2802286613",
+"I4401200383"
+]
+},
+{
+"id": "I4405255738",
+"name": "Canadian-Pacific Robotic Ocean Observing Facility",
+"type": "facility",
+"works": 0,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I141945490",
+"I212119943",
+"I4405255738"
+]
+},
+{
+"id": "I4405268650",
+"name": "Epicure Foundation",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405268650"
+]
+},
+{
+"id": "I4405269136",
+"name": "Djavad Mowafaghian Foundation",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "North Vancouver",
+"lineage": [
+"I4405269136"
+]
+},
+{
+"id": "I4405269401",
+"name": "Central Okanagan Foundation",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Kelowna",
+"lineage": [
+"I4405269401"
+]
+},
+{
+"id": "I4405269714",
+"name": "Arnold and Anita Silber Family Foundation",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405269714"
+]
+},
+{
+"id": "I4405269890",
+"name": "Animal Welfare Foundation of Canada",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405269890"
+]
+},
+{
+"id": "I4405269936",
+"name": "Law Foundation of British Columbia",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405269936"
+]
+},
+{
+"id": "I4405270500",
+"name": "Michael Cuccione Foundation",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Port Moody",
+"lineage": [
+"I4405270500"
+]
+},
+{
+"id": "I4405271037",
+"name": "BC Oil and Gas Research and Innovation Society",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405271037"
+]
+},
+{
+"id": "I4405272048",
+"name": "Wild Sheep Society of British Columbia",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Abbotsford",
+"lineage": [
+"I4405272048"
+]
+},
+{
+"id": "I4405272198",
+"name": "Real Estate Foundation of British Columbia",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405272198"
+]
+},
+{
+"id": "I4405272362",
+"name": "BC Epilepsy Society",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Burnaby",
+"lineage": [
+"I4405272362"
+]
+},
+{
+"id": "I4405273011",
+"name": "National Institute of Disability Management and Research",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Port Alberni",
+"lineage": [
+"I4405273011"
+]
+},
+{
+"id": "I4405273162",
+"name": "VGH and UBC Hospital Foundation",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405273162"
+]
+},
+{
+"id": "I4405278859",
+"name": "Society of Economic Geologists Canada Foundation",
+"type": "funder",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405278859"
+]
+},
+{
+"id": "I4405280763",
+"name": "Carraresi Foundation",
+"type": "funder",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405280763"
+]
+},
+{
+"id": "I4405286614",
+"name": "Canadian Society for Virology",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405286614"
+]
+},
+{
+"id": "I4405288240",
+"name": "Canadian Gene Cure Foundation",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Saanichton",
+"lineage": [
+"I4405288240"
+]
+},
+{
+"id": "I4405289273",
+"name": "M\u00e9tis Nation of Greater Victoria",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405289273"
+]
+},
+{
+"id": "I4405289296",
+"name": "Network to Eliminate Violence in Relationships",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Surrey",
+"lineage": [
+"I4405289296"
+]
+},
+{
+"id": "I4405290366",
+"name": "Accel-Rx Health Sciences Accelerator",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405290366"
+]
+},
+{
+"id": "I4405290925",
+"name": "Essie's Place",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Salmon Arm",
+"lineage": [
+"I4405290925"
+]
+},
+{
+"id": "I4405291448",
+"name": "Bowen Island Seniors Keeping Young Society",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Bowen Island",
+"lineage": [
+"I4405291448"
+]
+},
+{
+"id": "I4405291807",
+"name": "Raven Indigenous Impact Foundation",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291807"
+]
+},
+{
+"id": "I4405291890",
+"name": "Roundhouse Community Arts & Recreation Centre",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Vancouver",
+"lineage": [
+"I4405291890"
+]
+},
+{
+"id": "I4405292454",
+"name": "St\u00f3:l\u014d Service Agency Society",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Chilliwack",
+"lineage": [
+"I4405292454"
+]
+},
+{
+"id": "I4405293027",
+"name": "Rogers Society",
+"type": "nonprofit",
+"works": 0,
+"region": "British Columbia",
+"city": "Victoria",
+"lineage": [
+"I4405293027"
+]
+}
+]

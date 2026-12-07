@@ -1,0 +1,929 @@
+{
+ "n": 1111,
+ "bc_orgs": [
+  [
+   "University of British Columbia",
+   765
+  ],
+  [
+   "Norman B. Keevil Institute of Mining Engineering",
+   240
+  ],
+  [
+   "Simon Fraser University",
+   64
+  ],
+  [
+   "University of Victoria",
+   63
+  ],
+  [
+   "Mineral Deposit Research Unit",
+   56
+  ],
+  [
+   "University of British Columbia, Okanagan Campus",
+   51
+  ],
+  [
+   "University of Northern British Columbia",
+   40
+  ],
+  [
+   "Government of British Columbia",
+   31
+  ],
+  [
+   "Teck (Canada)",
+   30
+  ],
+  [
+   "SRK Consulting (Canada)",
+   28
+  ],
+  [
+   "Pacific Centre for Isotopic and Geochemical Research",
+   26
+  ],
+  [
+   "BGC Engineering (Canada)",
+   20
+  ],
+  [
+   "Goldcorp (Canada)",
+   19
+  ],
+  [
+   "University of the Fraser Valley",
+   15
+  ],
+  [
+   "Klohn Crippen Berger (Canada)",
+   12
+  ],
+  [
+   "Thompson Rivers University",
+   11
+  ],
+  [
+   "Teck Metals Ltd (Canada)",
+   10
+  ],
+  [
+   "Lorax Environmental Services (Canada)",
+   9
+  ],
+  [
+   "Royal Roads University",
+   7
+  ],
+  [
+   "FPX Nickel (Canada)",
+   6
+  ],
+  [
+   "Liu Institute for Global Issues",
+   5
+  ],
+  [
+   "Institute of Ocean Sciences",
+   5
+  ],
+  [
+   "Imperial Metals (Canada)",
+   4
+  ],
+  [
+   "Coanda Research and Development Corporation (Canada)",
+   4
+  ],
+  [
+   "MineSense Technologies (Canada)",
+   3
+  ]
+ ],
+ "external": [
+  [
+   [
+    "University of Alberta",
+    "CA",
+    "education"
+   ],
+   67
+  ],
+  [
+   [
+    "University of Science and Technology Beijing",
+    "CN",
+    "education"
+   ],
+   54
+  ],
+  [
+   [
+    "China University of Mining and Technology - Beijing",
+    "CN",
+    "education"
+   ],
+   38
+  ],
+  [
+   [
+    "China University of Mining and Technology",
+    "CN",
+    "education"
+   ],
+   34
+  ],
+  [
+   [
+    "University of Waterloo",
+    "CA",
+    "education"
+   ],
+   32
+  ],
+  [
+   [
+    "Queen's University",
+    "CA",
+    "education"
+   ],
+   31
+  ],
+  [
+   [
+    "Geological Survey of Canada",
+    "CA",
+    "government"
+   ],
+   29
+  ],
+  [
+   [
+    "University of Saskatchewan",
+    "CA",
+    "education"
+   ],
+   27
+  ],
+  [
+   [
+    "The University of Queensland",
+    "AU",
+    "education"
+   ],
+   21
+  ],
+  [
+   [
+    "Northeastern University",
+    "CN",
+    "education"
+   ],
+   20
+  ],
+  [
+   [
+    "McGill University",
+    "CA",
+    "education"
+   ],
+   19
+  ],
+  [
+   [
+    "Natural Resources Canada",
+    "CA",
+    "government"
+   ],
+   18
+  ],
+  [
+   [
+    "Memorial University of Newfoundland",
+    "CA",
+    "education"
+   ],
+   17
+  ],
+  [
+   [
+    "University of Toronto",
+    "CA",
+    "education"
+   ],
+   16
+  ],
+  [
+   [
+    "Curtin University",
+    "AU",
+    "education"
+   ],
+   16
+  ],
+  [
+   [
+    "Carleton University",
+    "CA",
+    "education"
+   ],
+   15
+  ],
+  [
+   [
+    "Colorado School of Mines",
+    "US",
+    "education"
+   ],
+   14
+  ],
+  [
+   [
+    "State Key Laboratory of Coal Resources and Safe Mining",
+    "CN",
+    "facility"
+   ],
+   14
+  ],
+  [
+   [
+    "State Key Laboratory for Geomechanics and Deep Underground Engineering",
+    "CN",
+    "facility"
+   ],
+   14
+  ],
+  [
+   [
+    "Universidade de S\u00e3o Paulo",
+    "BR",
+    "education"
+   ],
+   13
+  ],
+  [
+   [
+    "Chinese Academy of Sciences",
+    "CN",
+    "government"
+   ],
+   13
+  ],
+  [
+   [
+    "University of Tasmania",
+    "AU",
+    "education"
+   ],
+   13
+  ],
+  [
+   [
+    "Centre National de la Recherche Scientifique",
+    "FR",
+    "government"
+   ],
+   13
+  ],
+  [
+   [
+    "Dalhousie University",
+    "CA",
+    "education"
+   ],
+   12
+  ],
+  [
+   [
+    "Commonwealth Scientific and Industrial Research Organisation",
+    "AU",
+    "government"
+   ],
+   11
+  ],
+  [
+   [
+    "Universidad de Concepci\u00f3n",
+    "CL",
+    "education"
+   ],
+   10
+  ],
+  [
+   [
+    "Scripps Institution of Oceanography",
+    "US",
+    "facility"
+   ],
+   10
+  ],
+  [
+   [
+    "Lakehead University",
+    "CA",
+    "education"
+   ],
+   10
+  ],
+  [
+   [
+    "Chongqing University",
+    "CN",
+    "education"
+   ],
+   10
+  ],
+  [
+   [
+    "GFZ Helmholtz Centre for Geosciences",
+    "DE",
+    "facility"
+   ],
+   10
+  ],
+  [
+   [
+    "UNSW Sydney",
+    "AU",
+    "education"
+   ],
+   10
+  ],
+  [
+   [
+    "Laurentian University",
+    "CA",
+    "education"
+   ],
+   9
+  ],
+  [
+   [
+    "Monash University",
+    "AU",
+    "education"
+   ],
+   9
+  ],
+  [
+   [
+    "University of Tehran",
+    "IR",
+    "education"
+   ],
+   9
+  ],
+  [
+   [
+    "McMaster University",
+    "CA",
+    "education"
+   ],
+   9
+  ],
+  [
+   [
+    "Australian National University",
+    "AU",
+    "education"
+   ],
+   9
+  ],
+  [
+   [
+    "Institute of Process Engineering",
+    "CN",
+    "facility"
+   ],
+   9
+  ],
+  [
+   [
+    "Urmia University of Technology",
+    "IR",
+    "education"
+   ],
+   8
+  ],
+  [
+   [
+    "Centro de Recursos H\u00eddricos para la Agricultura y la Miner\u00eda",
+    "CL",
+    "facility"
+   ],
+   8
+  ],
+  [
+   [
+    "University of Chinese Academy of Sciences",
+    "CN",
+    "education"
+   ],
+   8
+  ]
+ ],
+ "companies_ext": [
+  [
+   "Newcrest Mining (Australia)",
+   8
+  ],
+  [
+   "JX Advanced Metals Corporation (Japan)",
+   5
+  ],
+  [
+   "Canadian Light Source (Canada)",
+   5
+  ],
+  [
+   "Canadian Natural Resources",
+   4
+  ],
+  [
+   "Freeport-McMoRan (United States)",
+   4
+  ],
+  [
+   "Jinchuan (China)",
+   4
+  ],
+  [
+   "WSP (Canada)",
+   3
+  ],
+  [
+   "Barrick Gold (Canada)",
+   3
+  ],
+  [
+   "Diavik Diamond Mines (Canada)",
+   3
+  ],
+  [
+   "O'Kane Consultants (Canada)",
+   3
+  ],
+  [
+   "Suncor Energy (Canada)",
+   3
+  ],
+  [
+   "Fibics (Canada)",
+   2
+  ],
+  [
+   "Glencore (Canada)",
+   2
+  ],
+  [
+   "Seascape Consultants (United Kingdom)",
+   2
+  ],
+  [
+   "Rio Tinto (Australia)",
+   2
+  ],
+  [
+   "Syncrude (Canada)",
+   2
+  ],
+  [
+   "Fleet Space Technologies (Australia)",
+   1
+  ],
+  [
+   "Fortescue (Australia)",
+   1
+  ],
+  [
+   "Rocscience (Canada)",
+   1
+  ],
+  [
+   "Guangxi Communication Design Group Co., LTD (China)",
+   1
+  ],
+  [
+   "Vale (United Kingdom)",
+   1
+  ],
+  [
+   "Golder Associates (Canada)",
+   1
+  ],
+  [
+   "Boston Consulting Group (United States)",
+   1
+  ],
+  [
+   "Shandong Iron and Steel Group (China)",
+   1
+  ],
+  [
+   "De Beers (South Africa)",
+   1
+  ]
+ ],
+ "companies_bc": [
+  [
+   "Teck (Canada)",
+   30
+  ],
+  [
+   "SRK Consulting (Canada)",
+   28
+  ],
+  [
+   "BGC Engineering (Canada)",
+   20
+  ],
+  [
+   "Goldcorp (Canada)",
+   19
+  ],
+  [
+   "Klohn Crippen Berger (Canada)",
+   12
+  ],
+  [
+   "Teck Metals Ltd (Canada)",
+   10
+  ],
+  [
+   "Lorax Environmental Services (Canada)",
+   9
+  ],
+  [
+   "FPX Nickel (Canada)",
+   6
+  ],
+  [
+   "Imperial Metals (Canada)",
+   4
+  ],
+  [
+   "Coanda Research and Development Corporation (Canada)",
+   4
+  ],
+  [
+   "MineSense Technologies (Canada)",
+   3
+  ],
+  [
+   "Giga Metals Corporation (Canada)",
+   3
+  ],
+  [
+   "Conetec Investigations",
+   3
+  ],
+  [
+   "First Quantum Minerals (Canada)",
+   3
+  ],
+  [
+   "Westport Fuel Systems (Canada)",
+   2
+  ]
+ ],
+ "countries": [
+  [
+   "CN",
+   181
+  ],
+  [
+   "US",
+   139
+  ],
+  [
+   "AU",
+   93
+  ],
+  [
+   "GB",
+   49
+  ],
+  [
+   "DE",
+   36
+  ],
+  [
+   "BR",
+   34
+  ],
+  [
+   "JP",
+   25
+  ],
+  [
+   "IR",
+   25
+  ],
+  [
+   "CL",
+   22
+  ],
+  [
+   "ZA",
+   20
+  ],
+  [
+   "FR",
+   19
+  ],
+  [
+   "NO",
+   16
+  ],
+  [
+   "PT",
+   13
+  ],
+  [
+   "AT",
+   11
+  ],
+  [
+   "IT",
+   10
+  ],
+  [
+   "NZ",
+   10
+  ],
+  [
+   "NL",
+   9
+  ],
+  [
+   "TR",
+   8
+  ],
+  [
+   "SE",
+   8
+  ],
+  [
+   "ES",
+   8
+  ],
+  [
+   "CO",
+   7
+  ],
+  [
+   "RU",
+   7
+  ],
+  [
+   "CD",
+   7
+  ],
+  [
+   "MX",
+   7
+  ],
+  [
+   "FI",
+   7
+  ]
+ ],
+ "countries_by_period": {
+  "2021-25": [
+   [
+    "CN",
+    110
+   ],
+   [
+    "US",
+    65
+   ],
+   [
+    "AU",
+    50
+   ],
+   [
+    "GB",
+    19
+   ],
+   [
+    "ZA",
+    16
+   ],
+   [
+    "DE",
+    16
+   ],
+   [
+    "BR",
+    15
+   ],
+   [
+    "IR",
+    14
+   ],
+   [
+    "JP",
+    12
+   ],
+   [
+    "FR",
+    8
+   ],
+   [
+    "NO",
+    7
+   ],
+   [
+    "CD",
+    7
+   ]
+  ],
+  "2016-20": [
+   [
+    "US",
+    74
+   ],
+   [
+    "CN",
+    71
+   ],
+   [
+    "AU",
+    43
+   ],
+   [
+    "GB",
+    30
+   ],
+   [
+    "DE",
+    20
+   ],
+   [
+    "BR",
+    19
+   ],
+   [
+    "CL",
+    18
+   ],
+   [
+    "JP",
+    13
+   ],
+   [
+    "IR",
+    11
+   ],
+   [
+    "FR",
+    11
+   ],
+   [
+    "PT",
+    9
+   ],
+   [
+    "NO",
+    9
+   ]
+  ]
+ },
+ "n_by_period": {
+  "2021-25": 563,
+  "2016-20": 548
+ },
+ "share_company": 0.19531953195319532,
+ "share_bc_company": 0.15211521152115212,
+ "share_intl": 0.54995499549955,
+ "share_other_canada": 0.2682268226822682,
+ "share_ubc": 0.7146714671467147,
+ "world_company_share_affiliated": 0.057922387532559266,
+ "world_company_share_all": 0.04315262232997848,
+ "top10_n": 901,
+ "top10_hits": 196,
+ "top10_share": 0.21753607103218647,
+ "world_top10_affiliated": 0.13327823931103475,
+ "top10_by_field": {
+  "19": {
+   "field": "Earth and Planetary Sciences",
+   "n": 204,
+   "top10": 29,
+   "world_rate": 0.1256895007307529
+  },
+  "22": {
+   "field": "Engineering",
+   "n": 217,
+   "top10": 43,
+   "world_rate": 0.12258506628713002
+  },
+  "25": {
+   "field": "Materials Science",
+   "n": 109,
+   "top10": 16,
+   "world_rate": 0.1396774193548387
+  },
+  "15": {
+   "field": "Chemical Engineering",
+   "n": 35,
+   "top10": 0,
+   "world_rate": 0.07748943874471938
+  },
+  "23": {
+   "field": "Environmental Science",
+   "n": 252,
+   "top10": 72,
+   "world_rate": 0.14927930652152
+  },
+  "33": {
+   "field": "Social Sciences",
+   "n": 21,
+   "top10": 11,
+   "world_rate": 0.32063773250664307
+  },
+  "18": {
+   "field": "Decision Sciences",
+   "n": 3,
+   "top10": 1,
+   "world_rate": 0.2210242587601078
+  },
+  "11": {
+   "field": "Agricultural and Biological Sciences",
+   "n": 11,
+   "top10": 6,
+   "world_rate": 0.16047745358090185
+  },
+  "32": {
+   "field": "Psychology",
+   "n": 1,
+   "top10": 0,
+   "world_rate": 0.1956521739130435
+  },
+  "27": {
+   "field": "Medicine",
+   "n": 11,
+   "top10": 3,
+   "world_rate": 0.11130742049469965
+  },
+  "16": {
+   "field": "Chemistry",
+   "n": 9,
+   "top10": 2,
+   "world_rate": 0.0882986360373295
+  },
+  "14": {
+   "field": "Business, Management and Accounting",
+   "n": 4,
+   "top10": 3,
+   "world_rate": 0.2074468085106383
+  },
+  "13": {
+   "field": "Biochemistry, Genetics and Molecular Biology",
+   "n": 1,
+   "top10": 1,
+   "world_rate": 0.044715447154471545
+  },
+  "21": {
+   "field": "Energy",
+   "n": 5,
+   "top10": 0,
+   "world_rate": 0.12418879056047198
+  },
+  "20": {
+   "field": "Economics, Econometrics and Finance",
+   "n": 12,
+   "top10": 7,
+   "world_rate": 0.3020329138431752
+  },
+  "31": {
+   "field": "Physics and Astronomy",
+   "n": 2,
+   "top10": 0,
+   "world_rate": 0.09823182711198428
+  },
+  "12": {
+   "field": "Arts and Humanities",
+   "n": 3,
+   "top10": 1,
+   "world_rate": 0.27170868347338933
+  },
+  "24": {
+   "field": "Immunology and Microbiology",
+   "n": 1,
+   "top10": 1,
+   "world_rate": 0.0873015873015873
+  }
+ },
+ "top10_expected_from_field_mix": 0.13916997048458393,
+ "top10_intl": {
+  "n": 482,
+  "hits": 123
+ },
+ "top10_no_intl": {
+  "n": 419,
+  "hits": 73
+ }
+}
