@@ -1,0 +1,5 @@
+measure,papers,yes,pct
+papers naming the funder OpenAlex links them to,12610,10777,85.5
+... of papers with an acknowledgement or funding section,11994,10777,89.9
+papers with a real grant number where one is within 300 characters of the funder name,5691,5567,97.82
+WWTF 2025-26 papers identifying the grant by a registered DOI or a real grant number,199,139,69.8

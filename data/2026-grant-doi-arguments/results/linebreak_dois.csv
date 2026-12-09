@@ -1,0 +1,13 @@
+funder,paper_doi_pairs,registered_as_written,registered_once_joined_across_break,unmatched,pct_unmatched_naive,pct_unmatched_after_join
+acs,5,2,2,1,60.0,20.0
+aha,4,4,0,0,0.0,0.0
+doe,5,1,4,0,80.0,0.0
+fct,221,176,39,6,20.4,2.7
+frq,20,20,0,0,0.0,0.0
+fwf,163,143,13,7,12.3,4.3
+hfsp,9,6,3,0,33.3,0.0
+jsmf,28,25,2,1,10.7,3.6
+moore,15,14,1,0,6.7,0.0
+nwo,3,3,0,0,0.0,0.0
+twcf,17,17,0,0,0.0,0.0
+wwtf,136,96,3,37,29.4,27.2

@@ -1,0 +1,74 @@
+source,registrant,publisher,registrant_dois,sampled,works_grant,works_other,broken,doi_not_found,refused,error,pct_broken_or_missing_of_answered,main_landing_host
+crossref,4854,Publications Office of the European Union,60235,40,39,0,1,0,0,0,2.5,cordis.europa.eu
+crossref,50067,Fonds de recherche du Québec,28898,40,40,0,0,0,0,0,0.0,frqnet.frq.gouv.qc.ca
+crossref,31773,Fundacao para a Ciencia e a Tecnologia (unidadeFCCN),22160,40,40,0,0,0,0,0,0.0,sciproj.ptcris.pt
+crossref,13928,Wellcome,20970,40,0,0,0,0,40,0,,europepmc.org
+crossref,34446,Austrian Science Fund (FWF),20708,40,40,0,0,0,0,0,0.0,www.fwf.ac.at
+crossref,960,Office of Scientific and Technical Information (OSTI),19062,40,40,0,0,0,0,0,0.0,www.osti.gov
+crossref,47652,Dutch Research Council (NWO),17972,40,40,0,0,0,0,0,0.0,www.nwo.nl
+crossref,57361,Agence Nationale de la Recherche,16656,40,38,0,2,0,0,0,5.0,anr.fr
+datacite,drcj.tayihr,Canada Foundation for Innovation | Fondation canadienne pour l'innovation,14670,40,40,0,0,0,0,0,0.0,www.innovation.ca
+crossref,272,Japan Science and Technology Agency (JST),13934,40,40,0,0,0,0,0,0.0,projectdb.jst.go.jp
+datacite,cdl.cdl,University of California Office of the President,8038,40,0,40,0,0,0,0,0.0,rgpogrants.ucop.edu
+crossref,14406,Human Frontier Science Program,4922,40,40,0,0,0,0,0,0.0,proposalcentral.com
+crossref,14471,American Heart Association (AHA),4113,40,40,0,0,0,0,0,0.0,proposalcentral.com
+crossref,25185,Danmarks Frie Forskningsfond,4018,40,0,40,0,0,0,0,0.0,grants.forskningsportal.dk
+crossref,1849,American Cancer Society,3998,40,40,0,0,0,0,0,0.0,proposalcentral.com
+crossref,57041,"U.S. Department of the Interior, Bureau of Ocean Energy Management",2257,40,40,0,0,0,0,0,0.0,www.boem.gov
+crossref,47815,American Institute for Cancer Research,814,40,40,0,0,0,0,0,0.0,www.aicr.org
+crossref,28169,Children's Tumor Foundation,764,40,40,0,0,0,0,0,0.0,proposalcentral.com
+crossref,24568,James S. McDonnell Foundation,688,40,34,0,6,0,0,0,15.0,www.jsmf.org
+crossref,12303,Asia-Pacific Network for Global Change Research,629,40,40,0,0,0,0,0,0.0,www.apn-gcr.org
+crossref,30016,The ALS Association,608,40,39,0,1,0,0,0,2.5,proposalcentral.com
+crossref,32493,Templeton World Charity Organization,598,40,38,0,2,0,0,0,5.0,www.templetonworldcharity.org
+crossref,28092,Melanoma Research Alliance,575,40,40,0,0,0,0,0,0.0,proposalcentral.com
+crossref,25855,Society of Family Planning,568,40,40,0,0,0,0,0,0.0,societyfp.org
+crossref,26870,"Wiener Wissenschafts-, Forschungs- und Technologiefonds (WWTF)",418,40,40,0,0,0,0,0,0.0,www.wwtf.at
+crossref,13852,Chan Zuckerberg Initiative (CZI),399,40,39,1,0,0,0,0,0.0,chanzuckerberg.com
+crossref,58583,Independent Social Research Stichting,366,40,37,3,0,0,0,0,0.0,isrf.org
+datacite,tia.repo,Therapeutic Innovation Australia,310,40,0,0,0,0,40,0,,therapeuticinnovation.com.au
+crossref,24546,Gordon and Betty Moore Foundation,286,40,0,0,0,0,40,0,,www.moore.org
+crossref,33899,Muscular Dystrophy Association,267,40,40,0,0,0,0,0,0.0,proposalcentral.com
+crossref,57295,Scoliosis Research Society,244,40,40,0,0,0,0,0,0.0,proposalcentral.com
+crossref,50328,Urban Studies Foundation,225,40,40,0,0,0,0,0,0.0,www.urbanstudiesfoundation.org
+crossref,34539,Parkinson's Foundation,139,40,40,0,0,0,0,0,0.0,proposalcentral.com
+crossref,32924,The Neurofibromatosis Therapeutic Acceleration Program,114,40,40,0,0,0,0,0,0.0,proposalcentral.com
+crossref,49856,Breast Cancer Research Foundation,107,40,38,0,2,0,0,0,5.0,proposalcentral.com
+crossref,26267,Australian Research Data Commons (ARDC),90,40,33,7,0,0,0,0,0.0,ardc.edu.au
+crossref,34004,American Parkinson Disease Association,85,40,40,0,0,0,0,0,0.0,proposalcentral.com
+crossref,10229,Universidade Lusofona,83,40,0,40,0,0,0,0,0.0,investigacao.ulusofona.pt
+datacite,apn.repo,Phenomics Australia,70,40,40,0,0,0,0,0,0.0,phenomicsaustralia.org.au
+crossref,27095,International Anesthesia Research Society,62,40,40,0,0,0,0,0,0.0,proposalcentral.com
+datacite,ardcx.ardc4,Australian Research Data Commons,58,40,30,10,0,0,0,0,0.0,ardc.edu.au
+crossref,35976,Muscular Dystrophy Canada,50,40,40,0,0,0,0,0,0.0,proposalcentral.com
+crossref,52279,Minerals Research Institute of Western Australia,41,40,38,0,2,0,0,0,5.0,www.mriwa.wa.gov.au
+crossref,36701,Arthritis Foundation,39,39,39,0,0,0,0,0,0.0,proposalcentral.com
+datacite,noaa.library,NOAA Weather Program Office,30,31,0,0,0,0,31,0,,repository.library.noaa.gov
+crossref,32852,LYRASIS,24,24,0,0,0,0,24,0,,wiki.lyrasis.org
+datacite,clfn.hlwbql,The Navigation Fund,20,20,0,0,0,0,20,0,,commons.datacite.org
+datacite,datacite.datacite,DataCite,20,20,0,0,0,0,20,0,,datacite.org
+crossref,36410,Uncle Kory Foundation,20,20,20,0,0,0,0,0,0.0,www.unclekory.org
+crossref,48612,The Robert Wood Johnson Foundation,14,14,0,14,0,0,0,0,0.0,www.rwjf.org
+crossref,29253,Tuberous Sclerosis Alliance,13,13,13,0,0,0,0,0,0.0,proposalcentral.com
+crossref,52554,"Universidad de Diseño, Innovación y Tecnología",12,12,10,0,2,0,0,0,16.7,www.udit.es
+crossref,67,CSIRO Publishing,10,10,0,0,0,0,10,0,,publications.csiro.au
+crossref,25845,Simons Foundation,6,6,5,0,1,0,0,0,16.7,www.simonsfoundation.org
+crossref,32508,Underwriters Laboratories Inc.,4,4,4,0,0,0,0,0,0.0,proposalcentral.com
+crossref,48900,CURE Epilepsy,3,3,3,0,0,0,0,0,0.0,proposalcentral.com
+crossref,31100,"CurePSP, Inc.",2,2,2,0,0,0,0,0,0.0,proposalcentral.com
+datacite,clarin.clarin,Common Language Resources and Technology Infrastructure,2,3,2,1,0,0,0,0,0.0,www.clarin.eu
+datacite,nzau.data,The University of Auckland,2,2,0,0,0,0,2,0,,auckland.figshare.com
+crossref,51295,Private Scientific Institution &quot;Scientific and Research University of Medical and Pharmaceutical Law&quot;,2,2,2,0,0,0,0,0,0.0,srumpl.org
+crossref,22657,Shodh Sagar,2,2,2,0,0,0,0,0,0.0,events.shodhsagar.org
+crossref,11179,EduPub,2,2,2,0,0,0,0,0,0.0,track2training.com
+datacite,bl.open,The Open University Scholarship Exchange,2,2,0,0,0,0,2,0,,www.scholarship-exchange.open.ac.uk
+datacite,ctth.smrmvj,FAO,1,6,5,1,0,0,0,0,0.0,rims.unza.ac.zm
+crossref,28720,The Learning Partnership,1,1,0,0,0,0,1,0,,cafecs.org
+datacite,ayje.ixxavf,British Council,1,1,0,0,0,0,0,1,,
+crossref,8674,Universitas Muhammadiyah Sidoarjo,1,1,1,0,0,0,0,0,0.0,record.crossref.org
+datacite,adoe.repo,Department of Education,1,1,0,0,0,0,0,1,,
+datacite,xdda.lkoxba,Kisawa Sanctuary and BCSS,1,1,0,1,0,0,0,0,0.0,bcssmz.org
+datacite,fzj.juser,Forschungzentrum Jülich,1,1,0,1,0,0,0,0,0.0,juser.fz-juelich.de
+datacite,tib.desy,"Deutsches Elektronen-Synchrotron, DESY, Hamburg",1,1,0,1,0,0,0,0,0.0,bib-pubdb1.desy.de
+datacite,doe.osti,"Desert Research Institute (DRI), Nevada System of Higher Education, Reno,NV (United States)",1,1,0,0,1,0,0,0,100.0,www.osti.gov
+crossref,49579,Sumerian Scriptum Synthesis Publisher,1,1,1,0,0,0,0,0,0.0,sss-publisher.com

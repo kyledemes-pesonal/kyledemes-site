@@ -1,0 +1,17 @@
+funder,provenance,records,sampled,pct_description,pct_amount_with_currency,pct_start_date,pct_end_date,pct_investigator,pct_investigator_orcid,pct_institution,pct_institution_ror
+wellcome,wellcome_trust,26284,200,100.0,92.5,100.0,100.0,100.0,14.0,100.0,0.0
+eu,cordis,64848,200,100.0,100.0,99.5,99.5,100.0,0.0,100.0,0.0
+doe,usaspending,51766,200,100.0,95.5,100.0,100.0,0.0,0.0,0.0,0.0
+fct,fct,98848,200,95.0,40.0,100.0,85.5,96.5,42.0,79.0,30.5
+fwf,fwf_open_api,20757,200,97.5,100.0,95.5,94.5,100.0,65.0,98.0,95.0
+nwo,nwopen,34749,200,92.5,47.0,99.5,77.0,100.0,6.5,100.0,84.0
+anr,anr_opendata,34435,200,95.5,100.0,99.5,0.0,97.0,43.5,97.0,0.0
+hfsp,hfsp_awards_listing,4979,200,51.5,0.0,100.0,100.0,99.0,0.0,99.0,0.0
+aha,aha_report_builder,10255,200,100.0,100.0,100.0,100.0,100.0,0.0,100.0,0.0
+dff,forskningsportal_dk,4018,200,96.0,100.0,100.0,100.0,100.0,97.0,95.5,0.0
+moore,moore_foundation,3491,200,0.0,100.0,0.0,0.0,100.0,0.0,100.0,0.0
+twcf,twcf_project_database,683,200,100.0,100.0,100.0,100.0,100.0,61.5,100.0,0.0
+jsmf,jsmf,1161,200,0.0,100.0,100.0,0.0,100.0,0.0,100.0,0.0
+czi,czi_grants,869,200,44.5,0.0,100.0,0.0,100.0,0.0,19.5,0.0
+wwtf,wwtf_project_database,650,200,96.5,100.0,90.0,90.0,77.5,0.0,77.5,0.0
+cfi,cfi_opendata,13897,200,0.0,100.0,100.0,0.0,100.0,0.0,100.0,0.0

@@ -1,0 +1,11 @@
+outcome,registered_url_vs_final,dois
+broken,moved,4
+broken,redirect_service,1
+broken,same,15
+error,unknown,2
+refused,same,230
+works_grant,moved,138
+works_grant,redirect_service,618
+works_grant,same,798
+works_other,moved,12
+works_other,same,148

@@ -1,0 +1,4 @@
+sample,years,dois,refused,pct_refused,dead,dead_server_error,pct_dead_of_answered,pct_dead_404_410_blocked_counted_working
+grant DOIs,all years,1966,230,11.7,20,0,1.15,1.02
+Crossref DOIs,all years,1500,553,36.9,24,6,2.62,1.23
+Crossref DOIs,2019 on,556,157,28.2,8,1,2.09,1.3

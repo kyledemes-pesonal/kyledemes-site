@@ -1,0 +1,12 @@
+measure,value,note
+registrants,71,"Crossref members and DataCite clients registering grant DOIs, by funder (one with both counts once); test accounts left out"
+grant_dois,271495,grant DOIs compared with the funder's own data (4 Dec 2026 downloads; test records and DataCite's own 20 award DOIs left out)
+dois_with_a_field_wrong_in_the_doi_record,88129,32.5% of grant_dois
+registrants_with_at_least_one_doi_record_error,63,
+dois_with_a_substantive_error_in_the_doi_record,62148,22.9%; leaves out format issues (missing currency; year differs; markup; language; name split; duplicates)
+registrants_with_a_substantive_error,61,
+dois_where_the_funders_own_data_was_wrong,4268,1.6% of grant_dois
+dois_out_of_date,27565,funder changed the grant in its own system and the DOI record did not follow
+dois_out_of_date_with_no_other_doi_record_error,17228,out of date but not among dois_with_a_field_wrong_in_the_doi_record
+largest_count_of_own_data_errors_at_one_registrant,3884,91% of dois_where_the_funders_own_data_was_wrong; one display glitch on that funder's own pages
+largest_count_of_project_leads_filed_as_plain_investigators_at_one_registrant,11883,
