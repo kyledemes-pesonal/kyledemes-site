@@ -1,0 +1,2371 @@
+overlap,university,country,papers_2026,institution_id
+0.71577,Simon Fraser University,CA,2139,I18014758
+0.71467,Lancaster University,GB,2389,I67415387
+0.69308,Australian National University,AU,4096,I118347636
+0.69019,"University of Maryland, College Park",US,5202,I66946132
+0.68984,University of Bristol,GB,5541,I36234482
+0.68941,University of Edinburgh,GB,8347,I98677209
+0.68771,The University of Texas at Austin,US,6980,I86519309
+0.6861,University of Lisbon,PT,7141,I141596103
+0.68381,University of Southampton,GB,4887,I43439940
+0.68371,Arizona State University,US,5333,I55732556
+0.67741,University of Exeter,GB,4530,I23923803
+0.67298,Pennsylvania State University,US,7569,I130769515
+0.66684,Northeastern University,US,3274,I12912129
+0.66651,Florida State University,US,3267,I103163165
+0.66454,"University of Nevada, Reno",US,1551,I134113660
+0.66384,University of Hawaiʻi at Mānoa,US,2806,I117965899
+0.66364,George Mason University,US,1868,I162714631
+0.66124,University of Alabama,US,2381,I17301866
+0.65946,"University of California, Berkeley",US,7054,I95457486
+0.65901,University of Delaware,US,2173,I86501945
+0.65746,Pontificia Universidad Católica de Chile,CL,3121,I162148367
+0.65521,Memorial University of Newfoundland,CA,1648,I130438778
+0.65458,York University,CA,2344,I192455969
+0.65425,University of Warwick,GB,3843,I39555362
+0.65274,University of Canterbury,NZ,1555,I185492890
+0.65164,Stockholm University,SE,3567,I161593684
+0.6506,The University of Texas at Arlington,US,1475,I189196454
+0.65043,University of Oklahoma,US,2704,I8692664
+0.64989,University of Rhode Island,US,1022,I17626003
+0.64896,University of Massachusetts Amherst,US,2642,I24603500
+0.64878,University of Kansas,US,2459,I146416000
+0.64838,Michigan State University,US,6518,I87216513
+0.64821,"University of California, Santa Barbara",US,2740,I154570441
+0.64736,University of Oxford,GB,15748,I40120149
+0.64673,Carleton University,CA,1814,I67031392
+0.64628,University of Waterloo,CA,4117,I151746483
+0.64518,University of Manchester,GB,9207,I28407311
+0.64397,University of Sheffield,GB,4232,I91136226
+0.64307,University of Coimbra,PT,3777,I76903346
+0.64256,University of Cambridge,GB,11483,I241749
+0.64186,University of Illinois Urbana-Champaign,US,6673,I157725225
+0.64035,Universidad de Los Andes,CO,1178,I162096671
+0.64035,Universidad de Granada,ES,3872,I173304897
+0.63997,University of Notre Dame,US,2029,I107639228
+0.63953,Syracuse University,US,1255,I70983195
+0.63947,Florida International University,US,2320,I19700959
+0.63755,Texas Tech University,US,2611,I12315562
+0.63695,University of Glasgow,GB,5719,I7882870
+0.63693,University of Birmingham,GB,6986,I79619799
+0.63692,Universitat de València,ES,4976,I16097986
+0.63631,University of Connecticut,US,3792,I140172145
+0.63579,Texas A&M University,US,7539,I91045830
+0.63538,University College Dublin,IE,4535,I100930933
+0.63497,University of Wisconsin–Milwaukee,US,910,I43579087
+0.63366,University of Potsdam,DE,2051,I176453806
+0.63305,Columbia University,US,8723,I78577930
+0.63293,San Diego State University,US,1510,I26538001
+0.63195,Cardiff University,GB,3679,I79510175
+0.63172,University of York,GB,2634,I52099693
+0.63033,Vrije Universiteit Brussel,BE,3168,I13469542
+0.62994,Durham University,GB,2844,I190082696
+0.6284,University of Wisconsin–Madison,US,9414,I135310074
+0.62829,Ghent University,BE,6873,I32597200
+0.62739,"University of California, Riverside",US,2327,I103635307
+0.62686,University of Leeds,GB,5228,I130828816
+0.6262,Swansea University,GB,1657,I39586589
+0.62596,University of Trento,IT,2428,I193223587
+0.6243,Ohio University,US,965,I4210106879
+0.6234,Macquarie University,AU,3418,I99043593
+0.6232,Baylor University,US,1445,I157394403
+0.62293,Stony Brook University,US,3212,I59553526
+0.62289,University of Sussex,GB,1942,I162608824
+0.62243,University of Oslo,NO,5712,I184942183
+0.62231,University of British Columbia,CA,11471,I141945490
+0.6212,Universidad de Chile,CL,3360,I69737025
+0.62066,University of Oregon,US,1354,I181233156
+0.62039,University of Bologna,IT,8433,I9360294
+0.62005,Utrecht University,NL,5583,I193662353
+0.61999,University of New Hampshire,US,970,I161057412
+0.61971,University of Windsor,CA,874,I74413500
+0.61929,University of Groningen,NL,6138,I169381384
+0.61879,University of Turku,FI,3023,I155660961
+0.61871,University of Vienna,AT,4284,I129774422
+0.61843,University of Auckland,NZ,4840,I154130895
+0.61803,Virginia Tech,US,4075,I859038795
+0.61794,Victoria University of Wellington,NZ,1363,I41156924
+0.61791,UiT The Arctic University of Norway,NO,1831,I78037679
+0.61774,Griffith University,AU,3856,I11701301
+0.61596,University of Liverpool,GB,5435,I146655781
+0.61591,University of Kent,GB,1070,I20581793
+0.61511,University of Houston,US,2953,I44461941
+0.61478,Curtin University,AU,3997,I205640436
+0.61459,University of Colorado Boulder,US,4117,I188538660
+0.61451,University of Memphis,US,856,I94658018
+0.61433,California Polytechnic State University,US,537,I149919469
+0.61426,University of Jyväskylä,FI,1967,I94722563
+0.61385,Eötvös Loránd University,HU,2249,I106118109
+0.61232,University of Helsinki,FI,6592,I133731052
+0.61228,University of Bucharest,RO,1073,I141595442
+0.61166,University of Bath,GB,2235,I51601045
+0.61117,University of St Andrews,GB,1675,I16835326
+0.61052,Universidad de Oviedo,ES,1867,I165339363
+0.61033,University of Malta,MT,790,I197854408
+0.61019,New Mexico State University,US,923,I10052268
+0.60895,UNSW Sydney,AU,10652,I31746571
+0.60893,Newcastle University,GB,4369,I84884186
+0.6087,The University of Texas at El Paso,US,970,I164936912
+0.60839,Universität Innsbruck,AT,2252,I190249584
+0.60838,University of Mississippi,US,1036,I368840534
+0.60725,Oklahoma State University,US,1743,I115475287
+0.60595,The Ohio State University,US,8989,I52357470
+0.60592,Norwegian University of Science and Technology,NO,4418,I204778367
+0.60577,Universidad de Concepción,CL,1625,I172787465
+0.60558,Universitat de les Illes Balears,ES,1369,I50441567
+0.60539,University College London,GB,17001,I45129253
+0.60532,The University of Western Australia,AU,5334,I177877127
+0.60435,University of New Brunswick,CA,847,I106938459
+0.60405,Uppsala University,SE,5927,I123387679
+0.60351,Université Laval,CA,3935,I43406934
+0.60308,UCLouvain,BE,2881,I95674353
+0.60279,Radboud University Nijmegen,NL,2842,I145872427
+0.60258,University of Cape Town,ZA,3664,I157614274
+0.60257,Queen's University Belfast,GB,3249,I126231945
+0.60256,"National University of Ireland, Maynooth",IE,725,I157286207
+0.60242,University of New Mexico,US,2534,I169521973
+0.60228,University of Pretoria,ZA,3128,I69552723
+0.60215,University of the Witwatersrand,ZA,3768,I192619145
+0.60042,The University of Queensland,AU,10212,I165143802
+0.59995,Louisiana State University,US,4055,I121820613
+0.59967,"University of California, Santa Cruz",US,1852,I185103710
+0.59952,Old Dominion University,US,1298,I81365321
+0.59945,University of Alberta,CA,8267,I154425047
+0.59913,Western Sydney University,AU,2856,I63525965
+0.59861,"Rutgers, The State University of New Jersey",US,7268,I102322142
+0.5983,University of Bergen,NO,2962,I4432739
+0.59826,Portland State University,US,687,I126345244
+0.59823,University of Padua,IT,8578,I138689650
+0.5975,Universidade de Brasília,BR,2485,I150729083
+0.5974,"University of Nevada, Las Vegas",US,1538,I133999245
+0.59708,University of Amsterdam,NL,5912,I887064364
+0.59699,University of the Philippines Diliman,PH,689,I87074743
+0.59673,"University of California, Irvine",US,5595,I204250578
+0.59655,Brigham Young University,US,1436,I100005738
+0.59623,Kent State University,US,820,I149910238
+0.59622,University of Arizona,US,6379,I138006243
+0.59452,Trinity College Dublin,IE,3501,I205274468
+0.59444,University of Warsaw,PL,2567,I4654613
+0.59433,Aix-Marseille Université,FR,6206,I21491767
+0.59406,Clemson University,US,2237,I8078737
+0.59391,Linnaeus University,SE,744,I223464139
+0.59338,Universidad de Málaga,ES,1892,I82767444
+0.59303,Florida Atlantic University,US,1275,I63772739
+0.59292,"The Graduate Center, CUNY",US,957,I121847817
+0.5928,Stellenbosch University,ZA,3330,I26092322
+0.59253,Queensland University of Technology,AU,3443,I160993911
+0.59235,Aarhus University,DK,6641,I204337017
+0.592,University of Wyoming,US,1227,I12834331
+0.59199,University of South Carolina,US,3060,I155781252
+0.59186,Université du Québec à Montréal,CA,1361,I159129438
+0.59167,Babeș-Bolyai University,RO,1247,I3125347698
+0.59137,University of Waikato,NZ,901,I52179390
+0.59097,The University of Tokyo,JP,12402,I74801974
+0.59077,Ben-Gurion University of the Negev,IL,2639,I124227911
+0.59045,University of Michigan,US,14473,I27837315
+0.58943,Colorado State University,US,3200,I92446798
+0.58927,Université Paris-Saclay,FR,12222,I277688954
+0.58892,Universidade Federal de Santa Catarina,BR,2781,I4104125
+0.58891,University of Surrey,GB,2429,I28290843
+0.58881,Universidade Federal do Rio de Janeiro,BR,4565,I122140584
+0.58844,University of Nebraska–Lincoln,US,1976,I114395901
+0.5883,Universidad Nacional de Colombia,CO,2278,I36243813
+0.58814,University of Tennessee at Knoxville,US,3683,I75027704
+0.5881,Auburn University,US,2351,I82497590
+0.58767,Universidad de Buenos Aires,AR,2699,I24354313
+0.58762,Rice University,US,2222,I74775410
+0.58752,University of Minho,PT,2291,I99682543
+0.58749,The University of Melbourne,AU,12878,I165779595
+0.58734,Universidad Andrés Bello,CL,1841,I13897259
+0.58708,University of Bremen,DE,1695,I180437899
+0.587,Massachusetts Institute of Technology,US,7387,I63966007
+0.58695,Purdue University West Lafayette,US,6168,I219193219
+0.58689,University of Nottingham,GB,6256,I142263535
+0.58678,KU Leuven,BE,8853,I99464096
+0.58672,Universidad de Huelva,ES,609,I78880903
+0.58661,Vrije Universiteit Amsterdam,NL,4328,I865915315
+0.58654,Royal Holloway University of London,GB,836,I184558857
+0.58653,Northumbria University,GB,2001,I32394136
+0.5864,"University of Maryland, Baltimore County",US,950,I79272384
+0.58575,University of Georgia,US,4505,I165733156
+0.58553,University of Tartu,EE,1583,I56085075
+0.58545,Université Grenoble Alpes,FR,5257,I899635006
+0.58541,University of North Dakota,US,678,I24571045
+0.58495,Universidad de Santiago de Chile,CL,1096,I10457146
+0.58447,Universidade da Coruña,ES,1079,I11019714
+0.58421,University of Zagreb,HR,3419,I181343428
+0.58421,Universidade do Estado do Rio de Janeiro,BR,2063,I40034438
+0.58381,Pontificia Universidad Católica de Valparaíso,CL,1100,I130474213
+0.5836,Adelaide University,AU,6716,I4405259444
+0.58354,University of Hull,GB,838,I191240316
+0.58352,University of Central Florida,US,2802,I106165777
+0.58322,Utah State University,US,1361,I121980950
+0.58297,Universidad Nacional Autónoma de México,MX,7593,I8961855
+0.58285,University of the Sunshine Coast,AU,1013,I174025329
+0.58281,Dalhousie University,CA,3581,I129902397
+0.58249,Hunan Normal University,CN,3023,I173759888
+0.58243,La Trobe University,AU,3091,I196829312
+0.58223,Universidad Complutense de Madrid,ES,5624,I121748325
+0.58214,Université Paris Sciences et Lettres,FR,6666,I2746051580
+0.582,Université de Toulouse,FR,5659,I4405258862
+0.5818,Georgia Southern University,US,688,I39815113
+0.58176,Monash University,AU,12493,I56590836
+0.58167,Ariel University,IL,1113,I52170813
+0.58144,Université Rennes 2,FR,833,I3124938446
+0.58129,University of Milano-Bicocca,IT,3767,I66752286
+0.58129,Queen's University,CA,3520,I204722609
+0.58115,North-West University,ZA,2020,I27765905
+0.58108,Waseda University,JP,2283,I150744194
+0.581,University of Tasmania,AU,2480,I129801699
+0.58091,University of Chicago,US,8327,I40347166
+0.5804,University of Antwerp,BE,3328,I149213910
+0.58037,Lund University,SE,6356,I187531555
+0.58033,North Carolina State University,US,5104,I137902535
+0.58026,The University of Sydney,AU,12265,I129604602
+0.57975,Southern Methodist University,US,694,I178169726
+0.5797,University of Aberdeen,GB,1838,I195460627
+0.57953,Deakin University,AU,4172,I149704539
+0.57948,"University of California, Merced",US,807,I156087764
+0.5791,University of Minnesota,US,9325,I130238516
+0.57903,University of North Carolina at Charlotte,US,1115,I102149020
+0.57886,Universidad Adolfo Ibáñez,CL,573,I21067949
+0.57861,University of Hong Kong,HK,9692,I889458895
+0.57857,San Jose State University,US,626,I51504820
+0.57847,James Cook University,AU,1806,I86467917
+0.57823,University of Technology Sydney,AU,3890,I114017466
+0.57819,Beijing Normal University,CN,7318,I25254941
+0.5778,Universidad de Zaragoza,ES,2654,I255234318
+0.57744,Universidade de Santiago de Compostela,ES,2445,I200284239
+0.57743,University of East Anglia,GB,1838,I1118541
+0.57737,Carnegie Mellon University,US,2505,I74973139
+0.57736,University of Salento,IT,1435,I142910587
+0.57725,New York University,US,9600,I57206974
+0.57719,Sapienza University of Rome,IT,9824,I861853513
+0.57671,Nanjing Normal University,CN,4138,I152031979
+0.57644,Lehigh University,US,789,I186143895
+0.57611,Universidade do Porto,PT,6956,I182534213
+0.57584,Princeton University,US,4244,I20089843
+0.57578,University of Wollongong,AU,2590,I204824540
+0.57573,Universidad Rey Juan Carlos,ES,1735,I182083151
+0.5752,The University of Texas Rio Grande Valley,US,941,I2802326326
+0.5751,Universidade Federal da Bahia,BR,2086,I126158947
+0.57489,ETH Zurich,CH,7002,I35440088
+0.57452,Boston University,US,6417,I111088046
+0.57451,"University at Buffalo, State University of New York",US,3507,I63190737
+0.57444,University of Virginia,US,5147,I51556381
+0.57444,McGill University,CA,8544,I5023651
+0.57421,University of Iceland,IS,1151,I165368041
+0.57415,Universidade de Vigo,ES,1646,I6289922
+0.5737,University of Plymouth,GB,1223,I897542642
+0.57354,Montana State University,US,821,I23732399
+0.57353,University of Washington,US,12630,I201448701
+0.57315,University of Ljubljana,SI,3588,I153976015
+0.57282,University of Cyprus,CY,977,I34771391
+0.57246,Marquette University,US,603,I102461120
+0.57241,University of Cagliari,IT,2043,I172446870
+0.57164,Peking University,CN,18778,I20231570
+0.57156,"University at Albany, State University of New York",US,1116,I392282
+0.57151,University of Regina,CA,873,I194028371
+0.57135,Universidad de Alcalá,ES,1632,I189268942
+0.57116,University of Graz,AT,1444,I15766117
+0.57061,University of Liège,BE,2609,I157674565
+0.57044,Ollscoil na Gaillimhe – University of Galway,IE,2196,I188760350
+0.56977,Universidad de Sevilla,ES,3826,I79238269
+0.56973,Leiden University,NL,3450,I121797337
+0.56968,University of Geneva,CH,4117,I114457229
+0.56897,Western University,CA,5476,I125749732
+0.56889,Roma Tre University,IT,1282,I119003972
+0.56798,Western Michigan University,US,695,I141649380
+0.56794,University of Massachusetts Boston,US,700,I33434090
+0.56783,Southern Illinois University Carbondale,US,579,I110378019
+0.56763,Texas State University,US,1101,I13511017
+0.56756,Université Libre de Bruxelles,BE,2960,I132053463
+0.56743,University of Münster,DE,2918,I22465464
+0.56743,Universidade Federal do Pará,BR,1652,I59606676
+0.56729,University of the West of England,GB,901,I178535277
+0.56725,Kennesaw State University,US,698,I172980758
+0.56631,Northern Arizona University,US,970,I203172682
+0.56612,Universidad Católica del Norte,CL,690,I2802166871
+0.56608,Universität Hamburg,DE,6095,I159176309
+0.56606,Universidad de Cádiz,ES,1128,I39147953
+0.56604,University of Évora,PT,819,I21803372
+0.56601,Universidade Federal de Juiz de Fora,BR,1205,I101100930
+0.56576,Universidad Autónoma de Madrid,ES,4333,I63634437
+0.56558,Manchester Metropolitan University,GB,1469,I11983389
+0.5653,University of Hertfordshire,GB,1222,I141584323
+0.56514,Tampere University,FI,2439,I166825849
+0.56495,Universitat Autònoma de Barcelona,ES,5874,I123044942
+0.56487,University of Bonn,DE,3619,I135140700
+0.56451,University of Oulu,FI,2660,I98381234
+0.56438,University of the Western Cape,ZA,1188,I869660684
+0.56403,Universidade Nova de Lisboa,PT,4010,I83558840
+0.56384,Universidad de Valparaíso,CL,674,I79274474
+0.56358,Boise State University,US,576,I120156002
+0.56324,Université de Toulon,FR,765,I143002897
+0.56248,Université de Caen Normandie,FR,1585,I98702875
+0.56164,University of Johannesburg,ZA,4228,I24027795
+0.56145,Universidade Federal do Espírito Santo,BR,1450,I51235708
+0.56086,University of Florence,IT,5356,I45084792
+0.56076,University of Tsukuba,JP,3760,I146399215
+0.56047,University College Cork,IE,2556,I27577105
+0.55961,National Taiwan Normal University,TW,1135,I134161618
+0.55954,Ruhr University Bochum,DE,3904,I904495901
+0.55921,University of Strathclyde,GB,1959,I181647926
+0.55919,Mississippi State University,US,1564,I99041443
+0.55911,Dartmouth College,US,2745,I107672454
+0.55891,Georgia State University,US,1549,I181565077
+0.55878,University of Alicante,ES,1986,I130194489
+0.55877,Universitat de Barcelona,ES,7814,I71999127
+0.55851,Sorbonne Université,FR,11013,I39804081
+0.55816,The University of Texas at Dallas,US,1614,I162577319
+0.55804,University of Eastern Finland,FI,2352,I175532246
+0.55765,Brunel University of London,GB,1474,I59433898
+0.55757,Shanghai Normal University,CN,1717,I21945476
+0.55728,University of Haifa,IL,1786,I91203450
+0.55721,William & Mary,US,640,I16285277
+0.55717,University of Manitoba,CA,3393,I46247651
+0.55681,University of Idaho,US,925,I155093810
+0.5568,University of Castilla-La Mancha,ES,1904,I79189158
+0.55675,Washington State University,US,2448,I72951846
+0.55659,University of Kentucky,US,3832,I143302722
+0.55658,Universidade Federal Fluminense,BR,2039,I161127581
+0.55599,University of KwaZulu-Natal,ZA,2825,I95023434
+0.55598,Toronto Metropolitan University,CA,1626,I530967
+0.55581,Howard University,US,856,I137853757
+0.55573,Coventry University,GB,884,I73417466
+0.5556,Lyon 1 Université,FR,5635,I100532134
+0.55539,University of Pisa,IT,4505,I108290504
+0.55538,University of Derby,GB,637,I22128151
+0.55483,Université de Sherbrooke,CA,1962,I135117807
+0.55469,Al-Farabi Kazakh National University,KZ,1906,I185571130
+0.55454,Binghamton University,US,1032,I123946342
+0.55445,Oregon State University,US,2684,I131249849
+0.55442,University of Rome Tor Vergata,IT,4102,I116067653
+0.55411,Université de Lille,FR,4027,I2279609970
+0.55407,Universidade Federal do Rio Grande do Norte,BR,1861,I35046152
+0.55339,University of California San Diego,US,9931,I36258959
+0.55334,University of Malaya,MY,5193,I33849332
+0.55329,Charles University,CZ,5544,I21250087
+0.55329,University of Newcastle Australia,AU,2567,I78757542
+0.55324,University of Florida,US,10636,I33213144
+0.55319,University of Salzburg,AT,729,I182212641
+0.55284,University of Essex,GB,1245,I110002522
+0.55239,University of Trieste,IT,2425,I142444530
+0.55229,Indiana University,US,8355,I592451
+0.55227,Masaryk University,CZ,2382,I21449261
+0.55212,Kyoto University,JP,7960,I22299242
+0.55199,Drexel University,US,2013,I72816309
+0.55117,Universidad de Jaén,ES,976,I191420491
+0.55111,"University of California, Davis",US,6796,I84218800
+0.55091,University of Delhi,IN,4278,I110166357
+0.55083,Hebrew University of Jerusalem,IL,3833,I197251160
+0.55066,University of Zurich,CH,7135,I202697423
+0.55064,University of Saskatchewan,CA,2788,I32625721
+0.55056,Kuwait University,KW,1264,I36721946
+0.55048,Universidad de Salamanca,ES,2431,I184999862
+0.55037,University of Łódź,PL,1142,I34250744
+0.55026,University of Southern Denmark,DK,4336,I177969490
+0.54994,Alexandru Ioan Cuza University,RO,708,I138164181
+0.54985,Université Clermont Auvergne,FR,1858,I198244214
+0.54966,Villanova University,US,624,I7863295
+0.54959,Wilfrid Laurier University,CA,652,I75381157
+0.54935,University of Genoa,IT,4104,I83816512
+0.54903,Northern Illinois University,US,596,I102502594
+0.54903,University of Ottawa,CA,6017,I153718931
+0.54901,University of South-Eastern Norway,NO,620,I2801380234
+0.54898,Universidad Nacional de Córdoba,AR,1189,I166401450
+0.54898,Vanderbilt University,US,4022,I200719446
+0.54896,University of Patras,GR,1926,I174878644
+0.54882,University of Botswana,BW,508,I157273133
+0.54862,University of Urbino,IT,522,I190397597
+0.54855,Queen Mary University of London,GB,5056,I166337079
+0.54828,Stanford University,US,15829,I97018004
+0.54769,National Taiwan University,TW,5812,I16733864
+0.54754,Iowa State University,US,2780,I173911158
+0.54736,Brock University,CA,836,I186803428
+0.54735,Charles Sturt University,AU,1337,I153230381
+0.54695,East China Normal University,CN,5355,I66867065
+0.5466,University of Arkansas at Fayetteville,US,2294,I78715868
+0.54559,University of Crete,GR,1296,I142617266
+0.54545,"University of California, Los Angeles",US,11359,I161318765
+0.54494,University of Maine,US,795,I7947594
+0.54488,University of Otago,NZ,2510,I80281795
+0.54488,The Open University,GB,858,I204136569
+0.5448,University of Toronto,CA,18554,I185261750
+0.54453,Flinders University,AU,2753,I169541294
+0.54439,Hiroshima University,JP,3399,I113306721
+0.54435,Linköping University,SE,2946,I102134673
+0.54427,University of Göttingen,DE,2533,I74656192
+0.54416,University of Palermo,IT,3367,I900890020
+0.5439,University of Southern Queensland,AU,1389,I185523456
+0.54359,Imperial College London,GB,12154,I47508984
+0.54341,Temple University,US,2387,I84392919
+0.54326,University of Catania,IT,3142,I39063666
+0.54303,Carl von Ossietzky Universität Oldenburg,DE,1181,I129877168
+0.54284,ZHAW Zurich University of Applied Sciences,CH,566,I858936495
+0.54265,Bangor University,GB,886,I161548249
+0.54261,Umeå University,SE,2561,I90267481
+0.54242,Institut Universitaire de France,FR,1747,I185839726
+0.54184,Tribhuvan University,NP,1700,I155028946
+0.54163,Liverpool John Moores University,GB,1985,I63098007
+0.54154,Universidad de la República de Uruguay,UY,1547,I180910786
+0.54149,Universitas Gadjah Mada,ID,3034,I165230279
+0.54095,Hong Kong Baptist University,HK,1750,I141568987
+0.54053,Université de Strasbourg,FR,3418,I68947357
+0.54044,Universidade Federal do Rio Grande do Sul,BR,3854,I130442723
+0.54031,Universitat Ramon Llull,ES,649,I5593406
+0.54027,University of Almería,ES,952,I52354020
+0.5401,University of Leicester,GB,2963,I153648349
+0.53996,University of Fribourg,CH,1137,I154338468
+0.53975,Universidad de Extremadura,ES,1318,I80606768
+0.53936,Nantes Université,FR,2805,I97188460
+0.53919,Central China Normal University,CN,2757,I40963666
+0.5391,Universidad de Antioquia,CO,1560,I35961687
+0.53904,University of the Free State,ZA,1455,I26999989
+0.53872,University of Nigeria,NG,1436,I11892038
+0.53864,University of Thessaly,GR,1987,I145722265
+0.53854,Goethe University Frankfurt,DE,3647,I114090438
+0.53851,Université de Montréal,CA,5226,I70931966
+0.53851,Universidad de Valladolid,ES,1756,I108103353
+0.53841,Chinese University of Hong Kong,HK,9952,I177725633
+0.53813,Auckland University of Technology,NZ,1256,I39854758
+0.5381,Bielefeld University,DE,1755,I20121455
+0.53736,Comenius University Bratislava,SK,1673,I74788687
+0.53713,University of Turin,IT,6254,I55143463
+0.53685,Universidade de São Paulo,BR,15356,I17974374
+0.53665,University of South Florida,US,3874,I2613432
+0.53657,Università di Camerino,IT,872,I112859197
+0.53634,Vilnius University,LT,1627,I173212132
+0.53626,Universidad de León,ES,820,I8833935
+0.53619,University of Stavanger,NO,857,I92008406
+0.53619,University of Dhaka,BD,1707,I205746353
+0.53607,University of Pavia,IT,3592,I25217355
+0.53598,Swinburne University of Technology,AU,2248,I57093077
+0.53596,Dublin City University,IE,1274,I42934936
+0.53589,National University of Malaysia,MY,4238,I885383172
+0.53583,Université de Bordeaux,FR,3871,I15057530
+0.53579,Christian-Albrechts-Universität zu Kiel,DE,2163,I32021983
+0.53567,University of Calabria,IT,1736,I45204951
+0.5356,Université Jean Monnet,FR,2936,I4405259976
+0.53529,Universidade Federal de Pernambuco,BR,2392,I25112270
+0.53502,Nottingham Trent University,GB,1228,I52590639
+0.53498,Edith Cowan University,AU,1748,I12079687
+0.53484,Massey University,NZ,1471,I51158804
+0.5345,University of Lancashire,GB,813,I185852735
+0.53417,Université de Bretagne Occidentale,FR,1528,I4405260085
+0.53416,Parthenope University of Naples,IT,693,I183638586
+0.53412,Federation University,AU,623,I149672521
+0.53405,University of West Attica,GR,1245,I4210094138
+0.53388,Bar-Ilan University,IL,1882,I13955877
+0.53354,University of Naples Federico II,IT,7652,I71267560
+0.53337,University of the Basque Country,ES,3850,I169108374
+0.5329,HES-SO University of Applied Sciences and Arts Western Switzerland,CH,700,I173439891
+0.53289,Southern Cross University,AU,723,I66809481
+0.53279,Universidade Federal da Paraíba,BR,1872,I169045520
+0.5326,Technical University of Munich,DE,8701,I62916508
+0.5325,Universidad de Cantabria,ES,1520,I13134134
+0.53229,Universidad de Talca,CL,698,I134695357
+0.53217,United Arab Emirates University,AE,3489,I201726411
+0.53185,University of Calgary,CA,7055,I168635309
+0.53173,West Virginia University,US,2437,I12097938
+0.53166,University of Belgrade,RS,4381,I4068193
+0.53152,Loughborough University,GB,2379,I143804889
+0.53128,Université de Montpellier,FR,6026,I19894307
+0.53074,University of Southern California,US,6972,I1174212
+0.53028,Universidade Estadual de Campinas (UNICAMP),BR,5057,I181391015
+0.53025,University of Portsmouth,GB,1380,I63072094
+0.53007,University of Toledo,US,1033,I90871651
+0.53003,Northwestern University,US,9126,I111979921
+0.52997,University of Ioannina,GR,1492,I194019607
+0.52995,University of Freiburg,DE,3899,I161046081
+0.52993,Humboldt-Universität zu Berlin,DE,4922,I39343248
+0.52968,Sultan Qaboos University,OM,1849,I47818738
+0.52948,Universidad Católica de la Santísima Concepción,CL,547,I38685851
+0.5294,University of Copenhagen,DK,10224,I124055696
+0.52939,University of the Aegean,GR,636,I98805295
+0.52919,University of Massachusetts Lowell,US,767,I133738476
+0.52911,University of South Alabama,US,594,I83809506
+0.5288,Heriot-Watt University,GB,1257,I32062511
+0.52877,Miami University,US,671,I83328450
+0.52866,Sun Yat-sen University,CN,18729,I157773358
+0.52842,Charles Darwin University,AU,910,I29894533
+0.52809,University of North Texas,US,1484,I123534392
+0.52794,Leipzig University,DE,2784,I926574661
+0.5279,University of Missouri,US,3217,I76835614
+0.5278,University of Konstanz,DE,988,I189712700
+0.52778,KTH Royal Institute of Technology,SE,3370,I86987016
+0.52765,Universidad Nacional de Educación a Distancia,ES,856,I178450904
+0.52765,University of Illinois Chicago,US,5041,I39422238
+0.52754,University of Limerick,IE,1508,I230495080
+0.52754,University of Vermont,US,1647,I111236770
+0.5272,University of Salford,GB,768,I54459138
+0.52706,University of Denver,US,591,I131651094
+0.52692,University of Bern,CH,5886,I118564535
+0.52664,Universidad de Murcia,ES,1694,I80180929
+0.52636,Université du Québec à Trois-Rivières,CA,758,I63341726
+0.52628,University of Lausanne,CH,3591,I97565354
+0.52612,Nagoya University,JP,5020,I60134161
+0.52585,Universität Greifswald,DE,670,I36522303
+0.52574,Aristotle University of Thessaloniki,GR,4545,I21370196
+0.52551,University of New England,AU,874,I90745801
+0.5255,University of Wrocław,PL,1090,I219388962
+0.52539,University of Salerno,IT,2291,I131729948
+0.52538,University of Canberra,AU,894,I188329596
+0.52533,Tunis El Manar University,TN,2299,I63596082
+0.52493,Cornell University,US,11172,I205783295
+0.52468,Universidad de La Frontera,CL,1010,I11944219
+0.52445,University of Ulster,GB,1207,I138801177
+0.52425,Freie Universität Berlin,DE,4111,I75951250
+0.52422,Chapman University,US,528,I185071736
+0.52415,University of Aveiro,PT,3174,I60858718
+0.5241,Universidad de Costa Rica,CR,880,I31944674
+0.5239,École Polytechnique Fédérale de Lausanne,CH,3836,I5124864
+0.52389,Rochester Institute of Technology,US,853,I155173764
+0.5237,University of Debrecen,HU,1874,I132735039
+0.52369,Université Paris Cité,FR,11803,I204730241
+0.52348,University of Lincoln,GB,709,I51532219
+0.52318,National University of Singapore,SG,13690,I165932596
+0.52281,Middle East Technical University,TR,1312,I201799495
+0.52261,Universidad del Valle,CO,839,I91732220
+0.52255,Friedrich Schiller University Jena,DE,2190,I76198965
+0.52222,University of Cologne,DE,3717,I180923762
+0.52217,University of Utah,US,6708,I223532165
+0.5218,Brown University,US,5272,I27804330
+0.52153,Universidad de Guadalajara,MX,1740,I193181351
+0.52147,University of Rostock,DE,980,I4665924
+0.52116,George Washington University,US,3522,I193531525
+0.52106,Universidade Federal do Paraná,BR,2580,I52418104
+0.52106,University of Maribor,SI,960,I37696226
+0.52056,University of Tübingen,DE,3829,I8087733
+0.52038,University of Ferrara,IT,2159,I201324441
+0.52027,Ludwig-Maximilians-Universität München,DE,8772,I8204097
+0.51991,Heidelberg University,DE,6559,I223822909
+0.51947,De La Salle Medical and Health Sciences Institute,PH,645,I4405258692
+0.51942,Yale University,US,11683,I32971472
+0.51859,Universidad San Sebastián,CL,1140,I3124150290
+0.51858,National Central University,TW,1380,I22265921
+0.51853,University of Sharjah,AE,2473,I29891158
+0.5185,University of Split,HR,1060,I92251255
+0.51813,Tokyo Metropolitan University,JP,1058,I69740276
+0.51803,Teesside University,GB,725,I874055015
+0.5178,Åbo Akademi University,FI,861,I130217899
+0.51678,Kansas State University,US,1712,I189590672
+0.51678,Lanzhou University,CN,7965,I76214153
+0.51671,Wayne State University,US,3129,I185443292
+0.51657,University of Guelph,CA,2328,I79817857
+0.5165,University of Macau,MO,3715,I204512498
+0.51607,University of Reading,GB,1745,I71052956
+0.51581,University of Stirling,GB,794,I12093191
+0.51578,Georgia Institute of Technology,US,4287,I130701444
+0.5154,University of Twente,NL,2272,I94624287
+0.51536,University of Agder,NO,709,I200650556
+0.51535,University of Greenwich,GB,769,I55060895
+0.51521,Korea University,KR,9204,I197347611
+0.51506,University of Kashmir,IN,916,I135388327
+0.51495,Hangzhou Normal University,CN,2743,I163151501
+0.51472,Seoul National University,KR,11794,I139264467
+0.51467,University of Duisburg-Essen,DE,2864,I62318514
+0.5145,Jawaharlal Nehru University,IN,940,I152429107
+0.51449,Universidade Federal de Minas Gerais,BR,4095,I110200422
+0.5143,Lakehead University,CA,565,I72541430
+0.51411,Tianjin Normal University,CN,1110,I15062923
+0.51358,Universidade Federal do Ceará,BR,2215,I243754102
+0.51346,Transilvania University of Brașov,RO,870,I3123573182
+0.51295,Pontificia Universidad Católica del Perú,PE,652,I65285256
+0.51288,Instituto Politécnico Nacional,MX,3888,I59361560
+0.51283,University of Indonesia,ID,2949,I29617571
+0.51251,Universiti Sains Malaysia,MY,4525,I139322472
+0.51239,University of Insubria,IT,1235,I115752224
+0.51193,Universidad de Las Palmas de Gran Canaria,ES,934,I119635470
+0.51185,Rhodes University,ZA,624,I203238179
+0.51175,Keele University,GB,1166,I56007636
+0.51172,National University of San Marcos,PE,853,I192513696
+0.51157,Hokkaido University,JP,4585,I205349734
+0.51135,BRAC University,BD,680,I5518804
+0.51127,University of North Carolina at Greensboro,US,756,I169335092
+0.51121,Universitat de Girona,ES,991,I251424209
+0.51114,Aalborg University,DK,3020,I891191580
+0.51095,University of Rochester,US,4100,I5388228
+0.51086,Pontificia Universidad Javeriana,CO,988,I233745408
+0.51072,Université de Rennes,FR,2903,I56067802
+0.5107,Pondicherry University,IN,864,I175691731
+0.51063,"Vietnam National University, Hanoi",VN,1876,I177233841
+0.51027,Shahid Beheshti University,IR,1500,I48379061
+0.51022,University of Novi Sad,RS,1772,I170726198
+0.51008,Xi’an Jiaotong-Liverpool University,CN,2164,I69356397
+0.5097,Universidad San Francisco de Quito,EC,651,I69094615
+0.50953,Johns Hopkins University,US,14918,I145311948
+0.50944,Technical University of Denmark,DK,3832,I96673099
+0.50898,National Tsing Hua University,TW,2223,I25846049
+0.5087,Ewha Womans University,KR,2542,I138925566
+0.50863,Central Michigan University,US,722,I1629065
+0.50857,Edinburgh Napier University,GB,657,I251738
+0.50857,Boston College,US,1100,I103531236
+0.50846,Aligarh Muslim University,IN,1527,I171210897
+0.50842,Democritus University of Thrace,GR,1353,I147962203
+0.50834,Universidad Autónoma de Baja California,MX,711,I173664879
+0.50833,Jagiellonian University,PL,3882,I126596746
+0.50821,University of Gothenburg,SE,5209,I881427289
+0.50802,University of North Carolina at Chapel Hill,US,8924,I114027177
+0.5079,Shahjalal University of Science and Technology,BD,575,I133190216
+0.50783,Jamia Millia Islamia,IN,1007,I59475050
+0.50778,Xiamen University,CN,8828,I191208505
+0.50769,Murdoch University,AU,1387,I176790772
+0.50749,Nanjing University,CN,13984,I881766915
+0.50745,Universidade Federal de Alagoas,BR,808,I79889768
+0.5074,Yunnan University,CN,4432,I189210763
+0.50731,Illinois State University,US,545,I47301684
+0.50688,Pontifícia Universidade Católica do Rio de Janeiro,BR,659,I2699952
+0.50688,University of Bradford,GB,657,I139894009
+0.50687,Universitat Jaume I,ES,1075,I10902133
+0.5068,Obafemi Awolowo University,NG,959,I45711476
+0.5065,Tulane University,US,2213,I114832834
+0.5062,Universiti of Malaysia Sabah,MY,846,I161371597
+0.50589,Université d'Orléans,FR,1088,I12449238
+0.50578,Universitat Politècnica de Catalunya,ES,3320,I9617848
+0.50548,University of Isfahan,IR,927,I39268498
+0.50546,Aalto University,FI,2740,I9927081
+0.5053,Universiti Putra Malaysia,MY,3183,I130343225
+0.50529,Wuhan University,CN,12033,I37461747
+0.50524,University of Luxembourg,LU,1360,I186903577
+0.50502,University of Colorado Denver,US,1061,I921990950
+0.50457,Qatar University,QA,2632,I60342839
+0.50397,University of Augsburg,DE,1171,I179225836
+0.50362,Johannes Gutenberg University Mainz,DE,2271,I197323543
+0.5033,Nazarbayev University,KZ,1312,I60559429
+0.50325,Cadi Ayyad University,MA,1619,I119856527
+0.50321,Sheffield Hallam University,GB,713,I71422933
+0.50295,King Abdulaziz University,SA,5812,I185163786
+0.50284,Universiti Malaysia Sarawak,MY,754,I41461413
+0.50251,Ca' Foscari University of Venice,IT,919,I149461666
+0.50247,Universidade Federal de São Carlos,BR,2045,I177909021
+0.50221,Chiba University,JP,2317,I159385669
+0.50214,Minzu University of China,CN,876,I145897649
+0.50199,Oxford Brookes University,GB,640,I124261462
+0.50171,Christ University,IN,1437,I48018076
+0.50143,University of Jordan,JO,2974,I114972647
+0.50131,American University of Beirut,LB,1119,I98635879
+0.501,"Sofia University ""St. Kliment Ohridski""",BG,913,I58918642
+0.50095,Central Queensland University,AU,933,I74899385
+0.50091,China West Normal University,CN,1007,I16351329
+0.50087,King's College London,GB,9939,I183935753
+0.50072,Hebei Normal University,CN,1191,I94611258
+0.50065,Gauhati University,IN,689,I138537684
+0.50028,Texas Christian University,US,680,I128956969
+0.50028,Hashemite University,JO,1013,I157392197
+0.50012,University of Bari Aldo Moro,IT,3659,I5561750
+0.50011,The University of Texas at San Antonio,US,3135,I45438204
+0.50003,Concordia University,CA,1751,I60158472
+0.4997,Ontario Tech University,CA,524,I39470171
+0.49967,Universidad Veracruzana,MX,807,I147280213
+0.49942,University of Würzburg,DE,2644,I25974101
+0.4994,Universidade Federal de Sergipe,BR,904,I190085865
+0.49934,Brandeis University,US,547,I6902469
+0.49934,Universidade Federal do Rio Grande,BR,689,I126460647
+0.49917,Universidad del Bío-Bío,CL,504,I221450849
+0.49916,IMT Atlantique,FR,1007,I4210127572
+0.49911,Kobe University,JP,2578,I65837984
+0.49886,Durban University of Technology,ZA,942,I177181097
+0.49879,Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau,DE,943,I4387152675
+0.49877,Bournemouth University,GB,665,I9300472
+0.49873,University of Rijeka,HR,889,I154347574
+0.49839,Tel Aviv University,IL,5921,I16391192
+0.49835,Boğaziçi University,TR,790,I4405392
+0.49824,RMIT University,AU,4267,I82951845
+0.49823,Universidad Nacional de La Plata,AR,1524,I874386039
+0.49797,University of Dar es Salaam,TZ,885,I182078086
+0.4978,Kwame Nkrumah University of Science and Technology,GH,2222,I28046988
+0.49748,South China Normal University,CN,4086,I187400657
+0.49711,Tecnológico de Monterrey,MX,2005,I98461037
+0.49698,Yonsei University,KR,8648,I193775966
+0.49691,Université Marie et Louis Pasteur,FR,1168,I4405256580
+0.49677,Akdeniz University,TR,1829,I197907453
+0.49664,Duke University,US,11382,I170897317
+0.49659,Palacký University Olomouc,CZ,1478,I70703428
+0.49647,Shandong University,CN,15436,I154099455
+0.49646,Université Côte d'Azur,FR,2631,I201841394
+0.49632,University of Huddersfield,GB,801,I133837150
+0.49589,University of Beira Interior,PT,845,I161321875
+0.49555,Hasanuddin University,ID,1832,I98301867
+0.49546,Universidad Internacional de La Rioja,ES,779,I4210116615
+0.49538,University of Perugia,IT,2288,I27483092
+0.49492,Banaras Hindu University,IN,4008,I91357014
+0.49491,North Carolina Agricultural and Technical State University,US,734,I35777872
+0.4949,University of Lagos,NG,824,I197610006
+0.4945,McMaster University,CA,6127,I98251732
+0.49439,Henan University,CN,4615,I173899330
+0.49432,Taras Shevchenko National University of Kyiv,UA,749,I189238007
+0.49421,Universidade Federal de Goiás,BR,1596,I68106152
+0.49419,Peoples' Friendship University of Russia,RU,1367,I126527374
+0.494,Yarmouk University,JO,948,I85507684
+0.49395,University of Siena,IT,2112,I102064193
+0.49385,Kangwon National University,KR,2128,I165507594
+0.49376,Adam Mickiewicz University in Poznań,PL,1504,I59411706
+0.49352,Friedrich-Alexander-Universität Erlangen-Nürnberg,DE,4378,I181369854
+0.49351,Çanakkale Onsekiz Mart Üniversitesi,TR,1241,I115953327
+0.49328,Ss. Cyril and Methodius University in Skopje,MK,735,I76245029
+0.49317,Universidade Federal do Maranhão,BR,943,I47327664
+0.49307,University of Montana,US,608,I6750721
+0.49303,Ritsumeikan University,JP,1056,I135768898
+0.49261,Guizhou Normal University,CN,1407,I154893126
+0.49261,Diponegoro University,ID,1577,I11855966
+0.4926,Institut Polytechnique de Paris,FR,3100,I4210145102
+0.49247,Universidade Estadual Paulista (Unesp),BR,5573,I879563668
+0.49243,"Beijing Normal University, Zhuhai",CN,1394,I4405280756
+0.49234,University of Iowa,US,4742,I126307644
+0.49226,University of Parma,IT,2362,I124601658
+0.49222,Kyushu University,JP,4936,I135598925
+0.49218,Renmin University of China,CN,2749,I78988378
+0.49208,Liaoning Normal University,CN,1064,I153374732
+0.49201,Oakland University,US,835,I177721651
+0.49195,National Cheng Kung University,TW,3425,I91807558
+0.49185,University of Wuppertal,DE,805,I167360494
+0.49181,Leibniz University Hannover,DE,1930,I114112103
+0.49176,Loyola University Chicago,US,1196,I1925986
+0.49159,Erzurum Technical University,TR,527,I265519392
+0.4915,Islamic Azad University,IR,7490,I110525433
+0.49148,Université Savoie Mont Blanc,FR,1332,I70900168
+0.49139,Maastricht University,NL,4118,I34352273
+0.49125,Amity University,IN,3492,I191972202
+0.49096,Qufu Normal University,CN,1750,I202126657
+0.49091,Technische Universität Dresden,DE,5059,I78650965
+0.49086,Muğla University,TR,1069,I79946792
+0.49078,University of Nairobi,KE,994,I12859529
+0.49071,University of Algarve,PT,834,I71503853
+0.4905,Universidad Santo Tomás,CL,546,I4210122369
+0.48985,University of Córdoba,ES,1688,I53110688
+0.48975,Tohoku University,JP,7327,I201537933
+0.48968,Shandong Normal University,CN,2217,I28006308
+0.48951,École Normale Supérieure de Lyon,FR,2134,I113428412
+0.48951,Michigan Technological University,US,719,I11957088
+0.48947,Aston University,GB,1169,I169199633
+0.4893,University of Kassel,DE,810,I106157433
+0.48928,Université de Montpellier Paul-Valéry,FR,724,I4405261681
+0.48906,Anglia Ruskin University,GB,932,I51216347
+0.48842,Université Paris-Est Créteil,FR,1914,I197681013
+0.48842,Zhejiang Normal University,CN,3504,I135237710
+0.48837,VinUniversity,VN,952,I4210142044
+0.48809,American University,US,545,I181401687
+0.48764,University of Tehran,IR,4289,I23946033
+0.48762,Universidade Lusófona,PT,789,I88596544
+0.48739,Universidade Federal do Amazonas,BR,794,I62885914
+0.48738,East Carolina University,US,1166,I186335123
+0.48724,Chulalongkorn University,TH,5496,I158708052
+0.48722,Universidad Católica del Maule,CL,653,I2799535320
+0.48705,Guangxi Normal University,CN,2068,I29739308
+0.487,Addis Ababa University,ET,2251,I4537092
+0.48692,National Sun Yat-sen University,TW,1949,I142974352
+0.48683,University of Siegen,DE,698,I206895457
+0.48667,Universidad de Las Américas,EC,689,I4210102282
+0.48661,Harvard University,US,28271,I136199984
+0.48655,Mid Sweden University,SE,531,I56475706
+0.48619,Karlstad University,SE,519,I43968019
+0.48598,Lomonosov Moscow State University,RU,4031,I19880235
+0.48595,University of Limpopo,ZA,634,I90546491
+0.48554,Manipal Academy of Higher Education,IN,5931,I164861460
+0.48545,University of Dundee,GB,1417,I177639307
+0.48471,University of South Africa,ZA,3389,I165390105
+0.48463,University of Chinese Academy of Sciences,CN,34664,I4210165038
+0.4846,University of Szeged,HU,1525,I227486990
+0.48455,Kyungpook National University,KR,3980,I31419693
+0.48449,University of Cincinnati,US,4786,I63135867
+0.48446,University of Sarajevo,BA,537,I104817121
+0.48432,Université de Perpignan,FR,745,I151295451
+0.48423,University of Gdańsk,PL,996,I40413290
+0.48419,Universidad de Las Américas,CL,677,I4210100770
+0.48408,Karadeniz Technical University,TR,1874,I162720556
+0.48401,Universidad Austral de Chile,CL,788,I16465266
+0.484,Sam Houston State University,US,541,I191429286
+0.48394,Pusan National University,KR,3845,I4921948
+0.48383,Sejong University,KR,2122,I28777354
+0.48381,Universidade Estadual do Ceará,BR,531,I102939073
+0.48371,Universidad Politécnica de Madrid,ES,2489,I88060688
+0.48359,Technion – Israel Institute of Technology,IL,2917,I174306211
+0.48296,Lebanese American University,LB,1012,I56306041
+0.48288,Birmingham City University,GB,701,I12870472
+0.4827,Saint Louis University,US,1507,I47838141
+0.48261,Université de Lorraine,FR,3284,I90183372
+0.4824,Hong Kong Metropolitan University,HK,789,I8679417
+0.48212,TU Dortmund University,DE,1606,I200332995
+0.48194,Universidade Federal de Campina Grande,BR,829,I41455075
+0.48189,University of Louisville,US,2041,I142740786
+0.48177,Weizmann Institute of Science,IL,1324,I53964585
+0.48175,Burdur Mehmet Akif Ersoy Üniversitesi,TR,769,I54515432
+0.48164,International Hellenic University,GR,612,I183898223
+0.4815,Nicolaus Copernicus University,PL,1685,I3019271933
+0.48143,University of Pittsburgh,US,8485,I170201317
+0.48137,University of Modena and Reggio Emilia,IT,2534,I122346577
+0.48131,Cukurova University,TR,1811,I55931168
+0.48088,Universitat de Lleida,ES,943,I15766328
+0.48064,Rowan University,US,976,I44265643
+0.4806,Hasselt University,BE,1264,I878454856
+0.48058,Universidad Pública de Navarra (UPNA),ES,721,I175051016
+0.48057,University of Silesia in Katowice,PL,903,I864159182
+0.48056,Universidade Federal de Santa Maria,BR,1837,I33501960
+0.48053,Istanbul University,TR,3412,I67581229
+0.48048,Chung-Ang University,KR,3306,I67900169
+0.48042,Universidad de Guanajuato,MX,731,I129858807
+0.48025,Université de Rouen Normandie,FR,1272,I62396329
+0.4802,Technische Universität Berlin,DE,2536,I4577782
+0.4801,University of Reunion Island,RE,630,I24715933
+0.47988,Université Toulouse - Jean Jaurès,FR,792,I4210152422
+0.47973,University of Calcutta,IN,1000,I106542073
+0.47967,University of L'Aquila,IT,1636,I26415053
+0.47936,Universitat Rovira i Virgili,ES,1324,I55952717
+0.47896,University of Calabar,NG,622,I3970730
+0.47893,Indian Institute of Science Bangalore,IN,2478,I59270414
+0.47884,Technische Universität Braunschweig,DE,1452,I94509681
+0.47875,Osnabrück University,DE,526,I170658231
+0.47856,Le Mans Université,FR,576,I4210108471
+0.47839,Near East University,CY,1433,I69050122
+0.47835,RWTH Aachen University,DE,5782,I887968799
+0.47832,L. N. Gumilyov Eurasian National University,KZ,923,I10232997
+0.47832,Ahi Evran University,TR,696,I204483917
+0.47825,Nanyang Technological University,SG,8958,I172675005
+0.47824,Mahasarakham University,TH,1178,I123096312
+0.47819,The University of Osaka,JP,6442,I98285908
+0.47817,Inha University,KR,1951,I191879574
+0.47799,Cochin University of Science and Technology,IN,721,I20497027
+0.47711,University of Latvia,LV,870,I91123046
+0.47699,Kyung Hee University,KR,5099,I35928602
+0.47687,Universidade Estadual de Maringá,BR,1108,I123443094
+0.47685,Universidade Federal do ABC,BR,1059,I71715416
+0.47678,Düzce Üniversitesi,TR,747,I54001450
+0.4765,Malmö University,SE,610,I183111857
+0.47641,Conservatoire National des Arts et Métiers,FR,820,I124158823
+0.47632,Hamad bin Khalifa University,QA,1274,I4210144839
+0.47622,Adıyaman University,TR,565,I198587356
+0.4762,University of Prishtina,XK,738,I78768387
+0.47568,Northwest Normal University,CN,2100,I68986083
+0.47567,University of Ibadan,NG,1730,I181631907
+0.47561,Federal University of São João del-Rei,BR,552,I166595947
+0.47517,University of Pécs,HU,1369,I79741316
+0.47516,Bandırma Onyedi Eylül University,TR,654,I3133171086
+0.47486,University of Basel,CH,3775,I1850255
+0.47483,Université de Poitiers,FR,1075,I32881790
+0.47482,University of Brighton,GB,867,I71637028
+0.47475,Georgetown University,US,2572,I184565670
+0.47473,Johannes Kepler University of Linz,AT,1205,I121883995
+0.47467,Martin Luther University Halle-Wittenberg,DE,1846,I68956291
+0.47463,Khon Kaen University,TH,1988,I179193067
+0.47438,University of Bergamo,IT,549,I11039511
+0.47432,American University of Sharjah,AE,787,I199440890
+0.47405,National Research University Higher School of Economics,RU,1713,I118501908
+0.47404,Philipps University of Marburg,DE,2063,I161103922
+0.47399,Hebei University,CN,2443,I43337087
+0.47379,İstanbul Gelişim Üniversitesi,TR,840,I4210091267
+0.47378,Nelson Mandela University,ZA,668,I99712911
+0.47376,Thammasat University,TH,1644,I108108428
+0.47369,Payame Noor University,IR,577,I55547365
+0.47364,University of Pennsylvania,US,12525,I79576946
+0.4736,Sakarya University,TR,1952,I103703290
+0.47345,Capital University,EG,1291,I84058292
+0.47335,Karlsruhe Institute of Technology,DE,4291,I102335020
+0.47331,Applied Science Private University,JO,1468,I146367977
+0.4733,Shandong Xiehe University,CN,519,I4210103733
+0.47314,Huzhou Normal University,CN,1566,I3018263800
+0.47312,Gaziantep University,TR,1279,I59738393
+0.47308,University of Ilorin,NG,850,I134542131
+0.47307,Kharazmi University,IR,655,I181744264
+0.47253,Nord University,NO,506,I2802079931
+0.47253,The University of Dodoma,TZ,606,I28285804
+0.47228,"City St George's, University of London",GB,1916,I4401726869
+0.47224,New Jersey Institute of Technology,US,753,I118118575
+0.47195,Sinop University,TR,524,I76257594
+0.47192,Yunnan Normal University,CN,1549,I120825670
+0.47169,Széchenyi István University,HU,1378,I83579964
+0.47152,Mohammed V University,MA,2954,I126477371
+0.47132,Umm al-Qura University,SA,3115,I199693650
+0.4712,Universitas Sebelas Maret,ID,1394,I119896790
+0.47081,Western Norway University of Applied Sciences,NO,565,I179863766
+0.4708,Anqing Normal University,CN,602,I46482218
+0.47079,University of Lucknow,IN,730,I186246823
+0.47064,Universidad Autónoma Metropolitana,MX,1193,I200362191
+0.47063,National Chung Cheng University,TW,555,I148099254
+0.47062,Universidad Carlos III de Madrid,ES,1094,I50357001
+0.47045,University of Management and Technology,PK,939,I87482320
+0.47041,Université de Reims Champagne-Ardenne,FR,714,I96226040
+0.47009,Roskilde University,DK,539,I107707843
+0.46983,Shaanxi Normal University,CN,3014,I88830068
+0.46969,European University Cyprus,CY,687,I201118511
+0.46967,Ankara University,TR,3589,I149218525
+0.46948,Universidad Diego Portales,CL,682,I911713783
+0.46942,East Tennessee State University,US,519,I119443389
+0.46941,University of Rwanda,RW,995,I4210087849
+0.46929,Sichuan Normal University,CN,1228,I63354593
+0.46914,University of Hassan II Casablanca,MA,2212,I99297268
+0.46898,Universitat Pompeu Fabra,ES,2001,I170486558
+0.46845,OsloMet – Oslo Metropolitan University,NO,1045,I184531372
+0.46833,University of Messina,IT,2739,I112862951
+0.46824,Macau University of Science and Technology,MO,3729,I111950717
+0.46814,Universidad Pablo de Olavide,ES,622,I95013407
+0.46807,Keio University,JP,3626,I203951103
+0.46799,Jiangxi Normal University,CN,1517,I53592917
+0.46793,Bursa Uludağ Üni̇versi̇tesi̇,TR,1819,I131835042
+0.46786,Chalmers University of Technology,SE,2520,I66862912
+0.46761,Jinan University,CN,6991,I159948400
+0.46761,Maria Curie-Skłodowska University,PL,653,I174183983
+0.4676,King Saud University,SA,9046,I28022161
+0.46718,University of Trás-os-Montes and Alto Douro,PT,970,I155381812
+0.46717,Tsinghua University,CN,24443,I99065089
+0.46715,Xinjiang Normal University,CN,833,I1334729051
+0.46701,University of the Punjab,PK,1834,I172780181
+0.46676,Pontifícia Universidade Católica do Rio Grande do Sul,BR,672,I45643870
+0.46628,Shantou University,CN,1578,I32574673
+0.46594,Justus-Liebig-Universität Gießen,DE,2437,I200763008
+0.46591,University of Udine,IT,1564,I129043915
+0.46586,Universidad de Navarra,ES,1171,I88155538
+0.46584,Yıldız Technical University,TR,2178,I4101805
+0.46569,South Dakota State University,US,647,I177156846
+0.46568,Université de Picardie Jules Verne,FR,936,I4647051
+0.46565,Universitas Syiah Kuala,ID,580,I187494767
+0.46546,Washington University in St. Louis,US,7922,I204465549
+0.46519,Mersin Üniversitesi,TR,1210,I51780484
+0.46498,Université d'Angers,FR,1700,I49451733
+0.46496,Taibah University,SA,2198,I23075662
+0.46496,Pegaso University,IT,607,I4210125310
+0.46483,Abdelmalek Essaâdi University,MA,1286,I240042149
+0.46474,Imam Abdulrahman Bin Faisal University,SA,2021,I76571253
+0.46451,University of Chittagong,BD,605,I894293524
+0.46445,Ahmadu Bello University,NG,834,I12789410
+0.46443,Chiang Mai University,TH,3107,I48076826
+0.46439,Symbiosis International (Deemed University),IN,2774,I244572783
+0.46438,University of Mazandaran,IR,509,I4871159
+0.46433,Yozgat Bozok Üniversitesi,TR,695,I2799303410
+0.46422,Brandenburg University of Technology Cottbus-Senftenberg,DE,628,I51783024
+0.46413,Zonguldak Bülent Ecevit University,TR,848,I3017902709
+0.46401,Hacettepe University,TR,3793,I66514158
+0.464,Karamanoğlu Mehmetbey University,TR,637,I46464968
+0.46399,University of Mons,BE,823,I130929987
+0.46381,Universidad de La Laguna,ES,2098,I158438070
+0.46373,King Faisal University,SA,4971,I4626487
+0.46343,Prince Sattam Bin Abdulaziz University,SA,3845,I142608572
+0.46334,Hanyang University,KR,5038,I4575257
+0.4632,Southwest University,CN,5218,I142108993
+0.46318,University of Colombo,LK,670,I90678064
+0.46279,Universidade Federal de Mato Grosso do Sul,BR,960,I122558511
+0.46269,Al-Balqa Applied University,JO,985,I33926330
+0.46269,Universitat Politècnica de València,ES,2650,I60053951
+0.46253,Kongju National University,KR,848,I206597221
+0.46252,University of Sassari,IT,1185,I159650629
+0.46213,Universiti Brunei Darussalam,BN,503,I189462010
+0.46205,Jahangirnagar University,BD,758,I46080048
+0.46194,Universidade Técnica do Porto,PT,740,I83863532
+0.46191,University of Lahore,PK,1860,I142204992
+0.46179,Chonnam National University,KR,3032,I111277659
+0.46138,Dokuz Eylül University,TR,2104,I193615760
+0.46137,Hainan Normal University,CN,939,I152033890
+0.46116,Capital Normal University,CN,1442,I96852419
+0.46101,Jiangsu Ocean University,CN,1083,I2801481043
+0.46089,University of Bayreuth,DE,1376,I54009628
+0.46088,Walailak University,TH,1054,I96916377
+0.46082,Guangzhou University,CN,3819,I37987034
+0.46064,Universidade Federal de Mato Grosso,BR,745,I32725510
+0.46046,Jadara University,JO,1023,I27570832
+0.46032,North South University,BD,578,I157386601
+0.46018,University of Buea,CM,671,I144693123
+0.46017,Erzincan Binali Yıldırım University,TR,634,I176037994
+0.45989,Shiraz University,IR,1248,I166459259
+0.45987,Prince of Songkla University,TH,2103,I131868736
+0.45982,Université Ibn-Tofail,MA,1285,I3121676899
+0.45936,University of Nizwa,OM,542,I209803261
+0.45927,Fujian Normal University,CN,2561,I111753288
+0.45926,Zhejiang University,CN,31735,I76130692
+0.4592,Manisa Celal Bayar University,TR,1022,I16748637
+0.45917,Universidad Autónoma de Sinaloa,MX,542,I196375840
+0.45911,Ferdowsi University of Mashhad,IR,1247,I86958956
+0.45906,Northeast Normal University,CN,2482,I184983240
+0.45895,University of Ghana,GH,2544,I138690464
+0.45874,University of Regensburg,DE,1325,I60668342
+0.45857,Ege University,TR,2464,I41641357
+0.45805,Virginia Commonwealth University,US,3182,I184840846
+0.45802,International Islamic University Malaysia,MY,737,I4164984
+0.45796,De Montfort University,GB,598,I66943878
+0.45781,Tarbiat Modares University,IR,2091,I1516879
+0.45765,Kocaeli Üniversitesi,TR,1901,I51826884
+0.45748,Niğde Ömer Halisdemir Üniversitesi,TR,624,I198265615
+0.45743,Fırat University,TR,1898,I143396566
+0.4574,Chongqing Normal University,CN,1425,I126924076
+0.45732,Bolu Abant İzzet Baysal University,TR,799,I76973811
+0.45724,Cheikh Anta Diop University,SN,907,I96840727
+0.45701,Free University of Bozen-Bolzano,IT,634,I171543936
+0.45653,Universitat Oberta de Catalunya,ES,584,I138847295
+0.45649,Sunway University,MY,1398,I84339108
+0.45611,Universitas Airlangga,ID,2532,I205133468
+0.45611,Inonu University,TR,1665,I20126385
+0.45596,University of Tabuk,SA,2804,I72264486
+0.4556,Lebanese University,LB,805,I160368002
+0.45545,An-Najah National University,PS,1064,I17533244
+0.45534,Yokohama National University,JP,741,I180203408
+0.45513,Süleyman Demirel Üniversitesi,TR,1036,I175124709
+0.45492,Fudan University,CN,19370,I24943067
+0.45491,Kafkas University,TR,612,I135987583
+0.45489,Université Bourgogne Europe,FR,1512,I4405253280
+0.45483,Istanbul University-Cerrahpaşa,TR,2783,I4210112471
+0.4548,University of the Ryukyus,JP,689,I32915989
+0.45471,Quaid-i-Azam University,PK,1556,I12469534
+0.4547,University of Milan,IT,9438,I189158943
+0.45461,Sultan Zainal Abidin University,MY,651,I51569856
+0.45454,Universidad Autónoma de Chile,CL,1051,I3121512035
+0.45445,Chungbuk National University,KR,2053,I163753206
+0.45424,Marmara University,TR,2405,I74897591
+0.45415,National and Kapodistrian University of Athens,GR,6113,I200777214
+0.45397,Ajman University,AE,1111,I182000528
+0.45392,University of Ostrava,CZ,572,I187293425
+0.45391,St Petersburg University,RU,1787,I172901346
+0.45383,Ningbo University,CN,6278,I109935558
+0.45372,Bandung Institute of Technology,ID,1586,I134635517
+0.45353,Delft University of Technology,NL,4565,I98358874
+0.45336,Universidad Francisco de Vitoria,ES,675,I232005693
+0.45321,Vietnam National University Ho Chi Minh City,VN,2685,I123565023
+0.45305,Shenzhen University,CN,11665,I180726961
+0.45288,Jeonbuk National University,KR,2425,I80611190
+0.45266,Université Lumière Lyon 2,FR,578,I188626449
+0.45264,Universidade Federal de Uberlândia,BR,1237,I80850581
+0.45226,Institute of Science Tokyo,JP,5215,I4400009020
+0.45226,Bahir Dar University,ET,1644,I57092466
+0.45221,Marche Polytechnic University,IT,1828,I122534668
+0.45213,COMSATS University Islamabad,PK,2259,I16076960
+0.45206,Universitatea Națională de Știință și Tehnologie Politehnica București,RO,1523,I61641377
+0.45201,Princess Nourah bint Abdulrahman University,SA,7260,I106778892
+0.45174,University of Port Harcourt,NG,657,I100116408
+0.45157,Universiti Teknologi MARA,MY,2612,I82724352
+0.45144,University of Bisha,SA,992,I4210136004
+0.45141,Wright State University,US,505,I19648265
+0.45133,North Dakota State University,US,1064,I57328836
+0.45128,Pukyong National University,KR,1697,I8991828
+0.45102,University of Osijek,HR,919,I51314090
+0.45096,Hong Kong University of Science and Technology,HK,5096,I200769079
+0.45093,UCSI University,MY,980,I55285296
+0.4508,Qassim University,SA,4569,I156216236
+0.45058,Bingöl University,TR,684,I147699246
+0.44991,Khalifa University of Science and Technology,AE,2367,I176601375
+0.44981,Eindhoven University of Technology,NL,2324,I83019370
+0.44949,Sungkyunkwan University,KR,7047,I848706
+0.44947,Universidade Federal de Ouro Preto,BR,627,I10824318
+0.44934,Ondokuz Mayıs University,TR,1711,I227306068
+0.44931,Kastamonu University,TR,676,I98905743
+0.44923,Erciyes University,TR,1956,I87673952
+0.44917,Van Yüzüncü Yıl Üniversitesi,TR,1139,I118567650
+0.44916,University of Douala,CM,776,I163423212
+0.44911,Atatürk University,TR,2647,I64134780
+0.44908,University of Brawijaya,ID,2004,I177055848
+0.44904,"""Dunarea de Jos"" University of Galati",RO,591,I3122748864
+0.44865,Universidad Michoacana de San Nicolás de Hidalgo,MX,599,I173755004
+0.44858,Konkuk University,KR,2053,I24062138
+0.44837,University of Nis,RS,774,I152518017
+0.44836,University of Cape Coast,GH,1226,I133771110
+0.44812,Shree Guru Gobind Singh Tricentenary University,IN,592,I3130021832
+0.44783,University of Namur,BE,542,I149768937
+0.44771,Universidad Autónoma del Estado de México,MX,524,I179647637
+0.44755,Recep Tayyip Erdoğan University,TR,1527,I161597582
+0.44733,Daffodil International University,BD,1059,I200606013
+0.44729,Université du littoral côte d'opale,FR,614,I2802487185
+0.44718,Nnamdi Azikiwe University,NG,688,I207227095
+0.44713,Université de Tours,FR,1347,I110017253
+0.44702,Erasmus University Rotterdam,NL,1678,I913958620
+0.447,University of Nicosia,CY,1074,I17389662
+0.44682,Universidade Estadual de Londrina,BR,775,I127110123
+0.44672,American University of the Middle East,KW,974,I2803079837
+0.44656,Université de Bretagne Sud,FR,923,I2802204017
+0.44648,Jishou University,CN,684,I144581915
+0.44642,Kunsan National University,KR,514,I120158604
+0.44634,Lishui University,CN,599,I3129496460
+0.446,Dongguk University,KR,1883,I205490536
+0.446,University of Ha'il,SA,2245,I4210088963
+0.44567,Shanxi Normal University,CN,955,I94310126
+0.44564,Quanzhou Normal University,CN,517,I169019527
+0.44548,Osaka Metropolitan University,JP,2233,I4387152983
+0.44534,Xinyang Normal University,CN,849,I130750295
+0.44533,Jordan University of Science and Technology,JO,1708,I156983542
+0.44528,Ehime University,JP,1046,I43545212
+0.44516,Universitat de Miguel Hernández d'Elx,ES,1338,I111262870
+0.44509,Walter Sisulu University,ZA,721,I92579986
+0.44498,Punjabi University,IN,517,I79161377
+0.4447,Universitas Negeri Surabaya,ID,771,I23758234
+0.44466,Sivas Cumhuriyet Üniversitesi,TR,1134,I12700597
+0.44466,Padjadjaran University,ID,2241,I91819753
+0.44427,Anhui Normal University,CN,1675,I4472751
+0.44421,Balıkesir University,TR,858,I115600380
+0.44417,Dankook University,KR,1403,I89015989
+0.44404,Srinakharinwirot University,TH,702,I76920116
+0.44384,Shaqra University,SA,930,I206935292
+0.44379,Tallinn University of Technology,EE,758,I111112146
+0.44361,Université d'Abomey-Calavi,BJ,1061,I4210119417
+0.44357,Universidade Federal do Piauí,BR,835,I3121799822
+0.44337,Rensselaer Polytechnic Institute,US,682,I165799507
+0.44313,Lappeenranta-Lahti University of Technology,FI,1254,I63548447
+0.44289,Jimma University,ET,1249,I1443707
+0.44286,University of Chieti-Pescara,IT,1769,I39387349
+0.4427,Panjab University,IN,1225,I51452335
+0.44259,Collège de France,FR,774,I187986737
+0.44169,Istanbul Technical University,TR,2443,I48912391
+0.44162,Mahidol University,TH,4783,I25399158
+0.44142,Zhengzhou University,CN,10020,I38877650
+0.44114,Riphah International University,PK,1104,I195024194
+0.44091,Florida Agricultural and Mechanical University,US,526,I8248082
+0.44085,Otto-von-Guericke-Universität Magdeburg,DE,1401,I95793202
+0.44038,Taylor's University,MY,877,I4210143550
+0.44031,Lingnan Normal University,CN,522,I154833797
+0.44024,University of Rajshahi,BD,977,I902853133
+0.44015,Indian Institute of Technology Indore,IN,1024,I64295750
+0.44006,Pamukkale University,TR,1049,I48843708
+0.43996,CY Cergy Paris Université,FR,813,I4210142324
+0.43991,Universidade Federal de Pelotas,BR,1312,I169248161
+0.4398,Jazan University,SA,2564,I91450128
+0.43974,University of Kragujevac,RS,757,I14245010
+0.4397,Ocean University of China,CN,5904,I59028903
+0.43946,"University of Campania ""Luigi Vanvitelli""",IT,3008,I197809005
+0.43911,Wollo University,ET,576,I4210114501
+0.43895,University of Sousse,TN,941,I8636806
+0.43888,Tamkang University,TW,564,I107470533
+0.43873,Sidi Mohamed Ben Abdellah University,MA,2230,I81605866
+0.43857,Jimei University,CN,1708,I161346416
+0.43841,Shanghai Jiao Tong University,CN,30107,I183067930
+0.43838,Bayero University Kano,NG,580,I919958821
+0.43837,Institut National des Sciences Appliquées de Lyon,FR,2134,I48430043
+0.43824,Universitat de Vic - Universitat Central de Catalunya,ES,671,I115304662
+0.43797,Université de Yaoundé I,CM,1469,I1331070479
+0.43764,Technische Universität Darmstadt,DE,1850,I31512782
+0.43761,China Three Gorges University,CN,2373,I161350542
+0.43727,Sichuan University,CN,19559,I24185976
+0.43723,Luleå University of Technology,SE,1150,I190632392
+0.43715,Indian Institute of Technology Bombay,IN,2387,I162827531
+0.43702,Arba Minch University,ET,680,I42869670
+0.4369,Fordham University,US,518,I164389053
+0.43685,Universiti Tunku Abdul Rahman,MY,647,I931681460
+0.43669,"Birkbeck, University of London",GB,501,I98259816
+0.43645,Federal University of Technology,NG,827,I180664298
+0.43641,Andhra University,IN,546,I100887729
+0.43627,Aksaray University,TR,659,I121596126
+0.43584,Usak University,TR,705,I204585392
+0.43583,Université Félix Houphouët-Boigny,CI,889,I48615539
+0.4356,Bilkent University,TR,607,I168864056
+0.43533,Hong Kong Polytechnic University,HK,11418,I14243506
+0.43533,Saarland University,DE,1705,I91712215
+0.43528,KIIT University,IN,1241,I67357951
+0.43526,Universität Ulm,DE,1674,I196349391
+0.43524,Keimyung University,KR,1036,I52010207
+0.43519,Zarqa University,JO,515,I153687341
+0.43519,Amrita Vishwa Vidyapeetham,IN,2946,I81556334
+0.4351,Universidad de Sonora,MX,577,I4061448
+0.43494,King Abdullah University of Science and Technology,SA,2488,I71920554
+0.43428,Bartin University,TR,612,I254571519
+0.43423,Koç University,TR,1758,I1351752
+0.43413,Universidad del Desarrollo,CL,601,I133599470
+0.43405,University of Peshawar,PK,689,I36001604
+0.43401,Universidad Autónoma de Nuevo León,MX,1390,I169046204
+0.434,Lingnan University,HK,845,I165488957
+0.43398,Makerere University,UG,2437,I72227227
+0.43396,University of Alaska Fairbanks,US,653,I141472210
+0.43372,University of Hyderabad,IN,874,I36893310
+0.4337,INTI International University,MY,2156,I12649496
+0.43369,Universidade do Estado de Santa Catarina,BR,773,I164790352
+0.43362,University of Science and Technology of China,CN,17055,I126520041
+0.43362,Indian Institute of Technology Kanpur,IN,1968,I94234084
+0.43356,Jomo Kenyatta University of Agriculture and Technology,KE,524,I26805570
+0.43347,Benemérita Universidad Autónoma de Puebla,MX,889,I721619
+0.43316,Universidade Católica Portuguesa,PT,710,I25169866
+0.43309,Universitas Sumatera Utara,ID,843,I254887060
+0.43298,Université de Dschang,CM,827,I178331978
+0.43297,Macao Polytechnic University,MO,1301,I49835588
+0.43293,Huazhong University of Science and Technology,CN,17885,I47720641
+0.43287,Université Gustave Eiffel,FR,1512,I4210154111
+0.43285,Tashkent Institute of Irrigation and Agricultural Mechanization Engineers,UZ,723,I4210109462
+0.43275,University of Miami,US,5831,I145608581
+0.43239,Université Sorbonne Paris Nord,FR,1859,I4210091279
+0.43224,University of Allahabad,IN,567,I168893459
+0.43198,Kanazawa University,JP,1901,I10091056
+0.43194,Kookmin University,KR,1039,I110273157
+0.43192,University of Jeddah,SA,1879,I4210099699
+0.43189,Imam Mohammad ibn Saud Islamic University,SA,5734,I240666556
+0.43168,Eskişehir Osmangazi University,TR,1153,I51209816
+0.43138,Southern University of Science and Technology,CN,6901,I3045169105
+0.43137,Institut Polytechnique de Bordeaux,FR,1223,I4210160189
+0.43136,Université de Limoges,FR,638,I65806277
+0.43128,Selçuk University,TR,1879,I137996928
+0.43121,Asia University,TW,1107,I143578492
+0.43119,Universidade Federal de São Paulo,BR,3473,I88273585
+0.43085,University of Basilicata,IT,700,I20272500
+0.43084,National Chung Hsing University,TW,2011,I162838928
+0.43055,Jouf University,SA,2158,I199702508
+0.43028,Istanbul Aydın University,TR,923,I179948855
+0.43027,Abu Dhabi University,AE,733,I117222138
+0.43024,Jeju National University,KR,1118,I83202590
+0.43024,Illinois Institute of Technology,US,546,I180949307
+0.4302,Mansoura University,EG,3898,I159247623
+0.43004,Savitribai Phule Pune University,IN,1844,I878213199
+0.43001,Fuyang Normal University,CN,766,I13175533
+0.42944,Niigata University,JP,1311,I71395657
+0.42891,Yeditepe University,TR,658,I100072489
+0.42873,California Institute of Technology,US,3853,I122411786
+0.42868,National Yang Ming Chiao Tung University,TW,4345,I148366613
+0.42847,Université Hassan 1er,MA,595,I4210145365
+0.42812,Universidade Tecnológica Federal do Paraná,BR,1060,I1283613182
+0.42799,Shaoxing University,CN,1773,I192209268
+0.42797,Örebro University,SE,1115,I26437253
+0.42794,Wageningen University & Research,NL,3963,I913481162
+0.42769,Shinawatra University,TH,504,I181635417
+0.42768,Port Said University,EG,607,I88017793
+0.42767,Hainan University,CN,5685,I20942203
+0.42762,Tokat Gaziosmanpaşa Üniversitesi,TR,904,I238144855
+0.42761,Gazi University,TR,2989,I95634034
+0.42732,Indian Institute of Technology Gandhinagar,IN,678,I27674431
+0.42723,Jiangsu Normal University,CN,1118,I118574674
+0.42688,Saint Joseph University,LB,753,I184679254
+0.42688,Izmir Kâtip Çelebi University,TR,1049,I250383648
+0.42614,Chungnam National University,KR,2864,I196345858
+0.42568,Università degli Studi della Tuscia,IT,642,I138938424
+0.42561,Adnan Menderes University,TR,965,I76806599
+0.42543,"Birla Institute of Technology and Science, Pilani",IN,2033,I74796645
+0.42534,Kasetsart University,TH,2178,I198105771
+0.42527,Hawassa University,ET,907,I193649603
+0.42499,Saitama University,JP,519,I72253084
+0.42487,Necmettin Erbakan University,TR,1642,I4210107659
+0.42479,Alexandria University,EG,3684,I84524832
+0.42471,Université Mohammed VI Polytechnique,MA,1661,I4210131560
+0.42467,Universidad Técnica Federico Santa María,CL,888,I75778554
+0.42464,"International Islamic University, Islamabad",PK,540,I121243025
+0.42463,Lovely Professional University,IN,3001,I110360157
+0.42453,La Rochelle Université,FR,706,I78744979
+0.42452,King Khalid University,SA,5792,I82952536
+0.42451,Mutah University,JO,520,I21173400
+0.42449,Case Western Reserve University,US,4865,I58956616
+0.42436,University of Seoul,KR,890,I124633538
+0.42422,Universidad del Rosario,CO,573,I90803817
+0.42418,Universiti Malaysia Terengganu,MY,848,I157696592
+0.42408,Inner Mongolia University,CN,2250,I2722730
+0.42396,Shinshu University,JP,1331,I137975476
+0.42379,University of Kuala Lumpur,MY,528,I4528857
+0.42375,Kırıkkale University,TR,693,I45642913
+0.42371,Jilin University,CN,11540,I194450716
+0.42339,University of Brescia,IT,2159,I79940851
+0.42336,Kampala International University,UG,956,I2752562790
+0.4233,Nihon University,JP,1271,I104946051
+0.4232,University of Kinshasa,CD,699,I34942010
+0.42301,Stevens Institute of Technology,US,603,I108468826
+0.42284,University of Hafr Al-Batin,SA,643,I4210112337
+0.42243,Dicle University,TR,1136,I123466251
+0.42231,Wrocław University of Science and Technology,PL,1757,I11923345
+0.42223,Emory University,US,9075,I150468666
+0.42219,National University of Sciences and Technology,PK,1929,I929597975
+0.4221,Ain Shams University,EG,3793,I107720978
+0.42163,Université des Antilles,GP,949,I52585520
+0.42162,Najran University,SA,1029,I47164929
+0.42153,Tshwane University of Technology,ZA,635,I137616099
+0.42145,Cairo University,EG,5946,I145487455
+0.42138,Guangxi Minzu University,CN,1115,I167274908
+0.42137,Zayed University,AE,528,I91044093
+0.42136,National Technical University of Athens,GR,1580,I174458059
+0.42135,Institut National Polytechnique de Toulouse,FR,1609,I205747304
+0.42135,Kyonggi University,KR,521,I28615091
+0.42131,Ludong University,CN,1356,I182707071
+0.42107,Sogang University,KR,846,I148751991
+0.42097,Scuola Superiore Sant'Anna,IT,955,I162290304
+0.42089,Bahria University,PK,619,I59225215
+0.4208,Kahramanmaraş Sütçü İmam University,TR,780,I46017
+0.42074,Samarkand State University named after Sharof Rashidov,UZ,549,I1299170990
+0.42056,Majmaah University,SA,1063,I195631090
+0.42055,Vellore Institute of Technology University,IN,6126,I876193797
+0.42047,University of Sfax,TN,2232,I142899784
+0.42036,Shizuoka University,JP,631,I1298590031
+0.42016,Università della Svizzera italiana,CH,934,I57201433
+0.42015,Mohamed I University,MA,1303,I4210108110
+0.42012,Université Ibn Zohr,MA,1168,I4210088687
+0.41996,Malatya Turgut Özal Üniversitesi,TR,654,I4210110665
+0.41988,L'Institut Agro,FR,2882,I4399657933
+0.41977,University of Missouri–Kansas City,US,1301,I75421653
+0.41953,Nankai University,CN,8391,I205237279
+0.41929,Northern Border University,SA,2637,I118590987
+0.41922,Phenikaa University,VN,659,I4210124651
+0.41906,Mamun University,UZ,590,I4405255828
+0.41902,Tokyo University of Science,JP,1393,I161296585
+0.41874,Yangzhou University,CN,6463,I78978612
+0.41868,Soongsil University,KR,916,I141371507
+0.41862,University for Development Studies,GH,662,I83291730
+0.41857,Sabancı Üniversitesi,TR,522,I134235054
+0.41845,University of Foggia,IT,1222,I106296451
+0.41834,Universidade de Pernambuco,BR,744,I71437568
+0.41832,Indian Institute of Technology Kharagpur,IN,2671,I145894827
+0.41823,Shanxi University,CN,3194,I181877577
+0.41803,Tongji University,CN,16559,I116953780
+0.41788,Norwegian University of Life Sciences,NO,873,I54108979
+0.41786,Ajou University,KR,1844,I57664883
+0.41782,"Indian Institute of Science Education and Research, Bhopal",IN,519,I288749910
+0.41779,Huaibei Normal University,CN,672,I165859042
+0.41779,Istanbul Medipol University,TR,1852,I3125470973
+0.41763,Jadavpur University,IN,1352,I170979836
+0.41696,TU Wien,AT,2280,I145847075
+0.41641,Visva-Bharati University,IN,638,I130291710
+0.41635,National University of Uzbekistan,UZ,986,I47151758
+0.41631,Gyeongsang National University,KR,2307,I189442560
+0.41629,Tokai University,JP,954,I1314466530
+0.41575,GLA University,IN,1671,I82571370
+0.41568,Istinye University,TR,1755,I4210121333
+0.41518,Ankara Yıldırım Beyazıt University,TR,1411,I4210150808
+0.41505,Taif University,SA,2830,I179331831
+0.41423,Soochow University,CN,7416,I3923682
+0.41419,Northwest University,CN,3636,I37802460
+0.41418,Benha University,EG,1577,I207547235
+0.41414,Indian Institute of Technology Hyderabad,IN,1246,I65181880
+0.41405,University of Peradeniya,LK,578,I111199411
+0.41401,Sriwijaya University,ID,584,I271888150
+0.41395,University of Petroleum and Energy Studies,IN,1376,I5847235
+0.4138,Nantong University,CN,3915,I199305430
+0.4137,SRM Institute of Science and Technology,IN,5525,I145286018
+0.41368,Indian Institute of Technology Delhi,IN,2496,I68891433
+0.41363,Universidade Federal de Alfenas,BR,537,I23925101
+0.41355,University of Zambia,ZM,759,I33278361
+0.41353,University of Rzeszów,PL,953,I98559091
+0.41333,O. P. Jindal Global University,IN,521,I4210129200
+0.41327,Bahçeşehir University,TR,840,I128277893
+0.41323,Université Joseph Ki-Zerbo,BF,912,I129628643
+0.4132,Naresuan University,TH,744,I66200439
+0.41277,Université Paris Nanterre,FR,542,I40434647
+0.41272,City University of Hong Kong,HK,7438,I168719708
+0.41232,Okinawa Institute of Science and Technology Graduate University,JP,621,I142637625
+0.4122,Indian Institute of Technology Roorkee,IN,2427,I154851008
+0.41214,Putian University,CN,772,I64449678
+0.41211,University of Baghdad,IQ,2105,I135120706
+0.41198,University of Mumbai,IN,680,I169877490
+0.41194,Chosun University,KR,910,I152238500
+0.41192,Burapha University,TH,707,I129488602
+0.41168,Hangzhou City University,CN,1020,I4400573310
+0.41165,Yantai University,CN,1936,I18452120
+0.41163,Missouri University of Science and Technology,US,801,I20382870
+0.41163,Yan'an University,CN,1027,I4210102412
+0.41153,Universidad Autónoma del Estado de Hidalgo,MX,588,I104854061
+0.41136,Al-Zaytoonah University of Jordan,JO,683,I145019703
+0.41128,Mekelle University,ET,604,I74813324
+0.41123,National Taiwan Ocean University,TW,654,I153512688
+0.41104,Leeds Beckett University,GB,552,I84027002
+0.41085,Obuda University,HU,534,I103356709
+0.41077,Razi University,IR,559,I1187138
+0.41038,Kōchi University,JP,671,I77063589
+0.41017,University of Technology Malaysia,MY,2469,I4576418
+0.41016,University of South China,CN,3314,I91935597
+0.41014,Guangxi University,CN,6421,I150807315
+0.40994,Noakhali Science and Technology University,BD,630,I315729180
+0.40988,Zhejiang Wanli University,CN,725,I1315279114
+0.4094,Duy Tan University,VN,1148,I170238339
+0.40932,Nova Southeastern University,US,1069,I203088144
+0.40908,Assiut University,EG,2113,I91041137
+0.40907,Menoufia University,EG,1485,I63601056
+0.40872,Tanta University,EG,2541,I21376657
+0.40872,Atlas Üniversitesi,TR,890,I4387153143
+0.40871,Universidad Espíritu Santo,EC,878,I3132284232
+0.40863,Suez Canal University,EG,1280,I114794399
+0.40844,University of Toyama,JP,1258,I42766147
+0.40839,Politecnico di Milano,IT,4298,I93860229
+0.40836,Trakya University,TR,729,I12387023
+0.40821,Indian Institute of Technology Madras,IN,2496,I24676775
+0.40775,Wenzhou University,CN,1821,I146620803
+0.40774,Guizhou Minzu University,CN,657,I4210095439
+0.40772,Fayoum University,EG,879,I66513531
+0.40761,Debre Markos University,ET,742,I916065895
+0.40752,Henan Normal University,CN,2469,I75955062
+0.40723,State University of Semarang,ID,521,I148158369
+0.40693,Nagasaki University,JP,1657,I43777268
+0.40688,Czech Technical University in Prague,CZ,1561,I44504214
+0.40657,Urgench State University,UZ,779,I14916453
+0.40653,University of Kerala,IN,619,I158338959
+0.40634,Universidad de La Serena,CL,593,I74920221
+0.40624,University of Phayao,TH,640,I4210090662
+0.40607,Giresun University,TR,749,I148202161
+0.40593,London School of Economics and Political Science,GB,1549,I909854389
+0.40591,Taizhou University,CN,1334,I82760581
+0.40545,Andalas University,ID,605,I55892964
+0.40544,Education University of Hong Kong,HK,1431,I4210086892
+0.40541,Incheon National University,KR,875,I146429904
+0.40539,Qingdao University,CN,4902,I108688024
+0.40517,Central South University,CN,17116,I139660479
+0.40511,Harran University,TR,933,I80538482
+0.40506,Central University of Punjab,IN,666,I114724429
+0.40506,University of Pavol Jozef Šafárik,SK,696,I204881574
+0.40494,Manav Rachna University,IN,566,I4405253735
+0.40484,Manouba University,TN,586,I83259278
+0.40465,Yenepoya University,IN,843,I158688498
+0.40462,Başkent University,TR,951,I188740104
+0.40455,Siirt Üniversitesi,TR,567,I149717392
+0.40442,Universidad de Tarapacá,CL,1107,I185652977
+0.40419,Inner Mongolia Normal University,CN,696,I22046295
+0.40414,Shenzhen Polytechnic University,CN,1199,I182722699
+0.40412,University of Tabriz,IR,1590,I41832843
+0.40411,Universidad Europea de Madrid,ES,1111,I904013037
+0.40408,Dong-A University,KR,879,I51226738
+0.40374,Guangdong Polytechnic Normal University,CN,929,I4210122543
+0.40366,Xi'an Jiaotong University,CN,16744,I87445476
+0.40363,Harbin Normal University,CN,860,I134052481
+0.40348,Université de Pau et des Pays de l'Adour,FR,538,I144889574
+0.40348,Okayama University,JP,2069,I163770644
+0.40345,Universidad Politécnica de Cartagena,ES,548,I3123212020
+0.40317,Gachon University,KR,3053,I12832649
+0.40306,Institut National de la Recherche Scientifique,CA,626,I39481719
+0.40306,National Institute of Technology Rourkela,IN,1124,I16292982
+0.40296,Okan University,TR,563,I96268669
+0.4028,Shahid Bahonar University of Kerman,IR,642,I115566878
+0.40194,Dali University,CN,969,I6593398
+0.40184,Liaoning University,CN,1347,I118803816
+0.40155,Integral University,IN,611,I189949046
+0.40139,Hebei University of Engineering,CN,1132,I106079672
+0.40138,North China University of Science and Technology,CN,1761,I137506752
+0.40134,Indian Institute of Technology Guwahati,IN,1844,I1317621060
+0.4013,Istanbul Medeniyet University,TR,965,I57913696
+0.40128,Ton Duc Thang University,VN,810,I141445968
+0.40126,Université Paris 1 Panthéon-Sorbonne,FR,658,I51101395
+0.40124,GITAM University,IN,1251,I885392262
+0.40118,Shenzhen MSU-BIT University,CN,643,I4388482657
+0.40115,Kagoshima University,JP,1103,I107139324
+0.40088,Hengyang Normal University,CN,541,I149735164
+0.40079,Universitas Negeri Padang,ID,561,I245308123
+0.40078,Hubei University of Arts and Science,CN,653,I4210113795
+0.40071,Karabük University,TR,772,I173761726
+0.40064,Mbarara University of Science and Technology,UG,645,I141930137
+0.40062,Heinrich Heine University Düsseldorf,DE,2514,I44260953
+0.40044,Tezpur University,IN,571,I126601174
+0.40026,Ordu University,TR,618,I64957398
+0.40011,Galgotias University,IN,1396,I155125381
+0.40007,Shiv Nadar University,IN,576,I26604189
+0.40003,AGH University of Krakow,PL,2344,I686019
+0.39983,Graphic Era University,IN,2472,I60054993
+0.39976,Ladoke Akintola University of Technology,NG,571,I45230691
+0.39974,Bakırçay Üniversitesi,TR,617,I4387152504
+0.39968,Tilburg University,NL,1225,I193700539
+0.39936,Korea University of Science and Technology,KR,2361,I88761825
+0.39854,Bond University,AU,728,I120125038
+0.39841,Alfaisal University,SA,1365,I134359838
+0.39832,Guangdong Ocean University,CN,1851,I79223203
+0.39825,"The Graduate University for Advanced Studies, SOKENDAI",JP,1012,I200475212
+0.39781,Graphic Era Hill University,IN,698,I1281160679
+0.39741,Mustansiriyah University,IQ,1187,I15873915
+0.39738,Kaunas University of Technology,LT,673,I172574986
+0.39709,Saga University,JP,749,I177136067
+0.39696,Minjiang University,CN,599,I354108
+0.39694,Qinghai University,CN,2179,I116265982
+0.39693,Universidad Científica del Sur,PE,810,I263512288
+0.39642,University of Guilan,IR,872,I877176835
+0.39638,Bilecik Şeyh Edebali Üniversitesi,TR,602,I169255954
+0.39614,Henan University of Science and Technology,CN,3143,I167383011
+0.39593,Telkom University,ID,606,I862893732
+0.39591,Vinayaka Missions University,IN,796,I175548057
+0.39589,Iscte – Instituto Universitário de Lisboa,PT,707,I110026055
+0.39585,Chengdu University,CN,1852,I4210125143
+0.39583,Politecnico di Torino,IT,2939,I177477856
+0.39567,Indian Institute of Technology Jodhpur,IN,939,I154549908
+0.39565,Wake Forest University,US,3433,I47251452
+0.39548,Jain University,IN,2219,I106826634
+0.39547,Tufts University,US,10589,I121934306
+0.39537,Embry–Riddle Aeronautical University,US,503,I84475105
+0.39497,Suez University,EG,561,I130009713
+0.39497,University of Oradea,RO,655,I162871001
+0.39493,Yamagata University,JP,808,I112524849
+0.39483,Gifu University,JP,1132,I42405503
+0.39472,Banasthali University,IN,581,I102117144
+0.39457,"University of Maryland, Baltimore",US,2498,I126744593
+0.3942,Yanbian University,CN,1128,I1793135
+0.39389,Chandigarh University,IN,3798,I101407740
+0.39383,Indian Institute of Technology Mandi,IN,750,I9579091
+0.39347,Khazar University,AZ,2069,I113330528
+0.39331,University of Molise,IT,680,I129627893
+0.39303,Northwest Minzu University,CN,620,I124644866
+0.39293,Beijing Normal-Hong Kong Baptist University,CN,625,I12615008
+0.39288,University of Jinan,CN,2532,I34949971
+0.39284,Al-Ahliyya Amman University,JO,2760,I104941359
+0.39273,Yuan Ze University,TW,970,I99908691
+0.39219,University of Mosul,IQ,984,I12150220
+0.39218,Tianjin University,CN,13045,I162868743
+0.39209,"Birla Institute of Technology, Mesra",IN,791,I115715567
+0.39201,Bharathidasan University,IN,913,I4076070
+0.39178,Hitit Üniversitesi,TR,669,I2799360972
+0.39154,Australian Catholic University,AU,930,I86695891
+0.39123,Osmaniye Korkut Ata University,TR,502,I137265801
+0.39097,Huaqiao University,CN,1892,I119045251
+0.39065,Universidade Federal Rural do Rio de Janeiro,BR,676,I161460629
+0.3905,University of Shanghai for Science and Technology,CN,4842,I148128674
+0.39048,Peter the Great St. Petersburg Polytechnic University,RU,529,I212220629
+0.3902,Sharda University,IN,2297,I74885063
+0.3901,Sana'a University,YE,625,I170535673
+0.38996,Federal University of Technology Owerri,NG,501,I16443873
+0.3896,Zagazig University,EG,2289,I192398990
+0.38953,Scuola Normale Superiore,IT,710,I157210198
+0.38949,Shihezi University,CN,2863,I102208913
+0.38945,Tecnológico de Estudios Superiores de San Felipe del Progreso,MX,1961,I4405258672
+0.38922,Riga Stradiņš University,LV,584,I4210126294
+0.38912,Autonomous University of San Luis Potosí,MX,654,I196664497
+0.38906,University of Warmia and Mazury in Olsztyn,PL,1090,I47996466
+0.38901,Shahid Chamran University of Ahvaz,IR,552,I196051555
+0.38894,Leuphana University of Lüneburg,DE,553,I113456305
+0.3889,IPB University,ID,1466,I21881038
+0.38882,Novosibirsk State University,RU,875,I188973947
+0.38878,Creighton University,US,1138,I114493937
+0.38865,University of Sciences and Technology Houari Boumediene,DZ,864,I157169809
+0.38862,University of Verona,IT,2635,I119439378
+0.38831,Korea Advanced Institute of Science and Technology,KR,3643,I157485424
+0.3883,Sefako Makgatho Health Sciences University,ZA,640,I2802393258
+0.3882,Bu-Ali Sina University,IR,560,I167694869
+0.38806,Riga Technical University,LV,666,I201787326
+0.388,Shenyang Normal University,CN,605,I32399674
+0.38751,Southwest Minzu University,CN,807,I6645349
+0.38734,China Medical University,TW,2534,I184693016
+0.38731,National Institute of Technology Durgapur,IN,530,I155837530
+0.38716,University of Gondar,ET,1415,I8764889
+0.38675,Yamaguchi University,JP,846,I173915773
+0.38671,Xiamen University of Technology,CN,1174,I75867142
+0.38668,Jianghan University,CN,1152,I31590910
+0.38667,University of Carthage,TN,1220,I179097149
+0.38653,Higher Colleges of Technology,AE,539,I119744171
+0.38641,Paderborn University,DE,648,I206945453
+0.38635,Autonomous University of Queretaro,MX,537,I157492648
+0.38619,Gulf University for Science & Technology,KW,542,I179311214
+0.38612,Shimane University,JP,737,I169016828
+0.38601,Anhui University,CN,4280,I143868143
+0.38591,Tottori University,JP,758,I4588055
+0.3858,The Hong Kong University of Science and Technology (Guangzhou),CN,1780,I4405261251
+0.38576,University of Miyazaki,JP,701,I118574687
+0.38573,Wonkwang University,KR,683,I77079311
+0.38528,Hunan University,CN,7258,I16609230
+0.38521,Warsaw University of Technology,PL,1650,I108403487
+0.38521,University of Da Nang,VN,501,I3129492623
+0.38483,Shanghai University,CN,7406,I113940042
+0.38483,University of Gujrat,PK,548,I99165933
+0.3847,University of Mohaghegh Ardabili,IR,633,I72341708
+0.38462,Fukuoka University,JP,628,I31784960
+0.38461,King Mongkut's Institute of Technology Ladkrabang,TH,1122,I91538806
+0.38449,Al Baha University,SA,998,I52207611
+0.38447,Chung Yuan Christian University,TW,776,I151221077
+0.38424,I-Shou University,TW,589,I98298690
+0.3841,Zhoukou Normal University,CN,529,I4210093674
+0.38404,Università degli Studi di Enna Kore,IT,1060,I246010334
+0.38401,Budapest University of Technology and Economics,HU,1267,I29770179
+0.38395,Siksha O Anusandhan University,IN,2390,I193073490
+0.38395,Chemnitz University of Technology,DE,641,I2610724
+0.38371,Sharif University of Technology,IR,1273,I133529467
+0.38368,Debre Tabor University,ET,562,I4210117424
+0.38364,Tashkent State Technical University named after Islam Karimov,UZ,550,I3020809043
+0.38356,Universidad de los Andes,CL,515,I189977406
+0.38344,Hue University,VN,520,I4210095101
+0.38296,University of Madras,IN,544,I215927
+0.38286,Mustafa Kemal University,TR,639,I46000314
+0.38284,Damanhour University,EG,625,I169744251
+0.38246,Al-Quds University,PS,672,I21215505
+0.38233,Université Moulay Ismail de Meknes,MA,1140,I4210153608
+0.38201,Qinghai Normal University,CN,736,I20616075
+0.38196,State University of Malang,ID,996,I102893293
+0.38161,University of Kufa,IQ,707,I47229656
+0.38121,Graz University of Technology,AT,1219,I4092182
+0.38111,Université Catholique de Lille,FR,562,I181827316
+0.38104,University of Monastir,TN,1392,I166928557
+0.38103,Tokyo University of Agriculture and Technology,JP,976,I92614990
+0.38096,Minia University,EG,1193,I89466785
+0.38086,Zhejiang Shuren University,CN,913,I4210127700
+0.3807,Westlake University,CN,2443,I3133055985
+0.38045,South Central Minzu University,CN,805,I174442536
+0.38022,Kagawa University,JP,658,I201933988
+0.38021,Sakarya Uygulamalı Bilimler Üniversitesi,TR,509,I4387154643
+0.37981,Yangtze University,CN,3004,I177739611
+0.37927,Catholic University of America,US,517,I84470341
+0.37927,Hunan University of Science and Technology,CN,1952,I121296143
+0.37924,Mie University,JP,946,I178574317
+0.37918,Kashi University,CN,535,I4210162809
+0.37917,Afyon Kocatepe University,TR,561,I52407163
+0.3791,University of Sargodha,PK,1074,I160968435
+0.37878,King Mongkut's University of Technology Thonburi,TH,849,I60837268
+0.37878,Jiaxing University,CN,1547,I4210092870
+0.37872,VIZJA University,PL,585,I4210092610
+0.3787,"SRM University, Andhra Pradesh",IN,1145,I4210100463
+0.37854,South China University of Technology,CN,11250,I90610280
+0.37842,Haramaya University,ET,746,I153487414
+0.37794,Nanchang University,CN,7402,I141649914
+0.37791,Linyi University,CN,1029,I15823474
+0.37775,Chongqing University,CN,11642,I158842170
+0.37769,Dayananda Sagar University,IN,1263,I4400573291
+0.37746,Chengdu University of Technology,CN,3790,I31595395
+0.37728,Université d'Artois,FR,776,I44563897
+0.37704,Udayana University,ID,580,I126826664
+0.3766,Zhejiang Gongshang University,CN,1333,I75059550
+0.37649,City University of Macau,MO,1846,I6469544
+0.37648,Jiangxi University of Water Resources and Electric Power,CN,611,I141103825
+0.37634,Università degli Studi del Piemonte Orientale “Amedeo Avogadro”,IT,1377,I123338534
+0.37628,Beni-Suef University,EG,1439,I113643904
+0.37615,Indian Institute of Technology Dhanbad,IN,1125,I189109744
+0.37605,Gulf Medical University,AE,533,I163074564
+0.37593,Silesian University of Technology,PL,1492,I119004910
+0.37592,University of Khartoum,SD,818,I150406212
+0.37578,Polytechnic University of Bari,IT,930,I68618741
+0.37551,K. N. Toosi University of Technology,IR,777,I80543232
+0.37539,Kaohsiung Medical University,TW,1808,I152743029
+0.37512,Manipal University Jaipur,IN,2031,I73779912
+0.3751,Zhejiang University of Water Resource and Electric Power,CN,601,I4210160030
+0.37502,Universidad Católica de Murcia,ES,558,I68763199
+0.37485,Dalian University,CN,711,I4210092944
+0.37475,Doğuş University,TR,623,I129994210
+0.37459,Zhejiang Ocean University,CN,1272,I31847773
+0.37448,Augusta University,US,1503,I25041050
+0.37426,Southeast University,CN,16484,I76569877
+0.37414,Xinjiang University,CN,4648,I96908189
+0.37394,Fu Jen Catholic University,TW,976,I114150738
+0.37393,Gebze Technical University,TR,700,I109297418
+0.37382,Tekirdağ Namık Kemal University,TR,574,I125454184
+0.37329,Technical University of Košice,SK,685,I183764125
+0.37316,"Arab Academy for Science, Technology, and Maritime Transport",EG,601,I59272784
+0.37298,Shandong University of Technology,CN,2476,I119203015
+0.37291,Guizhou University,CN,6312,I178232147
+0.37274,"Maharishi Markandeshwar University, Mullana",IN,971,I155284866
+0.37266,JSS Academy of Higher Education and Research,IN,1175,I126824641
+0.37232,Hubei University,CN,2064,I75900474
+0.37214,Ural Federal University,RU,1119,I130823665
+0.37212,Universidade Federal Rural de Pernambuco,BR,1006,I62921916
+0.37182,Bharathiar University,IN,613,I111575329
+0.37171,Université de Haute-Alsace,FR,550,I2800745255
+0.37165,University of Technology and Applied Sciences,OM,635,I4405258755
+0.37153,Parul University,IN,1538,I9694494
+0.37153,Islamia University of Bahawalpur,PK,1423,I174731842
+0.37137,Kumamoto University,JP,1521,I96036126
+0.37112,École Centrale de Lyon,FR,1499,I112936343
+0.37108,Toho University,JP,670,I129634264
+0.37103,University of South Bohemia in České Budějovice,CZ,797,I3124161356
+0.37087,The University of Texas Health Science Center at Houston,US,4125,I919571938
+0.3707,Beijing Forestry University,CN,3146,I31683504
+0.3706,Moscow Institute of Physics and Technology,RU,897,I153845743
+0.37058,Bharati Vidyapeeth (Deemed to be University),IN,1218,I887998513
+0.37058,Thapar Institute of Engineering & Technology,IN,1117,I162030827
+0.37051,Fuzhou University,CN,6806,I80947539
+0.37051,University of Karachi,PK,769,I193670377
+0.37036,Shenzhen Technology University,CN,1263,I4210152380
+0.37032,Université Sultan Moulay Slimane,MA,1247,I4210119856
+0.37024,University of the Philippines Manila,PH,528,I5791819
+0.37009,Nitte University,IN,1109,I1333540553
+0.37001,Chaoyang University of Technology,TW,566,I126145234
+0.36987,Wuhan University of Science and Technology,CN,3477,I43922553
+0.36959,China University of Geosciences,CN,5918,I3124059619
+0.36957,University of Alabama at Birmingham,US,5267,I32389192
+0.36925,Teerthanker Mahaveer University,IN,716,I134705546
+0.36899,International University of Business Agriculture and Technology,BD,586,I4210132231
+0.36874,BOKU University,AT,1321,I92869138
+0.3687,San Raffaele University of Rome,IT,626,I292310028
+0.36841,University of Sulaimani,IQ,763,I64952554
+0.36807,Sichuan University of Science and Engineering,CN,1375,I64852412
+0.368,Zhejiang University of Technology,CN,5308,I55712492
+0.36794,Institut Teknologi Sepuluh Nopember,ID,1369,I166843116
+0.36781,Suranaree University of Technology,TH,834,I82475049
+0.36759,Mendel University in Brno,CZ,570,I56081889
+0.36741,Xihua University,CN,2191,I102345215
+0.36739,Università Cattolica del Sacro Cuore,IT,4387,I103320735
+0.36732,Northeast Forestry University,CN,3818,I47689461
+0.36681,Kerman University of Medical Sciences,IR,912,I235686326
+0.36672,Kazan Federal University,RU,748,I21203515
+0.3667,Universidade Federal de Viçosa,BR,1805,I146165071
+0.36657,Guru Ghasidas Vishwavidyalaya,IN,581,I26285277
+0.36584,Hongik University,KR,650,I94588446
+0.36535,Sohag University,EG,934,I97455420
+0.36531,Iran University of Medical Sciences,IR,2472,I161106909
+0.36506,National Kaohsiung University of Science and Technology,TW,1049,I4387154394
+0.36505,University of Electronic Science and Technology of China,CN,10719,I150229711
+0.36498,Shaanxi University of Technology,CN,684,I187175081
+0.36494,"Dr. D.Y. Patil Vidyapeeth, Pune",IN,1679,I4210103194
+0.36493,Nahrain University,IQ,644,I56409017
+0.36475,Indian Statistical Institute,IN,510,I6498739
+0.36469,Link Campus University,IT,1145,I42775652
+0.36455,SASTRA University,IN,762,I932239252
+0.36428,Indian Institute of Technology Bhubaneswar,IN,652,I99729588
+0.36344,Hallym University,KR,1083,I146824383
+0.36327,Beihua University,CN,632,I121691239
+0.36326,Shandong Technology and Business University,CN,566,I83776822
+0.36324,Shanghai Ocean University,CN,2206,I44675526
+0.36299,Biruni University,TR,1660,I4210104933
+0.36298,Weifang University,CN,658,I66883779
+0.36233,Hofstra University,US,1457,I139290212
+0.36221,Bocconi University,IT,505,I71209653
+0.36202,Annamalai University,IN,839,I197081775
+0.36185,University of Stuttgart,DE,1983,I100066346
+0.36171,University of Basrah,IQ,790,I126633494
+0.36157,Ulsan National Institute of Science and Technology,KR,1596,I48566637
+0.36144,Maharshi Dayanand University,IN,615,I905734797
+0.36143,Prince Sultan University,SA,1090,I142024983
+0.36114,Kindai University,JP,1423,I916559398
+0.36102,Binus University,ID,566,I166073570
+0.36101,Delhi Technological University,IN,817,I863896202
+0.36099,Academy of Scientific and Innovative Research,IN,4293,I99364266
+0.36095,Tun Hussein Onn University of Malaysia,MY,666,I930072361
+0.36093,Jinggangshan University,CN,560,I14748160
+0.36081,Anhui University of Science and Technology,CN,2910,I184681353
+0.36063,Chitkara University,IN,3473,I74319210
+0.36063,Luoyang Normal University,CN,510,I4210117164
+0.36055,Indonesia University of Education,ID,740,I130218214
+0.36051,Sohar University,OM,901,I45998257
+0.36025,VetAgro Sup,FR,803,I4210104684
+0.36016,"University of California, San Francisco",US,10583,I180670191
+0.35997,The University of Notre Dame Australia,AU,639,I93396115
+0.35988,Ningxia University,CN,2411,I21642278
+0.35918,Shiraz University of Medical Sciences,IR,2100,I194604659
+0.35898,Southwest Jiaotong University,CN,7438,I4800084
+0.35895,Saveetha University,IN,8177,I85461943
+0.35888,Presidency University,IN,564,I4391767897
+0.35884,Nanyang Normal University,CN,680,I4210110718
+0.35857,Termez University of Economics and Service,UZ,760,I4405254457
+0.35856,Dezhou University,CN,603,I4210165547
+0.35854,Universitat Internacional de Catalunya,ES,524,I3123915005
+0.35836,Malla Reddy University,IN,548,I4405254961
+0.35828,Chongqing Technology and Business University,CN,840,I145581781
+0.35828,SR University,IN,1014,I4405263155
+0.35804,Gdańsk University of Technology,PL,1093,I169333911
+0.35778,Warsaw University of Life Sciences,PL,1112,I170230895
+0.35774,University of Fukui,JP,640,I111966504
+0.35768,Tashkent State Medical University,UZ,674,I4405267534
+0.35747,Urmia University,IR,800,I38476204
+0.35739,University of Anbar,IQ,746,I27768575
+0.35706,Chengdu University of Information Technology,CN,913,I24201400
+0.35691,Al-Ayen Iraqi University,IQ,635,I4387154453
+0.35673,University of Tashkent for Applied Sciences,UZ,719,I4405254966
+0.35668,Polytechnique Montréal,CA,948,I45683168
+0.35666,Nanjing University of Information Science and Technology,CN,4532,I200845125
+0.35663,Vels University,IN,643,I138876546
+0.35657,Universidad Peruana Cayetano Heredia,PE,697,I197097402
+0.35639,Badji Mokhtar-Annaba University,DZ,620,I108754898
+0.3562,Colorado School of Public Health,US,508,I151808059
+0.35589,Hamburg University of Technology,DE,604,I884043246
+0.35587,University of Massachusetts Chan Medical School,US,2257,I166722992
+0.35586,Yili Normal University,CN,544,I3130859241
+0.35583,Magyar Agrár- és Élettudományi Egyetem,HU,901,I1290523313
+0.35582,Indian Institute of Technology Ropar,IN,737,I119241673
+0.35577,Multimedia University,MY,1172,I173029219
+0.35548,Universidad Tecnológica Metropolitana,CL,533,I4210144223
+0.35522,Gunma University,JP,1028,I165735259
+0.35463,University of Hohenheim,DE,832,I110079840
+0.35442,Royal College of Surgeons in Ireland,IE,2061,I142762351
+0.35433,Anadolu University,TR,677,I133743585
+0.35391,Guizhou University of Finance and Economics,CN,508,I170172562
+0.35375,Middle Technical University,IQ,545,I4210115078
+0.35374,"Indian Institute of Engineering Science and Technology, Shibpur",IN,536,I98365261
+0.35357,National Institute of Technology Calicut,IN,781,I114845381
+0.35351,Maulana Azad National Institute of Technology,IN,629,I91277730
+0.35341,Al-Azhar University,EG,3175,I184834183
+0.35312,Tata Institute of Fundamental Research,IN,1199,I11947397
+0.35311,Liaocheng University,CN,1694,I196934937
+0.353,Kafrelsheikh University,EG,1472,I130309236
+0.35297,Yogyakarta State University,ID,673,I127859547
+0.35289,Suzhou University of Technology,CN,534,I21741975
+0.35273,Marwadi University,IN,885,I3132999081
+0.3526,Prince Mohammad bin Fahd University,SA,1019,I138564716
+0.35232,South China Agricultural University,CN,4049,I101479585
+0.3521,Tianjin University of Commerce,CN,597,I110109458
+0.3519,"Government College University, Lahore",PK,706,I43879129
+0.35187,Wuyi University,CN,554,I98834328
+0.35173,Isfahan University of Technology,IR,1106,I170013655
+0.3512,Jiangxi Science and Technology Normal University,CN,657,I41317344
+0.3509,Noida Institute of Engineering and Technology,IN,601,I4405260775
+0.35083,Jiangsu University,CN,7426,I115592961
+0.35062,London School of Hygiene & Tropical Medicine,GB,3374,I4210089966
+0.35041,Universiti Malaysia Perlis,MY,532,I65079550
+0.35025,Yeungnam University,KR,2683,I55240360
+0.35021,Damascus University,SY,978,I875646752
+0.35003,Tehran University of Medical Sciences,IR,5108,I70640408
+0.34992,Can Tho University,VN,715,I177733328
+0.34989,University of Babylon,IQ,758,I166455938
+0.34984,Universidade Federal de Lavras,BR,1132,I1315085146
+0.34981,Fujian Agriculture and Forestry University,CN,3327,I61057504
+0.34976,ShanghaiTech University,CN,2143,I30809798
+0.34939,Narsee Monjee Institute of Management Studies,IN,684,I226983648
+0.34937,Guangdong University of Technology,CN,5267,I139024713
+0.34936,Jiangxi University of Finance and Economics,CN,812,I59649739
+0.34931,University of Calicut,IN,573,I114176345
+0.3493,Gwangju Institute of Science and Technology,KR,902,I39534123
+0.34914,Zhejiang Sci-Tech University,CN,3776,I1328775524
+0.34879,"Government College University, Faisalabad",PK,1224,I194348271
+0.34876,Soonchunhyang University,KR,1325,I24541011
+0.34863,Bangladesh University of Engineering and Technology,BD,920,I183697816
+0.34834,University of Yamanashi,JP,723,I66906201
+0.34828,Bahauddin Zakariya University,PK,1082,I127670440
+0.34817,Qilu University of Technology,CN,2767,I152269853
+0.34807,Nanjing University of Finance and Economics,CN,840,I137056471
+0.34802,"Anna University, Chennai",IN,1357,I33585257
+0.34786,Zhejiang A & F University,CN,2434,I1284762954
+0.34753,Karolinska Institutet,SE,8781,I28166907
+0.34735,Centrale Lille Institut,FR,921,I7454413
+0.34727,University of Education,PK,699,I5100685
+0.34722,Colorado School of Mines,US,849,I167576493
+0.34704,Taipei Medical University,TW,2240,I47519274
+0.34696,Foshan University,CN,1556,I14894300
+0.34696,Slovak University of Technology in Bratislava,SK,679,I110757952
+0.34692,University Frères Mentouri Constantine 1,DZ,649,I125485651
+0.34685,Hefei University of Technology,CN,5241,I16365422
+0.34681,Wuxi University,CN,510,I4405259936
+0.34668,Kermanshah University of Medical Sciences,IR,745,I39642139
+0.34654,VIT-AP University,IN,932,I4401726783
+0.34639,Kunming University of Science and Technology,CN,6666,I10660446
+0.34624,Hohai University,CN,6250,I163340411
+0.34606,Shandong University of Aeronautics,CN,502,I151013683
+0.34596,University Ferhat Abbas of Setif,DZ,797,I40193446
+0.3458,University of Colorado Anschutz,US,6096,I51713134
+0.34559,University of Balamand,LB,601,I168913471
+0.34539,Centrale Méditerranée,FR,523,I4210142724
+0.3453,Universidade Federal de Ciências da Saúde de Porto Alegre,BR,503,I134363262
+0.34528,Guilin University of Technology,CN,2211,I38706770
+0.34517,Sathyabama Institute of Science and Technology,IN,1534,I43814544
+0.34488,Magna Graecia University,IT,1390,I36443711
+0.34445,Trường ĐH Nguyễn Tất Thành,VN,534,I3020192730
+0.34434,Seoul National University of Science and Technology,KR,1112,I118373667
+0.34426,Netaji Subhas University of Technology,IN,573,I36090812
+0.34414,Hubei University of Technology,CN,2213,I74525822
+0.34367,Suzhou University of Science and Technology,CN,1962,I308837
+0.34317,Abdul Wali Khan University Mardan,PK,904,I181063083
+0.34306,Akita University,JP,579,I203765153
+0.34293,Hubei University of Science and Technology,CN,601,I4210101555
+0.34272,Chouaib Doukkali University,MA,925,I4210125507
+0.3425,Anhui Science and Technology University,CN,693,I4210109416
+0.34243,Satbayev University,KZ,821,I204275683
+0.34234,Zhejiang University of Finance and Economics,CN,533,I90727586
+0.34229,VSB - Technical University of Ostrava,CZ,1620,I142208455
+0.34223,Jamia Hamdard,IN,739,I19716509
+0.34221,Central South University of Forestry and Technology,CN,1648,I119273862
+0.34212,Pontifícia Universidade Católica do Paraná,BR,642,I176838256
+0.34209,Bursa Technical University,TR,509,I192257213
+0.34184,University of Al-Qadisiyah,IQ,589,I4210126504
+0.34179,Hamedan University of Medical Sciences,IR,648,I112312016
+0.34141,Ahvaz Jundishapur University of Medical Sciences,IR,835,I119939603
+0.34137,Guilan University of Medical Sciences,IR,600,I204331812
+0.34131,Noida International University,IN,541,I4210086299
+0.3411,Jiangnan University,CN,6784,I111599522
+0.34097,Tabriz University of Medical Sciences,IR,1972,I163205636
+0.3407,Uniformed Services University of the Health Sciences,US,1422,I148314036
+0.34066,Van Lang University,VN,587,I4210123993
+0.34066,Poznań University of Life Sciences,PL,802,I55783418
+0.34053,Brno University of Technology,CZ,1014,I60587646
+0.34047,National Yunlin University of Science and Technology,TW,728,I75357094
+0.34023,Sardar Vallabhbhai National Institute of Technology Surat,IN,556,I42014448
+0.34021,Tokushima University,JP,973,I922474255
+0.3398,Bennett University,IN,569,I3129773123
+0.33962,Heilongjiang University,CN,1356,I55022517
+0.33953,Karpagam Academy of Higher Education,IN,1319,I65220239
+0.33917,Henan University of Technology,CN,2423,I36152291
+0.33917,Zhejiang University of Science and Technology,CN,1391,I168879160
+0.33909,Guangxi University of Science and Technology,CN,887,I18570673
+0.33857,Nanjing Forestry University,CN,5557,I167027274
+0.33832,Hunan University of Technology,CN,867,I49934816
+0.3381,Uttaranchal University,IN,912,I3132702812
+0.33805,Lodz University of Technology,PL,733,I188884621
+0.33794,Cracow University of Technology,PL,635,I24881138
+0.3379,Vilnius Gediminas Technical University,LT,751,I167420956
+0.33787,Western Caspian University,AZ,943,I3130874397
+0.33771,Shahid Beheshti University of Medical Sciences,IR,3497,I58048189
+0.3377,Dr. B. R. Ambedkar National Institute of Technology Jalandhar,IN,695,I70971781
+0.33763,Isfahan University of Medical Sciences,IR,1713,I114982161
+0.33719,Bharath University,IN,565,I860813019
+0.33709,Chongqing University of Technology,CN,1625,I50632499
+0.33684,Aswan University,EG,562,I86310350
+0.33639,Meenakshi Academy of Higher Education and Research,IN,991,I290407205
+0.33624,Koneru Lakshmaiah Education Foundation,IN,2316,I875944469
+0.3362,Beihang University,CN,10665,I82880672
+0.33614,Homi Bhabha National Institute,IN,3004,I200207707
+0.33607,Witten/Herdecke University,DE,1093,I155976169
+0.33594,Dalian University of Technology,CN,10414,I27357992
+0.33591,Thomas Jefferson University,US,2394,I149251103
+0.33591,Changwon National University,KR,544,I174101054
+0.33557,Czech University of Life Sciences Prague,CZ,1141,I205984670
+0.33553,Nagoya City University,JP,1047,I33858575
+0.33538,Shahid Sadoughi University of Medical Sciences and Health Services,IR,658,I223669574
+0.33496,Universiti Utara Malaysia,MY,626,I94625822
+0.33486,Teikyo University,JP,888,I87531838
+0.33484,Chang Gung University,TW,2512,I173093425
+0.33406,King Fahd University of Petroleum and Minerals,SA,4435,I134085113
+0.33382,Xiangtan University,CN,2607,I4610292
+0.33349,Huai'an University,CN,768,I4210153869
+0.33322,National Institute of Technology Tiruchirappalli,IN,798,I122964287
+0.3332,Motilal Nehru National Institute of Technology,IN,598,I152869788
+0.33307,Hubei Normal University,CN,735,I4210165606
+0.33306,Baylor College of Medicine,US,5748,I181547552
+0.33285,Swedish University of Agricultural Sciences,SE,2186,I298625061
+0.3325,Shandong Academy of Sciences,CN,2240,I4210142748
+0.3325,Oregon Health & Science University,US,3944,I165690674
+0.33235,Karunya University,IN,722,I119668213
+0.33227,Jining Medical University,CN,740,I51185872
+0.33227,Indian Institute of Science Education and Research Kolkata,IN,566,I127439422
+0.33214,Cranfield University,GB,722,I82284825
+0.33198,University of Gabès,TN,743,I68916915
+0.33172,Wuyi University,CN,838,I4210151615
+0.33121,Tarim University,CN,1308,I3129293551
+0.33107,Chettinad Academy of Research and Education,IN,587,I220840466
+0.33104,Yeshiva University,US,1902,I19772626
+0.33055,Inje University,KR,1144,I104338594
+0.33043,Southwest University of Science and Technology,CN,2140,I1297991670
+0.32981,Azerbaijan State University of Economics,AZ,778,I4210086371
+0.3296,Beijing Sport University,CN,1015,I87710204
+0.32932,Semnan University,IR,636,I928334797
+0.32932,North Minzu University,CN,1045,I3019309368
+0.32929,Kunming Medical University,CN,2004,I26080491
+0.32919,China Jiliang University,CN,2229,I55538621
+0.32904,JUNIA,FR,663,I4210116330
+0.32858,Sechenov University,RU,1554,I17877952
+0.3279,Pohang University of Science and Technology,KR,2112,I123900574
+0.32764,Medical University of South Carolina,US,2738,I153297377
+0.32763,National Institute of Technology Raipur,IN,580,I38335241
+0.32758,Ras al-Khaimah Medical and Health Sciences University,AE,521,I882627180
+0.32748,University of Tikrit,IQ,536,I72539421
+0.32716,Beijing Institute of Technology,CN,10814,I125839683
+0.32701,Medical College of Wisconsin,US,2695,I204308271
+0.32697,North Sichuan Medical University,CN,1152,I105086349
+0.32693,Catholic University of Korea,KR,2943,I87111246
+0.32673,Henan Polytechnic University,CN,2667,I4210166499
+0.32672,Mashhad University of Medical Sciences,IR,1900,I165560825
+0.32643,Shandong University of Science and Technology,CN,3678,I80143920
+0.32639,Rush University,US,603,I49886154
+0.32636,Hirosaki University,JP,842,I146516829
+0.32574,University of Arkansas for Medical Sciences,US,1635,I79620101
+0.32555,North China University of Water Resources and Electric Power,CN,2008,I198645480
+0.32554,Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology,IN,1827,I1330855593
+0.32527,Shanghai University of Medicine and Health Sciences,CN,955,I4210135985
+0.32473,King Saud bin Abdulaziz University for Health Sciences,SA,1827,I185203018
+0.3246,Dalian Minzu University,CN,540,I61565387
+0.32444,Communication University of China,CN,567,I75689368
+0.32394,Civil Aviation Flight University of China,CN,752,I58995867
+0.32387,Gannan Normal University,CN,621,I4210119042
+0.32346,Fujian University of Technology,CN,930,I83791580
+0.32322,Rzeszów University of Technology,PL,559,I111664937
+0.3232,Agricultural University of Athens,GR,610,I109954829
+0.32281,Yancheng Institute of Technology,CN,1323,I4210157719
+0.32254,National Institute for Environmental Studies,JP,507,I200202764
+0.3223,Hangzhou Dianzi University,CN,3313,I50760025
+0.32207,Shanghai University of Sport,CN,1048,I18925743
+0.32196,East China University of Science and Technology,CN,4800,I143593769
+0.32174,University of Engineering and Technology Lahore,PK,675,I142732210
+0.32164,Harbin Institute of Technology,CN,15885,I204983213
+0.32155,Dongguan University of Technology,CN,1454,I2799850029
+0.3215,University of Tennessee Health Science Center,US,1597,I160606119
+0.32149,University of Kerbala,IQ,715,I4210142005
+0.3214,Shandong Jianzhu University,CN,1225,I44445938
+0.32135,Icahn School of Medicine at Mount Sinai,US,6457,I98704320
+0.3212,Adani Institute of Higher Education and Research,IN,1047,I4210130476
+0.32099,Jinzhou Medical University,CN,843,I85430964
+0.32088,Kitasato University,JP,1147,I64189623
+0.32035,Northwest A&F University,CN,5931,I89652312
+0.32034,Kalasalingam Academy of Research and Education,IN,503,I98499257
+0.32028,Semmelweis University,HU,2179,I101202996
+0.32013,Bucharest University of Economic Studies,RO,539,I88491126
+0.3199,Loma Linda University,US,821,I26347476
+0.31986,Lanzhou Jiaotong University,CN,2089,I3133134087
+0.31968,Lithuanian University of Health Sciences,LT,710,I131736796
+0.31965,Hanoi University of Science and Technology,VN,1139,I94518387
+0.31965,Mae Fah Luang University,TH,519,I34002243
+0.31956,University of Electro-Communications,JP,633,I20529979
+0.31919,Guangdong University of Petrochemical Technology,CN,623,I4210128140
+0.319,Albert Einstein College of Medicine,US,2697,I129975664
+0.31886,ITMO University,RU,753,I173089394
+0.31882,East China University of Technology,CN,1353,I4210119674
+0.31868,Mazandaran University of Medical Sciences,IR,759,I88085062
+0.31861,Beijing Technology and Business University,CN,2382,I179026463
+0.31856,Institut National des Sciences Appliquées de Toulouse,FR,925,I196454796
+0.31854,National Institute of Technology Patna,IN,670,I11793825
+0.31844,Indian Institute of Technology Patna,IN,786,I132153292
+0.31821,Amirkabir University of Technology,IR,1578,I158248296
+0.31796,Kwangwoon University,KR,553,I161024014
+0.31796,SUNY Upstate Medical University,US,990,I20388574
+0.31773,Shenzhen University of Advanced Technology,CN,1138,I4405255904
+0.31762,Jiangsu University of Technology,CN,778,I4210144214
+0.31755,Dalian Ocean University,CN,711,I107982497
+0.31744,KLE Academy of Higher Education and Research,IN,920,I4210125823
+0.31713,"Vignan's Foundation for Science, Technology & Research",IN,634,I149313025
+0.31692,Università Campus Bio-Medico,IT,1194,I155125353
+0.31669,Anhui Medical University,CN,3351,I197869895
+0.31663,Henan Medical University,CN,1280,I80626142
+0.3165,Southwestern University of Finance and Economics,CN,1401,I204831749
+0.31645,China Agricultural University,CN,6877,I52158045
+0.31623,University of Lübeck,DE,1236,I9341345
+0.31619,King Mongkut's University of Technology North Bangkok,TH,929,I82828225
+0.3158,Jiangsu University of Science and Technology,CN,3137,I4210096899
+0.31559,National Institute of Technology Srinagar,IN,502,I8778637
+0.31557,Shivaji University,IN,591,I141641110
+0.31556,Madrid Institute for Advanced Studies,ES,725,I105140100
+0.31492,Wuhan Institute of Technology,CN,2057,I91125648
+0.31489,Urmia University of Medical Sciences,IR,541,I4391767979
+0.31488,Nara Institute of Science and Technology,JP,535,I75917431
+0.31486,North China University of Technology,CN,919,I1456306
+0.31486,Wenzhou Medical University,CN,4431,I27781120
+0.3145,Hefei University,CN,537,I39774598
+0.31434,Barcelona Institute of Science and Technology,ES,1512,I4210132884
+0.31417,Guangdong Pharmaceutical University,CN,1303,I190242452
+0.31413,China Medical University,CN,1957,I91656880
+0.3141,Poznań University of Technology,PL,893,I46597724
+0.31352,Kyushu Institute of Technology,JP,554,I207014233
+0.31322,Beijing University of Technology,CN,6717,I37796252
+0.31269,Chongqing University of Posts and Telecommunications,CN,1905,I10535382
+0.31245,Texas Tech University Health Sciences Center,US,1391,I926076166
+0.31239,Centurion University of Technology and Management,IN,578,I47639616
+0.31225,Xi'an Polytechnic University,CN,1053,I27599042
+0.31154,Wuhan Polytechnic University,CN,994,I14116566
+0.31151,Universiti Malaysia Pahang Al-Sultan Abdullah,MY,993,I102913810
+0.31149,Weifang Medical University,CN,1191,I117331123
+0.31149,Wrocław University of Environmental and Life Sciences,PL,701,I27912750
+0.31135,Zhengzhou University of Light Industry,CN,1489,I23171815
+0.31123,Jiamusi University,CN,560,I151893264
+0.31094,Pandit Deendayal Energy University,IN,511,I33586908
+0.31091,Gannan Medical University,CN,939,I4210113195
+0.31075,Shanghai Institute of Technology,CN,1127,I67001856
+0.31068,Inner Mongolia University of Science and Technology,CN,1463,I31637741
+0.31033,Nanjing University of Posts and Telecommunications,CN,4180,I41198531
+0.31021,Shanghai Maritime University,CN,1700,I96733725
+0.31007,Anhui Polytechnic University,CN,1085,I70908550
+0.30986,Tianjin University of Technology,CN,1801,I136765683
+0.3098,Visvesvaraya Technological University,IN,1349,I65674248
+0.3097,Chongqing Medical University,CN,3053,I87780372
+0.30953,National Taiwan University of Science and Technology,TW,1381,I154864474
+0.30952,Xi'an University of Science and Technology,CN,3292,I110440473
+0.30942,Medical University of Warsaw,PL,2174,I268303160
+0.30922,Feng Chia University,TW,510,I4880106
+0.30902,NingboTech University,CN,698,I4405254534
+0.309,Scuola Internazionale Superiore di Studi Avanzati,IT,706,I138549579
+0.30878,Saint Camillus International University of Health and Medical Sciences,IT,829,I4210095444
+0.30834,Medical University of Vienna,AT,4610,I76134821
+0.30832,Corvinus University of Budapest,HU,599,I163245316
+0.30791,Sri Ramachandra Institute of Higher Education and Research,IN,1117,I20107917
+0.30778,Medizinische Fakultät Mannheim,DE,1290,I4387153978
+0.30769,Changsha University of Science and Technology,CN,2872,I56934997
+0.30756,REVA University,IN,603,I83737708
+0.30743,"Eastern Institute of Technology, Ningbo",CN,1025,I4394709157
+0.3074,Chengdu University of Traditional Chinese Medicine,CN,2819,I53411278
+0.30725,Changsha Medical University,CN,827,I165911609
+0.3072,National Taipei University of Technology,TW,1359,I118292597
+0.3069,Sunchon National University,KR,516,I199143407
+0.30683,Inner Mongolia Agricultural University,CN,1800,I120379545
+0.30682,École de Technologie Supérieure,CA,697,I9736820
+0.30641,National Institute of Technology Karnataka,IN,635,I11880225
+0.30638,Malaviya National Institute of Technology Jaipur,IN,647,I83205935
+0.30618,Southwest Forestry University,CN,1336,I25399270
+0.30584,Changzhou Institute of Technology,CN,586,I4210108723
+0.30544,Central University of Finance and Economics,CN,944,I137867983
+0.30534,The University of Texas Medical Branch at Galveston,US,1763,I55302922
+0.30519,Hebei University of Science and Technology,CN,1127,I34155123
+0.30497,Wroclaw Medical University,PL,1667,I385303915
+0.30485,Skolkovo Institute of Science and Technology,RU,653,I125989756
+0.30462,Hull York Medical School,GB,504,I69768126
+0.30459,Shanxi Medical University,CN,3709,I17721919
+0.30435,Hebei Agricultural University,CN,1532,I108160477
+0.30426,University of Agriculture in Krakow,PL,635,I3019092743
+0.30404,University of Žilina,SK,550,I3122011922
+0.30402,Islamic University of Madinah,SA,2265,I4210151290
+0.30388,Xi'an Medical University,CN,575,I4210107780
+0.30321,Yanshan University,CN,3437,I39333907
+0.30312,Guangdong University of Foreign Studies,CN,626,I186272606
+0.30294,Xi'an University of Technology,CN,3326,I4210131919
+0.30283,Acıbadem University,TR,1229,I322491407
+0.30259,Industrial University of Ho Chi Minh City,VN,847,I202539009
+0.30193,Chung Shan Medical University,TW,845,I91279580
+0.30151,Northeastern University,CN,8585,I9224756
+0.30092,University of Ulsan,KR,2947,I40542001
+0.30034,Harbin Medical University,CN,1754,I156144747
+0.29996,Hainan Medical University,CN,1696,I79731167
+0.29989,Guilin University of Electronic Technology,CN,1999,I5343935
+0.2994,Zhongnan University of Economics and Law,CN,892,I158934434
+0.29935,Iran University of Science and Technology,IR,1590,I67009956
+0.29931,Zhongkai University of Agriculture and Engineering,CN,677,I94357780
+0.29917,Northwestern Polytechnical University,CN,10415,I17145004
+0.29903,Aga Khan University,PK,1863,I118185606
+0.29897,Shanghai University of Engineering Science,CN,1686,I141962983
+0.29894,Tianjin University of Science and Technology,CN,1837,I132369690
+0.29887,Huazhong Agricultural University,CN,4056,I204823248
+0.29874,TU Bergakademie Freiberg,DE,634,I61893789
+0.29871,China University of Mining and Technology,CN,6463,I25757504
+0.29853,Shaanxi University of Science and Technology,CN,2501,I51622183
+0.29847,Universiti Teknikal Malaysia Melaka,MY,798,I32589535
+0.29843,Xinjiang Medical University,CN,1457,I154093214
+0.29835,Jiangxi University of Traditional Chinese Medicine,CN,916,I10899854
+0.29834,Daegu Gyeongbuk Institute of Science and Technology,KR,762,I193352282
+0.29822,Shandong First Medical University,CN,4719,I4210163399
+0.29783,Henan Agricultural University,CN,2113,I4750791
+0.29782,Beijing Institute of Petrochemical Technology,CN,602,I130541836
+0.29767,"Universitatea de Medicină, Farmacie, Științe și Tehnologie „George Emil Palade” din Târgu Mureș",RO,634,I3125032317
+0.29741,Jiangxi Agricultural University,CN,1308,I74837319
+0.29711,Sichuan Agricultural University,CN,2587,I37574244
+0.29708,Xinjiang Agricultural University,CN,1673,I166427055
+0.29698,Guangzhou Medical University,CN,4096,I92039509
+0.29695,Gdańsk Medical University,PL,1599,I75124487
+0.29693,Dalian Maritime University,CN,3047,I43313876
+0.29649,Nanjing University of Science and Technology,CN,6310,I36399199
+0.29638,University of Health and Allied Sciences,GH,528,I254651091
+0.29629,Singapore Management University,SG,712,I79891267
+0.29612,Institute of Medical Sciences and Sum Hospital,IN,808,I4210133319
+0.29587,Shanghai Polytechnic University,CN,724,I135905480
+0.29575,Xuzhou Medical College,CN,1795,I177388780
+0.29538,Guangdong Medical College,CN,1829,I176834541
+0.29521,All India Institute of Medical Sciences,IN,4184,I63739035
+0.29498,Henan Institute of Science and Technology,CN,768,I4210163247
+0.29492,Juntendo University,JP,2135,I34077901
+0.29487,Guiyang Medical University,CN,1798,I149137203
+0.29483,Shanghai International Studies University,CN,585,I11406153
+0.29451,Zunyi Medical University,CN,1565,I182386381
+0.29389,Guangxi Medical University,CN,2045,I160354086
+0.2938,Shandong University of Traditional Chinese Medicine,CN,1836,I134738993
+0.29357,Anhui Jianzhu University,CN,1148,I118987531
+0.29336,Donghua University,CN,3629,I181326427
+0.29316,Oita University,JP,582,I188815454
+0.29306,Bengbu Medical College,CN,889,I169351748
+0.29292,Grigore T. Popa University of Medicine and Pharmacy,RO,1044,I304011483
+0.2922,Wuhan University of Technology,CN,6678,I196699116
+0.29215,Medizinische Hochschule Hannover,DE,2744,I34809795
+0.2921,Université Djilali de Sidi Bel Abbès,DZ,525,I4210125514
+0.29206,China University of Geosciences (Beijing),CN,3850,I3125743391
+0.29202,Nanjing Agricultural University,CN,4583,I119454577
+0.29181,Ningxia Medical University,CN,1626,I4210127460
+0.29167,Islamic University of Najaf,IQ,844,I4405259362
+0.29158,Yokohama City University,JP,1313,I89630735
+0.29154,Tomsk Polytechnic University,RU,513,I30849647
+0.29149,Shantou University Medical College,CN,1009,I4210120522
+0.29131,National University of Defense Technology,CN,5371,I170215575
+0.29114,Tianjin Chengjian University,CN,838,I168673124
+0.29092,Jilin Normal University,CN,720,I149240348
+0.29079,Ningbo University of Technology,CN,1153,I159389169
+0.29059,Chongqing Jiaotong University,CN,2149,I63371133
+0.29021,Anhui Agricultural University,CN,2145,I140221134
+0.29013,Hubei University of Chinese Medicine,CN,914,I205016115
+0.28993,Hunan Agricultural University,CN,1784,I52180223
+0.28984,King George's Medical University,IN,959,I280994
+0.28966,University of Health and Rehabilitation Sciences,CN,1011,I4405280210
+0.2894,Beijing Information Science & Technology University,CN,1071,I78675632
+0.28937,Air Force Medical University,CN,3184,I9916479
+0.28919,Shanghai University of Finance and Economics,CN,966,I181679659
+0.28895,Guangzhou University of Chinese Medicine,CN,3010,I117532281
+0.28895,Hubei University of Medicine,CN,1221,I1285929390
+0.28893,Fujian University of Traditional Chinese Medicine,CN,1067,I118783713
+0.28883,National Institute of Technology Warangal,IN,946,I121750182
+0.28845,University of Science and Technology Liaoning,CN,1272,I114117164
+0.28833,Shandong University of Finance and Economics,CN,674,I59483232
+0.28796,Aditya University,IN,1093,I4405262389
+0.28761,Guangxi University of Chinese Medicine,CN,861,I4210113348
+0.28755,University of International Business and Economics,CN,755,I146563203
+0.28714,Anhui University of Traditional Chinese Medicine,CN,1249,I253932293
+0.28707,Guilin Medical University,CN,881,I176134282
+0.2867,Universiti Teknologi Petronas,MY,846,I203899302
+0.28668,Université de technologie de belfort-montbéliard,FR,577,I37553959
+0.28654,Ho Chi Minh City University of Technology and Engineering,VN,555,I4210148201
+0.28619,Qingdao University of Technology,CN,2016,I44468530
+0.28618,Beijing Jiaotong University,CN,4672,I21193070
+0.28577,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,12971,I200296433
+0.28566,Capital University of Economics and Business,CN,732,I90259746
+0.28555,Muhimbili University of Health and Allied Sciences,TZ,776,I154840374
+0.28547,Nanjing Medical University,CN,6551,I83519826
+0.2851,Tzu Chi University,TW,677,I189772984
+0.28505,Nanjing Institute of Technology,CN,1105,I2799736854
+0.2849,Wuhan Textile University,CN,1796,I4210119942
+0.28488,Medical University of Sofia,BG,734,I30147112
+0.28468,University of Agriculture Faisalabad,PK,1358,I61623833
+0.28404,University of Economics Ho Chi Minh City,VN,622,I181727666
+0.28399,Zhejiang Chinese Medical University,CN,4467,I114539943
+0.28397,Afyonkarahisar Sağlık Bilimleri Üniversitesi,TR,528,I4387154071
+0.28382,Hebei University of Technology,CN,3603,I184843921
+0.28377,Batterjee Medical College,SA,545,I4400600919
+0.28358,Chang'an University,CN,4066,I25355098
+0.28319,Xijing University,CN,656,I4210162994
+0.28295,University of Life Sciences in Lublin,PL,603,I158552681
+0.28277,Fukushima Medical University,JP,1006,I130830085
+0.28269,University of Medicine and Pharmacy of Craiova,RO,524,I28109999
+0.28215,Harbin Engineering University,CN,4908,I151727225
+0.28153,Beijing University of Chemical Technology,CN,4184,I75390827
+0.28137,Jiangxi University of Science and Technology,CN,1782,I4510145
+0.28132,East China Jiaotong University,CN,1416,I13985625
+0.28117,AMET University,IN,517,I34628043
+0.28115,University of Medicine and Pharmacy at Ho Chi Minh City,VN,953,I2802508454
+0.28115,Hunan University of Traditional Chinese Medicine,CN,1191,I14992734
+0.28114,Hebei Medical University,CN,1667,I111381250
+0.28091,Jilin Jianzhu University,CN,530,I4210086659
+0.28076,Southern Medical University,CN,7883,I58200834
+0.28048,Medical University of Lublin,PL,1231,I121032520
+0.28042,Fujian Medical University,CN,5504,I129708740
+0.28029,Khulna University of Engineering and Technology,BD,687,I1307585291
+0.28028,North University of China,CN,2614,I135714990
+0.28005,Medizinische Hochschule Brandenburg Theodor Fontane,DE,589,I4210145679
+0.27996,Changzhou University,CN,2413,I4210153482
+0.27988,Tianjin Medical University,CN,2347,I5740404
+0.27987,University of Business and Technology,SA,618,I4210165529
+0.2796,Hubei University of Automotive Technology,CN,764,I4210126203
+0.27952,Post Graduate Institute of Medical Education and Research,IN,2304,I45294948
+0.27945,Lanzhou University of Technology,CN,3062,I22716506
+0.27884,"China University of Petroleum, East China",CN,5504,I4210162190
+0.27858,Eulji University,KR,624,I21028721
+0.27853,Qiqihar University,CN,723,I111971639
+0.27814,Qingdao Agricultural University,CN,1468,I146773158
+0.27749,Weill Cornell Medical College in Qatar,QA,527,I4210152471
+0.27735,Second Military Medical University,CN,2303,I177933477
+0.27726,Army Medical University,CN,3136,I151075929
+0.27647,Iuliu Hațieganu University of Medicine and Pharmacy,RO,1115,I208470662
+0.27646,North China Electric Power University,CN,4632,I153473198
+0.27614,Paracelsus Medical University,AT,1242,I27945538
+0.27592,Medical University of Graz,AT,1824,I202276237
+0.27586,New York Medical College,US,1190,I181190671
+0.27565,Harbin University of Commerce,CN,597,I41208885
+0.27555,Shanghai Dianji University,CN,748,I4210156189
+0.27552,Medical University Plovdiv,BG,534,I2801117330
+0.27548,University of Science and Technology Beijing,CN,8103,I92403157
+0.27518,China University of Mining and Technology - Beijing,CN,2995,I4399598474
+0.27507,Hangzhou Medical College,CN,1992,I4210165441
+0.27494,Shandong Medical and Pharmaceutical University,CN,735,I134841294
+0.27426,University of Biskra,DZ,512,I206961696
+0.27415,Nanjing Tech University,CN,5255,I134687103
+0.27375,Nagoya Institute of Technology,JP,502,I197274945
+0.27367,Beijing University of Civil Engineering and Architecture,CN,1300,I62853816
+0.2729,Hunan Institute of Engineering,CN,609,I27688046
+0.27237,Mohammed Bin Rashid University of Medicine and Health Sciences,AE,584,I4210108087
+0.27227,Taiyuan University of Technology,CN,4758,I9086337
+0.27207,Hanbat National University,KR,512,I145808223
+0.27142,Gansu University of Traditional Chinese Medicine,CN,1031,I4210092839
+0.27132,Inner Mongolia University of Technology,CN,1496,I55654194
+0.27103,"Christian Medical College, Vellore",IN,940,I172917736
+0.27099,Carol Davila University of Medicine and Pharmacy,RO,2227,I162051807
+0.2706,Henan University of Chinese Medicine,CN,1243,I160354188
+0.27028,Nanjing University of Chinese Medicine,CN,3873,I131434179
+0.2701,Zhengzhou University of Aeronautics,CN,611,I192868223
+0.26997,University of Technology - Iraq,IQ,1082,I171256487
+0.26909,Sağlık Bilimleri Üniversitesi,TR,7289,I4210128276
+0.26902,Xidian University,CN,5791,I149594827
+0.26888,Central European Institute of Technology,CZ,514,I1310815967
+0.26821,Shandong Jiaotong University,CN,631,I4210099312
+0.268,International University of Health and Welfare,JP,807,I79072001
+0.26768,Qingdao University of Science and Technology,CN,3059,I143413998
+0.26759,Shanghai University of Traditional Chinese Medicine,CN,2838,I4210098460
+0.2675,Khyber Medical University,PK,795,I24542750
+0.26737,Beijing University of Chinese Medicine,CN,2690,I17747738
+0.26711,Shoolini University,IN,541,I4210133311
+0.26707,Shaanxi University of Chinese Medicine,CN,833,I75920027
+0.26696,Nanjing University of Aeronautics and Astronautics,CN,6536,I9842412
+0.26668,Sri Sivasubramaniya Nadar College of Engineering,IN,565,I916357946
+0.26664,Poznan University of Medical Sciences,PL,1629,I120230055
+0.26628,Quzhou University,CN,503,I4210123686
+0.2662,Medical University of Lodz,PL,1392,I4210122071
+0.26603,University of Veterinary Medicine Vienna,AT,626,I150540706
+0.26561,Great Bay University,CN,680,I4396570619
+0.26559,Zhongyuan University of Technology,CN,930,I132586189
+0.2655,Chongqing University of Science and Technology,CN,1181,I168337820
+0.26537,Singapore University of Technology and Design,SG,657,I152815399
+0.26536,Copenhagen Business School,DK,506,I180519160
+0.26501,St. George's University,GD,581,I133879957
+0.2647,Tianjin University of Traditional Chinese Medicine,CN,1375,I12411659
+0.26446,Tiangong University,CN,2426,I198091727
+0.26426,Southwest Petroleum University,CN,3331,I165745306
+0.26421,Capital Medical University,CN,12701,I183519381
+0.26419,Rajiv Gandhi University of Health Sciences,IN,501,I286135121
+0.26397,Dongbei University of Finance and Economics,CN,607,I130480701
+0.26378,Easwari Engineering College,IN,620,I4404532908
+0.26354,West Bengal University of Health Sciences,IN,963,I226431899
+0.26203,Fujita Health University,JP,1028,I145673806
+0.26199,Medical University of Silesia,PL,1698,I166182418
+0.26192,SHOWA Medical University,JP,870,I119182057
+0.2616,National Institute Of Technology Silchar,IN,612,I151903974
+0.2616,Jawaharlal Institute of Post Graduate Medical Education and Research,IN,971,I61923386
+0.26128,Navarre Institute of Health Research,ES,770,I4210112085
+0.26043,Anhui University of Technology,CN,1775,I92178344
+0.26017,Dr D Y Patil Dental College & Hospital,IN,624,I4210162544
+0.25994,Guizhou University of Traditional Chinese Medicine,CN,803,I110640572
+0.25968,Hamamatsu University School of Medicine,JP,782,I3123035732
+0.25936,Hanoi Medical University,VN,690,I189643551
+0.25868,Jilin Agricultural University,CN,1687,I4210152006
+0.25798,Victor Babeș University of Medicine and Pharmacy Timișoara,RO,1204,I4210088791
+0.25797,Innsbruck Medical University,AT,1717,I143397708
+0.25768,Kumoh National Institute of Technology,KR,514,I113409471
+0.25765,Northeast Agricultural University,CN,2662,I169572211
+0.2573,China Academy of Chinese Medical Sciences,CN,2751,I4210141683
+0.25687,Jichi Medical University,JP,1027,I146500386
+0.25651,Rockefeller University,US,576,I83399316
+0.25622,"University of Chemistry and Technology, Prague",CZ,886,I9073902
+0.25611,Changchun University of Technology,CN,1127,I4385474403
+0.25546,Changchun University of Science and Technology,CN,1885,I106645853
+0.25503,University of Veterinary and Animal Sciences,PK,571,I79839403
+0.25479,Taiyuan University of Science and Technology,CN,1392,I46305995
+0.25462,All India Institute of Medical Sciences Jodhpur,IN,778,I216021267
+0.25424,Lublin University of Technology,PL,576,I8264552
+0.25375,Medical University of Białystok,PL,1083,I146122375
+0.25365,Pomeranian Medical University,PL,738,I79833322
+0.25275,CHA University,KR,846,I4210148737
+0.25275,Liaoning Technical University,CN,1325,I176808543
+0.2527,Xi’an University of Posts and Telecommunications,CN,967,I4210136859
+0.2523,All India Institute of Medical Sciences Bhubaneswar,IN,750,I4210117092
+0.25212,Shanxi Agricultural University,CN,1645,I119868032
+0.25116,Changchun University of Chinese Medicine,CN,1061,I4210128075
+0.25042,Shandong Agricultural University,CN,2247,I74485261
+0.24972,All India Institute of Medical Sciences Bhopal,IN,639,I4210106490
+0.24971,Dalian Medical University,CN,1375,I191996457
+0.24912,Xi'an Shiyou University,CN,1343,I181903023
+0.24833,China Pharmaceutical University,CN,2567,I161716053
+0.24694,Ming Chi University of Technology,TW,717,I12213908
+0.24633,Xinjiang Institute of Engineering,CN,550,I4210111575
+0.24567,PLA Information Engineering University,CN,794,I169689159
+0.24551,National University of Science and Technology,RU,563,I12003341
+0.24534,Al Noor University College,IQ,502,I4388482653
+0.24496,Harbin University of Science and Technology,CN,1995,I100188998
+0.24477,Xi'an University of Architecture and Technology,CN,3079,I148099405
+0.24474,Tokyo Medical University,JP,712,I158929114
+0.24434,Gansu Agricultural University,CN,1510,I16295237
+0.24431,University of Occupational and Environmental Health Japan,JP,570,I188700360
+0.24393,Xi'an Technological University,CN,1120,I4210110558
+0.24314,Shenyang Agricultural University,CN,1448,I135836153
+0.24192,Dow University of Health Sciences,PK,1432,I39727005
+0.24117,Osaka Medical and Pharmaceutical University,JP,641,I205143321
+0.2411,Vishwakarma Institute of Technology,IN,525,I4405261743
+0.24078,Beijing University of Posts and Telecommunications,CN,3603,I139759216
+0.24006,University of Warith Al-Anbiyaa,IQ,545,I4392021143
+0.23981,Civil Aviation University of China,CN,822,I28813325
+0.23975,Naval University of Engineering,CN,1117,I2800710378
+0.23958,Bohai University,CN,741,I97009856
+0.23929,Pirogov Russian National Research Medical University,RU,590,I337778094
+0.23859,Liaoning University of Traditional Chinese Medicine,CN,572,I2800959905
+0.23808,Jinnah Sindh Medical University,PK,742,I2801518632
+0.23694,Yunnan Agricultural University,CN,1567,I195019228
+0.23544,Bezmiâlem Vakıf Üniversitesi,TR,658,I3125175737
+0.23515,Yunnan University of Traditional Chinese Medicine,CN,721,I46975222
+0.234,Shenyang Jianzhu University,CN,905,I83714178
+0.23215,Kansai Medical University,JP,738,I126884977
+0.23088,Bangladesh Agricultural University,BD,893,I24057909
+0.23006,Shenyang Ligong University,CN,699,I116036724
+0.22992,Babol Noshirvani University of Technology,IR,500,I84248293
+0.22807,Arts et Métiers,FR,850,I190861549
+0.22783,Saitama Medical University,JP,605,I8588240
+0.22754,"China University of Petroleum, Beijing",CN,4366,I204553293
+0.22748,Kyorin University,JP,590,I190930483
+0.22687,Vita-Salute San Raffaele University,IT,2501,I154387261
+0.22666,Shanghai University of Electric Power,CN,1044,I23632641
+0.22634,Govind Ballabh Pant University of Agriculture and Technology,IN,577,I252758333
+0.22589,Shenyang University of Technology,CN,1767,I157507598
+0.22541,Nanchang Hangkong University,CN,1062,I927504317
+0.22486,Heilongjiang Bayi Agricultural University,CN,569,I4210124184
+0.22425,Montanuniversität Leoben,AT,616,I182712176
+0.22323,Northeast Petroleum University,CN,1317,I921716337
+0.22263,Dalian Polytechnic University,CN,1509,I88372448
+0.22224,Wakayama Medical University,JP,603,I190805021
+0.22217,Heilongjiang University of Chinese Medicine,CN,1301,I192327786
+0.22152,Allama Iqbal Medical College,PK,535,I205173300
+0.22081,Liaoning Shihua University,CN,759,I166846921
+0.2204,Aichi Medical University,JP,679,I16528096
+0.22031,Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir,IN,805,I1306687154
+0.22022,Nara Medical University,JP,764,I64926303
+0.21983,Shiga University of Medical Science,JP,542,I160046202
+0.21893,Jikei University School of Medicine,JP,1215,I115498069
+0.21814,Shijiazhuang Tiedao University,CN,989,I90090648
+0.21799,Dalian Jiaotong University,CN,838,I7350606
+0.21652,Shenyang Aerospace University,CN,1021,I125904092
+0.21563,Kyoto Prefectural University of Medicine,JP,927,I40677808
+0.21493,PLA Rocket Force University of Engineering,CN,748,I2801618472
+0.21473,Kurume University,JP,696,I105296287
+0.21265,St. Marianna University School of Medicine,JP,665,I163917720
+0.21226,PLA Army Engineering University,CN,820,I4210163363
+0.21065,Liaquat University of Medical & Health Sciences,PK,610,I1318157472
+0.20987,Tokyo Women's Medical University,JP,711,I4210136522
+0.20941,The Affiliated Hospital to Changchun University of Chinese Medicine,CN,530,I4210141161
+0.20932,Shenyang University of Chemical Technology,CN,951,I48780066
+0.20881,Shenyang Pharmaceutical University,CN,1390,I103890011
+0.20778,Sapporo Medical University,JP,654,I141882310
+0.20599,Northeast Electric Power University,CN,1337,I179060312
+0.20316,Odisha University of Agriculture and Technology,IN,532,I13567498
+0.20301,King Edward Medical University,PK,826,I142016965
+0.2015,Punjab Agricultural University,IN,978,I899646
+0.19792,Humanitas University,IT,2049,I1339471597
+0.1976,Hyogo Medical University,JP,714,I137459256
+0.19416,Kerala Agricultural University,IN,605,I54021868
+0.1936,Air Force Engineering University,CN,918,I4210104252
+0.18968,Central Agricultural University,IN,516,I76253773
+0.18609,Nippon Medical School,JP,755,I80188885
+0.18509,Liaoning University of Technology,CN,595,I2898894
+0.18337,Chaudhary Charan Singh Haryana Agricultural University,IN,699,I24927338
+0.183,Tamil Nadu Agricultural University,IN,1260,I134900695
+0.17766,Institute of Chemical Technology,IN,602,I167751958
+0.17549,Institute of Cancer Research,GB,848,I142947616
+0.16405,Shandong Academy of Agricultural Sciences,CN,780,I4210106325
+0.1334,"University of Agricultural Sciences, Bangalore",IN,551,I199921877
+0.12951,Professor Jayashankar Telangana Agricultural University,IN,579,I4210092736
+0.11863,Indira Gandhi Agricultural University,IN,582,I20632288

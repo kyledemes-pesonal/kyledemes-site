@@ -1,0 +1,241 @@
+subfield_id,subfield,papers_2026
+1100,General Agricultural and Biological Sciences,6
+1102,Agronomy and Crop Science,6
+1103,Animal Science and Zoology,65
+1104,Aquatic Science,42
+1105,"Ecology, Evolution, Behavior and Systematics",72
+1106,Food Science,43
+1107,Forestry,34
+1109,Insect Science,14
+1110,Plant Science,142
+1111,Soil Science,31
+1202,History,8
+1203,Language and Linguistics,22
+1204,Archeology (arts and humanities),10
+1205,Classics,1
+1206,Conservation,5
+1207,History and Philosophy of Science,13
+1208,Literature and Literary Theory,8
+1209,Museology,2
+1210,Music,3
+1211,Philosophy,25
+1212,Religious studies,3
+1213,Visual Arts and Performing Arts,16
+1302,Aging,2
+1303,Biochemistry,5
+1304,Biophysics,18
+1306,Cancer Research,89
+1307,Cell Biology,38
+1308,Clinical Biochemistry,6
+1309,Developmental Biology,4
+1310,Endocrinology,1
+1311,Genetics,145
+1312,Molecular Biology,309
+1313,Molecular Medicine,1
+1314,Physiology,1
+1315,Structural Biology,18
+1402,Accounting,4
+1405,Management of Technology and Innovation,7
+1406,Marketing,16
+1407,Organizational Behavior and Human Resource Management,13
+1408,Strategy and Management,22
+1409,"Tourism, Leisure and Hospitality Management",8
+1410,Industrial relations,1
+1503,Catalysis,9
+1506,Filtration and Separation,12
+1507,Fluid Flow and Transfer Processes,31
+1508,Process Chemistry and Technology,14
+1602,Analytical Chemistry,17
+1603,Electrochemistry,1
+1604,Inorganic Chemistry,11
+1605,Organic Chemistry,47
+1606,Physical and Theoretical Chemistry,12
+1607,Spectroscopy,25
+1702,Artificial Intelligence,131
+1703,Computational Theory and Mathematics,28
+1704,Computer Graphics and Computer-Aided Design,18
+1705,Computer Networks and Communications,42
+1706,Computer Science Applications,8
+1707,Computer Vision and Pattern Recognition,78
+1708,Hardware and Architecture,1
+1709,Human-Computer Interaction,17
+1710,Information Systems,35
+1711,Signal Processing,6
+1712,Software,8
+1800,General Decision Sciences,5
+1802,Information Systems and Management,2
+1803,Management Science and Operations Research,47
+1804,"Statistics, Probability and Uncertainty",24
+1902,Atmospheric Science,53
+1904,Earth-Surface Processes,16
+1906,Geochemistry and Petrology,55
+1907,Geology,7
+1908,Geophysics,20
+1910,Oceanography,45
+1911,Paleontology,7
+1912,Space and Planetary Science,11
+2000,"General Economics, Econometrics and Finance",16
+2002,Economics and Econometrics,86
+2003,Finance,20
+2100,General Energy,2
+2102,Energy Engineering and Power Technology,4
+2103,Fuel Technology,16
+2104,Nuclear Energy and Engineering,2
+2105,"Renewable Energy, Sustainability and the Environment",30
+2202,Aerospace Engineering,32
+2203,Automotive Engineering,5
+2204,Biomedical Engineering,114
+2205,Civil and Structural Engineering,150
+2206,Computational Mechanics,27
+2207,Control and Systems Engineering,43
+2208,Electrical and Electronic Engineering,128
+2209,Industrial and Manufacturing Engineering,16
+2210,Mechanical Engineering,72
+2211,Mechanics of Materials,28
+2212,Ocean Engineering,7
+2213,"Safety, Risk, Reliability and Quality",33
+2215,Building and Construction,67
+2216,Architecture,4
+2302,Ecological Modeling,18
+2303,Ecology,188
+2304,Environmental Chemistry,20
+2305,Environmental Engineering,53
+2306,Global and Planetary Change,126
+2307,"Health, Toxicology and Mutagenesis",94
+2308,"Management, Monitoring, Policy and Law",54
+2309,Nature and Landscape Conservation,57
+2310,Pollution,36
+2311,Waste Management and Disposal,8
+2312,Water Science and Technology,46
+2402,Applied Microbiology and Biotechnology,9
+2403,Immunology,83
+2404,Microbiology,19
+2405,Parasitology,28
+2406,Virology,19
+2500,General Materials Science,3
+2502,Biomaterials,72
+2503,Ceramics and Composites,1
+2504,"Electronic, Optical and Magnetic Materials",18
+2505,Materials Chemistry,84
+2506,Metals and Alloys,28
+2507,Polymers and Plastics,24
+2508,"Surfaces, Coatings and Films",11
+2602,Algebra and Number Theory,7
+2604,Applied Mathematics,42
+2605,Computational Mathematics,4
+2607,Discrete Mathematics and Combinatorics,15
+2608,Geometry and Topology,16
+2610,Mathematical Physics,18
+2611,Modeling and Simulation,20
+2612,Numerical Analysis,6
+2613,Statistics and Probability,49
+2614,Theoretical Computer Science,2
+2702,Anatomy,2
+2703,Anesthesiology and Pain Medicine,44
+2704,Biochemistry (medical),1
+2705,Cardiology and Cardiovascular Medicine,340
+2706,Critical Care and Intensive Care Medicine,66
+2707,Complementary and alternative medicine,6
+2708,Dermatology,139
+2711,Emergency Medicine,53
+2712,"Endocrinology, Diabetes and Metabolism",124
+2713,Epidemiology,173
+2714,Family Practice,21
+2715,Gastroenterology,60
+2716,Genetics (clinical),21
+2717,Geriatrics and Gerontology,60
+2718,Health Informatics,88
+2720,Hematology,128
+2721,Hepatology,32
+2723,Immunology and Allergy,32
+2724,Internal Medicine,39
+2725,Infectious Diseases,186
+2726,Microbiology (medical),13
+2727,Nephrology,90
+2728,Clinical Neurology,365
+2729,Obstetrics and Gynecology,79
+2730,Oncology,212
+2731,Ophthalmology,84
+2732,Orthopedics and Sports Medicine,70
+2733,Otorhinolaryngology,17
+2734,Pathology and Forensic Medicine,42
+2735,"Pediatrics, Perinatology and Child Health",119
+2736,Pharmacology (medical),44
+2737,Physiology (medical),118
+2738,Psychiatry and Mental health,174
+2739,"Public Health, Environmental and Occupational Health",537
+2740,Pulmonary and Respiratory Medicine,211
+2741,"Radiology, Nuclear Medicine and Imaging",152
+2742,Rehabilitation,38
+2743,Reproductive Medicine,33
+2745,Rheumatology,61
+2746,Surgery,278
+2747,Transplantation,30
+2748,Urology,60
+2802,Behavioral Neuroscience,5
+2803,Biological Psychiatry,8
+2804,Cellular and Molecular Neuroscience,58
+2805,Cognitive Neuroscience,89
+2806,Developmental Neuroscience,9
+2807,Endocrine and Autonomic Systems,13
+2808,Neurology,54
+2809,Sensory Systems,10
+2910,"Issues, ethics and legal aspects",4
+2911,Leadership and Management,5
+2916,Nutrition and Dietetics,54
+2922,Research and Theory,17
+3002,Drug Discovery,8
+3003,Pharmaceutical Science,11
+3004,Pharmacology,10
+3005,Toxicology,31
+3102,Acoustics and Ultrasonics,3
+3103,Astronomy and Astrophysics,216
+3104,Condensed Matter Physics,48
+3105,Instrumentation,7
+3106,Nuclear and High Energy Physics,125
+3107,"Atomic and Molecular Physics, and Optics",57
+3108,Radiation,25
+3109,Statistical and Nonlinear Physics,18
+3200,General Psychology,1
+3202,Applied Psychology,19
+3203,Clinical Psychology,191
+3204,Developmental and Educational Psychology,86
+3205,Experimental and Cognitive Psychology,47
+3206,Neuropsychology and Physiological Psychology,1
+3207,Social Psychology,97
+3300,General Social Sciences,4
+3302,Archeology,15
+3303,Development,10
+3304,Education,239
+3305,"Geography, Planning and Development",13
+3306,Health,123
+3307,Human Factors and Ergonomics,3
+3308,Law,39
+3309,Library and Information Sciences,28
+3310,Linguistics and Language,29
+3311,Safety Research,6
+3312,Sociology and Political Science,270
+3313,Transportation,33
+3314,Anthropology,26
+3315,Communication,19
+3316,Cultural Studies,17
+3317,Demography,11
+3318,Gender Studies,66
+3319,Life-span and Life-course Studies,3
+3320,Political Science and International Relations,38
+3321,Public Administration,15
+3322,Urban Studies,45
+3404,Small Animals,6
+3500,General Dentistry,25
+3504,Oral Surgery,28
+3505,Orthodontics,6
+3506,Periodontics,6
+3600,General Health Professions,162
+3604,Emergency Medical Services,5
+3605,Health Information Management,17
+3607,Medical Laboratory Technology,7
+3608,Medical Terminology,1
+3609,Occupational Therapy,18
+3611,Pharmacy,13
+3612,"Physical Therapy, Sports Therapy and Rehabilitation",40
+3616,Speech and Hearing,10

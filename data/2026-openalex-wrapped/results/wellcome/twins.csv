@@ -1,0 +1,152 @@
+overlap,funder,research_awards,funder_id
+0.6872,National Institutes of Health,40136,F4320332161
+0.68633,Medical Research Council,3978,F4320334626
+0.66141,Canadian Institutes of Health Research,11608,F4320334506
+0.62469,National Health and Medical Research Council,715,F4320334705
+0.58139,Japan Agency for Medical Research and Development,3572,F4320311405
+0.57896,Eunice Kennedy Shriver National Institute of Child Health and Human Development,2412,F4320337611
+0.54711,Vetenskapsrådet,5055,F4320322581
+0.5381,Danmarks Frie Forskningsfond,1589,F4320322928
+0.53574,Instituto de Salud Carlos III,3083,F4320334923
+0.51656,Indian Council of Medical Research,537,F4320320720
+0.51416,Canada Research Chairs,1560,F4320320994
+0.51319,"Ministry of Health, Labour and Welfare",1217,F4320321945
+0.51222,Fonds de recherche du Québec,3512,F4320331165
+0.51119,"Department of Health and Aged Care, Australian Government",1332,F4320322220
+0.51078,"Office of the President, University of California",636,F4320333677
+0.50106,Novo Nordisk Fonden,1942,F4320325957
+0.49922,Medical Research Future Fund,1164,F4906014721
+0.49882,Takeda Science Foundation,2241,F4320309807
+0.49165,National Institute of Allergy and Infectious Diseases,5709,F4320337355
+0.48443,U.S. Department of Veterans Affairs,4144,F4320306127
+0.48399,Fonds Wetenschappelijk Onderzoek,7048,F4320321730
+0.47752,Japan Society for the Promotion of Science,148745,F4320334764
+0.47672,Agence Nationale de la Recherche,11177,F4320320883
+0.47392,National Institute for Health and Care Research,4335,F4320319990
+0.47011,American Heart Association,4791,F4320306230
+0.46777,Bill and Melinda Gates Foundation,3909,F4320306137
+0.46523,National Institute on Aging,4224,F4320337337
+0.46465,National Institute of General Medical Sciences,4495,F4320337354
+0.46343,Biotechnology and Biological Sciences Research Council,4314,F4320334629
+0.46243,Institut National Du Cancer,609,F4320323807
+0.45982,Health Research Council of New Zealand,1041,F4320334749
+0.45514,Patient-Centered Outcomes Research Institute,725,F4320308927
+0.45245,HORIZON EUROPE European Research Council,5512,F4320338453
+0.45234,National Institute on Minority Health and Health Disparities,653,F4320337534
+0.45047,ZonMw,6202,F4320321007
+0.44828,Canada Foundation for Innovation,1712,F4320320995
+0.44689,Naito Foundation,529,F4320309785
+0.44077,National Institute of Mental Health,2692,F4320337346
+0.43617,National Institute of Diabetes and Digestive and Kidney Diseases,2836,F4320337357
+0.4353,Deutsche Forschungsgemeinschaft,11791,F4320320879
+0.43085,Natural Science Foundation of Hunan Province,8985,F4320322843
+0.43057,"National Heart, Lung, and Blood Institute",4683,F4320337338
+0.42645,Fundação de Amparo à Pesquisa do Estado de São Paulo,9687,F4320320997
+0.42546,Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung,12341,F4320320924
+0.42391,Israel Science Foundation,3294,F4320322252
+0.42314,Vlaamse regering,9057,F4320327336
+0.42183,National Institute of Environmental Health Sciences,878,F4320337361
+0.42059,National Institute on Drug Abuse,1890,F4320337347
+0.41705,Fundação para a Ciência e a Tecnologia,11050,F4320334779
+0.41661,National Cancer Institute,6458,F4320337351
+0.41244,Austrian Science Fund,3685,F4320321181
+0.41179,Mochida Memorial Foundation for Medical and Pharmaceutical Research,577,F4320323467
+0.40719,Irish Research Council,1412,F4320321056
+0.40449,Natural Science Foundation of Guangdong Province,6620,F4320321921
+0.40268,Cancer Prevention and Research Institute of Texas,601,F4320308129
+0.40261,"Forskningsrådet om Hälsa, Arbetsliv och Välfärd",866,F4320324004
+0.40248,Natural Science Foundation of Beijing Municipality,2589,F4320322919
+0.39437,"Ministry of Science and Technology, Taiwan",13473,F4320322795
+0.39145,Nederlandse Organisatie voor Wetenschappelijk Onderzoek,10047,F4320321800
+0.39107,HORIZON EUROPE Marie Sklodowska-Curie Actions,8056,F4320338438
+0.39073,Arnold and Mabel Beckman Foundation,560,F4320306253
+0.3896,Natural Science Foundation of Shanghai,1644,F4320309612
+0.38899,National Institute of Neurological Disorders and Stroke,3568,F4320337359
+0.38787,Grantová Agentura České Republiky,2163,F4320321006
+0.38476,National Science and Technology Council,57272,F2461203286
+0.38357,Research Council of Finland,4253,F4320321108
+0.38345,Agencia Nacional de Investigación e Innovación,533,F4320310753
+0.38218,Congressionally Directed Medical Research Programs,4401,F4320338273
+0.35821,Vedecká Grantová Agentúra MŠVVaŠ SR a SAV,2407,F4320323641
+0.35601,Fundação de Amparo à Pesquisa do Estado de Minas Gerais,4447,F4320322980
+0.35592,Australian Research Council,5670,F4320334704
+0.35557,National Institute on Alcohol Abuse and Alcoholism,880,F4320337330
+0.35205,Lietuvos Mokslo Taryba,1173,F4320322689
+0.35111,Agency for Healthcare Research and Quality,1137,F4320332177
+0.34952,Volkswagen Foundation,945,F4320320882
+0.34753,Eesti Teadusagentuur,905,F4320321090
+0.34709,"Research Grants Council, University Grants Committee",5213,F4320321592
+0.3458,The Slovenian Research and Innovation Agency,2475,F4320322554
+0.3458,Natural Sciences and Engineering Research Council of Canada,38615,F4320334593
+0.34478,Science Foundation Ireland,1074,F4320320847
+0.34429,Ministère des Affaires Sociales et de la Santé,691,F4320322734
+0.3357,Sumitomo Foundation,664,F4320310657
+0.33325,Agencia Nacional de Investigación y Desarrollo,8158,F4320331146
+0.33249,Fondazione Umberto Veronesi,566,F4320322823
+0.33218,Economic and Social Research Council,3738,F4320334630
+0.33155,National Institute of Arthritis and Musculoskeletal and Skin Diseases,1104,F4320337362
+0.33068,Fonds de recherche du Québec – Nature et technologies,2815,F4320334841
+0.32855,Norges Forskningsråd,5750,F4320323299
+0.32843,Agentúra na Podporu Výskumu a Vývoja,625,F4320323251
+0.32794,Carlsbergfondet,1610,F4320321504
+0.32717,KWF Kankerbestrijding,532,F4320322777
+0.32374,U.S. Department of Defense,13835,F4320306078
+0.32144,National Institute of Dental and Craniofacial Research,786,F4320337365
+0.32064,Hrvatska Zaklada za Znanost,1284,F4320322674
+0.3167,"Ministerstvo Školství, Mládeže a Tělovýchovy",955,F4320321005
+0.30668,Alliance de recherche numérique du Canada,2687,F4320331257
+0.30617,Ministerstwo Edukacji i Nauki,2427,F4320322733
+0.30253,National Institute for Occupational Safety and Health,562,F4320337382
+0.30084,Türkiye Bilimsel ve Teknolojik Araştırma Kurumu,3205,F4320322626
+0.29646,European Commission,7662,F4320320300
+0.29243,National Institute of Biomedical Imaging and Bioengineering,761,F4320337363
+0.29175,Fondation ARC pour la Recherche sur le Cancer,700,F4320322361
+0.29034,International Development Research Centre,1449,F4320319949
+0.28828,Conquer Cancer Foundation,1205,F4320306239
+0.2877,HORIZON EUROPE European Innovation Council,1526,F4320338448
+0.28462,Compute Canada,636,F4320314000
+0.28242,Innovate UK,14748,F4320335087
+0.27847,Social Sciences and Humanities Research Council of Canada,14409,F4320334617
+0.2762,"Staatssekretariat für Bildung, Forschung und Innovation",2285,F4320335238
+0.27556,Research and Innovation Foundation,786,F4320330084
+0.27271,"Bundesministerium für Forschung, Technologie und Raumfahrt",31205,F4320321114
+0.25815,Alexander von Humboldt-Stiftung,3067,F4320308269
+0.25071,Engineering and Physical Sciences Research Council,12170,F4320334627
+0.24485,National Eye Institute,1137,F4320337350
+0.24213,National Science Foundation,51478,F4320306076
+0.2361,National Foundation for Science and Technology Development,1802,F4320309617
+0.22986,Alzheimer's Association,993,F4320306219
+0.22653,"Ministry of Business, Innovation and Employment",875,F4320321983
+0.2228,VINNOVA,5504,F4320321030
+0.22225,National Institute on Deafness and Other Communication Disorders,754,F4320337352
+0.2122,Narodowe Centrum Badań i Rozwoju,982,F4320335039
+0.21045,Svenska Forskningsrådet Formas,1729,F4320321033
+0.19166,Innovation and Technology Fund,926,F4320326427
+0.19166,Innovation and Technology Commission,926,F4320321920
+0.18188,Agentschap voor Innovatie door Wetenschap en Technologie,923,F4320321732
+0.17643,Technology Agency of the Czech Republic,1723,F4320315323
+0.17548,"Department for Environment, Food and Rural Affairs, UK Government",518,F4320319995
+0.17536,Arts and Humanities Research Council,3427,F4320334609
+0.17442,Business Finland,1922,F4320328501
+0.16934,Erasmus+,2936,F4320335551
+0.16928,Österreichische Forschungsförderungsgesellschaft,4066,F4320323031
+0.1672,Centro para el Desarrollo Tecnológico Industrial,2942,F4320321043
+0.16644,U.S. Department of Energy,2416,F4320306084
+0.15976,Ministerstvo Průmyslu a Obchodu,627,F4320322741
+0.15854,Natural Environment Research Council,2875,F4320334631
+0.15516,Bundesministerium für Ernährung und Landwirtschaft,1070,F4320323499
+0.15004,National Institute of Standards and Technology,548,F4320332178
+0.14567,Michael J. Fox Foundation for Parkinson's Research,573,F4320306136
+0.12342,National Endowment for the Humanities,2562,F4320306100
+0.11785,"Philippine Council for Agriculture, Aquatic and Natural Resources Research and Development",1243,F4320336119
+0.1171,William and Flora Hewlett Foundation,2427,F4320307873
+0.11434,Canadian Space Agency,734,F4320334436
+0.11382,Office of Science,3739,F4320332359
+0.09392,Generalitat Valenciana,4800,F4320321864
+0.08797,Iketani Science and Technology Foundation,1202,F4320325276
+0.07007,Science and Technology Facilities Council,2238,F4320334632
+0.06544,Energimyndigheten,1328,F4320322711
+0.06469,Bundesministerium für Wirtschaft und Energie,11970,F4320323803
+0.04681,Bundesministerium für Verkehr und Digitale Infrastruktur,2260,F4320310476
+0.03318,Agència de Gestió d'Ajuts Universitaris i de Recerca,2049,F4320334830
+0.01607,Agencia Estatal de Investigación,28835,F4320335598

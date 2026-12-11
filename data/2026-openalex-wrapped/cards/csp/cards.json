@@ -1,0 +1,464 @@
+[
+ {
+  "card": "01-cover",
+  "kind": "cover",
+  "kicker": "Your 2026 in research · publisher edition",
+  "name": "Canadian Science Publishing",
+  "hook": "1,994 papers in 23 journals this year. A new one every 4 hours 8 minutes.",
+  "spec_caption": "Your publishing spectrum · 252 subfields, one line each",
+  "cap_label": "15% of your papers",
+  "src": "summary.json: papers, journals, minutes_per_paper, twin.subfields"
+ },
+ {
+  "card": "02-home-turf",
+  "kind": "groups",
+  "kicker": "Home turf",
+  "hero": "21%",
+  "lead": "of Canada’s papers on fish ecology and management studies appeared in your journals this year: 44 of 210.",
+  "aside": [
+   "Across all fields:",
+   "0.8% of papers with an author at a Canadian institution appeared in your journals (915 of 112,347)."
+  ],
+  "groups": [
+   [
+    "Your share of Canadian papers, by topic",
+    [
+     [
+      "Fish ecology and management studies",
+      20.952,
+      "21.0% · 44 of 210"
+     ],
+     [
+      "Indigenous studies and ecology",
+      20.548,
+      "20.5% · 15 of 73"
+     ],
+     [
+      "Marine and fisheries research",
+      16.766000000000002,
+      "16.8% · 28 of 167"
+     ]
+    ]
+   ],
+   [
+    "By subfield",
+    [
+     [
+      "Aquatic science",
+      11.847000000000001,
+      "11.8% · 34 of 287"
+     ],
+     [
+      "Nature and landscape conservation",
+      9.677,
+      "9.7% · 51 of 527"
+     ],
+     [
+      "Agronomy and crop science",
+      6.3950000000000005,
+      "6.4% · 11 of 172"
+     ]
+    ]
+   ]
+  ],
+  "src": "summary.json: home_turf (also home_turf_topics.csv, home_turf_subfields.csv)"
+ },
+ {
+  "card": "03-world-stage",
+  "kind": "bars",
+  "kicker": "World stage",
+  "hero": "6.2%",
+  "lead": "of the world’s papers on Indigenous studies and ecology appeared in your journals this year: 19 of 304. That is about 210 times your usual share.",
+  "label": "Share of the world’s 2026 papers, by topic",
+  "note": "Your share of all papers: 0.03%.",
+  "rows": [
+   [
+    "Indigenous studies and ecology",
+    6.25,
+    "6.2% · 19 of 304"
+   ],
+   [
+    "Fish ecology and management studies",
+    3.743,
+    "3.7% · 81 of 2,164"
+   ],
+   [
+    "Geotechnical engineering and soil mechanics",
+    2.255,
+    "2.3% · 95 of 4,213"
+   ],
+   [
+    "Marine and fisheries research",
+    2.103,
+    "2.1% · 59 of 2,806"
+   ],
+   [
+    "Climate change and permafrost",
+    2.0060000000000002,
+    "2.0% · 19 of 947"
+   ],
+   [
+    "Soil and unsaturated flow",
+    1.8689999999999998,
+    "1.9% · 34 of 1,819"
+   ]
+  ],
+  "src": "summary.json: world_stage (also world_stage_topics.csv)"
+ },
+ {
+  "card": "04-open",
+  "kind": "cols",
+  "kicker": "Open access",
+  "hero": "45%",
+  "lead": "of this year’s papers are open access so far. Of your 2021 papers, 76% are.",
+  "note": "Gold, hybrid or diamond: 32.7%. Green, a repository copy only: 11.9%. Bronze, free to read with no open licence: 0.5%. Each paper is counted as it stands today. OpenAlex has yet to pick up most of the accepted manuscripts added to the University of Toronto’s repository since December 2024. With them, 2024 reads 65% and 2025 reads 69%.",
+  "items": [
+   [
+    "2014",
+    20.537,
+    "21%"
+   ],
+   [
+    "",
+    38.742,
+    ""
+   ],
+   [
+    "",
+    63.493,
+    ""
+   ],
+   [
+    "",
+    68.142,
+    ""
+   ],
+   [
+    "",
+    67.341,
+    ""
+   ],
+   [
+    "",
+    72.928,
+    ""
+   ],
+   [
+    "2020",
+    75.139,
+    ""
+   ],
+   [
+    "",
+    76.132,
+    "76%"
+   ],
+   [
+    "",
+    68.351,
+    ""
+   ],
+   [
+    "",
+    64.878,
+    ""
+   ],
+   [
+    "",
+    59.819,
+    ""
+   ],
+   [
+    "",
+    52.778000000000006,
+    ""
+   ],
+   [
+    "2026",
+    45.084999999999994,
+    "45%"
+   ]
+  ],
+  "src": "summary.json: open (counts by status are in open_access.csv)"
+ },
+ {
+  "card": "05-authors",
+  "kind": "bars",
+  "kicker": "Who writes for you",
+  "hero": "100",
+  "lead": "countries and territories had an author in your journals this year. 46% of papers have an author in Canada, and 20% have one in China.",
+  "label": "Papers, by country of their authors",
+  "rows": [
+   [
+    "Canada",
+    924,
+    "924"
+   ],
+   [
+    "China",
+    399,
+    "399"
+   ],
+   [
+    "United States",
+    390,
+    "390"
+   ],
+   [
+    "United Kingdom",
+    81,
+    "81"
+   ],
+   [
+    "India",
+    71,
+    "71"
+   ],
+   [
+    "Brazil",
+    63,
+    "63"
+   ]
+  ],
+  "src": "summary.json: authors; map from author_countries.csv"
+ },
+ {
+  "card": "06-contributor",
+  "kind": "stairs",
+  "kicker": "Longest run on record",
+  "hero": "76",
+  "unit": "years",
+  "lead": "Researchers at the University of British Columbia have published in your journals every year since at least 1951. This year: 101 papers.",
+  "label": "Unbroken runs of papers in your journals, by first year on record",
+  "note": "Most papers this year: the Government of Canada, 207. Before 2006, fewer than half of your papers carry an address in OpenAlex, so the start years mark gaps in the record more than history.",
+  "rows": [
+   [
+    1951,
+    "University of British Columbia",
+    ""
+   ],
+   [
+    1953,
+    "University of Toronto",
+    ""
+   ],
+   [
+    1953,
+    "University of Saskatchewan",
+    ""
+   ],
+   [
+    1954,
+    "Government of Canada",
+    ""
+   ],
+   [
+    1954,
+    "University of Alberta",
+    ""
+   ],
+   [
+    1954,
+    "University of Ottawa",
+    ""
+   ],
+   [
+    1954,
+    "McGill University",
+    ""
+   ],
+   [
+    1954,
+    "Western University",
+    ""
+   ],
+   [
+    1954,
+    "Queen's University",
+    ""
+   ],
+   [
+    1962,
+    "University of Guelph",
+    ""
+   ],
+   [
+    1962,
+    "University of Manitoba",
+    ""
+   ],
+   [
+    1962,
+    "University of Calgary",
+    ""
+   ]
+  ],
+  "src": "summary.json: contributors (also contributors.csv, addresses_by_year.csv)"
+ },
+ {
+  "card": "07-travelled",
+  "kind": "bars",
+  "kicker": "Where it travelled",
+  "hero": "200",
+  "lead": "countries and territories. That is where the authors of the 45,527 works that cited your journals this year are based.",
+  "label": "Citing works, by country of their authors",
+  "note": "All the way to the Faroe Islands (10 works) and the Falkland Islands (5). Counting citations to anything in your journals since 2016; 1,969 of the citing works list no country.",
+  "rows": [
+   [
+    "China",
+    11440,
+    "11,440"
+   ],
+   [
+    "United States",
+    7772,
+    "7,772"
+   ],
+   [
+    "Canada",
+    6053,
+    "6,053"
+   ],
+   [
+    "India",
+    2645,
+    "2,645"
+   ],
+   [
+    "United Kingdom",
+    2443,
+    "2,443"
+   ],
+   [
+    "Brazil",
+    1830,
+    "1,830"
+   ]
+  ],
+  "src": "summary.json: travelled; map from citing_countries.csv"
+ },
+ {
+  "card": "08-twin",
+  "kind": "mirror",
+  "kicker": "Your subject twin",
+  "hero": "51.1%",
+  "lead": "of your papers and theirs fall in the same subfields. Your closest match among the other 882 publishers is the publishing arm of Australia’s national science agency.",
+  "who": "CSIRO Publishing",
+  "cap_label": "15% of papers per subfield",
+  "then": "Next: MDPI 50.9% (a photo finish), Nature Portfolio 48.6%, Springer 48.4%, Elsevier 47.3%.",
+  "src": "summary.json: twin (the full ranking is in twins.csv)"
+ },
+ {
+  "card": "09-deep-cut",
+  "kind": "list",
+  "kicker": "Deep cut",
+  "hero": "1912",
+  "lead": "A paper on parasitic copepods from Nanaimo, British Columbia, was cited this year, 114 years after it appeared.",
+  "label": "More from the archive, cited in 2026",
+  "rows": [
+   [
+    1916,
+    "The commercial value of the kelp-beds of the Canadian Pacific coast",
+    "Contributions to Canadian Biology"
+   ],
+   [
+    1922,
+    "A study of the lumpfish (Cyclopterus lumpus)",
+    "Contributions to Canadian Biology"
+   ],
+   [
+    1924,
+    "The life history of the shad (Alosa sapidissima)",
+    "Contributions to Canadian Biology"
+   ],
+   [
+    1929,
+    "The discoloration of halibut",
+    "Canadian Journal of Research"
+   ]
+  ],
+  "src": "summary.json: archive (also archive_cited.csv)"
+ },
+ {
+  "card": "10-recap",
+  "kind": "recap",
+  "kicker": "Your 2026, wrapped",
+  "name": "Canadian Science Publishing",
+  "stats": [
+   [
+    "Papers",
+    "1,994",
+    "in 23 journals"
+   ],
+   [
+    "Home turf",
+    "21%",
+    "of Canada’s papers on fish ecology and management studies"
+   ],
+   [
+    "World stage",
+    "6.2%",
+    "of the world’s papers on Indigenous studies and ecology"
+   ],
+   [
+    "Open access",
+    "45%",
+    "so far, against 76% of your 2021 papers"
+   ],
+   [
+    "Authors from",
+    "100",
+    "countries and territories"
+   ],
+   [
+    "Subject twin",
+    "51.1%",
+    "CSIRO Publishing"
+   ]
+  ],
+  "foot": "Every number here is an OpenAlex query that anyone can open, check and rerun: kyledemes.com/notes/2026/openalex-wrapped",
+  "src": "the cards before this one"
+ },
+ {
+  "card": "11-how",
+  "kind": "method",
+  "headline": "Every number here is an OpenAlex query you can rerun.",
+  "intro": "“Papers” are articles and reviews published in 2026 in Canadian Science Publishing’s journals.",
+  "steps": [
+   [
+    "Home turf",
+    "2026 papers in any journal with an author at a Canadian institution: those in your journals ÷ all of them. 10+ in your journals."
+   ],
+   [
+    "World stage",
+    "Papers in your journals on a topic ÷ the world’s papers on it in any journal, 2026. Topics with 15+ of your papers."
+   ],
+   [
+    "Open access",
+    "Open access status gold, hybrid, diamond, green or bronze as it stands today, by publication year."
+   ],
+   [
+    "Who writes for you",
+    "Your 2026 papers, by country of their authors. Bigger dots, more papers."
+   ],
+   [
+    "Longest run on record",
+    "At least one paper in your journals with an address at the organization, every calendar year counting back from 2026. Counted, not read."
+   ],
+   [
+    "Where it travelled",
+    "Every 2026 work that cites something your journals have published since 2016, by country of its authors."
+   ],
+   [
+    "Subject twin",
+    "For each of 252 subfields, the smaller of the two shares of 2026 papers, added up. 883 publishers with 500+ papers."
+   ],
+   [
+    "Deep cut",
+    "Your journals’ papers, oldest first, keeping those cited at least once in 2026."
+   ]
+  ],
+  "repo": "kyledemes.com/notes/2026/openalex-wrapped",
+  "src": "settings.py: the thresholds"
+ }
+]

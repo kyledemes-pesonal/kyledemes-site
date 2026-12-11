@@ -1,0 +1,15 @@
+{
+ "pulled": "2026-12-10",
+ "year": 2026,
+ "world_papers": 3677620,
+ "world_papers_all_journals": 6586336,
+ "min_papers": 500,
+ "institutions_over_min": 4119,
+ "universities_over_min": 2371,
+ "university_countries": 109,
+ "small_team_cap": 15,
+ "publishers_over_min": 883,
+ "funders_over_min": 152,
+ "funders_over_min_before_the_topic_rule": 162,
+ "award_years": "2022-2026"
+}

@@ -1,0 +1,2105 @@
+topic_id,topic,papers_2021,papers_2022,papers_2023,papers_2024,papers_2025,papers_2026,world_papers_2026,share_of_world
+T10026,"Galaxies: Formation, Evolution, Phenomena",20,17,21,30,31,86,3821,0.02251
+T11636,Artificial Intelligence in Healthcare and Education,14,9,17,32,45,82,14268,0.00575
+T10172,Cardiac Valve Diseases and Treatments,46,55,59,40,66,78,5736,0.0136
+T10576,Opioid Use Disorder Treatment,85,75,81,75,87,73,2681,0.02723
+T10254,Innovations in Medical Education,67,70,70,65,70,70,7763,0.00902
+T10463,Pulsars and Gravitational Waves Research,39,39,35,41,36,61,2790,0.02186
+T10048,Particle physics theoretical and experimental studies,63,48,122,101,77,56,2589,0.02163
+T10352,Physical Activity and Health,56,48,53,57,68,56,5378,0.01041
+T10925,Spinal Cord Injury Research,54,50,42,63,64,56,1933,0.02897
+T10143,Chronic Obstructive Pulmonary Disease (COPD) Research,52,38,59,59,58,55,4082,0.01347
+T10009,Dementia and Cognitive Impairment Research,31,45,45,58,78,54,9735,0.00555
+T10137,Multiple Sclerosis Research Studies,41,39,37,34,47,54,4199,0.01286
+T10160,Seismic Performance and Analysis,47,60,69,61,52,54,4510,0.01197
+T10199,Wildlife Ecology and Conservation,44,42,40,54,51,46,2876,0.01599
+T10348,"Indigenous Health, Education, and Rights",33,39,48,43,60,46,1248,0.03686
+T10416,Traumatic Brain Injury Research,45,45,52,53,57,46,2121,0.02169
+T10001,Geological and Geochemical Analysis,42,47,45,54,51,45,5178,0.00869
+T10629,Health Policy Implementation Science,31,29,31,36,40,44,2651,0.0166
+T10066,Gut microbiota and health,39,28,43,48,26,41,10127,0.00405
+T10134,Inflammatory Bowel Disease,22,25,19,31,24,41,6314,0.00649
+T10543,Prostate Cancer Treatment and Research,58,47,41,32,39,41,2247,0.01825
+T10082,HIV/AIDS Research and Interventions,43,36,43,33,42,39,4047,0.00964
+T10156,"LGBTQ Health, Identity, and Policy",34,29,35,40,42,39,3152,0.01237
+T10837,Dermatology and Skin Diseases,7,15,16,28,28,39,3060,0.01275
+T10870,Interstitial Lung Diseases and Idiopathic Pulmonary Fibrosis,28,24,31,36,35,39,2726,0.01431
+T11395,Radiopharmaceutical Chemistry and Applications,30,25,27,37,35,38,2458,0.01546
+T11860,"HIV, Drug Use, Sexual Risk",45,49,42,41,34,38,669,0.0568
+T10854,Bipolar Disorder and Treatment,26,14,15,10,21,37,1303,0.0284
+T10043,Substance Abuse Treatment and Outcomes,17,26,24,27,26,36,3579,0.01006
+T10185,Lymphoma Diagnosis and Treatment,30,29,41,23,32,36,3067,0.01174
+T10190,Air Quality and Health Impacts,29,26,31,28,22,36,3988,0.00903
+T10005,Ecology and Vegetation Dynamics Studies,36,22,23,28,28,34,3496,0.00973
+T10218,Sepsis Diagnosis and Treatment,18,19,14,28,27,34,5101,0.00667
+T10227,Acute Ischemic Stroke Management,21,25,22,27,33,33,4723,0.00699
+T10645,Cardiac Arrest and Resuscitation,24,24,28,26,28,33,2307,0.0143
+T10692,Urban Green Space and Health,17,17,22,21,30,33,2429,0.01359
+T10273,IoT and Edge/Fog Computing,16,15,15,21,16,31,3470,0.00893
+T10372,Cardiac Imaging and Diagnostics,35,35,30,26,29,31,2496,0.01242
+T11056,Physiological and biochemical adaptations,27,48,36,39,26,31,1636,0.01895
+T10394,Lipoproteins and Cardiovascular Health,15,17,29,25,19,30,3175,0.00945
+T10202,Lung Cancer Diagnosis and Treatment,10,8,10,20,21,29,4583,0.00633
+T10230,Marine and fisheries research,58,50,42,35,38,29,2067,0.01403
+T10373,Renal Transplantation Outcomes and Treatments,12,16,15,9,13,29,2626,0.01104
+T10555,Fire effects on ecosystems,10,26,10,23,33,29,2193,0.01322
+T10610,Advanced Cellulose Research Studies,48,44,32,40,33,29,2159,0.01343
+T10833,Vaccine Coverage and Hesitancy,24,35,33,19,21,29,2825,0.01027
+T10012,Genetic diversity and population structure,33,35,22,35,30,28,3034,0.00923
+T10065,Atrial Fibrillation Management and Outcomes,48,28,40,26,27,28,4698,0.00596
+T10178,Cancer survivorship and care,32,28,21,26,33,28,4605,0.00608
+T10198,Heart Failure Treatment and Management,19,12,11,11,22,28,3954,0.00708
+T10484,Wood Treatment and Properties,18,12,23,16,20,28,1534,0.01825
+T10510,Stroke Rehabilitation and Recovery,23,21,23,20,25,28,3200,0.00875
+T10408,Chronic Kidney Disease and Diabetes,8,12,16,13,14,27,4324,0.00624
+T10634,Food Allergy and Anaphylaxis Research,32,21,25,30,18,27,1755,0.01538
+T11167,Hair Growth and Disorders,4,2,3,12,22,27,1873,0.01442
+T11029,Renal Diseases and Glomerulopathies,6,11,12,28,27,26,3540,0.00734
+T10023,Schizophrenia research and treatment,28,28,20,19,20,25,3714,0.00673
+T10118,SARS-CoV-2 and COVID-19 Research,57,78,58,41,34,25,2629,0.00951
+T10435,Environmental Impact and Sustainability,8,13,14,20,24,25,3367,0.00743
+T10912,Telemedicine and Telehealth Implementation,40,42,32,30,23,25,2766,0.00904
+T12422,Radiomics and Machine Learning in Medical Imaging,13,17,16,17,20,25,3978,0.00628
+T10086,Alzheimer's disease research and treatments,18,17,17,26,39,24,5564,0.00431
+T10177,Palliative Care and End-of-Life Issues,33,16,21,16,25,24,4624,0.00519
+T10668,Endometrial and Cervical Cancer Treatments,12,14,19,20,24,24,2746,0.00874
+T11189,Transplantation: Methods and Outcomes,8,7,4,5,15,24,2866,0.00837
+T10189,Anesthesia and Pain Management,11,11,11,14,17,23,5437,0.00423
+T10206,Meta-analysis and systematic reviews,20,16,15,22,28,23,1680,0.01369
+T10234,Obstructive Sleep Apnea Research,28,25,23,19,20,23,3112,0.00739
+T10290,Pregnancy and preeclampsia studies,23,17,22,12,19,23,3320,0.00693
+T10300,Congenital Heart Disease Studies,6,8,11,13,13,23,3455,0.00666
+T10560,Diabetes Management and Research,4,3,9,10,12,23,2732,0.00842
+T10600,Reproductive Health and Contraception,17,34,19,16,29,23,2418,0.00951
+T10665,Cystic Fibrosis Research Advances,16,23,29,13,22,23,2108,0.01091
+T10725,RNA Interference and Gene Delivery,14,13,13,20,23,23,2585,0.0089
+T10786,Maternal Mental Health During Pregnancy and Postpartum,20,29,24,24,21,23,2669,0.00862
+T10866,Nutritional Studies and Diet,9,23,13,11,21,23,2906,0.00791
+T11209,Cardiovascular and exercise physiology,34,31,28,40,34,23,2224,0.01034
+T10004,Soil Carbon and Nitrogen Dynamics,15,15,17,8,21,22,7756,0.00284
+T10370,Traffic and Road Safety,25,21,19,14,25,22,2723,0.00808
+T11305,"Amyloidosis: Diagnosis, Treatment, Outcomes",5,1,3,7,5,22,1711,0.01286
+T11464,Homelessness and Social Issues,17,15,20,23,15,22,1009,0.0218
+T10025,Black Holes and Theoretical Physics,24,21,16,6,18,21,3962,0.0053
+T10052,Medical Image Segmentation Techniques,11,10,20,16,17,21,4400,0.00477
+T10114,"Balance, Gait, and Falls Prevention",31,22,18,17,31,21,3455,0.00608
+T10298,Urban Transport and Accessibility,26,15,16,17,29,21,2415,0.0087
+T10401,Diabetes Treatment and Management,5,15,16,15,21,21,3674,0.00572
+T10458,Bladder and Urothelial Cancer Treatments,30,22,23,23,25,21,3168,0.00663
+T10496,Pharmaceutical Practices and Patient Outcomes,3,13,24,17,14,21,1898,0.01106
+T10550,Ovarian cancer diagnosis and treatment,13,23,17,13,14,21,2965,0.00708
+T10582,Ethics in Clinical Research,21,10,21,24,20,21,1806,0.01163
+T10659,Marine animal studies overview,14,9,18,18,20,21,1425,0.01474
+T10753,Microplastics and Plastic Pollution,9,11,19,27,14,21,8322,0.00252
+T11244,Climate Change and Health Impacts,8,12,12,22,21,21,2702,0.00777
+T11458,Reconfigurable Intelligent Surfaces and NOMA,9,18,11,18,9,21,2822,0.00744
+T11764,Evolution and Genetic Dynamics,16,23,17,17,14,21,921,0.0228
+T12108,Management of metastatic bone disease,8,9,6,6,20,21,556,0.03777
+T10051,Asthma and respiratory diseases,37,32,31,29,25,20,3856,0.00519
+T10272,Mental Health Treatment and Access,15,17,12,12,22,20,2386,0.00838
+T11368,Long-Term Effects of COVID-19,13,17,30,16,18,20,1856,0.01078
+T11879,Protist diversity and phylogeny,16,14,19,16,11,20,653,0.03063
+T11968,High Altitude and Hypoxia,16,18,12,13,17,20,799,0.02503
+T10037,Physics of Superconductivity and Magnetism,18,14,17,23,17,19,1939,0.0098
+T10041,COVID-19 Clinical Research Studies,64,44,35,27,16,19,1569,0.01211
+T10085,Parkinson's Disease Mechanisms and Treatments,22,14,19,20,21,19,5001,0.0038
+T10124,Prostate Cancer Diagnosis and Treatment,16,16,11,17,16,19,3338,0.00569
+T10146,Cervical Cancer and HPV Research,19,22,11,13,8,19,3575,0.00531
+T10269,Epigenetics and DNA Methylation,26,27,17,21,26,19,2535,0.0075
+T10291,Dialysis and Renal Disease Management,25,10,4,38,14,19,3360,0.00565
+T10319,"Conservation, Biodiversity, and Resource Management",31,21,39,12,19,19,1796,0.01058
+T10330,Hydrology and Watershed Management Studies,17,13,11,6,12,19,2400,0.00792
+T10414,Cannabis and Cannabinoid Research,29,30,35,17,17,19,2060,0.00922
+T10764,Privacy-Preserving Technologies in Data,7,5,8,7,16,19,5347,0.00355
+T10883,Ethics and Social Impacts of AI,5,3,4,13,11,19,5037,0.00377
+T11003,Disability Rights and Representation,4,5,5,6,14,19,1401,0.01356
+T11011,Frailty in Older Adults,16,12,5,13,18,19,3229,0.00588
+T11190,3D Printing in Biomedical Research,15,13,15,10,18,19,2202,0.00863
+T11266,Neuroinflammation and Neurodegeneration Mechanisms,24,18,18,19,10,19,2779,0.00684
+T11274,Botulinum Toxin and Related Neurological Disorders,10,5,12,15,24,19,664,0.02861
+T11948,Machine Learning in Materials Science,13,12,10,9,11,19,5268,0.00361
+T10039,"Stellar, planetary, and galactic studies",7,9,9,9,24,18,3938,0.00457
+T10076,Plant-Microbe Interactions and Immunity,19,15,15,13,16,18,6599,0.00273
+T10235,Health disparities and outcomes,14,9,13,17,18,18,2154,0.00836
+T10265,Multilingual Education and Policy,10,16,4,17,25,18,1958,0.00919
+T10302,Fish Ecology and Management Studies,24,13,25,15,14,18,1728,0.01042
+T10455,Foot and Ankle Surgery,11,7,7,5,10,18,3103,0.0058
+T10606,Kidney Stones and Urolithiasis Treatments,20,19,28,27,28,18,2512,0.00717
+T10843,Diversity and Career in Medicine,31,42,45,45,31,18,1705,0.01056
+T10895,Species Distribution and Climate Change,18,14,20,19,26,18,1894,0.0095
+T11943,Pharmacovigilance and Adverse Drug Reactions,4,10,2,9,16,18,2304,0.00781
+T12665,Bamboo properties and applications,6,5,13,8,10,18,551,0.03267
+T10029,Climate variability and models,4,3,3,5,17,17,5060,0.00336
+T10075,Atmospheric chemistry and aerosols,18,13,14,10,15,17,3716,0.00457
+T10095,Cosmology and Gravitation Theories,14,15,15,18,21,17,4022,0.00423
+T10285,Venous Thromboembolism Diagnosis and Management,14,4,10,14,10,17,3686,0.00461
+T10467,Psychometric Methodologies and Testing,8,11,13,14,20,17,2144,0.00793
+T10614,Transcranial Magnetic Stimulation Studies,18,19,17,16,16,17,2585,0.00658
+T10693,Blood transfusion and management,18,15,14,12,18,17,1828,0.0093
+T10762,"Migration, Health and Trauma",5,10,12,13,14,17,1325,0.01283
+T10793,Diabetes Management and Education,6,11,7,10,7,17,1783,0.00953
+T10857,Advanced Electron Microscopy Techniques and Applications,6,4,5,4,5,17,1270,0.01339
+T10862,AI in cancer detection,16,7,12,16,15,17,5174,0.00329
+T11990,Global Health Workforce Issues,15,8,13,17,10,17,1185,0.01435
+T10060,Smoking Behavior and Cessation,12,12,22,15,25,16,3888,0.00412
+T10158,Cancer Immunotherapy and Biomarkers,13,21,19,17,22,16,9204,0.00174
+T10182,Child and Adolescent Psychosocial and Emotional Development,10,14,13,12,8,16,2363,0.00677
+T10217,Cardiac electrophysiology and arrhythmias,28,26,24,26,17,16,1929,0.00829
+T10263,Eating Disorders and Behaviors,14,14,10,14,18,16,3248,0.00493
+T10309,Acute Myeloid Leukemia Research,15,14,8,7,13,16,3159,0.00506
+T10358,Advanced Radiotherapy Techniques,10,10,11,13,17,16,4080,0.00392
+T10459,Sexual function and dysfunction studies,20,24,15,18,27,16,1831,0.00874
+T10682,Quantum Computing Algorithms and Architecture,3,8,6,8,10,16,3788,0.00422
+T10838,Animal Behavior and Welfare Studies,32,19,28,24,15,16,1563,0.01024
+T10855,Amyotrophic Lateral Sclerosis Research,13,11,16,15,18,16,1468,0.0109
+T10935,Endometriosis Research and Treatment,5,8,17,14,13,16,2454,0.00652
+T11163,Organ Donation and Transplantation,12,11,17,19,10,16,1279,0.01251
+T11243,Respiratory viral infections research,6,6,5,13,14,16,2009,0.00796
+T11446,Mobile Health and mHealth Applications,26,28,25,14,30,16,2617,0.00611
+T11491,CAR-T cell therapy research,9,7,7,7,11,16,3235,0.00495
+T11639,Mental Health and Patient Involvement,21,24,22,24,31,16,1117,0.01432
+T12414,Coastal and Marine Management,15,17,15,16,10,16,995,0.01608
+T10033,Concrete and Cement Materials Research,8,12,15,11,21,15,7896,0.0019
+T10087,Archaeology and ancient environmental studies,8,14,12,7,4,15,1392,0.01078
+T10098,Ruminant Nutrition and Digestive Physiology,1,1,2,6,9,15,3261,0.0046
+T10316,Sleep and related disorders,11,26,10,17,17,15,4658,0.00322
+T10345,Hematopoietic Stem Cell Transplantation,12,17,23,16,19,15,2365,0.00634
+T10355,Impact of Technology on Adolescents,5,5,9,7,10,15,4065,0.00369
+T10643,Marine and coastal plant biology,19,14,15,11,13,15,1143,0.01312
+T10694,Menopause: Health Impacts and Treatments,4,2,2,5,4,15,1604,0.00935
+T10776,Spinal Fractures and Fixation Techniques,4,7,6,12,17,15,1456,0.0103
+T10839,Pancreatic function and diabetes,21,12,25,13,16,15,1166,0.01286
+T11164,Remote Sensing and LiDAR Applications,24,15,17,17,15,15,1534,0.00978
+T11214,Human-Animal Interaction Studies,8,8,7,8,8,15,850,0.01765
+T11616,Autoimmune and Inflammatory Disorders Research,5,10,3,8,13,15,984,0.01524
+T11922,Cardiovascular Effects of Exercise,5,13,9,9,10,15,580,0.02586
+T10015,Genomics and Phylogenetic Studies,16,25,18,12,10,14,3191,0.00439
+T10063,Nanoparticle-Based Drug Delivery,18,17,16,11,8,14,6395,0.00219
+T10084,Musculoskeletal pain and rehabilitation,13,13,15,13,8,14,3329,0.00421
+T10089,Avian ecology and behavior,29,20,16,11,13,14,2906,0.00482
+T10106,Autism Spectrum Disorder Research,27,36,23,11,19,14,4374,0.0032
+T10184,Plant Molecular Biology Research,7,11,12,8,21,14,3066,0.00457
+T10241,Functional Brain Connectivity Studies,16,20,6,14,17,14,2983,0.00469
+T10266,Plant Water Relations and Carbon Dynamics,21,13,14,28,22,14,2097,0.00668
+T10469,Psoriasis: Treatment and Pathogenesis,7,10,15,15,14,14,2356,0.00594
+T10656,Child and Animal Learning Development,13,8,3,4,10,14,800,0.0175
+T10687,Innovative concrete reinforcement materials,14,9,18,14,11,14,2792,0.00501
+T10697,Vasculitis and related conditions,9,7,3,12,7,14,2204,0.00635
+T10747,Disaster Management and Resilience,4,4,8,8,7,14,3152,0.00444
+T10804,"Health Systems, Economic Evaluations, Quality of Life",31,30,21,13,28,14,2331,0.00601
+T10827,Patient-Provider Communication in Healthcare,24,14,11,14,16,14,1862,0.00752
+T10845,Advanced Causal Inference Techniques,12,11,8,7,14,14,1485,0.00943
+T10919,Deep Brain Stimulation and Movement Disorders,14,5,5,5,4,14,1606,0.00872
+T10949,Genetic Neurodegenerative Diseases,14,19,22,16,16,14,1165,0.01202
+T11060,Infant Development and Preterm Care,12,14,12,14,19,14,1524,0.00919
+T11123,Obsessive-Compulsive Spectrum Disorders,11,18,9,10,9,14,1077,0.013
+T11208,Lignin and Wood Chemistry,16,19,12,12,7,14,1401,0.00999
+T11519,Digital Mental Health Interventions,11,13,12,13,24,14,2070,0.00676
+T11642,Genomics and Rare Diseases,14,21,15,10,13,14,2028,0.0069
+T11944,Participatory Visual Research Methods,4,8,5,3,13,14,551,0.02541
+T12614,Indigenous Studies and Ecology,7,5,6,10,10,14,182,0.07692
+T13252,Sex and Gender in Healthcare,5,11,17,14,9,14,467,0.02998
+T10094,Epilepsy research and treatment,20,18,11,10,21,13,4915,0.00264
+T10157,Sports Performance and Training,9,9,13,13,14,13,5026,0.00259
+T10167,Influenza Virus Research Studies,9,5,11,13,13,13,2544,0.00511
+T10188,Advanced machining processes and optimization,14,14,12,12,12,13,3672,0.00354
+T10229,Geometric Analysis and Curvature Flows,8,8,9,9,9,13,1505,0.00864
+T10253,Sarcoma Diagnosis and Treatment,6,7,8,5,13,13,3083,0.00422
+T10335,Colorectal Cancer Surgical Treatments,5,8,4,5,7,13,2976,0.00437
+T10380,Intimate Partner and Family Violence,9,15,9,10,9,13,2336,0.00557
+T10519,Advanced Proteomics Techniques and Applications,10,6,11,12,7,13,1236,0.01052
+T10545,Optimization and Variational Analysis,8,15,13,6,5,13,1361,0.00955
+T10673,Gestational Diabetes Research and Management,8,10,9,10,6,13,1980,0.00657
+T10795,Healthcare professionals’ stress and burnout,8,8,14,11,9,13,2145,0.00606
+T11091,Extraction and Separation Processes,7,11,3,6,6,13,4342,0.00299
+T11184,Neonatal and fetal brain pathology,6,10,7,11,14,13,941,0.01382
+T11238,Simulation-Based Education in Healthcare,11,4,9,4,13,13,2412,0.00539
+T11322,Facial Rejuvenation and Surgery Techniques,8,10,9,15,17,13,1415,0.00919
+T11379,Rheology and Fluid Dynamics Studies,17,15,10,8,11,13,1080,0.01204
+T11488,Climate Change Communication and Perception,8,7,7,8,13,13,1331,0.00977
+T11497,Interprofessional Education and Collaboration,4,15,10,11,14,13,1084,0.01199
+T11792,Pharmaceutical Economics and Policy,4,12,6,11,7,13,1428,0.0091
+T12553,Psychedelics and Drug Studies,5,11,7,15,9,13,1096,0.01186
+T12664,Clinical practice guidelines implementation,9,8,10,10,10,13,635,0.02047
+T13970,Pharmacy and Medical Practices,7,2,9,13,13,13,1870,0.00695
+T10038,Tuberculosis Research and Epidemiology,16,18,28,18,20,12,4988,0.00241
+T10071,Bone health and osteoporosis research,13,7,8,9,8,12,3159,0.0038
+T10150,Antifungal resistance and susceptibility,6,3,5,5,7,12,3259,0.00368
+T10183,Breast Cancer Treatment Studies,17,14,12,11,16,12,4239,0.00283
+T10226,Land Use and Ecosystem Services,19,19,15,17,15,12,4357,0.00275
+T10238,Spine and Intervertebral Disc Pathology,17,13,8,9,12,12,3573,0.00336
+T10338,Advanced Sensor and Energy Harvesting Materials,1,14,18,8,10,12,6845,0.00175
+T10378,Advanced MRI Techniques and Applications,12,9,7,13,14,12,2542,0.00472
+T10477,Astrophysics and Star Formation Studies,5,4,9,13,11,12,1725,0.00696
+T10536,Endodontics and Root Canal Treatments,16,11,22,21,13,12,3229,0.00372
+T10552,Colorectal Cancer Screening and Detection,23,13,17,14,15,12,3202,0.00375
+T10602,Glycosylation and Glycoproteins Research,11,12,8,8,8,12,1221,0.00983
+T10709,Social Robot Interaction and HRI,6,4,13,7,13,12,1517,0.00791
+T10766,Urban Heat Island Mitigation,1,1,2,4,7,12,3202,0.00375
+T10769,BRCA gene mutations in cancer,9,13,18,9,13,12,1340,0.00896
+T10836,Metabolomics and Mass Spectrometry Studies,11,15,10,9,5,12,1675,0.00716
+T11095,Emergency and Acute Care Studies,10,10,9,9,10,12,1677,0.00716
+T11265,Aging and Gerontology Research,9,8,5,2,3,12,882,0.01361
+T11289,Single-cell and spatial transcriptomics,22,12,11,15,19,12,2992,0.00401
+T10010,"Obesity, Physical Activity, Diet",11,14,7,7,9,11,2007,0.00548
+T10032,Marine Plankton and Biogeochemistry,26,20,9,13,21,11,2516,0.00437
+T10036,Advanced Neural Network Applications,4,5,3,9,12,11,10636,0.00103
+T10061,Algebraic Geometry and Number Theory,21,16,18,11,11,11,1850,0.00595
+T10121,Building Energy and Comfort Optimization,11,10,6,9,9,11,4726,0.00233
+T10161,Rock Mechanics and Modeling,10,11,14,8,14,11,4805,0.00229
+T10168,COVID-19 and Mental Health,71,62,41,29,24,11,1233,0.00892
+T10170,Retinal Diseases and Treatments,3,6,5,15,12,11,4287,0.00257
+T10174,Animal Behavior and Reproduction,10,7,14,3,9,11,1616,0.00681
+T10193,Coronary Interventions and Diagnostics,5,10,8,9,8,11,2967,0.00371
+T10200,Rheumatoid Arthritis Research and Therapies,8,12,11,9,9,11,2602,0.00423
+T10216,"Migration, Refugees, and Integration",4,9,10,6,7,11,1213,0.00907
+T10261,Genetic Associations and Epidemiology,17,18,13,14,11,11,3310,0.00332
+T10343,"Hydrogels: synthesis, properties, applications",9,9,10,13,10,11,4106,0.00268
+T10351,Liver Disease Diagnosis and Treatment,9,5,5,4,11,11,5934,0.00185
+T10436,Anesthesia and Sedative Agents,8,1,4,4,12,11,2970,0.0037
+T10442,Knee injuries and reconstruction techniques,15,22,15,10,14,11,3672,0.003
+T10447,Environmental Toxicology and Ecotoxicology,7,7,3,10,10,11,3461,0.00318
+T10453,Maternal and Perinatal Health Interventions,12,16,22,14,17,11,2447,0.0045
+T10482,Mathematical and Theoretical Epidemiology and Ecology Models,5,12,9,8,6,11,4516,0.00244
+T10505,Pluripotent Stem Cells Research,4,4,12,8,9,11,1359,0.00809
+T10617,Cellular transport and secretion,4,9,2,3,6,11,725,0.01517
+T10644,Cryospheric studies and observations,7,10,13,9,8,11,1805,0.00609
+T10691,Retinal Development and Disorders,4,2,4,8,17,11,1340,0.00821
+T10768,Electric Vehicles and Infrastructure,4,3,4,4,13,11,3633,0.00303
+T10779,Coastal wetland ecosystem dynamics,3,2,4,4,8,11,1456,0.00755
+T11048,Bacteriophages and microbial interactions,11,8,9,12,10,11,2543,0.00433
+T11071,Treatment of Major Depression,23,11,14,12,15,11,1823,0.00603
+T11287,Cancer Genomics and Diagnostics,12,12,12,10,13,11,2131,0.00516
+T11610,Food Security and Health in Diverse Populations,6,4,6,4,4,11,1551,0.00709
+T11691,Forest Insect Ecology and Management,7,12,4,6,8,11,555,0.01982
+T11880,Forest ecology and management,11,13,9,15,10,11,1087,0.01012
+T12207,Assistive Technology in Communication and Mobility,15,5,7,5,6,11,1003,0.01097
+T10102,scientometrics and bibliometrics research,12,7,9,15,6,10,3877,0.00258
+T10147,Antibiotic Resistance in Bacteria,9,2,3,6,9,10,5716,0.00175
+T10220,Machine Fault Diagnosis Techniques,7,15,40,11,6,10,6809,0.00147
+T10222,Genomics and Chromatin Dynamics,14,13,12,11,7,10,1843,0.00543
+T10296,Vector-borne infectious diseases,2,4,1,6,5,10,2459,0.00407
+T10314,Social and Intergroup Psychology,8,8,12,7,9,10,1360,0.00735
+T10325,Astro and Planetary Science,19,10,6,7,16,10,1976,0.00506
+T10340,Hepatitis B Virus Studies,10,7,6,5,10,10,2030,0.00493
+T10426,Child Abuse and Trauma,12,5,4,11,8,10,2224,0.0045
+T10434,Chromosomal and Genetic Variations,7,13,5,15,16,10,1799,0.00556
+T10640,Spectroscopy and Chemometric Analyses,2,2,10,6,5,10,3984,0.00251
+T10677,Attachment and Relationship Dynamics,6,9,6,6,9,10,1201,0.00833
+T10706,Traumatic Brain Injury and Neurovascular Disturbances,11,6,5,15,12,10,2039,0.0049
+T10918,Memory Processes and Influences,7,3,6,5,6,10,1058,0.00945
+T10982,Motor Control and Adaptation,15,7,14,11,12,10,880,0.01136
+T11172,Dermatologic Treatments and Research,3,3,3,8,13,10,1598,0.00626
+T11206,Model Reduction and Neural Networks,3,7,5,4,8,10,5007,0.002
+T11292,Pediatric Pain Management Techniques,11,9,14,8,10,10,947,0.01056
+T11376,Geriatric Care and Nursing Homes,19,18,21,18,25,10,1439,0.00695
+T11590,Primary Care and Health Outcomes,16,11,16,12,13,10,736,0.01359
+T11594,Tree-ring climate responses,10,10,9,8,12,10,625,0.016
+T11705,Gambling Behavior and Treatments,10,7,7,12,10,10,729,0.01372
+T11731,Global Health and Surgery,13,8,10,15,18,10,645,0.0155
+T11738,Ultrasound in Clinical Applications,9,10,13,10,8,10,1819,0.0055
+T11869,Per- and polyfluoroalkyl substances research,4,9,7,10,5,10,3318,0.00301
+T11964,Pregnancy and Medication Impact,8,7,7,10,14,10,788,0.01269
+T12027,Social Media in Health Education,18,12,17,16,12,10,1467,0.00682
+T12258,"Perfectionism, Procrastination, Anxiety Studies",6,10,1,12,5,10,581,0.01721
+T12282,Mineral Processing and Grinding,9,6,8,3,4,10,706,0.01416
+T12339,Medical Malpractice and Liability Issues,2,2,1,2,4,10,444,0.02252
+T12823,Adolescent and Pediatric Healthcare,4,8,7,5,12,10,591,0.01692
+T13111,Nursing care and research,5,5,8,2,11,10,1185,0.00844
+T13879,Indigenous Peoples' Rights and Law,6,5,4,2,5,10,204,0.04902
+T10014,Plant Stress Responses and Tolerance,1,14,11,6,5,9,6704,0.00134
+T10016,Adsorption and biosorption for pollutant removal,6,11,14,7,9,9,8567,0.00105
+T10044,Protein Structure and Dynamics,12,10,11,5,4,9,2465,0.00365
+T10073,Hepatocellular Carcinoma Treatment and Prognosis,7,2,5,5,4,9,4781,0.00188
+T10113,Dental materials and restorations,9,16,9,13,10,9,5098,0.00177
+T10209,Global Maternal and Child Health,14,13,14,10,8,9,1763,0.0051
+T10233,Geotechnical Engineering and Soil Mechanics,6,8,9,13,11,9,3190,0.00282
+T10243,Statistical Methods and Bayesian Inference,10,6,10,10,4,9,917,0.00981
+T10279,Urinary Bladder and Prostate Research,13,6,12,9,9,9,3096,0.00291
+T10308,Systemic Lupus Erythematosus Research,11,6,4,11,27,9,3421,0.00263
+T10341,Coral and Marine Ecosystems Studies,12,6,11,9,7,9,1423,0.00632
+T10376,Suicide and Self-Harm Studies,22,11,16,12,14,9,3978,0.00226
+T10403,Phonetics and Phonology Research,12,13,18,7,8,9,1103,0.00816
+T10411,Proteins in Food Systems,8,1,5,8,9,9,4873,0.00185
+T10417,Lung Cancer Treatments and Mutations,4,11,11,6,10,9,3261,0.00276
+T10471,Climate Change Policy and Economics,11,9,9,11,11,9,2291,0.00393
+T10479,Structural Behavior of Reinforced Concrete,5,7,13,8,12,9,3243,0.00278
+T10488,Nanocomposite Films for Food Packaging,6,9,2,12,11,9,4120,0.00218
+T10522,Medical Imaging Techniques and Applications,18,13,10,10,19,9,1630,0.00552
+T10537,Attention Deficit Hyperactivity Disorder,13,7,1,7,15,9,2071,0.00435
+T10554,Hemoglobinopathies and Related Disorders,7,4,5,5,12,9,2281,0.00395
+T10649,Multiple Myeloma Research and Treatments,8,3,8,7,11,9,2438,0.00369
+T10667,Emotion and Mood Recognition,2,1,3,0,2,9,3081,0.00292
+T10705,Additive Manufacturing Materials and Processes,4,5,7,19,8,9,5733,0.00157
+T10737,Health Literacy and Information Accessibility,20,21,13,16,11,9,2376,0.00379
+T10800,Forensic Toxicology and Drug Analysis,7,4,5,4,3,9,1252,0.00719
+T10813,Sport Psychology and Performance,15,12,21,15,21,9,2262,0.00398
+T10876,Fault Detection and Control Systems,4,4,13,10,7,9,2333,0.00386
+T10897,Antibiotic Use and Resistance,13,8,15,11,6,9,2987,0.00301
+T10959,Student Assessment and Feedback,2,3,3,2,4,9,1173,0.00767
+T10967,Carbon Dioxide Capture Technologies,6,11,2,5,8,9,3042,0.00296
+T10981,Cytomegalovirus and herpesvirus research,5,4,4,7,7,9,1013,0.00888
+T10984,Sinusitis and nasal conditions,6,6,9,14,11,9,1308,0.00688
+T11030,Scoliosis diagnosis and treatment,4,7,3,4,13,9,1885,0.00477
+T11037,Fungal Infections and Studies,12,2,4,8,8,9,1288,0.00699
+T11097,Cerebral Palsy and Movement Disorders,9,9,6,8,8,9,1124,0.00801
+T11237,Plant Gene Expression Analysis,3,6,5,10,8,9,1533,0.00587
+T11240,Luminescence and Fluorescent Materials,9,3,7,9,9,9,2903,0.0031
+T11251,Meningioma and schwannoma management,3,4,5,11,9,9,1361,0.00661
+T11333,Climate change and permafrost,7,5,8,4,7,9,752,0.01197
+T11377,Retinal and Macular Surgery,6,0,4,4,4,9,1106,0.00814
+T11585,Exercise and Physiological Responses,7,8,5,7,3,9,914,0.00985
+T11599,Aviation Industry Analysis and Trends,13,10,11,12,13,9,406,0.02217
+T11803,Superconducting and THz Device Technology,3,4,3,6,2,9,560,0.01607
+T11888,Gender Roles and Identity Studies,12,12,13,9,14,9,380,0.02368
+T11977,Technology Use by Older Adults,6,7,9,5,10,9,1696,0.00531
+T12168,Health and Medical Research Impacts,4,9,1,8,4,9,1102,0.00817
+T12194,Cultural Competency in Health Care,5,3,6,6,4,9,780,0.01154
+T12766,Interdisciplinary Research and Collaboration,5,9,5,5,6,9,674,0.01335
+T14400,Medical Coding and Health Information,3,7,9,4,3,9,654,0.01376
+T10111,Remote Sensing in Agriculture,10,9,12,8,13,8,4085,0.00196
+T10119,Sustainability and Climate Change Governance,13,10,11,11,4,8,1613,0.00496
+T10129,Glioma Diagnosis and Treatment,18,16,15,9,17,8,4726,0.00169
+T10196,Pain Mechanisms and Treatments,16,7,5,9,4,8,2451,0.00326
+T10211,Computational Drug Discovery Methods,10,8,12,8,11,8,9232,0.00087
+T10231,Pancreatic and Hepatic Oncology Research,10,5,5,6,8,8,4717,0.0017
+T10270,Blockchain Technology Applications and Security,14,10,13,2,10,8,4186,0.00191
+T10288,Fractional Differential Equations Solutions,0,2,0,0,0,8,2316,0.00345
+T10292,Acute Myocardial Infarction Research,19,12,6,11,8,8,2136,0.00375
+T10379,Cellular Mechanics and Interactions,6,4,9,6,9,8,1740,0.0046
+T10410,COVID-19 epidemiological studies,29,25,15,16,11,8,805,0.00994
+T10441,Muscle Physiology and Disorders,9,7,11,8,6,8,2523,0.00317
+T10451,Mycorrhizal Fungi and Plant Interactions,10,12,7,8,8,8,1960,0.00408
+T10475,Psychological Well-being and Life Satisfaction,9,13,12,13,13,8,1693,0.00473
+T10493,Ion channel regulation and function,17,11,13,17,12,8,799,0.01001
+T10498,Migraine and Headache Studies,5,5,2,3,1,8,2365,0.00338
+T10512,Orthopaedic implants and arthroplasty,5,3,7,4,10,8,1746,0.00458
+T10518,Gallbladder and Bile Duct Disorders,7,5,4,2,12,8,3475,0.0023
+T10527,High-Energy Particle Collisions Research,3,3,11,4,6,8,1159,0.0069
+T10549,Neonatal Respiratory Health Research,3,7,7,7,10,8,1389,0.00576
+T10572,Geophysical and Geoelectrical Methods,4,2,2,2,6,8,1562,0.00512
+T10589,Early Childhood Education and Development,3,4,4,4,7,8,1669,0.00479
+T10608,Neurogenesis and neuroplasticity mechanisms,7,7,11,6,7,8,977,0.00819
+T10611,Organic Light-Emitting Diodes Research,4,3,5,9,6,8,1652,0.00484
+T10647,Coastal and Marine Dynamics,2,1,0,2,11,8,2129,0.00376
+T10683,Mass Spectrometry Techniques and Applications,9,6,5,5,13,8,1603,0.00499
+T10684,Acute Kidney Injury Research,6,8,4,7,4,8,3781,0.00212
+T10701,Radical Photochemical Reactions,0,4,1,1,2,8,3502,0.00228
+T10730,Language Development and Disorders,11,25,8,7,4,8,1352,0.00592
+T10738,Posthumanist Ethics and Activism,3,0,1,3,2,8,521,0.01536
+T10754,Neuroendocrine Tumor Research Advances,4,2,1,4,3,8,1656,0.00483
+T10815,Parasite Biology and Host Interactions,7,3,1,3,7,8,1001,0.00799
+T10841,Economic and Environmental Valuation,5,6,8,3,8,8,924,0.00866
+T10853,"Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",11,5,11,7,9,8,1626,0.00492
+T10916,Surgical Simulation and Training,13,4,5,9,9,8,2110,0.00379
+T10948,Advanced Combinatorial Mathematics,7,10,5,7,10,8,1300,0.00615
+T11040,Personality Traits and Psychology,9,6,11,10,6,8,868,0.00922
+T11090,Dark Matter and Cosmic Phenomena,8,12,5,6,11,8,1063,0.00753
+T11117,Drug-Induced Adverse Reactions,6,3,8,4,7,8,1412,0.00567
+T11147,Misinformation and Its Impacts,4,6,4,5,6,8,2813,0.00284
+T11285,Hearing Impairment and Communication,1,2,2,1,0,8,479,0.0167
+T11291,Intraocular Surgery and Lenses,3,3,3,2,9,8,1977,0.00405
+T11306,Nonmelanoma Skin Cancer Studies,4,2,5,4,4,8,1437,0.00557
+T11337,Tryptophan and brain disorders,3,5,1,2,1,8,898,0.00891
+T11381,Infectious Diseases and Tuberculosis,1,2,2,0,1,8,959,0.00834
+T11399,Muscle metabolism and nutrition,4,4,5,12,7,8,550,0.01455
+T11415,Noncommutative and Quantum Gravity Theories,6,4,6,6,4,8,703,0.01138
+T11487,Automotive and Human Injury Biomechanics,6,7,7,8,10,8,347,0.02305
+T11493,Water Treatment and Disinfection,6,7,6,4,6,8,655,0.01221
+T11633,Prenatal Substance Exposure Effects,11,5,11,12,11,8,619,0.01292
+T11660,Blood groups and transfusion,4,0,6,2,5,8,815,0.00982
+T11714,Multimodal Machine Learning Applications,1,0,0,2,4,8,2827,0.00283
+T11804,Quantum many-body systems,5,12,8,9,7,8,1688,0.00474
+T11882,Plant biochemistry and biosynthesis,5,6,10,5,10,8,1247,0.00642
+T11906,"Gender, Sexuality, and Education",8,4,2,6,4,8,432,0.01852
+T11930,"Cardiac, Anesthesia and Surgical Outcomes",5,3,2,4,4,8,780,0.01026
+T11937,Research Data Management Practices,5,12,8,4,12,8,988,0.0081
+T11981,Qualitative Research Methods and Ethics,9,3,5,12,8,8,974,0.00821
+T12057,Consumer Attitudes and Food Labeling,0,2,2,6,4,8,1317,0.00607
+T12450,Radio Astronomy Observations and Technology,8,6,7,8,5,8,440,0.01818
+T12859,Cell Image Analysis Techniques,4,6,3,3,3,8,911,0.00878
+T13147,Ethics and bioethics in healthcare,8,4,2,6,7,8,1175,0.00681
+T13467,Drug-Induced Ocular Toxicity,3,5,1,6,5,8,405,0.01975
+T10021,EFL/ESL Teaching and Learning,7,10,10,8,10,7,4772,0.00147
+T10031,T-cell and B-cell Immunology,12,15,12,10,10,7,2107,0.00332
+T10034,"Syntax, Semantics, Linguistic Variation",6,11,3,4,8,7,1480,0.00473
+T10072,Science Education and Pedagogy,6,7,8,8,9,7,2459,0.00285
+T10088,Thermochemical Biomass Conversion Processes,28,30,20,14,18,7,4355,0.00161
+T10091,Malaria Research and Control,2,6,3,1,7,7,2842,0.00246
+T10093,Nuclear physics research studies,13,13,8,10,17,7,2253,0.00311
+T10120,Bacterial Genetics and Biotechnology,4,7,5,3,4,7,1755,0.00399
+T10144,Blood Pressure and Hypertension Studies,18,15,13,8,14,7,3059,0.00229
+T10224,Quantum Chromodynamics and Particle Interactions,5,0,1,1,0,7,2034,0.00344
+T10240,Plant tissue culture and regeneration,3,2,2,1,1,7,1920,0.00365
+T10255,Oceanographic and Atmospheric Processes,9,11,7,7,10,7,2185,0.0032
+T10280,Shoulder Injury and Treatment,8,10,4,7,6,7,3824,0.00183
+T10283,Hearing Loss and Rehabilitation,4,5,7,6,4,7,2133,0.00328
+T10318,Criminal Justice and Corrections Analysis,7,7,7,7,10,7,1493,0.00469
+T10322,Respiratory Support and Mechanisms,9,8,8,3,6,7,3153,0.00222
+T10349,Migration and Labor Dynamics,0,0,2,1,5,7,1158,0.00604
+T10397,Nutrition and Health in Aging,1,2,6,3,3,7,3941,0.00178
+T10404,Enzyme Catalysis and Immobilization,4,6,2,3,3,7,2801,0.0025
+T10418,Pelvic floor disorders treatments,6,4,6,12,7,7,2232,0.00314
+T10513,Natural Fiber Reinforced Composites,7,5,6,4,5,7,3253,0.00215
+T10534,Structural Health Monitoring Techniques,8,8,6,4,1,7,3044,0.0023
+T10562,Total Knee Arthroplasty Outcomes,7,13,8,13,15,7,2959,0.00237
+T10588,Mathematical Dynamics and Fractals,4,7,4,7,10,7,1701,0.00412
+T10654,Pneumonia and Respiratory Infections,4,7,4,6,9,7,1780,0.00393
+T10698,Transportation Planning and Optimization,2,7,10,4,8,7,1823,0.00384
+T10719,3D Shape Modeling and Analysis,0,2,1,5,9,7,2528,0.00277
+T10722,Work-Family Balance Challenges,1,5,6,10,8,7,1724,0.00406
+T10745,Heart Rate Variability and Autonomic Control,8,3,9,5,6,7,1483,0.00472
+T10765,Marine Biology and Ecology Research,7,10,5,11,11,7,1561,0.00448
+T10821,Cardiovascular Function and Risk Factors,6,6,7,3,3,7,1699,0.00412
+T10878,CRISPR and Genetic Engineering,2,3,7,4,5,7,2474,0.00283
+T11141,Childhood Cancer Survivors' Quality of Life,3,4,6,4,10,7,757,0.00925
+T11144,melanin and skin pigmentation,2,3,6,3,10,7,1227,0.0057
+T11196,Non-Invasive Vital Sign Monitoring,8,10,4,6,1,7,1957,0.00358
+T11218,Hip disorders and treatments,13,12,9,7,10,7,1131,0.00619
+T11220,Water Systems and Optimization,3,4,3,4,1,7,1009,0.00694
+T11235,Statistical Methods in Clinical Trials,9,7,8,7,9,7,1763,0.00397
+T11259,Agriculture Sustainability and Environmental Impact,5,3,5,9,9,7,1313,0.00533
+T11317,Fire dynamics and safety research,2,2,1,1,5,7,1331,0.00526
+T11330,Systemic Sclerosis and Related Diseases,3,2,2,4,4,7,1139,0.00615
+T11389,Maternal and fetal healthcare,4,3,2,7,7,7,1193,0.00587
+T11514,Disability Education and Employment,3,9,10,8,21,7,1206,0.0058
+T11518,Cervical and Thoracic Myelopathy,10,18,7,10,14,7,1427,0.00491
+T11544,"Gender, Labor, and Family Dynamics",5,4,3,4,2,7,738,0.00949
+T11569,Optical Coherence Tomography Applications,6,3,3,6,5,7,517,0.01354
+T11600,Brain Metastases and Treatment,0,3,0,2,1,7,1008,0.00694
+T11725,Immunodeficiency and Autoimmune Disorders,10,6,13,5,16,7,1417,0.00494
+T11759,Occupational Therapy Practice and Research,7,12,7,7,5,7,652,0.01074
+T11772,Genetics and Neurodevelopmental Disorders,7,14,11,9,12,7,1056,0.00663
+T11784,CO2 Reduction Techniques and Catalysts,7,11,7,12,8,7,3376,0.00207
+T11816,Nursing Roles and Practices,3,2,4,6,5,7,1041,0.00672
+T11859,Educator Training and Historical Pedagogy,2,2,0,5,4,7,420,0.01667
+T11894,Radiology practices and education,7,4,4,3,13,7,710,0.00986
+T11929,Cerebral Venous Sinus Thrombosis,6,6,9,14,7,7,824,0.0085
+T11933,Mining and Resource Management,8,7,7,4,6,7,706,0.00992
+T12026,Explainable Artificial Intelligence (XAI),2,3,3,2,4,7,2376,0.00295
+T12138,Occupational Health and Performance,1,2,3,0,3,7,567,0.01235
+T12230,Cardiovascular Issues in Pregnancy,15,8,5,5,6,7,605,0.01157
+T12267,Diet and metabolism studies,8,7,9,8,6,7,586,0.01195
+T12350,Particle Dynamics in Fluid Flows,1,0,12,4,2,7,609,0.01149
+T12492,Zoonotic diseases and public health,5,8,5,8,3,7,829,0.00844
+T12548,Hemostasis and retained surgical items,2,3,7,0,4,7,535,0.01308
+T13123,Advances in Oncology and Radiotherapy,3,1,0,3,6,7,375,0.01867
+T13516,Publishing and Scholarly Communication,4,6,5,3,4,7,1101,0.00636
+T13801,Urban Arborization and Environmental Studies,8,6,7,8,11,7,580,0.01207
+T10020,Quantum Information and Cryptography,3,1,1,4,1,6,4474,0.00134
+T10078,Advanced Photocatalysis Techniques,14,12,7,12,5,6,14758,0.00041
+T10103,Reading and Literacy Development,5,11,5,5,9,6,1669,0.00359
+T10115,Corporate Social Responsibility Reporting,1,1,2,2,2,6,5683,0.00106
+T10128,Global trade and economics,5,2,5,4,3,6,1651,0.00363
+T10141,Probiotics and Fermented Foods,2,1,1,5,3,6,5475,0.0011
+T10148,Advanced MIMO Systems Optimization,6,5,4,2,1,6,705,0.00851
+T10166,Mosquito-borne diseases and control,1,3,3,4,6,6,3496,0.00172
+T10260,Software Engineering Research,3,5,1,9,6,6,2039,0.00294
+T10275,2D Materials and Applications,2,5,6,4,3,6,5651,0.00106
+T10334,"Hearing, Cochlea, Tinnitus, Genetics",7,6,6,4,2,6,1844,0.00325
+T10350,Electronic Health Records Systems,16,4,5,13,10,6,2210,0.00271
+T10356,Orthodontics and Dentofacial Orthopedics,1,7,12,6,14,6,3873,0.00155
+T10390,Ovarian function and disorders,4,4,7,2,9,6,2661,0.00225
+T10449,Renal cell carcinoma treatment,20,10,10,7,5,6,2503,0.0024
+T10452,Iron Metabolism and Disorders,8,7,7,5,7,6,1671,0.00359
+T10499,Folate and B Vitamins Research,8,8,8,6,1,6,883,0.0068
+T10506,Aquaculture disease management and microbiota,7,6,6,12,9,6,3168,0.00189
+T10508,Patient Safety and Medication Errors,9,8,11,7,4,6,2084,0.00288
+T10524,Traffic control and management,4,2,2,5,1,6,2275,0.00264
+T10528,"Adipokines, Inflammation, and Metabolic Diseases",7,2,4,5,5,6,1208,0.00497
+T10542,Vestibular and auditory disorders,8,8,8,6,13,6,1474,0.00407
+T10556,Global Cancer Incidence and Screening,4,9,13,7,9,6,2334,0.00257
+T10585,Family Dynamics and Relationships,3,2,4,5,6,6,1324,0.00453
+T10616,Smart Agriculture and AI,2,6,8,7,3,6,9132,0.00066
+T10618,Aortic Disease and Treatment Approaches,13,6,4,7,7,6,2364,0.00254
+T10652,Racial and Ethnic Identity Research,4,7,9,7,10,6,1189,0.00505
+T10685,Viral-associated cancers and disorders,2,2,3,0,4,6,1184,0.00507
+T10690,Vibration Control and Rheological Fluids,8,13,6,5,1,6,2073,0.00289
+T10713,Structural Load-Bearing Analysis,1,8,5,3,1,6,2810,0.00214
+T10731,Educational Games and Gamification,6,3,2,2,5,6,2234,0.00269
+T10773,Extracellular vesicles in disease,9,4,7,6,9,6,5967,0.00101
+T10784,Muscle activation and electromyography studies,4,6,5,7,4,6,1362,0.00441
+T10803,Innovative Human-Technology Interaction,3,4,1,0,3,6,702,0.00855
+T10825,Plant Pathogens and Fungal Diseases,9,5,9,10,4,6,2620,0.00229
+T10882,Cardiomyopathy and Myosin Studies,4,7,5,4,3,6,1607,0.00373
+T10907,International Student and Expatriate Challenges,1,3,4,6,2,6,1051,0.00571
+T10940,Navier-Stokes equation solutions,8,4,7,0,3,6,1325,0.00453
+T10945,Lysosomal Storage Disorders Research,7,8,6,9,2,6,1324,0.00453
+T10975,Bone Tumor Diagnosis and Treatments,2,2,4,4,6,6,1285,0.00467
+T10978,Prenatal Screening and Diagnostics,5,5,4,0,5,6,1392,0.00431
+T10999,Organ Transplantation Techniques and Outcomes,6,7,1,3,7,6,1999,0.003
+T11015,Down syndrome and intellectual disability research,4,2,3,4,4,6,868,0.00691
+T11018,Lower Extremity Biomechanics and Pathologies,12,10,12,10,8,6,2107,0.00285
+T11026,Occupational and environmental lung diseases,11,8,6,3,4,6,800,0.0075
+T11027,Metabolism and Genetic Disorders,13,6,3,6,11,6,1450,0.00414
+T11044,Particle Detector Development and Performance,6,6,8,16,8,6,1431,0.00419
+T11055,Cardiac and Coronary Surgery Techniques,0,3,0,3,4,6,1298,0.00462
+T11083,Cardiac Health and Mental Health,3,11,6,2,7,6,1277,0.0047
+T11092,Spondyloarthritis Studies and Treatments,3,3,2,4,1,6,1365,0.0044
+T11094,Face Recognition and Perception,9,13,14,10,9,6,670,0.00896
+T11133,UAV Applications and Optimization,4,5,2,13,8,6,1780,0.00337
+T11152,Stochastic processes and statistical mechanics,12,12,8,10,14,6,1075,0.00558
+T11258,Breast Implant and Reconstruction,11,6,4,8,12,6,1658,0.00362
+T11280,Hemophilia Treatment and Research,9,1,4,1,5,6,1150,0.00522
+T11288,Clostridium difficile and Clostridium perfringens research,6,7,10,3,7,6,805,0.00745
+T11293,Orthopedic Infections and Treatments,4,4,2,3,7,6,1754,0.00342
+T11314,Clinical Laboratory Practices and Quality Control,11,2,9,12,20,6,2120,0.00283
+T11324,Spectroscopy Techniques in Biomedical and Chemical Research,8,7,10,6,7,6,1414,0.00424
+T11329,Limits and Structures in Graph Theory,4,4,7,6,6,6,723,0.0083
+T11350,Sex work and related issues,8,10,8,6,5,6,608,0.00987
+T11361,Digital Radiography and Breast Imaging,2,5,0,5,4,6,562,0.01068
+T11393,Biosensors and Analytical Detection,4,3,6,0,5,6,3139,0.00191
+T11452,Oral Health Pathology and Treatment,1,4,4,6,8,6,1440,0.00417
+T11620,Medication Adherence and Compliance,6,5,8,6,4,6,1316,0.00456
+T11632,Family and Disability Support Research,6,5,2,0,7,6,1236,0.00485
+T11655,HIV-related health complications and treatments,5,4,5,5,3,6,620,0.00968
+T11678,Healthcare Decision-Making and Restraints,5,2,0,3,1,6,538,0.01115
+T11753,Forest Management and Policy,18,8,6,12,13,6,770,0.00779
+T11807,Infrastructure Resilience and Vulnerability Analysis,3,4,3,3,2,6,1113,0.00539
+T11824,Injury Epidemiology and Prevention,7,2,6,4,12,6,445,0.01348
+T11840,Pain Management and Treatment,3,2,4,6,5,6,1137,0.00528
+T11862,"Agriculture, Land Use, Rural Development",9,8,7,2,3,6,617,0.00972
+T11961,Neonatal and Maternal Infections,7,4,6,5,7,6,857,0.007
+T11984,Anatomy and Medical Technology,3,3,4,7,7,6,1422,0.00422
+T12001,Fossil Insects in Amber,0,1,3,5,3,6,405,0.01481
+T12042,Satellite Communication Systems,4,1,4,4,3,6,1482,0.00405
+T12073,Isotope Analysis in Ecology,8,6,4,3,3,6,581,0.01033
+T12190,Innovations in Concrete and Construction Materials,4,6,3,7,8,6,990,0.00606
+T12259,Environmental Justice and Health Disparities,5,13,9,8,6,6,640,0.00937
+T12484,Retinopathy of Prematurity Studies,0,0,0,1,1,6,450,0.01333
+T12552,Fetal and Pediatric Neurological Disorders,0,0,2,3,2,6,492,0.0122
+T12644,Wildlife-Road Interactions and Conservation,3,8,7,5,6,6,435,0.01379
+T12708,Economic and Financial Impacts of Cancer,4,3,6,8,1,6,642,0.00935
+T12745,Dietary Effects on Health,2,1,4,7,4,6,676,0.00888
+T12811,"Aging, Health, and Disability",2,4,0,0,1,6,1108,0.00542
+T12917,Astronomy and Astrophysical Research,2,4,0,10,5,6,399,0.01504
+T12948,Inclusion and Disability in Education and Sport,5,4,7,4,10,6,548,0.01095
+T13063,Education and experiences of immigrants and refugees,2,5,2,4,5,6,503,0.01193
+T13555,"Healthcare cost, quality, practices",4,7,9,9,14,6,395,0.01519
+T13944,Psychiatric care and mental health services,1,4,4,2,11,6,853,0.00703
+T14374,Statistical Methods in Epidemiology,7,7,4,8,5,6,547,0.01097
+T10002,Advanced Chemical Physics Studies,6,6,4,4,4,5,2687,0.00186
+T10028,Topic Modeling,0,1,1,1,3,5,3906,0.00128
+T10047,Financial Markets and Investment Strategies,5,5,6,4,4,5,2952,0.00169
+T10059,Bone Tissue Engineering Materials,4,3,5,4,2,5,4768,0.00105
+T10112,HIV Research and Treatment,5,6,7,9,6,5,1256,0.00398
+T10179,Supercapacitor Materials and Fabrication,5,8,11,9,7,5,6800,0.00074
+T10195,Antimicrobial Resistance in Staphylococcus,1,2,3,3,0,5,1496,0.00334
+T10213,Public Policy and Administration Research,3,2,3,2,3,5,1466,0.00341
+T10239,Urban Planning and Governance,3,7,10,11,4,5,1265,0.00395
+T10242,Posttraumatic Stress Disorder Research,8,5,7,8,10,5,2463,0.00203
+T10258,Philosophy and Theoretical Science,4,6,6,4,4,5,1189,0.00421
+T10268,Developmental Biology and Gene Regulation,4,2,2,3,3,5,892,0.00561
+T10301,Mitochondrial Function and Pathology,3,6,3,6,8,5,2433,0.00206
+T10307,Head and Neck Cancer Studies,8,8,5,6,9,5,3863,0.00129
+T10315,Decision-Making and Behavioral Economics,5,11,9,5,5,5,1620,0.00309
+T10327,Adolescent Sexual and Reproductive Health,2,4,9,6,9,5,1154,0.00433
+T10328,Supply Chain and Inventory Management,5,3,3,5,9,5,2687,0.00186
+T10339,Advanced Numerical Methods in Computational Mathematics,1,4,7,4,1,5,1895,0.00264
+T10342,Circadian rhythm and melatonin,4,4,2,2,2,5,1958,0.00255
+T10368,Dental Health and Care Utilization,11,13,7,13,6,5,3105,0.00161
+T10375,Pharmacogenetics and Drug Metabolism,11,10,7,10,8,5,1949,0.00257
+T10381,Ophthalmology and Visual Impairment Studies,4,3,3,2,10,5,2430,0.00206
+T10385,Plant Diversity and Evolution,10,12,12,6,4,5,1905,0.00262
+T10423,Neurobiology and Insect Physiology Research,11,4,1,5,4,5,959,0.00521
+T10428,Reproductive tract infections research,7,4,5,6,9,5,1385,0.00361
+T10429,EEG and Brain-Computer Interfaces,8,7,7,5,11,5,3660,0.00137
+T10438,"Energy, Environment, Economic Growth",5,3,2,5,5,5,5793,0.00086
+T10462,Reinforcement Learning in Robotics,5,3,4,3,1,5,2736,0.00183
+T10481,Computer Graphics and Visualization Techniques,4,2,3,2,2,5,628,0.00796
+T10486,Salmonella and Campylobacter epidemiology,8,5,3,4,6,5,1626,0.00308
+T10487,Plant and animal studies,14,9,8,11,11,5,1495,0.00334
+T10489,Regulation of Appetite and Obesity,2,5,1,4,11,5,817,0.00612
+T10497,Fungal and yeast genetics research,5,6,3,2,3,5,1147,0.00436
+T10526,HIV/AIDS drug development and treatment,6,12,9,4,6,5,792,0.00631
+T10529,Stress Responses and Cortisol,14,8,5,6,1,5,917,0.00545
+T10546,Higher Education Governance and Development,5,9,7,5,6,5,1512,0.00331
+T10553,Combustion and flame dynamics,8,3,4,3,3,5,1977,0.00253
+T10577,Hydrology and Sediment Transport Processes,13,16,21,20,13,5,1351,0.0037
+T10578,Supramolecular Chemistry and Complexes,7,6,6,4,3,5,1884,0.00265
+T10594,Genetic and phenotypic traits in livestock,0,8,5,4,6,5,3099,0.00161
+T10599,Reconstructive Surgery and Microvascular Techniques,8,10,4,8,8,5,1817,0.00275
+T10609,Digital Marketing and Social Media,1,4,1,4,3,5,3494,0.00143
+T10615,Granular flow and fluidized beds,9,6,6,1,6,5,1637,0.00305
+T10657,Topological Materials and Phenomena,14,14,8,7,11,5,3064,0.00163
+T10669,Freshwater macroinvertebrate diversity and ecology,8,6,5,5,5,5,978,0.00511
+T10675,Mechanical Circulatory Support Devices,10,6,3,12,12,5,3204,0.00156
+T10689,Remote-Sensing Image Classification,7,5,1,7,6,5,5024,0.001
+T10695,Parasites and Host Interactions,2,1,3,2,2,5,1187,0.00421
+T10733,Wheat and Barley Genetics and Pathology,3,0,2,5,3,5,1370,0.00365
+T10744,Astrophysical Phenomena and Observations,1,12,23,15,1,5,1903,0.00263
+T10775,Generative Adversarial Networks and Image Synthesis,2,3,2,2,1,5,2432,0.00206
+T10792,Matrix Theory and Algorithms,3,5,4,6,3,5,1137,0.0044
+T10835,Carbohydrate Chemistry and Synthesis,5,4,3,4,3,5,771,0.00649
+T10851,Optical Wireless Communication Technologies,13,7,4,8,12,5,1611,0.0031
+T10867,Intensive Care Unit Cognitive Disorders,6,3,5,3,8,5,2148,0.00233
+T10877,Allergic Rhinitis and Sensitization,2,1,1,2,0,5,1323,0.00378
+T10923,Force Microscopy Techniques and Applications,2,3,4,2,2,5,605,0.00826
+T10924,Cardiovascular Health and Disease Prevention,6,5,2,3,5,5,1071,0.00467
+T10930,Flood Risk Assessment and Management,1,2,5,5,4,5,2968,0.00168
+T10950,Acute Lymphoblastic Leukemia research,5,3,3,5,5,5,1303,0.00384
+T10954,Peripheral Nerve Disorders,3,2,2,2,4,5,1250,0.004
+T10963,Advanced Optimization Algorithms Research,2,7,8,4,6,5,712,0.00702
+T10976,Viral gastroenteritis research and epidemiology,2,3,1,4,5,5,720,0.00694
+T10979,Breastfeeding Practices and Influences,8,9,4,7,7,5,1525,0.00328
+T10989,Uterine Myomas and Treatments,4,3,2,2,2,5,1251,0.004
+T10993,Complement system in diseases,2,6,0,3,3,5,1220,0.0041
+T11016,Monoclonal and Polyclonal Antibodies Research,1,1,5,0,5,5,1475,0.00339
+T11023,Prosthetics and Rehabilitation Robotics,6,3,2,6,5,5,1668,0.003
+T11039,Evaluation of Teaching Practices,6,5,6,9,7,5,535,0.00935
+T11073,Metal Extraction and Bioleaching,8,9,7,2,3,5,624,0.00801
+T11187,Nonlinear Dynamics and Pattern Formation,8,3,8,5,8,5,836,0.00598
+T11213,Genomic variations and chromosomal abnormalities,7,4,2,3,5,5,550,0.00909
+T11228,Bat Biology and Ecology Studies,0,2,2,2,6,5,602,0.00831
+T11294,Infant Nutrition and Health,6,3,7,10,9,5,1177,0.00425
+T11307,Domain Adaptation and Few-Shot Learning,4,6,3,6,10,5,2489,0.00201
+T11334,Psychosomatic Disorders and Their Treatments,4,1,2,3,2,5,1111,0.0045
+T11363,Dental Radiography and Imaging,2,4,6,5,3,5,2256,0.00222
+T11382,Fluid Dynamics and Heat Transfer,6,1,5,7,1,5,1876,0.00267
+T11412,Genetic and Kidney Cyst Diseases,4,2,1,1,2,5,995,0.00503
+T11430,Disaster Response and Management,16,5,5,5,7,5,1387,0.0036
+T11454,Cultural Differences and Values,4,4,3,1,3,5,313,0.01597
+T11467,Trauma and Emergency Care Studies,8,4,11,12,11,5,1774,0.00282
+T11506,Children's Rights and Participation,0,2,3,2,3,5,607,0.00824
+T11539,Survey Methodology and Nonresponse,1,1,4,2,6,5,654,0.00765
+T11548,Sexual Assault and Victimization Studies,5,5,3,4,5,5,1106,0.00452
+T11592,Phenomenology and Existential Philosophy,2,0,0,1,2,5,399,0.01253
+T11606,Infrastructure Maintenance and Monitoring,4,1,5,4,5,5,2575,0.00194
+T11647,Workplace Violence and Bullying,10,5,1,6,10,5,1082,0.00462
+T11657,Digital and Traditional Archives Management,2,5,3,6,3,5,465,0.01075
+T11658,Esophageal and GI Pathology,0,1,3,1,3,5,1067,0.00469
+T11681,Nosocomial Infections in ICU,2,0,1,1,0,5,596,0.00839
+T11724,Inflammatory Myopathies and Dermatomyositis,3,2,2,3,4,5,1038,0.00482
+T11763,Intracerebral and Subarachnoid Hemorrhage Research,1,0,0,2,5,5,1424,0.00351
+T11793,"Recreation, Leisure, Wilderness Management",1,5,5,4,5,5,672,0.00744
+T11826,Ocular Infections and Treatments,4,3,4,6,7,5,1149,0.00435
+T11866,Reconstructive Facial Surgery Techniques,3,1,0,1,1,5,888,0.00563
+T11881,Crystallization and Solubility Studies,2,4,2,2,1,5,1017,0.00492
+T11901,Bayesian Methods and Mixture Models,3,2,3,2,2,5,350,0.01429
+T11914,PARP inhibition in cancer therapy,1,7,7,7,4,5,779,0.00642
+T11915,Pickering emulsions and particle stabilization,4,3,6,6,5,5,458,0.01092
+T11935,"Literacy, Media, and Education",9,6,4,1,4,5,546,0.00916
+T11950,Cardiovascular Syncope and Autonomic Disorders,8,6,4,3,6,5,568,0.0088
+T11963,Impact of Light on Environment and Health,2,2,0,2,4,5,596,0.00839
+T12091,Peatlands and Wetlands Ecology,5,2,5,4,7,5,741,0.00675
+T12102,Fire effects on concrete materials,0,3,0,3,3,5,1039,0.00481
+T12151,Interpreting and Communication in Healthcare,2,1,4,2,6,5,512,0.00977
+T12196,Community Health and Development,2,6,6,1,4,5,621,0.00805
+T12241,Children's Physical and Motor Development,6,3,10,6,14,5,730,0.00685
+T12246,Chronic Disease Management Strategies,3,4,6,1,9,5,1036,0.00483
+T12275,Gender and Feminist Studies,3,2,3,2,4,5,966,0.00518
+T12443,Delphi Technique in Research,12,11,6,9,6,5,363,0.01377
+T12503,Social Acceptance of Renewable Energy,2,3,1,2,0,5,530,0.00943
+T12574,Clinical Reasoning and Diagnostic Skills,3,3,0,1,2,5,722,0.00693
+T12640,Environmental DNA in Biodiversity Studies,2,5,4,6,10,5,1127,0.00444
+T12648,Academic Writing and Publishing,5,3,3,0,5,5,731,0.00684
+T12731,Hidradenitis Suppurativa and Treatments,3,1,1,7,5,5,744,0.00672
+T12880,Qualitative Research Methods and Applications,3,5,2,2,0,5,371,0.01348
+T12895,Environmental law and policy,2,1,1,1,2,5,509,0.00982
+T12955,Atherosclerosis and Cardiovascular Diseases,3,5,4,2,3,5,1295,0.00386
+T12997,Outdoor and Experiential Education,5,4,3,4,4,5,329,0.0152
+T13081,Digital Education and Society,1,3,1,2,2,5,490,0.0102
+T13315,Occupational Health and Safety in Workplaces,6,3,6,5,4,5,985,0.00508
+T13702,Machine Learning in Healthcare,1,0,2,2,7,5,1912,0.00262
+T13967,"Conservation, Ecology, Wildlife Education",7,4,2,2,6,5,225,0.02222
+T14024,"Education, Philosophy, and Society",3,4,4,2,3,5,236,0.02119
+T14090,Health and Conflict Studies,0,0,1,1,3,5,548,0.00912
+T10006,Job Satisfaction and Organizational Behavior,0,2,6,3,2,4,4447,0.0009
+T10008,Teacher Education and Leadership Studies,3,2,6,5,7,4,2736,0.00146
+T10018,Lithium- and Sodium-Ion Battery Electrodes,8,5,9,5,5,4,9887,0.0004
+T10027,"Diabetes, Cardiovascular Risks, and Lipoproteins",3,6,4,6,4,4,3334,0.0012
+T10030,Electrocatalysts for Energy Conversion,14,16,7,8,5,4,14837,0.00027
+T10053,International Relations and Foreign Policy,4,6,5,5,7,4,1732,0.00231
+T10062,MicroRNA in disease regulation,4,3,8,2,4,4,2094,0.00191
+T10070,Political Conflict and Governance,2,1,2,0,1,4,832,0.00481
+T10083,Graphene research and applications,1,8,2,2,0,4,1855,0.00216
+T10092,Organometallic Complex Synthesis and Catalysis,5,5,6,2,6,4,1180,0.00339
+T10105,Osteoarthritis Treatment and Mechanisms,6,5,4,6,7,4,3811,0.00105
+T10109,Paleontology and Stratigraphy of Fossils,6,5,7,5,9,4,2434,0.00164
+T10110,earthquake and tectonic studies,1,4,4,5,10,4,2157,0.00185
+T10117,Advanced Combustion Engine Technologies,5,2,0,2,2,4,3052,0.00131
+T10123,DNA Repair Mechanisms,4,3,1,2,5,4,1172,0.00341
+T10133,News Media Framing and Political Communication,5,3,2,5,2,4,1571,0.00255
+T10136,Statistical Methods and Inference,3,4,1,11,6,4,1684,0.00238
+T10140,Food composition and properties,2,2,2,0,1,4,3998,0.001
+T10171,Biofuel production and bioconversion,13,18,5,5,16,4,1747,0.00229
+T10207,Advanced biosensing and bioanalysis techniques,2,5,3,5,10,4,4773,0.00084
+T10257,Oral microbiology and periodontitis research,5,5,6,8,6,4,4026,0.00099
+T10277,Vitamin D Research Studies,4,6,7,3,0,4,1503,0.00266
+T10281,"Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",6,16,7,9,7,4,8817,0.00045
+T10282,Financial Risk and Volatility Modeling,4,0,3,3,3,4,1506,0.00266
+T10299,Photonic and Optical Devices,8,10,6,6,5,4,1764,0.00227
+T10313,Surface Modification and Superhydrophobicity,6,4,5,5,6,4,2760,0.00145
+T10329,Thyroid Cancer Diagnosis and Treatment,5,5,3,2,4,4,3009,0.00133
+T10333,Meat and Animal Product Quality,3,2,0,0,1,4,3483,0.00115
+T10359,Dental Implant Techniques and Outcomes,7,2,4,1,4,4,3531,0.00113
+T10365,Gastrointestinal motility and disorders,2,4,2,0,3,4,2571,0.00156
+T10382,Quantum and electron transport phenomena,6,8,3,1,2,4,1106,0.00362
+T10391,Healthcare Policy and Management,4,3,3,3,4,4,1934,0.00207
+T10419,Pharmaceutical and Antibiotic Environmental Impacts,3,1,0,2,4,4,3116,0.00128
+T10427,Visual perception and processing mechanisms,16,13,12,11,10,4,1584,0.00253
+T10473,Postharvest Quality and Shelf Life Management,2,4,2,2,5,4,3452,0.00116
+T10474,Material Dynamics and Properties,2,5,2,4,3,4,820,0.00488
+T10483,Nerve injury and regeneration,1,2,1,4,4,4,755,0.0053
+T10515,Cancer-related molecular mechanisms research,4,4,2,4,7,4,1610,0.00248
+T10521,RNA and protein synthesis mechanisms,6,10,4,7,4,4,1564,0.00256
+T10533,Teaching and Learning Programming,1,3,0,0,2,4,1141,0.00351
+T10540,Advanced Fluorescence Microscopy Techniques,1,4,9,7,8,4,1282,0.00312
+T10547,"Education, Achievement, and Giftedness",3,3,3,1,4,4,1562,0.00256
+T10566,Laser-Matter Interactions and Applications,4,4,2,4,4,4,1236,0.00324
+T10569,Bariatric Surgery and Outcomes,3,1,3,0,4,4,2382,0.00168
+T10584,Reproductive Physiology in Livestock,8,7,8,2,6,4,1816,0.0022
+T10596,Child Nutrition and Water Access,8,3,7,10,4,4,2013,0.00199
+T10598,Cardiac pacing and defibrillation studies,11,4,7,8,10,4,1997,0.002
+T10604,RNA Research and Splicing,7,8,9,1,7,4,1660,0.00241
+T10613,Virus-based gene therapy research,6,2,4,7,1,4,1481,0.0027
+T10625,Herpesvirus Infections and Treatments,7,4,3,4,5,4,1203,0.00333
+T10632,Housing Market and Economics,8,5,5,4,6,4,1345,0.00297
+T10637,Advanced Clustering Algorithms Research,1,1,0,2,4,4,1171,0.00342
+T10648,Virtual Reality Applications and Impacts,1,2,6,5,9,4,2392,0.00167
+T10704,Advancements in Transdermal Drug Delivery,5,2,2,2,2,4,2838,0.00141
+T10708,Mindfulness and Compassion Interventions,6,7,5,11,6,4,2339,0.00171
+T10728,Pulmonary Hypertension Research and Treatments,5,5,3,7,8,4,2208,0.00181
+T10736,Hydrogen embrittlement and corrosion behaviors in metals,3,2,4,4,4,4,1534,0.00261
+T10743,Software Testing and Debugging Techniques,1,3,1,0,5,4,1243,0.00322
+T10788,Neuroscience and Music Perception,0,3,4,3,3,4,787,0.00508
+T10790,Heavy Metal Exposure and Toxicity,1,3,2,2,2,4,1951,0.00205
+T10799,Data Visualization and Analytics,11,2,1,8,7,4,705,0.00567
+T10810,Polymer composites and self-healing,1,1,3,2,2,4,1924,0.00208
+T10848,Advanced Multi-Objective Optimization Algorithms,1,3,2,2,2,4,1589,0.00252
+T10859,Polymer Surface Interaction Studies,3,5,4,5,2,4,660,0.00606
+T10869,Polysaccharides and Plant Cell Walls,10,5,7,3,3,4,418,0.00957
+T10888,Augmented Reality Applications,2,3,3,4,3,4,1278,0.00313
+T10891,Radar Systems and Signal Processing,1,0,2,3,5,4,2151,0.00186
+T10892,Drilling and Well Engineering,5,4,6,4,3,4,1751,0.00228
+T10898,Pro-Environmental Behavior and Attitudes,6,5,5,6,4,4,1395,0.00287
+T10915,Trace Elements in Health,2,0,0,1,0,4,936,0.00427
+T10920,Advanced Drug Delivery Systems,1,3,7,9,4,4,3023,0.00132
+T10932,Microbial Metabolic Engineering and Bioproduction,1,2,0,5,1,4,2435,0.00164
+T10980,Vascular Malformations and Hemangiomas,2,4,2,2,3,4,1288,0.00311
+T10998,Heat Transfer and Optimization,4,0,2,1,2,4,2177,0.00184
+T11000,Infection Control in Healthcare,3,6,4,5,5,4,1714,0.00233
+T11006,BIM and Construction Integration,1,6,6,9,4,4,1931,0.00207
+T11007,Hybrid Renewable Energy Systems,3,5,1,5,2,4,3128,0.00128
+T11013,Skin Protection and Aging,5,2,2,4,7,4,1490,0.00268
+T11028,Social Work Education and Practice,9,4,10,2,3,4,1006,0.00398
+T11046,Geotechnical Engineering and Analysis,2,1,4,2,0,4,2092,0.00191
+T11047,Gender Diversity and Inequality,4,1,5,5,3,4,1445,0.00277
+T11049,Advanced Harmonic Analysis Research,7,7,4,0,9,4,772,0.00518
+T11093,Personality Disorders and Psychopathology,3,3,3,2,4,4,841,0.00476
+T11116,"Trauma, Hemostasis, Coagulopathy, Resuscitation",2,4,2,6,3,4,565,0.00708
+T11118,Evolutionary Psychology and Human Behavior,8,13,7,6,8,4,411,0.00973
+T11119,Urban Stormwater Management Solutions,6,4,3,4,3,4,1353,0.00296
+T11129,Photochemistry and Electron Transfer Studies,1,1,3,1,2,4,1183,0.00338
+T11143,High Entropy Alloys Studies,2,3,2,4,4,4,3572,0.00112
+T11156,Reproductive Health and Technologies,2,2,0,2,1,4,1435,0.00279
+T11204,Ion Channels and Receptors,1,3,1,0,1,4,632,0.00633
+T11217,Cardiac Arrhythmias and Treatments,4,5,4,4,5,4,1806,0.00221
+T11246,Sports injuries and prevention,9,12,8,13,15,4,1431,0.0028
+T11253,Nail Diseases and Treatments,0,2,1,2,9,4,908,0.00441
+T11297,Ferroptosis and cancer prognosis,2,1,2,1,1,4,3577,0.00112
+T11316,Mycobacterium research and diagnosis,4,4,8,4,7,4,1027,0.00389
+T11323,Gamma-ray bursts and supernovae,4,6,6,9,8,4,1100,0.00364
+T11328,Ocular Oncology and Treatments,1,3,2,3,8,4,1085,0.00369
+T11360,Flame retardant materials and properties,2,1,4,5,4,4,1727,0.00232
+T11388,"Grief, Bereavement, and Mental Health",2,3,12,11,7,4,1142,0.0035
+T11406,Cerebrospinal fluid and hydrocephalus,7,11,6,5,11,4,1282,0.00312
+T11432,Gender Politics and Representation,3,0,2,0,2,4,593,0.00675
+T11437,Digital Platforms and Economics,1,4,2,3,0,4,793,0.00504
+T11469,Lymphatic System and Diseases,2,2,1,1,3,4,910,0.0044
+T11502,Facility Location and Emergency Management,0,4,2,3,2,4,888,0.0045
+T11510,Reproductive System and Pregnancy,1,5,6,3,7,4,1070,0.00374
+T11512,Anomaly Detection Techniques and Applications,1,1,1,4,3,4,1622,0.00247
+T11524,Advanced Aircraft Design and Technologies,1,1,2,0,2,4,783,0.00511
+T11535,Chemotherapy-induced cardiotoxicity and mitigation,6,3,3,4,2,4,1393,0.00287
+T11553,Acne and Rosacea Treatments and Effects,3,2,2,7,3,4,933,0.00429
+T11576,IgG4-Related and Inflammatory Diseases,2,2,0,6,3,4,752,0.00532
+T11578,Plant Pathogenic Bacteria Studies,0,2,3,0,0,4,828,0.00483
+T11641,Insect and Pesticide Research,2,5,6,15,12,4,835,0.00479
+T11648,"Diaspora, migration, transnational identity",1,4,1,3,4,4,701,0.00571
+T11667,Advanced Chemical Sensor Technologies,1,5,2,7,5,4,806,0.00496
+T11669,Head and Neck Surgical Oncology,1,0,4,3,2,4,1070,0.00374
+T11682,Advanced Condensed Matter Physics,8,9,2,8,12,4,1457,0.00275
+T11690,Aqueous and Flow Batteries,9,5,7,12,5,4,6272,0.00064
+T11701,Space Satellite Systems and Control,1,0,1,4,2,4,785,0.0051
+T11710,Biomedical Text Mining and Ontologies,4,2,3,4,4,4,599,0.00668
+T11712,Intergenerational Family Dynamics and Caregiving,1,1,3,0,3,4,630,0.00635
+T11713,Genital Health and Disease,2,10,8,7,6,4,753,0.00531
+T11722,Patient Satisfaction in Healthcare,4,5,5,5,2,4,841,0.00476
+T11728,Thyroid and Parathyroid Surgery,5,2,3,1,4,4,1051,0.00381
+T11730,Autoimmune Bullous Skin Diseases,2,1,2,0,4,4,775,0.00516
+T11737,Advanced Materials and Mechanics,5,4,3,1,4,4,1872,0.00214
+T11743,Political Economy and Marxism,5,5,3,6,2,4,573,0.00698
+T11747,Metal-Catalyzed Oxygenation Mechanisms,2,1,1,2,2,4,631,0.00634
+T11773,Healthcare Operations and Scheduling Optimization,4,3,5,2,3,4,949,0.00421
+T11791,Microbial Community Ecology and Physiology,5,13,8,4,7,4,2003,0.002
+T11811,Cutaneous lymphoproliferative disorders research,2,2,2,2,1,4,588,0.0068
+T11819,Data-Driven Disease Surveillance,5,3,1,0,1,4,591,0.00677
+T11829,Mathematical Biology Tumor Growth,0,6,3,5,0,4,932,0.00429
+T11832,Doctoral Education Challenges and Solutions,3,1,2,2,2,4,901,0.00444
+T11839,Hormonal Regulation and Hypertension,1,1,0,0,3,4,697,0.00574
+T11909,Histiocytic Disorders and Treatments,3,3,1,5,4,4,705,0.00567
+T11918,Forecasting Techniques and Applications,1,0,1,0,0,4,1209,0.00331
+T11921,Electroconvulsive Therapy Studies,3,3,0,2,2,4,661,0.00605
+T11934,Syphilis Diagnosis and Treatment,2,5,2,4,7,4,702,0.0057
+T12020,Enhanced Recovery After Surgery,2,2,2,4,2,4,1876,0.00213
+T12041,Public Health Policies and Education,6,4,5,6,10,4,595,0.00672
+T12054,Menstrual Health and Disorders,2,2,1,5,2,4,1115,0.00359
+T12141,Fluid Dynamics and Thin Films,3,5,3,1,4,4,376,0.01064
+T12157,Geochemistry and Geologic Mapping,3,1,5,2,3,4,990,0.00404
+T12179,Art Education and Development,1,2,3,2,3,4,590,0.00678
+T12272,Cardiovascular Conditions and Treatments,2,3,1,3,0,4,250,0.016
+T12303,Tensor decomposition and applications,2,2,0,4,2,4,531,0.00753
+T12316,Oil Spill Detection and Mitigation,3,5,2,0,6,4,392,0.0102
+T12459,Nerve Injury and Rehabilitation,3,7,4,1,3,4,395,0.01013
+T12465,"Cancer, Lipids, and Metabolism",2,1,2,0,2,4,1074,0.00372
+T12580,Vagus Nerve Stimulation Research,0,1,1,0,3,4,616,0.00649
+T12602,Medical Education and Admissions,1,6,7,5,5,4,589,0.00679
+T12655,Female Genital Mutilation/Cutting Issues,0,0,0,0,0,4,186,0.02151
+T12672,Phagocytosis and Immune Regulation,0,0,0,1,0,4,309,0.01294
+T12771,Plant pathogens and resistance mechanisms,1,2,5,1,6,4,161,0.02484
+T12810,Real-time simulation and control systems,2,1,3,2,3,4,129,0.03101
+T12820,Chromatin Remodeling and Cancer,6,1,5,4,6,4,323,0.01238
+T12831,School Health and Nursing Education,5,2,1,3,3,4,793,0.00504
+T12876,Potassium and Related Disorders,1,2,0,0,0,4,394,0.01015
+T13067,Geological Modeling and Analysis,0,0,1,0,0,4,366,0.01093
+T13107,Congenital limb and hand anomalies,3,2,1,6,5,4,389,0.01028
+T13117,Health Education and Validation,1,3,2,4,6,4,949,0.00421
+T13146,Sustainable Finance and Green Bonds,0,0,0,1,1,4,2614,0.00153
+T13296,"Sociology, History and Politics of Sport",1,2,3,4,1,4,1041,0.00384
+T13553,Age of Information Optimization,3,0,1,1,1,4,327,0.01223
+T13557,Environmental and sustainability education,2,4,5,6,5,4,968,0.00413
+T13727,Linguistic and Sociocultural Studies,2,3,0,3,2,4,453,0.00883
+T13892,Aquatic life and conservation,3,3,3,5,4,4,50,0.08
+T13910,Computational and Text Analysis Methods,0,1,1,2,2,4,518,0.00772
+T13960,"Dietetics, Nutrition, and Education",1,1,1,1,2,4,443,0.00903
+T13986,Medical Practices and Rehabilitation,3,5,3,5,2,4,686,0.00583
+T14007,Indigenous and Place-Based Education,2,1,4,1,8,4,272,0.01471
+T14010,Food Industry and Aquatic Biology,4,3,3,0,1,4,112,0.03571
+T14092,"Ethics, Aesthetics, and Art",3,2,1,4,1,4,146,0.0274
+T14207,Higher Education Practises and Engagement,0,2,1,3,1,4,274,0.0146
+T14212,Health Promotion and Cardiovascular Prevention,4,2,2,1,5,4,605,0.00661
+T14393,"Health, Environment, Cognitive Aging",2,0,1,1,1,4,318,0.01258
+T10017,Geology and Paleoclimatology Research,6,4,5,2,7,3,2054,0.00146
+T10096,Metal-Organic Frameworks: Synthesis and Applications,1,5,8,3,1,3,4947,0.00061
+T10116,Sperm and Testicular Function,6,6,5,6,2,3,3985,0.00075
+T10125,MIMO-OFDM Transmission and Space-Time Coding,2,4,0,1,2,3,707,0.00424
+T10151,Hepatitis C virus research,29,17,7,10,15,3,866,0.00346
+T10152,Animal Nutrition and Physiology,0,0,1,2,2,3,4407,0.00068
+T10180,Analytical chemistry methods development,3,0,2,3,1,3,3026,0.00099
+T10208,Labor market dynamics and wage inequality,6,7,8,4,3,3,1340,0.00224
+T10214,Psychotherapy Techniques and Applications,7,8,1,5,7,3,819,0.00366
+T10247,Perovskite Materials and Applications,2,5,6,4,3,3,9261,0.00032
+T10252,Microbial Natural Products and Biosynthesis,5,7,7,7,9,3,2953,0.00102
+T10256,Drug Solubulity and Delivery Systems,2,3,1,0,1,3,1869,0.00161
+T10303,Photosynthetic Processes and Mechanisms,11,2,3,3,3,3,1026,0.00292
+T10332,Amphibian and Reptile Biology,3,3,3,2,3,3,1610,0.00186
+T10337,Liver Disease and Transplantation,4,2,1,2,1,3,2684,0.00112
+T10347,Atmospheric aerosols and clouds,9,3,3,4,4,3,1835,0.00163
+T10383,"Language, Discourse, Communication Strategies",3,3,4,1,3,3,856,0.0035
+T10386,Microstructure and Mechanical Properties of Steels,1,3,3,3,3,3,1963,0.00153
+T10387,Fatty Acid Research and Health,11,11,7,4,3,3,1043,0.00288
+T10395,Construction Project Management and Performance,3,1,1,1,3,3,1501,0.002
+T10412,Microfluidic and Capillary Electrophoresis Applications,4,1,2,3,4,3,920,0.00326
+T10415,International Business and FDI,2,1,2,1,2,3,1563,0.00192
+T10420,Intracranial Aneurysms: Treatment and Complications,6,3,3,4,3,3,1915,0.00157
+T10424,Electric Power System Optimization,5,2,3,1,5,3,2215,0.00135
+T10425,Cold Atom Physics and Bose-Einstein Condensates,0,6,3,5,1,3,1174,0.00256
+T10448,Memory and Neural Mechanisms,7,4,1,4,7,3,1343,0.00223
+T10461,Gas Sensing Nanomaterials and Sensors,8,4,4,2,1,3,4011,0.00075
+T10465,Neurobiology of Language and Bilingualism,2,2,2,1,2,3,1443,0.00208
+T10480,Ionic liquids properties and applications,2,2,1,3,3,3,1980,0.00152
+T10495,Catalysts for Methane Reforming,3,3,2,4,3,3,3342,0.0009
+T10509,"Religion, Spirituality, and Psychology",5,7,9,5,6,3,1591,0.00189
+T10517,"Financial Literacy, Pension, Retirement Analysis",0,2,0,1,3,3,1266,0.00237
+T10535,Landslides and related hazards,9,15,6,5,2,3,3162,0.00095
+T10539,Sustainable Supply Chain Management,0,3,3,4,2,3,3874,0.00077
+T10564,Wastewater Treatment and Nitrogen Removal,5,1,0,0,1,3,2705,0.00111
+T10565,"Psychopathy, Forensic Psychiatry, Sexual Offending",5,8,8,4,4,3,816,0.00368
+T10580,Immunotherapy and Immune Responses,4,2,8,5,5,3,1835,0.00163
+T10581,Neural dynamics and brain function,1,3,2,2,1,3,1384,0.00217
+T10627,Advanced Image and Video Retrieval Techniques,1,1,0,0,2,3,840,0.00357
+T10631,"Cancer, Hypoxia, and Metabolism",4,2,3,6,1,3,1876,0.0016
+T10636,Innovative Teaching and Learning Methods,1,4,3,1,1,3,708,0.00424
+T10641,Central Venous Catheters and Hemodialysis,4,3,5,7,2,3,2245,0.00134
+T10646,Experimental Behavioral Economics Studies,7,5,3,3,2,3,649,0.00462
+T10663,Battery Modeling and Management,1,1,2,5,7,3,6262,0.00048
+T10670,Aluminum Alloy Microstructure Properties,9,6,4,4,6,3,1846,0.00163
+T10680,Wind Energy Research and Development,0,2,3,5,1,3,1915,0.00157
+T10699,Primate Behavior and Ecology,2,4,4,2,6,3,784,0.00383
+T10718,Political Philosophy and Ethics,0,1,1,1,0,3,469,0.0064
+T10726,Career Development and Diversity,6,9,8,10,11,3,1442,0.00208
+T10751,Forensic and Genetic Research,1,0,0,2,0,3,1048,0.00286
+T10783,Additive Manufacturing and 3D Printing Technologies,6,5,1,2,5,3,3846,0.00078
+T10789,Interactive and Immersive Displays,1,4,3,4,1,3,295,0.01017
+T10809,Occupational Health and Safety Research,2,0,1,1,2,3,1317,0.00228
+T10811,Hydrogen Storage and Materials,4,1,3,1,1,3,2679,0.00112
+T10812,Human Pose and Action Recognition,3,4,4,5,0,3,2021,0.00148
+T10816,Cerebrovascular and Carotid Artery Diseases,4,4,0,7,3,3,1602,0.00187
+T10830,Airway Management and Intubation Techniques,9,3,6,3,7,3,2051,0.00146
+T10850,Heat Transfer and Boiling Studies,1,1,1,0,1,3,1718,0.00175
+T10868,Soft Robotics and Applications,4,1,1,3,2,3,1905,0.00157
+T10873,Bacterial Infections and Vaccines,8,8,5,11,2,3,981,0.00306
+T10875,Pesticide Exposure and Toxicity,1,0,1,0,1,3,1080,0.00278
+T10893,Chinese history and philosophy,0,0,0,2,0,3,423,0.00709
+T10926,Peripheral Artery Disease Management,1,4,3,3,2,3,1700,0.00176
+T10936,Millimeter-Wave Propagation and Modeling,3,4,1,4,6,3,1164,0.00258
+T10938,Phase Change Materials Research,2,5,2,5,1,3,3162,0.00095
+T10955,Paleontology and Evolutionary Biology,0,0,1,2,1,3,1037,0.00289
+T10961,Hernia repair and management,0,3,4,0,1,3,1659,0.00181
+T10964,Wireless Communication Security Techniques,3,5,5,5,3,3,972,0.00309
+T10965,Geological formations and processes,4,3,2,1,2,3,1254,0.00239
+T10966,Liver physiology and pathology,3,0,2,0,4,3,1132,0.00265
+T10969,Water resources management and optimization,3,1,2,0,0,3,1241,0.00242
+T10977,Optical Imaging and Spectroscopy Techniques,3,3,5,5,6,3,983,0.00305
+T10992,Forensic Anthropology and Bioarchaeology Studies,0,2,0,2,2,3,1314,0.00228
+T10995,Methane Hydrates and Related Phenomena,4,5,3,2,1,3,1119,0.00268
+T11002,Indoor Air Quality and Microbial Exposure,3,0,0,7,3,3,1244,0.00241
+T11014,Agglomeration and Urban Systems,2,1,1,0,1,3,1099,0.00273
+T11031,Game Theory and Applications,1,4,3,2,2,3,652,0.0046
+T11035,Salivary Gland Tumors Diagnosis and Treatment,0,0,1,2,0,3,875,0.00343
+T11036,Antibiotics Pharmacokinetics and Efficacy,3,2,2,0,0,3,990,0.00303
+T11064,Antiplatelet Therapy and Cardiovascular Diseases,6,6,3,2,2,3,969,0.0031
+T11067,Colorectal Cancer Treatments and Studies,3,3,2,7,2,3,1549,0.00194
+T11077,Genetic and Clinical Aspects of Sex Determination and Chromosomal Abnormalities,7,7,7,3,6,3,516,0.00581
+T11078,Inflammasome and immune disorders,1,6,1,5,1,3,1729,0.00174
+T11102,HVDC Systems and Fault Protection,5,3,3,5,6,3,731,0.0041
+T11103,Antimicrobial Peptides and Activities,9,9,5,6,8,3,1468,0.00204
+T11105,Advanced Image Processing Techniques,0,0,1,2,1,3,1617,0.00186
+T11109,Thermoregulation and physiological responses,5,6,4,1,6,3,1079,0.00278
+T11132,Psychoanalysis and Psychopathology Research,1,3,2,3,0,3,921,0.00326
+T11139,"Gout, Hyperuricemia, Uric Acid",4,2,3,2,1,3,1525,0.00197
+T11140,Natural Antidiabetic Agents Studies,2,3,2,1,0,3,2097,0.00143
+T11161,Consumer Market Behavior and Pricing,2,3,2,2,6,3,678,0.00442
+T11165,Image and Video Quality Assessment,0,0,1,0,2,3,559,0.00537
+T11166,Analytic Number Theory Research,3,5,5,4,9,3,1062,0.00282
+T11173,Neurofibromatosis and Schwannoma Cases,5,4,0,4,1,3,992,0.00302
+T11174,Pediatric Urology and Nephrology Studies,2,1,6,0,4,3,763,0.00393
+T11176,Radiation Therapy and Dosimetry,2,6,3,4,0,3,1142,0.00263
+T11194,Ocular Diseases and Behçet’s Syndrome,0,1,3,2,3,3,1484,0.00202
+T11216,Radiation Detection and Scintillator Technologies,0,0,1,2,0,3,2019,0.00149
+T11219,Bone Metabolism and Diseases,2,1,2,1,2,3,1648,0.00182
+T11232,Urinary Tract Infections Management,3,4,7,5,7,3,1483,0.00202
+T11247,Plant nutrient uptake and metabolism,6,4,0,1,1,3,897,0.00334
+T11271,Myasthenia Gravis and Thymoma,2,2,2,1,2,3,1260,0.00238
+T11277,Thermal properties of materials,5,3,2,6,1,3,1965,0.00153
+T11302,CO2 Sequestration and Geologic Interactions,5,9,8,7,5,3,2222,0.00135
+T11303,Bayesian Modeling and Causal Inference,3,1,1,0,2,3,356,0.00843
+T11304,Advanced Neuroimaging Techniques and Applications,8,12,4,8,9,3,841,0.00357
+T11310,Connective tissue disorders research,2,2,0,5,2,3,901,0.00333
+T11336,Energy and Environment Impacts,8,3,6,5,3,3,1028,0.00292
+T11345,Cognitive and developmental aspects of mathematical skills,3,3,5,0,4,3,668,0.00449
+T11369,Genetic factors in colorectal cancer,2,1,1,0,3,3,940,0.00319
+T11374,Cleft Lip and Palate Research,4,1,4,1,3,3,1137,0.00264
+T11384,Critical Race Theory in Education,5,2,8,3,3,3,881,0.00341
+T11403,Invertebrate Immune Response Mechanisms,1,0,2,3,1,3,630,0.00476
+T11426,Genetically Modified Organisms Research,3,3,4,5,1,3,391,0.00767
+T11431,Action Observation and Synchronization,2,1,3,8,6,3,492,0.0061
+T11438,Retinal Imaging and Analysis,4,1,6,2,9,3,2251,0.00133
+T11457,Adipose Tissue and Metabolism,1,4,1,3,2,3,775,0.00387
+T11470,Legume Nitrogen Fixing Symbiosis,0,0,0,0,0,3,545,0.0055
+T11489,Air Traffic Management and Optimization,0,0,0,3,1,3,944,0.00318
+T11509,Hip and Femur Fractures,8,3,7,3,1,3,1419,0.00211
+T11534,Erythropoietin and Anemia Treatment,4,0,1,0,1,3,437,0.00686
+T11537,Ethics in medical practice,5,8,5,1,9,3,813,0.00369
+T11538,Ophthalmology and Eye Disorders,2,4,4,1,2,3,1068,0.00281
+T11551,Infective Endocarditis Diagnosis and Management,6,3,3,1,3,3,1293,0.00232
+T11595,Textile materials and evaluations,0,2,0,3,1,3,729,0.00412
+T11622,Maritime Navigation and Safety,0,1,1,1,0,3,1225,0.00245
+T11629,"Birth, Development, and Health",5,2,3,3,2,3,850,0.00353
+T11649,Pharmaceutical industry and healthcare,2,3,3,3,3,3,414,0.00725
+T11679,Craniofacial Disorders and Treatments,1,0,3,2,3,3,606,0.00495
+T11688,Microbial infections and disease research,1,0,0,1,2,3,1082,0.00277
+T11700,Hemodynamic Monitoring and Therapy,0,1,6,2,2,3,1039,0.00289
+T11721,Blood properties and coagulation,3,3,0,1,1,3,479,0.00626
+T11756,Mentoring and Academic Development,6,5,6,1,5,3,702,0.00427
+T11768,Music Therapy and Health,2,0,1,1,3,3,1215,0.00247
+T11775,COVID-19 diagnosis using AI,4,2,3,0,1,3,764,0.00393
+T11806,Service-Learning and Community Engagement,1,1,0,2,3,3,468,0.00641
+T11809,Advanced NMR Techniques and Applications,2,5,6,3,5,3,712,0.00421
+T11833,Spinal Dysraphism and Malformations,1,2,4,3,1,3,687,0.00437
+T11834,Liver Diseases and Immunity,0,3,2,1,2,3,941,0.00319
+T11841,Nuclear Structure and Function,2,0,0,0,1,3,397,0.00756
+T11847,Recycled Aggregate Concrete Performance,3,2,5,7,4,3,1819,0.00165
+T11861,Thermal Regulation in Medicine,3,0,1,1,1,3,314,0.00955
+T11864,Supply Chain Resilience and Risk Management,1,1,3,2,5,3,1624,0.00185
+T11868,Cancer and Skin Lesions,0,3,0,3,6,3,754,0.00398
+T11871,Advanced Statistical Methods and Models,5,0,3,2,3,3,651,0.00461
+T11872,Barrier Structure and Function Studies,8,4,0,3,3,3,1024,0.00293
+T11883,Embodied and Extended Cognition,0,2,2,2,1,3,471,0.00637
+T11917,"Coagulation, Bradykinin, Polyphosphates, and Angioedema",5,1,1,1,2,3,408,0.00735
+T11924,Polyamine Metabolism and Applications,0,2,0,0,0,3,255,0.01176
+T11942,Transportation and Mobility Innovations,3,2,0,1,2,3,967,0.0031
+T11945,Heat Transfer Mechanisms,2,3,1,2,0,3,723,0.00415
+T11960,Relativity and Gravitational Theory,3,4,1,0,1,3,764,0.00393
+T11998,Youth Development and Social Support,2,1,3,1,1,3,371,0.00809
+T12005,Spaceflight effects on biology,5,3,6,4,4,3,712,0.00421
+T12010,Evaluation and Performance Assessment,3,2,2,4,1,3,489,0.00613
+T12015,Photoacoustic and Ultrasonic Imaging,2,1,3,0,0,3,588,0.0051
+T12017,Recycling and Waste Management Techniques,1,1,3,1,0,3,671,0.00447
+T12046,MXene and MAX Phase Materials,1,5,2,3,2,3,1756,0.00171
+T12051,Diversity and Impact of Dance,1,0,2,1,2,3,419,0.00716
+T12060,Child Development and Digital Technology,2,1,1,4,2,3,919,0.00326
+T12064,Intraperitoneal and Appendiceal Malignancies,1,1,0,2,2,3,785,0.00382
+T12086,Structural Integrity and Reliability Analysis,3,1,4,1,0,3,869,0.00345
+T12111,Industrial Vision Systems and Defect Detection,1,3,1,5,4,3,3483,0.00086
+T12112,Ammonia Synthesis and Nitrogen Reduction,0,1,1,0,2,3,2356,0.00127
+T12156,World Trade Organization Law,4,2,3,3,0,3,213,0.01408
+T12171,Open Education and E-Learning,1,0,2,0,3,3,198,0.01515
+T12172,Neutropenia and Cancer Infections,1,1,2,1,0,3,549,0.00546
+T12173,Body Contouring and Surgery,3,1,1,0,0,3,456,0.00658
+T12174,Hospital Admissions and Outcomes,3,4,7,5,1,3,565,0.00531
+T12185,Regulation and Compliance Studies,3,0,1,2,0,3,411,0.0073
+T12193,Trigeminal Neuralgia and Treatments,0,1,0,0,1,3,484,0.0062
+T12263,Peacebuilding and International Security,2,0,1,2,2,3,350,0.00857
+T12265,Gun Ownership and Violence Research,1,2,1,1,4,3,642,0.00467
+T12279,Body Composition Measurement Techniques,0,1,2,1,2,3,844,0.00355
+T12281,Animal testing and alternatives,5,1,1,2,1,3,668,0.00449
+T12292,Graph Theory and Algorithms,4,3,2,4,2,3,333,0.00901
+T12312,"Culture, Economy, and Development Studies",1,1,1,3,1,3,192,0.01562
+T12313,Emotions and Moral Behavior,4,2,4,1,0,3,244,0.0123
+T12325,Urban Design and Spatial Analysis,2,2,2,0,3,3,1092,0.00275
+T12328,Autoimmune and Inflammatory Disorders,1,0,0,4,2,3,436,0.00688
+T12334,Lung Cancer Research Studies,2,0,5,4,1,3,1452,0.00207
+T12345,Adult and Continuing Education Topics,6,2,4,2,1,3,287,0.01045
+T12372,Art Therapy and Mental Health,1,0,3,4,2,3,823,0.00365
+T12400,Neurogenetic and Muscular Disorders Research,3,1,4,4,6,3,618,0.00485
+T12421,Adrenal Hormones and Disorders,0,1,0,3,3,3,537,0.00559
+T12433,Skin Diseases and Diabetes,1,2,1,0,2,3,394,0.00761
+T12457,Ecocriticism and Environmental Literature,6,6,4,3,6,3,584,0.00514
+T12488,Mental Health via Writing,0,2,0,2,1,3,638,0.0047
+T12520,Psychology of Moral and Emotional Judgment,2,8,8,7,2,3,413,0.00726
+T12528,"IL-33, ST2, and ILC Pathways",9,7,2,5,4,3,354,0.00847
+T12538,Eosinophilic Esophagitis,2,1,1,5,5,3,506,0.00593
+T12583,Food Waste Reduction and Sustainability,1,2,0,1,0,3,704,0.00426
+T12615,Climate Change and Geoengineering,0,1,5,0,2,3,204,0.01471
+T12617,"Energy, Environment, and Transportation Policies",1,0,4,0,1,3,351,0.00855
+T12618,Botany and Plant Ecology Studies,1,3,1,0,3,3,1000,0.003
+T12622,Neurosurgical Procedures and Complications,1,3,0,0,2,3,1015,0.00296
+T12629,Island Studies and Pacific Affairs,0,0,1,0,1,3,93,0.03226
+T12704,Stress and Burnout Research,0,5,2,0,2,3,1354,0.00222
+T12741,Maternal and Neonatal Healthcare,2,4,5,3,5,3,685,0.00438
+T12742,Sunflower and Safflower Cultivation,0,3,2,3,1,3,182,0.01648
+T12793,Caveolin-1 and cellular processes,2,0,1,1,0,3,71,0.04225
+T12806,Ocean Acidification Effects and Responses,5,5,2,4,2,3,266,0.01128
+T12841,Echinoderm biology and ecology,1,1,2,1,3,3,349,0.0086
+T12865,Tailings Management and Properties,3,8,7,5,3,3,658,0.00456
+T12873,"Nutrition, Health and Food Behavior",8,3,6,7,3,3,1461,0.00205
+T12919,Blood disorders and treatments,0,0,1,0,1,3,286,0.01049
+T12937,Chemotherapy-related skin toxicity,0,2,0,3,1,3,497,0.00604
+T13084,Education during COVID-19 pandemic,12,6,5,3,1,3,392,0.00765
+T13112,Nutrition and Health Studies,2,0,1,2,1,3,163,0.0184
+T13194,ICT in Developing Communities,0,2,1,0,3,3,260,0.01154
+T13247,Local Governance and Planning,0,2,0,0,0,3,248,0.0121
+T13283,Mental Health Research Topics,1,0,6,6,8,3,839,0.00358
+T13340,Palliative and Oncologic Care,6,3,4,6,5,3,779,0.00385
+T13376,Criminal Law and Policy,1,1,0,1,0,3,312,0.00962
+T13410,Immune responses and vaccinations,3,1,0,3,0,3,375,0.008
+T13510,Nostalgia and Consumer Behavior,0,0,0,1,0,3,122,0.02459
+T13518,Architecture and Computational Design,0,1,1,0,1,3,555,0.00541
+T13552,Advanced Materials Characterization Techniques,0,1,3,0,4,3,207,0.01449
+T13625,Journalism and Media Studies,0,1,1,2,0,3,454,0.00661
+T13648,Cerebrovascular and genetic disorders,3,3,2,1,3,3,421,0.00713
+T13687,Extractivism and Socioeconomic Issues,2,3,3,3,0,3,249,0.01205
+T13695,"Aging, Elder Care, and Social Issues",3,2,2,4,2,3,951,0.00315
+T13756,International Environmental Law and Policies,1,0,2,0,3,3,168,0.01786
+T13864,Indigenous Cultures and History,3,2,5,1,4,3,280,0.01071
+T13904,Artificial Intelligence Applications,3,0,0,0,2,3,1274,0.00235
+T14078,Multiple and Secondary Primary Cancers,0,1,1,2,1,3,526,0.0057
+T14144,Neurological Disease Mechanisms and Treatments,0,0,0,0,1,3,368,0.00815
+T14185,"Research, Science, and Academia",3,2,4,3,6,3,859,0.00349
+T14232,Water Resource Management and Quality,3,1,0,4,2,3,453,0.00662
+T14249,Water Quality Monitoring and Analysis,2,3,0,2,0,3,455,0.00659
+T14437,Ethics and Legal Issues in Pediatric Healthcare,2,2,0,5,2,3,308,0.00974
+T10013,Asymmetric Synthesis and Catalysis,4,3,5,3,4,2,1447,0.00138
+T10022,Semiconductor Quantum Structures and Devices,0,1,1,0,0,2,681,0.00294
+T10042,Neural and Behavioral Psychology Studies,5,7,4,5,11,2,1531,0.00131
+T10056,Neurotransmitter Receptor Influence on Behavior,7,5,9,5,2,2,1130,0.00177
+T10069,Antenna Design and Analysis,2,1,0,0,2,2,2852,0.0007
+T10079,Nanoparticles: synthesis and applications,7,9,4,8,5,2,5574,0.00036
+T10081,"Auditing, Earnings Management, Governance",5,4,3,2,4,2,2364,0.00085
+T10108,Electoral Systems and Political Participation,5,4,7,5,5,2,2023,0.00099
+T10122,Toxic Organic Pollutants Impact,3,1,7,3,2,2,1792,0.00112
+T10126,"Logic, programming, and type systems",2,3,3,4,4,2,741,0.0027
+T10135,Insect-Plant Interactions and Control,6,6,1,5,2,2,2705,0.00074
+T10162,Online and Blended Learning,7,4,2,0,2,2,1193,0.00168
+T10173,Computational Fluid Dynamics and Aerodynamics,2,1,2,4,2,2,2108,0.00095
+T10176,Mesenchymal stem cell research,5,2,2,4,1,2,1709,0.00117
+T10186,Nursing education and management,6,3,4,3,4,2,2419,0.00083
+T10192,Catalytic Processes in Materials Science,5,1,1,2,0,2,3074,0.00065
+T10194,Nonlinear Partial Differential Equations,13,13,11,9,6,2,2629,0.00076
+T10197,Membrane Separation Technologies,8,9,13,6,7,2,4347,0.00046
+T10204,Microstructure and mechanical properties,2,1,1,1,0,2,1449,0.00138
+T10210,Advanced oxidation water treatment,5,2,9,5,5,2,6527,0.00031
+T10212,Electrochemical sensors and biosensors,8,8,5,2,3,2,6015,0.00033
+T10219,Mechanical Behavior of Composites,12,5,7,11,7,2,3216,0.00062
+T10221,Composite Structure Analysis and Optimization,7,3,5,1,0,2,1732,0.00115
+T10225,Essential Oils and Antimicrobial Activity,4,2,2,1,0,2,3323,0.0006
+T10236,Aquatic Ecosystems and Phytoplankton Dynamics,5,0,3,4,2,2,2226,0.0009
+T10250,Glaucoma and retinal disorders,10,5,4,4,11,2,2926,0.00068
+T10284,Anaerobic Digestion and Biogas Production,7,7,10,10,6,2,2667,0.00075
+T10294,Cell death mechanisms and regulation,0,3,2,1,1,2,922,0.00217
+T10297,Philosophical Ethics and Theory,2,1,1,4,1,2,760,0.00263
+T10304,Geometric and Algebraic Topology,6,10,11,7,4,2,1249,0.0016
+T10306,Liquid Crystal Research Advancements,3,7,5,2,1,2,1240,0.00161
+T10310,Corrosion Behavior and Inhibition,13,10,8,6,6,2,3363,0.00059
+T10321,Quantum Dots Synthesis And Properties,0,3,6,4,0,2,1448,0.00138
+T10326,Indoor and Outdoor Localization Technologies,1,2,2,2,0,2,1317,0.00152
+T10357,Efficiency Analysis Using DEA,2,2,2,1,3,2,1502,0.00133
+T10364,Reproductive Biology and Fertility,8,5,5,3,6,2,3024,0.00066
+T10366,Discourse Analysis in Language Studies,3,1,2,1,1,2,900,0.00222
+T10371,Immune Response and Inflammation,1,2,0,2,1,2,586,0.00341
+T10392,Cutaneous Melanoma Detection and Management,8,8,4,4,9,2,2746,0.00073
+T10393,Economic Growth and Productivity,1,1,2,1,1,2,722,0.00277
+T10398,Groundwater and Isotope Geochemistry,1,2,2,0,5,2,1447,0.00138
+T10407,Lipid Membrane Structure and Behavior,3,2,2,2,1,2,1096,0.00182
+T10421,Pleistocene-Era Hominins and Archaeology,1,0,1,3,2,2,871,0.0023
+T10430,Software Engineering Techniques and Practices,2,2,2,1,1,2,890,0.00225
+T10432,DNA and Nucleic Acid Chemistry,3,4,0,1,1,2,801,0.0025
+T10433,Carcinogens and Genotoxicity Assessment,1,0,0,0,3,2,802,0.00249
+T10439,Climate change impacts on agriculture,4,6,5,1,9,2,2614,0.00077
+T10440,Advanced Thermoelectric Materials and Devices,1,0,1,0,0,2,3093,0.00065
+T10444,Context-Aware Activity Recognition Systems,1,0,2,4,0,2,1463,0.00137
+T10446,"Income, Poverty, and Inequality",3,4,2,6,2,2,904,0.00221
+T10470,Usability and User Interface Design,1,1,1,0,1,2,570,0.00351
+T10485,"Bullying, Victimization, and Aggression",2,6,2,6,7,2,1525,0.00131
+T10523,Atomic and Molecular Physics,3,4,3,3,6,2,1045,0.00191
+T10548,Catalytic Cross-Coupling Reactions,1,3,2,3,0,2,1435,0.00139
+T10557,Social Media and Politics,0,3,2,1,1,2,958,0.00209
+T10563,Corneal surgery and disorders,5,7,2,11,2,2,1643,0.00122
+T10571,Robotic Mechanisms and Dynamics,0,0,0,1,2,2,1361,0.00147
+T10586,Robotic Path Planning Algorithms,4,1,2,2,1,2,2448,0.00082
+T10597,Nuclear reactor physics and engineering,1,2,0,0,1,2,1143,0.00175
+T10605,Historical Economic and Social Studies,0,0,0,2,0,2,328,0.0061
+T10619,Esophageal Cancer Research and Treatment,0,3,1,3,6,2,2353,0.00085
+T10621,Gene Regulatory Network Analysis,1,2,1,0,3,2,745,0.00268
+T10635,Hydraulic Fracturing and Reservoir Analysis,2,6,2,4,3,2,1566,0.00128
+T10662,Ultrasonics and Acoustic Wave Propagation,4,5,1,5,5,2,2542,0.00079
+T10676,"Genetics, Aging, and Longevity in Model Organisms",0,3,3,6,6,2,1233,0.00162
+T10686,Effects and risks of endocrine disrupting chemicals,6,2,2,5,2,2,2167,0.00092
+T10688,Image and Signal Denoising Methods,0,4,4,2,3,2,1275,0.00157
+T10702,Insect and Arachnid Ecology and Behavior,5,6,1,3,3,2,1110,0.0018
+T10720,Complexity and Algorithms in Graphs,2,4,3,7,6,2,607,0.00329
+T10729,Electrospun Nanofibers in Biomedical Applications,5,7,1,3,1,2,1560,0.00128
+T10734,Information and Cyber Security,0,2,1,0,2,2,1640,0.00122
+T10748,Growth Hormone and Insulin-like Growth Factors,0,1,2,2,0,2,583,0.00343
+T10750,Fermentation and Sensory Analysis,4,4,3,1,1,2,1947,0.00103
+T10755,HER2/EGFR in Cancer Research,2,2,3,0,2,2,948,0.00211
+T10757,Geographic Information Systems Studies,0,3,0,0,3,2,451,0.00443
+T10763,Digital Transformation in Industry,2,3,1,4,3,2,2241,0.00089
+T10767,Advanced Photonic Communication Systems,0,0,1,0,1,2,796,0.00251
+T10770,Soil Geostatistics and Mapping,3,2,2,2,2,2,1040,0.00192
+T10782,Nanoplatforms for cancer theranostics,0,3,0,3,1,2,4517,0.00044
+T10802,Judicial and Constitutional Studies,0,0,0,3,3,2,323,0.00619
+T10807,Synthesis and characterization of novel inorganic/organometallic compounds,1,2,3,2,5,2,688,0.00291
+T10814,Neuropeptides and Animal Physiology,1,0,3,2,0,2,310,0.00645
+T10818,Astrophysics and Cosmic Phenomena,1,6,8,11,6,2,1046,0.00191
+T10819,Mercury impact and mitigation studies,2,6,3,5,2,2,726,0.00275
+T10823,Research on Leishmaniasis Studies,0,2,3,5,3,2,1198,0.00167
+T10832,Pituitary Gland Disorders and Treatments,1,1,3,1,1,2,1864,0.00107
+T10846,Photonic Crystal and Fiber Optics,0,1,1,0,0,2,829,0.00241
+T10852,Temporomandibular Joint Disorders,0,1,1,1,4,2,1674,0.00119
+T10856,Intellectual Property and Patents,2,0,0,0,4,2,761,0.00263
+T10860,Speech and Audio Processing,0,0,0,0,0,2,842,0.00238
+T10863,Voice and Speech Disorders,3,4,2,0,2,2,1418,0.00141
+T10880,Environmental Sustainability in Business,0,3,2,2,1,2,4565,0.00044
+T10881,Blood Coagulation and Thrombosis Mechanisms,1,1,10,3,2,2,706,0.00283
+T10887,Bioinformatics and Genomic Networks,9,4,3,4,5,2,1029,0.00194
+T10894,Groundwater flow and contamination studies,4,5,5,1,2,2,1308,0.00153
+T10899,Advanced Operator Algebra Research,0,1,0,0,0,2,711,0.00281
+T10903,Porphyrin and Phthalocyanine Chemistry,0,0,0,0,1,2,699,0.00286
+T10911,Chemical Synthesis and Analysis,3,3,2,4,3,2,905,0.00221
+T10921,Neutrino Physics Research,8,3,1,5,10,2,700,0.00286
+T10931,Direction-of-Arrival Estimation Techniques,1,0,1,0,1,2,987,0.00203
+T10937,"Telomeres, Telomerase, and Senescence",4,7,2,2,0,2,1362,0.00147
+T10942,"Sports, Gender, and Society",4,1,4,3,3,2,840,0.00238
+T10943,Escherichia coli research studies,7,3,7,4,3,2,855,0.00234
+T10946,Radioactivity and Radon Measurements,0,2,2,1,1,2,1272,0.00157
+T10952,PI3K/AKT/mTOR signaling in cancer,6,3,7,4,3,2,568,0.00352
+T10958,Ultrasound and Hyperthermia Applications,0,3,2,1,0,2,1056,0.00189
+T10960,Hypothalamic control of reproductive hormones,0,3,1,1,1,2,629,0.00318
+T10983,Aortic aneurysm repair treatments,2,6,2,1,5,2,1498,0.00134
+T11001,Renin-Angiotensin System Studies,0,4,2,1,4,2,449,0.00445
+T11004,Crustacean biology and ecology,2,3,2,1,0,2,924,0.00216
+T11019,Image Enhancement Techniques,0,0,0,7,3,2,2038,0.00098
+T11020,Immune Cell Function and Interaction,1,1,0,1,0,2,805,0.00248
+T11021,ECG Monitoring and Analysis,2,2,2,3,5,2,1798,0.00111
+T11022,Spectral Theory in Mathematical Physics,3,1,1,3,0,2,982,0.00204
+T11054,Adrenal and Paraganglionic Tumors,0,3,3,0,1,2,1174,0.0017
+T11058,Ethics in Business and Education,1,3,1,4,2,2,669,0.00299
+T11066,Organic Food and Agriculture,2,5,1,0,2,2,537,0.00372
+T11068,Tendon Structure and Treatment,8,4,8,4,7,2,1174,0.0017
+T11069,Testicular diseases and treatments,4,7,6,0,6,2,984,0.00203
+T11076,Policing Practices and Perceptions,0,1,1,1,3,2,831,0.00241
+T11080,Surgical site infection prevention,6,3,3,4,4,2,1286,0.00156
+T11088,Marine Bivalve and Aquaculture Studies,0,1,2,1,3,2,735,0.00272
+T11112,Viral Infections and Immunology Research,6,9,10,7,8,2,839,0.00238
+T11120,Nonprofit Sector and Volunteering,5,2,5,7,9,2,841,0.00238
+T11124,Protein purification and stability,2,0,1,0,1,2,798,0.00251
+T11128,Transition Metal Oxide Nanomaterials,1,1,0,0,0,2,961,0.00208
+T11134,Breast Lesions and Carcinomas,3,5,2,2,5,2,1548,0.00129
+T11148,"Language, Metaphor, and Cognition",0,0,0,0,0,2,408,0.0049
+T11153,Streptococcal Infections and Treatments,2,2,1,1,1,2,992,0.00202
+T11155,Toxoplasma gondii Research Studies,2,0,1,2,2,2,888,0.00225
+T11170,Biomimetic flight and propulsion mechanisms,1,3,0,2,4,2,803,0.00249
+T11182,Auction Theory and Applications,4,0,2,2,2,2,284,0.00704
+T11185,Integrated Energy Systems Optimization,1,6,4,1,1,2,3103,0.00064
+T11186,Hydrology and Drought Analysis,1,0,1,2,1,2,2252,0.00089
+T11192,Underwater Vehicles and Communication Systems,0,3,0,0,1,2,1664,0.0012
+T11197,Digital Games and Media,3,4,0,0,0,2,827,0.00242
+T11211,3D Surveying and Cultural Heritage,0,1,5,1,5,2,1691,0.00118
+T11224,Electromagnetic wave absorption materials,5,3,10,6,8,2,3441,0.00058
+T11252,Evolutionary Game Theory and Cooperation,7,2,3,5,2,2,642,0.00312
+T11278,Calcium Carbonate Crystallization and Inhibition,0,1,2,1,1,2,551,0.00363
+T11295,Counseling Practices and Supervision,2,7,3,3,3,2,659,0.00303
+T11296,COVID-19 and healthcare impacts,32,19,16,8,3,2,465,0.0043
+T11318,Phytoestrogen effects and research,0,0,0,0,1,2,146,0.0137
+T11332,"Genomics, phytochemicals, and oxidative stress",2,0,2,1,2,2,590,0.00339
+T11339,"Metabolism, Diabetes, and Cancer",4,1,3,2,2,2,560,0.00357
+T11351,Catalysis and Hydrodesulfurization Studies,2,4,1,0,0,2,826,0.00242
+T11355,Inflammatory Biomarkers in Disease Prognosis,2,0,0,0,2,2,2813,0.00071
+T11359,Effects of Radiation Exposure,3,1,0,1,7,2,1143,0.00175
+T11394,Dynamics and Control of Mechanical Systems,0,2,1,1,0,2,784,0.00255
+T11396,Artificial Intelligence in Healthcare,0,3,4,2,4,2,3453,0.00058
+T11411,Tea Polyphenols and Effects,0,0,1,1,0,2,894,0.00224
+T11419,Supramolecular Self-Assembly in Materials,2,2,4,4,0,2,1095,0.00183
+T11422,Burn Injury Management and Outcomes,2,3,1,3,2,2,971,0.00206
+T11427,Elbow and Forearm Trauma Treatment,2,5,1,2,2,2,892,0.00224
+T11445,Origins and Evolution of Life,0,1,1,1,0,2,482,0.00415
+T11456,Neuroscience of respiration and sleep,10,7,3,7,9,2,283,0.00707
+T11468,Genetic Mapping and Diversity in Plants and Animals,4,5,2,3,3,2,1488,0.00134
+T11477,"Epistemology, Ethics, and Metaphysics",2,3,2,4,4,2,757,0.00264
+T11482,RNA modifications and cancer,2,3,2,3,3,2,1785,0.00112
+T11486,Micro and Nano Robotics,1,3,4,5,5,2,1362,0.00147
+T11490,Hydrological Forecasting Using AI,3,3,3,0,10,2,2167,0.00092
+T11492,Academic integrity and plagiarism,6,1,2,6,5,2,1208,0.00166
+T11508,Corporate Taxation and Avoidance,0,1,0,2,0,2,471,0.00425
+T11520,Advanced Thermodynamics and Statistical Mechanics,1,0,2,0,4,2,1133,0.00177
+T11521,Salivary Gland Disorders and Functions,2,3,0,1,0,2,1024,0.00195
+T11531,Healthcare Systems and Reforms,4,1,4,6,9,2,1391,0.00144
+T11532,Chemokine receptors and signaling,1,0,1,0,0,2,245,0.00816
+T11546,Plant Physiology and Cultivation Studies,3,1,3,3,3,2,876,0.00228
+T11547,Sesquiterpenes and Asteraceae Studies,2,0,0,0,1,2,322,0.00621
+T11560,Animal Disease Management and Epidemiology,0,0,1,0,0,2,915,0.00219
+T11563,Indian and Buddhist Studies,1,2,0,3,0,2,622,0.00322
+T11570,Periodontal Regeneration and Treatments,1,0,1,4,0,2,1223,0.00164
+T11571,Sarcoidosis and Beryllium Toxicity Research,1,2,3,3,3,2,842,0.00238
+T11573,Risk Perception and Management,3,1,0,0,2,2,445,0.00449
+T11574,Artificial Intelligence in Games,0,0,0,0,0,2,252,0.00794
+T11579,Cardiovascular and Diving-Related Complications,6,4,0,5,2,2,736,0.00272
+T11586,Congenital Diaphragmatic Hernia Studies,0,1,3,2,3,2,509,0.00393
+T11588,Atmospheric and Environmental Gas Dynamics,9,3,5,4,3,2,1007,0.00199
+T11601,Neuroscience and Neural Engineering,2,0,3,2,2,2,1030,0.00194
+T11608,Dielectric materials and actuators,3,3,0,1,1,2,1262,0.00158
+T11627,Autoimmune Neurological Disorders and Treatments,6,2,1,4,1,2,1084,0.00185
+T11628,Myeloproliferative Neoplasms: Diagnosis and Treatment,6,1,5,3,3,2,822,0.00243
+T11634,Water Quality and Pollution Assessment,1,1,1,1,2,2,2150,0.00093
+T11635,Poisoning and overdose treatments,2,3,4,2,9,2,1163,0.00172
+T11638,Cardiac tumors and thrombi,1,2,2,0,1,2,1150,0.00174
+T11645,"Urban, Neighborhood, and Segregation Studies",0,1,3,3,0,2,355,0.00563
+T11651,Inhalation and Respiratory Drug Delivery,0,4,4,3,7,2,764,0.00262
+T11664,Fiber-reinforced polymer composites,2,2,1,2,0,2,1375,0.00145
+T11668,interferon and immune responses,5,4,5,2,3,2,1432,0.0014
+T11672,Recycling and utilization of industrial and municipal waste in materials production,0,4,0,2,2,2,1426,0.0014
+T11675,Open Source Software Innovations,0,0,1,2,1,2,159,0.01258
+T11680,Advanced Algebra and Geometry,15,14,6,0,7,2,867,0.00231
+T11689,Adversarial Robustness in Machine Learning,3,2,4,4,3,2,2731,0.00073
+T11692,Noise Effects and Management,4,8,5,2,8,2,1009,0.00198
+T11707,Gaze Tracking and Assistive Technology,3,2,3,3,1,2,526,0.0038
+T11708,Photochromic and Fluorescence Chemistry,1,0,0,1,1,2,720,0.00278
+T11740,Geochemistry and Elemental Analysis,2,2,1,3,3,2,999,0.002
+T11744,Health Sciences Research and Education,3,1,1,4,4,2,733,0.00273
+T11750,Phytoplasmas and Hemiptera pathogens,1,0,1,1,0,2,509,0.00393
+T11754,SARS-CoV-2 detection and testing,33,15,14,8,4,2,576,0.00347
+T11760,Plant responses to elevated CO2,1,0,0,0,0,2,309,0.00647
+T11767,Poxvirus research and outbreaks,1,1,2,3,3,2,899,0.00222
+T11795,Humor Studies and Applications,3,3,2,0,1,2,413,0.00484
+T11796,Horticultural and Viticultural Research,9,6,6,3,7,2,816,0.00245
+T11828,Corneal Surgery and Treatments,2,1,1,3,2,2,597,0.00335
+T11844,Lipid metabolism and biosynthesis,2,2,3,5,3,2,690,0.0029
+T11875,Statistics Education and Methodologies,2,1,2,2,2,2,386,0.00518
+T11889,Ginseng Biological Effects and Applications,2,0,1,0,1,2,672,0.00298
+T11905,Veterinary Pharmacology and Anesthesia,1,0,4,2,3,2,848,0.00236
+T11910,Foreign Body Medical Cases,1,1,0,3,5,2,843,0.00237
+T11923,Mine drainage and remediation techniques,5,3,2,3,1,2,379,0.00528
+T11932,Wireless Body Area Networks,2,1,1,1,1,2,302,0.00662
+T11959,Employment and Welfare Studies,3,2,3,0,1,2,282,0.00709
+T11985,Marine Toxins and Detection Methods,1,0,0,2,0,2,340,0.00588
+T11987,COVID-19 Impact on Reproduction,12,12,8,4,5,2,229,0.00873
+T11993,Atomic and Subatomic Physics Research,1,1,3,6,6,2,479,0.00418
+T11999,Empathy and Medical Education,1,2,1,7,0,2,874,0.00229
+T12006,Ergonomics and Musculoskeletal Disorders,3,4,0,2,6,2,1301,0.00154
+T12013,Sustainability Indicators and Natural Capital,1,2,1,2,0,2,485,0.00412
+T12035,Pain Management and Placebo Effect,1,1,2,2,1,2,259,0.00772
+T12039,Electron and X-Ray Spectroscopy Techniques,0,2,5,1,3,2,415,0.00482
+T12049,Tuberous Sclerosis Complex Research,0,0,0,3,2,2,425,0.00471
+T12056,Markov Chains and Monte Carlo Methods,2,5,2,7,2,2,427,0.00468
+T12061,Axon Guidance and Neuronal Signaling,0,3,1,1,1,2,130,0.01538
+T12065,Hippo pathway signaling and YAP/TAZ,2,2,0,1,1,2,486,0.00412
+T12074,Membrane-based Ion Separation Techniques,5,1,1,2,1,2,1162,0.00172
+T12079,IoT Networks and Protocols,4,1,3,0,2,2,486,0.00412
+T12094,Hemoglobin structure and function,1,1,2,1,0,2,136,0.01471
+T12106,Surface Treatment and Residual Stress,2,3,0,1,0,2,860,0.00233
+T12116,Dermatological diseases and infestations,2,1,1,1,2,2,544,0.00368
+T12117,Muscle and Compartmental Disorders,3,0,2,0,1,2,444,0.0045
+T12129,Global Energy Security and Policy,0,0,2,0,2,2,726,0.00275
+T12140,Renal and related cancers,0,0,1,2,0,2,321,0.00623
+T12154,Pelvic and Acetabular Injuries,4,4,0,2,4,2,535,0.00374
+T12161,Plant Surface Properties and Treatments,5,1,5,7,3,2,185,0.01081
+T12167,Bacterial Identification and Susceptibility Testing,3,3,2,4,7,2,1139,0.00176
+T12202,nanoparticles nucleation surface interactions,4,3,0,3,0,2,280,0.00714
+T12210,Policy Transfer and Learning,1,0,0,0,0,2,258,0.00775
+T12211,Aluminum toxicity and tolerance in plants and animals,0,0,0,0,1,2,243,0.00823
+T12213,Marine Ecology and Invasive Species,4,2,0,2,2,2,443,0.00451
+T12220,Quantum Electrodynamics and Casimir Effect,2,3,1,0,2,2,288,0.00694
+T12226,Neuroblastoma Research and Treatments,2,0,3,1,0,2,600,0.00333
+T12231,Contemporary Sociological Theory and Practice,0,0,0,2,1,2,238,0.0084
+T12234,Mollusks and Parasites Studies,0,0,1,0,0,2,381,0.00525
+T12237,Congenital gastrointestinal and neural anomalies,0,0,1,0,0,2,455,0.0044
+T12244,Healthcare Education and Workforce Issues,0,0,0,0,0,2,846,0.00236
+T12248,Water Governance and Infrastructure,3,6,6,6,2,2,473,0.00423
+T12255,Biosimilars and Bioanalytical Methods,2,4,4,4,3,2,508,0.00394
+T12268,Deception detection and forensic psychology,4,3,3,1,2,2,447,0.00447
+T12278,Vascular Tumors and Angiosarcomas,1,1,1,1,3,2,405,0.00494
+T12284,Emotional Labor in Professions,3,0,2,0,0,2,359,0.00557
+T12287,Fibroblast Growth Factor Research,0,0,1,0,0,2,232,0.00862
+T12289,Library Science and Administration,2,5,3,4,2,2,424,0.00472
+T12319,Fish Biology and Ecology Studies,0,2,2,2,1,2,994,0.00201
+T12327,Various Chemistry Research Topics,2,2,2,2,1,2,577,0.00347
+T12335,"Sexuality, Behavior, and Technology",7,4,1,3,1,2,350,0.00571
+T12351,Geometry and complex manifolds,3,1,2,3,3,2,519,0.00385
+T12355,Genetic and rare skin diseases.,1,3,0,2,2,2,588,0.0034
+T12358,Thermal and Kinetic Analysis,1,0,3,0,1,2,565,0.00354
+T12362,Tribology and Wear Analysis,2,1,0,0,2,2,803,0.00249
+T12377,Digital Humanities and Scholarship,3,2,3,0,1,2,613,0.00326
+T12390,Comics and Graphic Narratives,1,0,0,0,2,2,235,0.00851
+T12394,Insurance and Financial Risk Management,0,1,1,1,1,2,481,0.00416
+T12424,Earthquake Detection and Analysis,1,0,0,0,1,2,243,0.00823
+T12447,Spider Taxonomy and Behavior Studies,2,3,3,9,2,2,624,0.00321
+T12477,Toxin Mechanisms and Immunotoxins,2,1,0,0,0,2,113,0.0177
+T12494,Alcoholism and Thiamine Deficiency,1,3,0,1,2,2,308,0.00649
+T12501,Digital Economy and Work Transformation,0,0,0,2,2,2,1024,0.00195
+T12526,Antimicrobial agents and applications,4,6,3,5,1,2,967,0.00207
+T12534,Protein Degradation and Inhibitors,1,1,6,1,1,2,1232,0.00162
+T12539,Pharmacology and Obesity Treatment,0,0,3,0,6,2,1158,0.00173
+T12588,Electronic and Structural Properties of Oxides,4,3,1,3,1,2,382,0.00524
+T12596,Cephalopods and Marine Biology,0,2,0,3,0,2,262,0.00763
+T12597,Fire Detection and Safety Systems,0,0,0,1,2,2,626,0.00319
+T12634,Ureteral procedures and complications,2,3,4,2,0,2,534,0.00375
+T12642,Polymer-Based Agricultural Enhancements,1,1,2,0,2,2,1393,0.00144
+T12643,Sustainability and Ecological Systems Analysis,5,0,1,1,1,2,272,0.00735
+T12653,Cyclization and Aryne Chemistry,0,0,0,0,0,2,101,0.0198
+T12663,Body Image and Dysmorphia Studies,0,1,1,2,1,2,411,0.00487
+T12677,Sports Dynamics and Biomechanics,0,0,1,0,3,2,541,0.0037
+T12679,Focus Groups and Qualitative Methods,1,1,0,0,1,2,153,0.01307
+T12682,Smart Materials for Construction,0,1,0,0,2,2,399,0.00501
+T12695,Urinary and Genital Oncology Studies,0,1,0,0,0,2,328,0.0061
+T12735,Blood donation and transfusion practices,5,9,9,2,5,2,664,0.00301
+T12752,Global Peace and Security Dynamics,1,1,0,0,0,2,101,0.0198
+T12765,"Race, History, and American Society",0,1,0,1,1,2,198,0.0101
+T12792,Soil Management and Crop Yield,0,0,1,0,0,2,1148,0.00174
+T12816,Global Public Health Policies and Epidemiology,0,0,2,3,5,2,574,0.00348
+T12819,Environmental Philosophy and Ethics,4,1,1,2,4,2,283,0.00707
+T12830,Pectus Deformity Diagnosis and Treatment,0,0,0,0,0,2,244,0.0082
+T12838,Photovoltaic Systems and Sustainability,0,0,1,1,1,2,1197,0.00167
+T12853,Historical Geography and Geographical Thought,3,4,6,3,4,2,171,0.0117
+T12854,Neurology and Historical Studies,0,2,1,4,0,2,335,0.00597
+T12860,Family and Patient Care in Intensive Care Units,2,1,1,2,5,2,483,0.00414
+T12906,Surgical Sutures and Adhesives,0,3,0,2,1,2,368,0.00543
+T12918,Healthcare Systems and Technology,2,4,2,4,2,2,312,0.00641
+T12920,Healthcare and Environmental Waste Management,1,0,1,2,4,2,459,0.00436
+T12935,Healthcare Systems and Public Health,1,0,2,0,0,2,195,0.01026
+T12951,Burkholderia infections and melioidosis,1,1,2,0,1,2,287,0.00697
+T12978,Innovative Teaching Methodologies in Social Sciences,2,1,1,0,1,2,241,0.0083
+T12979,Cardiovascular Disease and Adiposity,1,1,0,1,2,2,607,0.00329
+T12980,Family Caregiving in Mental Illness,0,0,0,0,1,2,301,0.00664
+T12989,Ocular Disorders and Treatments,1,0,2,2,1,2,405,0.00494
+T13051,Qualitative Comparative Analysis Research,0,0,2,0,0,2,75,0.02667
+T13065,Mining Techniques and Economics,0,0,4,0,1,2,242,0.00826
+T13097,Male Breast Health Studies,0,0,0,1,0,2,232,0.00862
+T13098,Conferences and Exhibitions Management,2,3,4,2,2,2,203,0.00985
+T13101,Legal and Social Justice Studies,0,0,0,0,0,2,175,0.01143
+T13102,Soil and Environmental Studies,0,1,0,0,0,2,349,0.00573
+T13110,Colorectal and Anal Carcinomas,1,1,0,1,1,2,219,0.00913
+T13140,Materials Engineering and Processing,0,0,0,0,0,2,364,0.00549
+T13173,Gender Studies in Language,0,1,0,4,3,2,219,0.00913
+T13188,Synthesis and bioactivity of alkaloids,0,0,0,0,0,2,142,0.01408
+T13207,Youth Substance Use and School Attendance,0,0,0,0,1,2,265,0.00755
+T13219,Mind wandering and attention,3,0,5,1,2,2,187,0.0107
+T13242,Male Reproductive Health Studies,1,1,1,1,0,2,142,0.01408
+T13248,Healthcare Technology and Patient Monitoring,1,2,0,1,1,2,339,0.0059
+T13289,Infant Health and Development,1,1,0,1,1,2,130,0.01538
+T13291,Political Theory and Democracy,5,2,2,3,2,2,695,0.00288
+T13438,Environmental Conservation and Management,1,0,4,2,4,2,180,0.01111
+T13443,Mineralogy and Gemology Studies,3,2,2,2,4,2,403,0.00496
+T13468,Educational Research and Science Teaching,0,0,0,0,0,2,21,0.09524
+T13495,Biographical and Historical Analysis,3,0,3,3,3,2,482,0.00415
+T13503,"Gender, Health, and Social Inequality",0,2,3,6,1,2,235,0.00851
+T13530,Climate Change and Environmental Impact,0,0,0,1,0,2,63,0.03175
+T13544,Women's cancer prevention and management,0,2,2,2,1,2,646,0.0031
+T13582,"Stalking, Cyberstalking, and Harassment",0,2,0,0,2,2,141,0.01418
+T13607,Academic Publishing and Open Access,7,3,4,5,3,2,538,0.00372
+T13705,Australian Indigenous Culture and History,0,0,0,0,0,2,43,0.04651
+T13735,History of Medical Practice,1,1,1,0,0,2,264,0.00758
+T13737,Critical and Liberation Pedagogy,3,0,2,2,1,2,297,0.00673
+T13772,Geomechanics and Mining Engineering,2,10,3,12,8,2,1556,0.00129
+T13783,"Feminism, Gender, and Intersectionality",1,0,2,1,2,2,231,0.00866
+T13788,Cultural Identity and Representation,0,0,0,0,3,2,75,0.02667
+T13800,Earthquake and Disaster Impact Studies,2,0,3,2,2,2,243,0.00823
+T13811,Earth Systems and Cosmic Evolution,0,0,0,0,1,2,69,0.02899
+T13819,Collaborative and Sustainable Housing Initiatives,0,0,0,2,0,2,133,0.01504
+T13852,Seismic and Structural Analysis of Tall Buildings,0,1,0,1,2,2,263,0.0076
+T13896,Health Services Management and Policy,0,0,5,0,2,2,422,0.00474
+T13951,Fluid Mechanics Fundamentals and Applications,0,1,1,1,0,2,342,0.00585
+T14002,"Art, Technology, and Culture",1,1,2,1,1,2,476,0.0042
+T14062,Migration and Exile Studies,0,0,2,1,0,2,483,0.00414
+T14085,Student Stress and Coping,2,4,1,2,5,2,1167,0.00171
+T14123,Decolonial Thought and Epistemologies,5,4,5,3,9,2,553,0.00362
+T14124,"Food, Nutrition, and Cultural Practices",2,1,2,2,0,2,249,0.00803
+T14127,Food Nutrient Composition and Product Development,4,1,0,0,1,2,1676,0.00119
+T14178,Environmental Science and Water Management,0,0,0,1,1,2,115,0.01739
+T14230,Occupational and Professional Licensing Regulation,1,0,0,0,0,2,146,0.0137
+T14242,"Nutrition, Health, and Society Studies",1,1,0,1,0,2,147,0.01361
+T14280,Big Data Technologies and Applications,1,1,0,0,0,2,77,0.02597
+T14405,Fisheries and Aquaculture Studies,3,3,4,5,0,2,398,0.00503
+T14414,Artificial Intelligence in Education,1,0,3,2,8,2,7967,0.00025
+T14510,Medical Imaging and Analysis,1,2,1,1,1,2,629,0.00318
+T10003,Innovation and Knowledge Management,2,0,1,1,0,1,2152,0.00046
+T10019,Corporate Finance and Governance,2,5,0,2,1,1,3030,0.00033
+T10040,Adaptive Control of Nonlinear Systems,0,4,0,1,1,1,2757,0.00036
+T10050,Multi-Criteria Decision Making,2,2,5,4,3,1,3697,0.00027
+T10055,Diverse Aspects of Tourism Research,2,2,1,2,1,1,4343,0.00023
+T10077,Neuroscience and Neuropharmacology Research,13,14,10,7,5,1,1385,0.00072
+T10080,Energy Efficient Wireless Sensor Networks,1,1,0,0,0,1,1060,0.00094
+T10090,ZnO doping and properties,1,2,1,0,0,1,1372,0.00073
+T10101,Cloud Computing and Resource Management,2,1,1,1,1,1,1692,0.00059
+T10104,Nanofluid Flow and Heat Transfer,0,1,0,1,3,1,3587,0.00028
+T10107,Ferroelectric and Piezoelectric Materials,0,1,2,0,0,1,2725,0.00037
+T10127,"Banking stability, regulation, efficiency",2,1,4,2,1,1,1566,0.00064
+T10130,Mathematics Education and Teaching Techniques,0,1,1,2,0,1,1365,0.00073
+T10131,Gold and Silver Nanoparticles Synthesis and Applications,3,1,1,4,1,1,2983,0.00034
+T10132,Advanced ceramic materials synthesis,0,1,1,2,1,1,2766,0.00036
+T10145,Consumer Behavior in Brand Consumption and Identification,2,6,2,1,5,1,1521,0.00066
+T10159,Ionosphere and magnetosphere dynamics,1,1,1,6,0,1,2471,0.0004
+T10165,Classical Antiquity Studies,0,0,0,0,0,1,127,0.00787
+T10169,Protein Kinase Regulation and GTPase Signaling,2,3,2,2,4,1,563,0.00178
+T10181,Natural Language Processing Techniques,0,2,1,1,0,1,1043,0.00096
+T10187,Radio Frequency Integrated Circuit Design,2,2,1,3,2,1,768,0.0013
+T10201,Speech Recognition and Synthesis,0,1,0,1,2,1,1168,0.00086
+T10203,Recommender Systems and Techniques,3,2,0,4,3,1,2927,0.00034
+T10228,Multilevel Inverters and Converters,3,2,3,0,0,1,1301,0.00077
+T10232,Optical Network Technologies,2,1,4,3,0,1,891,0.00112
+T10262,Microwave Engineering and Waveguides,1,0,0,0,0,1,1184,0.00084
+T10267,Higher Education Research Studies,1,4,2,0,6,1,1459,0.00069
+T10271,Seismic Imaging and Inversion Techniques,2,1,0,0,0,1,1711,0.00058
+T10276,Helicobacter pylori-related gastroenterology studies,0,0,1,3,1,1,1705,0.00059
+T10286,Information Retrieval and Search Behavior,0,0,1,0,1,1,541,0.00185
+T10287,Algebraic structures and combinatorial models,1,0,1,1,0,1,966,0.00104
+T10295,Plasmonic and Surface Plasmon Research,1,1,2,0,0,1,2133,0.00047
+T10324,Microbial bioremediation and biosurfactants,3,3,1,1,3,1,1623,0.00062
+T10331,Video Surveillance and Tracking Methods,6,3,2,4,0,1,2076,0.00048
+T10336,Cancer Cells and Metastasis,3,2,4,3,1,1,1495,0.00067
+T10344,Management and Organizational Studies,1,0,1,0,2,1,643,0.00156
+T10353,Zeolite Catalysis and Synthesis,0,1,0,0,0,1,1740,0.00057
+T10354,Catalytic C–H Functionalization Methods,3,1,1,1,0,1,966,0.00104
+T10367,Agricultural Innovations and Practices,4,2,2,0,2,1,1990,0.0005
+T10377,Metal and Thin Film Mechanics,1,0,0,2,1,1,1124,0.00089
+T10389,Polymer crystallization and properties,0,5,1,4,1,1,2089,0.00048
+T10405,Advanced Polymer Synthesis and Characterization,4,6,1,3,0,1,1202,0.00083
+T10413,High-pressure geophysics and materials,1,0,3,2,1,1,1357,0.00074
+T10431,Ethnobotanical and Medicinal Plants Studies,1,0,1,0,0,1,1309,0.00076
+T10443,Social Policy and Reform Studies,0,1,1,7,3,1,442,0.00226
+T10445,Antioxidant Activity and Oxidative Stress,2,0,0,0,0,1,493,0.00203
+T10450,Aquaculture Nutrition and Growth,5,6,2,8,6,1,2932,0.00034
+T10466,Meteorological Phenomena and Simulations,1,2,3,1,2,1,2983,0.00034
+T10476,Algal biology and biofuel production,1,4,3,5,1,1,1899,0.00053
+T10491,Enhanced Oil Recovery Techniques,1,2,1,0,1,1,2004,0.0005
+T10492,Microtubule and mitosis dynamics,2,2,3,2,1,1,803,0.00125
+T10494,Plant Virus Research Studies,7,1,1,0,3,1,1592,0.00063
+T10500,Sparse and Compressive Sensing Techniques,6,4,4,1,0,1,716,0.0014
+T10504,Sensorless Control of Electric Motors,5,1,1,2,0,1,1539,0.00065
+T10514,Numerical methods in engineering,1,4,0,0,0,1,1486,0.00067
+T10516,Parathyroid Disorders and Treatments,0,1,1,1,6,1,1591,0.00063
+T10530,Magnesium Alloys: Properties and Applications,0,5,2,0,0,1,2354,0.00042
+T10531,Advanced Vision and Imaging,1,0,2,0,2,1,1074,0.00093
+T10532,Molecular Sensors and Ion Detection,1,0,1,0,2,1,3012,0.00033
+T10538,Data Mining Algorithms and Applications,0,0,0,0,0,1,253,0.00395
+T10551,Scheduling and Optimization Algorithms,1,0,0,1,0,1,1610,0.00062
+T10579,Cognitive Radio Networks and Spectrum Sensing,0,2,1,0,4,1,517,0.00193
+T10591,Theoretical and Computational Physics,0,0,1,1,4,1,855,0.00117
+T10603,Smart Grid Energy Management,3,0,4,2,2,1,2378,0.00042
+T10607,Magnetic and transport properties of perovskites and related materials,7,0,1,5,2,1,1133,0.00088
+T10612,Magnetism in coordination complexes,1,0,0,0,0,1,896,0.00112
+T10620,Protease and Inhibitor Mechanisms,3,3,1,2,1,1,402,0.00249
+T10622,Quantum Mechanics and Applications,1,1,4,1,2,1,1225,0.00082
+T10628,China's Socioeconomic Reforms and Governance,3,2,3,0,1,1,735,0.00136
+T10630,Orthopedic Surgery and Rehabilitation,3,8,9,2,1,1,2183,0.00046
+T10639,Advanced Software Engineering Methodologies,0,0,0,0,0,1,170,0.00588
+T10653,Robot Manipulation and Learning,2,1,3,1,4,1,2182,0.00046
+T10655,GNSS positioning and interference,0,1,0,0,0,1,1669,0.0006
+T10661,biodegradable polymer synthesis and properties,6,10,0,3,6,1,2747,0.00036
+T10664,Sentiment Analysis and Opinion Mining,2,5,3,4,0,1,2347,0.00043
+T10671,Gastroesophageal reflux and treatments,0,2,2,3,0,1,1393,0.00072
+T10672,Design Education and Practice,1,0,1,0,1,1,857,0.00117
+T10700,Metal Forming Simulation Techniques,0,1,0,0,1,1,1339,0.00075
+T10710,Arsenic contamination and mitigation,3,3,1,2,2,1,1055,0.00095
+T10714,Software-Defined Networks and 5G,3,2,4,1,2,1,1305,0.00077
+T10716,Soil and Unsaturated Flow,1,4,2,1,0,1,1452,0.00069
+T10717,Aluminum Alloys Composites Properties,0,2,2,1,0,1,1562,0.00064
+T10721,Surfactants and Colloidal Systems,1,3,2,1,3,1,1187,0.00084
+T10724,Ion Transport and Channel Regulation,1,2,1,1,1,1,403,0.00248
+T10727,Ultrasound Imaging and Elastography,2,3,7,5,3,1,1086,0.00092
+T10732,Laser Material Processing Techniques,0,0,0,0,0,1,1710,0.00058
+T10739,Electromagnetic Scattering and Analysis,0,0,0,0,0,1,545,0.00183
+T10752,Terahertz technology and applications,4,4,4,3,3,1,928,0.00108
+T10756,Estrogen and related hormone effects,5,2,5,2,0,1,415,0.00241
+T10758,Cinema and Media Studies,1,2,1,1,0,1,240,0.00417
+T10759,Translation Studies and Practices,1,1,0,0,0,1,1714,0.00058
+T10760,Pancreatitis Pathology and Treatment,0,2,1,0,0,1,2353,0.00042
+T10771,Wound Healing and Treatments,9,11,6,6,4,1,5822,0.00017
+T10772,Distributed systems and fault tolerance,1,0,2,0,1,1,315,0.00317
+T10774,Weed Control and Herbicide Applications,2,0,1,3,0,1,1207,0.00083
+T10777,Politics and Society in Latin America,3,1,0,0,0,1,85,0.01176
+T10778,Philosophy of Biology and Scientific Explanation,4,5,4,5,1,1,687,0.00146
+T10780,Reliability and Maintenance Optimization,2,3,1,0,1,1,2169,0.00046
+T10798,Crystallography and molecular interactions,1,0,1,0,0,1,1205,0.00083
+T10820,Fuzzy Logic and Control Systems,0,0,1,0,0,1,391,0.00256
+T10822,Acoustic Wave Phenomena Research,1,0,0,0,1,1,2037,0.00049
+T10826,Behavioral and Psychological Studies,3,1,2,1,2,1,930,0.00108
+T10842,Railway Engineering and Dynamics,0,4,2,1,1,1,1705,0.00059
+T10844,Radiation Dose and Imaging,1,0,3,1,5,1,1680,0.0006
+T10849,Finite Group Theory Research,1,1,3,2,1,1,943,0.00106
+T10858,Clinical Nutrition and Gastroenterology,6,8,3,4,11,1,1784,0.00056
+T10861,Ear Surgery and Otitis Media,2,0,4,1,0,1,1184,0.00084
+T10871,Catalytic Alkyne Reactions,2,0,1,1,1,1,516,0.00194
+T10884,Holomorphic and Operator Theory,0,0,0,0,0,1,737,0.00136
+T10889,Soil erosion and sediment transport,2,0,1,2,0,1,1532,0.00065
+T10896,Homotopy and Cohomology in Algebraic Topology,4,2,2,1,6,1,606,0.00165
+T10900,Listeria monocytogenes in Food Safety,3,0,1,3,1,1,591,0.00169
+T10902,Complementary and Alternative Medicine Studies,5,0,1,2,3,1,1254,0.0008
+T10906,AI-based Problem Solving and Planning,0,0,0,0,0,1,297,0.00337
+T10908,Analytical Chemistry and Chromatography,1,1,1,0,1,1,1003,0.001
+T10913,Molecular Junctions and Nanostructures,1,1,0,0,0,1,429,0.00233
+T10917,Smart Grid Security and Resilience,1,0,1,3,2,1,1344,0.00074
+T10927,Access Control and Trust,0,0,0,0,2,1,421,0.00238
+T10928,Probabilistic and Robust Engineering Design,3,1,3,2,2,1,1005,0.001
+T10929,Wnt/β-catenin signaling in development and cancer,1,0,1,1,1,1,428,0.00234
+T10947,Fluorine in Organic Chemistry,1,0,3,0,0,1,767,0.0013
+T10973,Radioactive element chemistry and processing,0,1,0,0,1,1,1804,0.00055
+T10986,RFID technology advancements,6,1,0,0,0,1,295,0.00339
+T10987,Microfinance and Financial Inclusion,3,1,0,0,2,1,1391,0.00072
+T10990,Infection Control and Ventilation,10,9,3,5,4,1,493,0.00203
+T10991,Game Theory and Voting Systems,4,2,0,7,0,1,729,0.00137
+T10996,Computational Geometry and Mesh Generation,5,2,4,0,2,1,274,0.00365
+T10997,Ocular Surface and Contact Lens,2,2,2,4,3,1,1690,0.00059
+T11005,Radiation Effects in Electronics,1,1,0,1,1,1,680,0.00147
+T11009,Catalysis for Biomass Conversion,6,3,1,5,4,1,2142,0.00047
+T11017,Chaos-based Image/Signal Encryption,0,0,0,1,0,1,1299,0.00077
+T11032,VLSI and Analog Circuit Testing,0,0,0,0,0,1,209,0.00478
+T11033,Contact Dermatitis and Allergies,3,1,1,3,2,1,963,0.00104
+T11041,Ubiquitin and proteasome pathways,2,0,2,1,2,1,1132,0.00088
+T11050,Photorefractive and Nonlinear Optics,0,3,2,0,1,1,580,0.00172
+T11062,Gear and Bearing Dynamics Analysis,0,1,0,1,0,1,1253,0.0008
+T11074,Helminth infection and control,1,0,0,2,0,1,1104,0.00091
+T11079,Creativity in Education and Neuroscience,1,1,1,1,2,1,899,0.00111
+T11084,Workplace Health and Well-being,2,3,4,2,2,1,1042,0.00096
+T11086,Parasitic Infections and Diagnostics,1,1,1,0,1,1,751,0.00133
+T11087,Solidification and crystal growth phenomena,2,2,2,1,4,1,764,0.00131
+T11098,Seed Germination and Physiology,3,2,0,2,3,1,1270,0.00079
+T11099,Autonomous Vehicle Technology and Safety,0,0,2,3,1,1,2093,0.00048
+T11106,Data Management and Algorithms,0,1,0,0,1,1,265,0.00377
+T11107,Selenium in Biological Systems,0,0,0,0,0,1,657,0.00152
+T11108,Municipal Solid Waste Management,1,3,3,1,1,1,1626,0.00062
+T11110,Stability and Controllability of Differential Equations,0,0,0,0,2,1,1252,0.0008
+T11122,Online Learning and Analytics,3,5,4,1,2,1,1650,0.00061
+T11131,Proteoglycans and glycosaminoglycans research,1,6,0,1,1,1,356,0.00281
+T11138,Tribology and Lubrication Engineering,0,1,1,0,1,1,1300,0.00077
+T11145,Epoxy Resin Curing Processes,4,2,1,0,2,1,1085,0.00092
+T11149,Veterinary Oncology Research,0,0,0,0,1,1,1388,0.00072
+T11150,Endoplasmic Reticulum Stress and Disease,3,0,3,2,2,1,732,0.00137
+T11154,Parasitic infections in humans and animals,1,0,1,1,1,1,1237,0.00081
+T11157,Chronic Lymphocytic Leukemia Research,1,1,3,3,3,1,925,0.00108
+T11160,Acoustic Wave Resonator Technologies,0,0,0,0,0,1,568,0.00176
+T11162,Enzyme Structure and Function,1,0,2,2,1,1,511,0.00196
+T11169,Silicon Nanostructures and Photoluminescence,1,0,2,3,0,1,202,0.00495
+T11177,Spectroscopy and Quantum Chemical Studies,1,0,0,0,1,1,867,0.00115
+T11178,Receptor Mechanisms and Signaling,1,1,1,0,0,1,796,0.00126
+T11179,Nematode management and characterization studies,2,0,0,1,1,1,1193,0.00084
+T11183,Advanced X-ray Imaging Techniques,0,0,1,0,2,1,700,0.00143
+T11188,Coagulation and Flocculation Studies,3,5,3,7,0,1,1157,0.00086
+T11199,Pain Management and Opioid Use,2,3,2,5,5,1,1009,0.00099
+T11201,Metallurgy and Material Forming,1,0,0,3,2,1,815,0.00123
+T11203,Jewish and Middle Eastern Studies,0,0,0,1,0,1,340,0.00294
+T11207,Alcohol Consumption and Health Effects,0,2,1,0,0,1,851,0.00118
+T11210,Mathematical Analysis and Transform Methods,1,0,1,0,0,1,753,0.00133
+T11212,Cultural Heritage Materials Analysis,2,1,0,0,0,1,1399,0.00071
+T11215,Chronic Myeloid Leukemia Treatments,3,1,2,1,2,1,530,0.00189
+T11221,Bone health and treatments,0,1,1,1,2,1,505,0.00198
+T11223,Maritime Ports and Logistics,4,2,2,2,1,1,1169,0.00086
+T11229,Genetics and Plant Breeding,2,2,1,2,6,1,2400,0.00042
+T11231,Microbial Fuel Cells and Bioremediation,3,2,4,1,1,1,1787,0.00056
+T11234,Precipitation Measurement and Analysis,1,0,0,0,0,1,1017,0.00098
+T11236,Control Systems and Identification,0,0,2,0,3,1,733,0.00136
+T11239,Social Capital and Networks,3,1,0,1,0,1,227,0.00441
+T11241,Advanced Malware Detection Techniques,0,0,0,1,0,1,849,0.00118
+T11242,Nuclear Materials and Properties,3,0,3,2,3,1,946,0.00106
+T11250,Wave and Wind Energy Systems,3,0,2,1,1,1,1249,0.0008
+T11254,Fluid Dynamics and Vibration Analysis,5,2,2,4,2,1,1145,0.00087
+T11260,Tracheal and airway disorders,3,3,0,3,5,1,1169,0.00086
+T11262,Quantum Mechanics and Non-Hermitian Physics,2,2,0,0,1,1,1015,0.00099
+T11268,Light effects on plants,3,5,2,1,1,1,838,0.00119
+T11273,Advanced Graph Neural Networks,1,0,2,2,1,1,1985,0.0005
+T11282,Fibromyalgia and Chronic Fatigue Syndrome Research,2,1,4,1,2,1,748,0.00134
+T11284,Coal Properties and Utilization,1,0,1,0,0,1,1712,0.00058
+T11299,Problem and Project Based Learning,4,0,0,1,2,1,887,0.00113
+T11300,Global Educational Policies and Reforms,1,1,3,1,0,1,405,0.00247
+T11309,Music and Audio Processing,0,0,0,0,1,1,857,0.00117
+T11312,Soil Moisture and Remote Sensing,0,0,0,2,0,1,878,0.00114
+T11313,Immune cells in cancer,4,2,1,0,1,1,2011,0.0005
+T11319,Curcumin's Biomedical Applications,1,0,1,0,1,1,753,0.00133
+T11325,Inertial Sensor and Navigation,1,1,1,0,0,1,997,0.001
+T11326,Stock Market Forecasting Methods,0,0,4,0,1,1,2042,0.00049
+T11344,Traffic Prediction and Management Techniques,0,0,2,2,2,1,1455,0.00069
+T11346,Mast cells and histamine,1,2,0,0,4,1,493,0.00203
+T11348,Celiac Disease Research and Management,2,0,5,3,1,1,751,0.00133
+T11349,Music Technology and Sound Studies,2,0,1,2,0,1,414,0.00242
+T11356,Pleural and Pulmonary Diseases,1,0,1,0,1,1,1203,0.00083
+T11358,Dysphagia Assessment and Management,0,1,0,3,3,1,1459,0.00069
+T11366,Elasticity and Material Modeling,3,5,3,1,4,1,824,0.00121
+T11373,Sleep and Work-Related Fatigue,7,4,0,1,1,1,1058,0.00095
+T11375,Geotechnical Engineering and Soil Stabilization,8,3,3,5,0,1,2732,0.00037
+T11380,Child Welfare and Adoption,2,3,1,3,2,1,1116,0.0009
+T11387,Ichthyology and Marine Biology,5,1,6,8,3,1,717,0.00139
+T11390,Seaweed-derived Bioactive Compounds,0,1,0,0,1,1,1259,0.00079
+T11391,Theatre and Performance Studies,3,6,1,0,1,1,368,0.00272
+T11397,"Populism, Right-Wing Movements",0,0,1,2,1,1,939,0.00106
+T11402,Vascular Malformations Diagnosis and Treatment,2,7,3,0,1,1,815,0.00123
+T11404,Irrigation Practices and Water Management,1,2,1,0,1,1,1879,0.00053
+T11405,Geophysics and Gravity Measurements,0,2,0,0,0,1,760,0.00132
+T11407,Innovative Microfluidic and Catalytic Techniques Innovation,8,4,0,4,3,1,802,0.00125
+T11420,Geographies of human-animal interactions,4,0,1,2,1,1,411,0.00243
+T11421,Labor Movements and Unions,0,0,2,1,0,1,468,0.00214
+T11423,Pesticide Residue Analysis and Safety,0,0,0,0,0,1,932,0.00107
+T11425,Diverse Music Education Insights,1,1,1,1,1,1,893,0.00112
+T11436,Entomopathogenic Microorganisms in Pest Control,1,0,2,0,5,1,967,0.00103
+T11440,Click Chemistry and Applications,0,0,1,0,0,1,665,0.0015
+T11443,Advanced Statistical Process Monitoring,1,1,1,0,0,1,698,0.00143
+T11444,Electromagnetic Compatibility and Noise Suppression,0,0,0,1,0,1,484,0.00207
+T11449,Mechanical and Optical Resonators,2,0,0,0,1,1,737,0.00136
+T11451,Advanced Machining and Optimization Techniques,0,1,1,3,1,1,929,0.00108
+T11453,Diagnosis and Treatment of Venous Diseases,1,0,2,0,2,1,728,0.00137
+T11459,Arctic and Antarctic ice dynamics,4,0,0,0,1,1,626,0.0016
+T11472,Analytical Chemistry and Sensors,1,1,0,0,0,1,681,0.00147
+T11473,Appendicitis Diagnosis and Management,2,0,1,6,4,1,973,0.00103
+T11479,Smart Cities and Technologies,0,1,3,4,1,1,1040,0.00096
+T11481,Sulfur Compounds in Biology,1,1,0,0,0,1,446,0.00224
+T11484,Adaptive optics and wavefront sensing,2,5,3,0,1,1,671,0.00149
+T11485,Gastrointestinal Tumor Research and Treatment,3,2,2,1,0,1,745,0.00134
+T11494,Coleoptera Taxonomy and Distribution,1,0,0,0,1,1,854,0.00117
+T11495,Animal Virus Infections Studies,3,2,0,0,1,1,2113,0.00047
+T11496,Credit Risk and Financial Regulations,0,1,1,0,1,1,357,0.0028
+T11500,Evacuation and Crowd Dynamics,0,0,0,1,0,1,735,0.00136
+T11503,Cytokine Signaling Pathways and Interactions,4,4,2,1,2,1,386,0.00259
+T11504,Advanced Authentication Protocols Security,0,1,0,0,0,1,784,0.00128
+T11505,Reproductive biology and impacts on aquatic species,2,1,0,0,0,1,898,0.00111
+T11513,stochastic dynamics and bifurcation,0,0,2,1,0,1,301,0.00332
+T11516,Visual and Cognitive Learning Processes,0,3,1,0,0,1,450,0.00222
+T11522,VLSI and FPGA Design Techniques,0,1,2,0,1,1,332,0.00301
+T11523,Nanomaterials and Printing Technologies,1,2,0,1,3,1,1038,0.00096
+T11526,Innovative Teaching Methods,2,1,1,0,2,1,622,0.00161
+T11528,Lichen and fungal ecology,5,1,5,4,2,1,432,0.00231
+T11533,Melanoma and MAPK Pathways,2,1,1,0,0,1,374,0.00267
+T11540,"Gender, Feminism, and Media",3,4,1,3,3,1,854,0.00117
+T11541,Neuroendocrine regulation and behavior,4,0,2,3,1,1,433,0.00231
+T11557,Lubricants and Their Additives,0,2,0,0,0,1,1128,0.00089
+T11558,Composite Material Mechanics,1,0,2,1,1,1,542,0.00185
+T11561,Protein Hydrolysis and Bioactive Peptides,0,0,0,1,1,1,1768,0.00057
+T11564,Mathematical Inequalities and Applications,0,0,1,0,0,1,849,0.00118
+T11566,Laser Applications in Dentistry and Medicine,3,3,0,0,1,1,809,0.00124
+T11568,Railway Systems and Energy Efficiency,0,0,1,1,1,1,547,0.00183
+T11577,Cognitive Abilities and Testing,1,2,1,2,0,1,366,0.00273
+T11581,Viral Infections and Outbreaks Research,0,1,4,5,1,1,583,0.00172
+T11589,Gynecological conditions and treatments,3,2,3,3,5,1,1103,0.00091
+T11591,NF-κB Signaling Pathways,2,1,2,2,1,1,216,0.00463
+T11598,Internet Traffic Analysis and Secure E-voting,0,0,0,1,0,1,498,0.00201
+T11604,Ship Hydrodynamics and Maneuverability,0,0,0,0,1,1,1413,0.00071
+T11607,Microwave and Dielectric Measurement Techniques,8,3,7,5,6,1,772,0.0013
+T11609,Geophysical Methods and Applications,1,0,3,1,1,1,686,0.00146
+T11611,Cyclopropane Reaction Mechanisms,1,0,0,2,0,1,630,0.00159
+T11612,Stochastic Gradient Optimization Techniques,1,1,2,3,2,1,518,0.00193
+T11619,Combustion and Detonation Processes,0,0,0,1,0,1,1058,0.00095
+T11624,Constructed Wetlands for Wastewater Treatment,0,1,0,0,2,1,703,0.00142
+T11625,Abdominal vascular conditions and treatments,1,0,1,0,1,1,1058,0.00095
+T11631,"Retirement, Disability, and Employment",0,3,1,2,1,1,590,0.00169
+T11640,Linguistic Variation and Morphology,2,4,3,0,1,1,255,0.00392
+T11646,Nonlocal and gradient elasticity in micro/nano structures,0,1,1,0,0,1,741,0.00135
+T11652,Imbalanced Data Classification Techniques,1,1,0,1,1,1,1150,0.00087
+T11665,Animal Vocal Communication and Behavior,0,2,1,1,1,1,566,0.00177
+T11673,Advanced Topics in Algebra,1,0,0,0,1,1,697,0.00143
+T11674,Sports Analytics and Performance,2,1,1,4,1,1,731,0.00137
+T11677,Congenital heart defects research,1,3,4,2,1,1,414,0.00242
+T11683,Quantum and Classical Electrodynamics,1,1,0,0,0,1,418,0.00239
+T11684,Vibrio bacteria research studies,1,0,1,1,2,1,483,0.00207
+T11686,Dendrimers and Hyperbranched Polymers,0,0,2,1,1,1,247,0.00405
+T11694,Fluid Dynamics Simulations and Interactions,0,0,0,1,1,1,673,0.00149
+T11696,Conflict Management and Negotiation,0,0,1,0,0,1,259,0.00386
+T11697,Numerical Methods and Algorithms,0,0,0,1,0,1,156,0.00641
+T11698,Underwater Acoustics Research,1,1,1,1,1,1,847,0.00118
+T11702,Parasitic Diseases Research and Treatment,0,0,0,0,2,1,544,0.00184
+T11704,Mobile Crowdsensing and Crowdsourcing,0,0,0,1,3,1,250,0.004
+T11709,Traditional Chinese Medicine Analysis,1,0,0,1,1,1,1761,0.00057
+T11718,Physical Education and Pedagogy,0,1,4,5,0,1,1126,0.00089
+T11720,Probability and Risk Models,1,1,3,0,0,1,414,0.00242
+T11732,Assisted Reproductive Technology and Twin Pregnancy,4,2,3,1,1,1,770,0.0013
+T11736,Histone Deacetylase Inhibitors Research,0,0,1,1,1,1,374,0.00267
+T11752,Cancer Treatment and Pharmacology,0,2,0,3,3,1,539,0.00186
+T11757,Seismic Waves and Analysis,1,2,2,1,0,1,901,0.00111
+T11761,Resilience and Mental Health,2,2,4,1,5,1,939,0.00106
+T11762,"Law, Economics, and Judicial Systems",0,0,0,1,0,1,232,0.00431
+T11766,Iron-based superconductors research,2,4,3,2,1,1,192,0.00521
+T11769,Copyright and Intellectual Property,0,1,0,0,0,1,56,0.01786
+T11779,Higher Education and Employability,2,0,1,0,0,1,1285,0.00078
+T11785,Nausea and vomiting management,0,0,0,0,2,1,564,0.00177
+T11787,Oral and Maxillofacial Pathology,2,0,0,1,1,1,816,0.00123
+T11789,Land Rights and Reforms,0,1,2,1,1,1,603,0.00166
+T11799,"Adhesion, Friction, and Surface Interactions",3,3,0,2,3,1,507,0.00197
+T11801,Reservoir Engineering and Simulation Methods,0,1,0,0,0,1,508,0.00197
+T11805,Farm Economics and Agricultural Markets,0,0,0,2,0,1,478,0.00209
+T11817,"Housing, Finance, and Neoliberalism",2,2,2,0,2,1,352,0.00284
+T11827,Polyomavirus and related diseases,0,2,1,1,1,1,475,0.00211
+T11830,Point processes and geometric inequalities,1,1,0,0,0,1,412,0.00243
+T11835,Sustainability in Higher Education,5,3,7,2,6,1,1257,0.0008
+T11836,Bryophyte Studies and Records,3,0,2,0,1,1,332,0.00301
+T11837,Iron and Steelmaking Processes,0,0,0,0,0,1,1284,0.00078
+T11846,Cultural Heritage Management and Preservation,0,2,1,1,4,1,1874,0.00053
+T11853,Semiconductor materials and interfaces,0,0,1,2,2,1,511,0.00196
+T11856,Thermography and Photoacoustic Techniques,1,0,0,1,0,1,530,0.00189
+T11867,Traumatic Ocular and Foreign Body Injuries,2,1,2,1,0,1,532,0.00188
+T11873,PAPR reduction in OFDM,0,0,1,0,1,1,445,0.00225
+T11874,Structural Response to Dynamic Loads,0,1,1,0,0,1,893,0.00112
+T11884,Redox biology and oxidative stress,0,3,0,0,4,1,577,0.00173
+T11886,Agricultural risk and resilience,1,0,0,1,0,1,452,0.00221
+T11895,Cultural Capital and Social Class,1,1,1,0,3,1,304,0.00329
+T11897,Digital Holography and Microscopy,0,1,0,0,2,1,577,0.00173
+T11902,Intelligent Tutoring Systems and Adaptive Learning,1,1,1,0,0,1,1253,0.0008
+T11913,Animal Ecology and Behavior Studies,10,10,3,4,10,1,341,0.00293
+T11919,dental development and anomalies,2,2,0,1,3,1,599,0.00167
+T11927,Plant Reproductive Biology,1,2,1,1,2,1,598,0.00167
+T11928,Genetic Syndromes and Imprinting,1,2,2,2,2,1,265,0.00377
+T11947,Molten salt chemistry and electrochemical processes,0,0,0,0,1,1,639,0.00156
+T11951,Trauma Management and Diagnosis,1,2,1,3,6,1,691,0.00145
+T11953,"Neuroethics, Human Enhancement, Biomedical Innovations",3,3,3,4,3,1,268,0.00373
+T11958,Dental Erosion and Treatment,1,0,1,1,0,1,547,0.00183
+T11962,Cardiac Fibrosis and Remodeling,0,1,2,5,2,1,1381,0.00072
+T11965,"Quantum, superfluid, helium dynamics",1,0,3,1,2,1,174,0.00575
+T11966,Silk-based biomaterials and applications,0,0,0,1,0,1,591,0.00169
+T11967,Electrolyte and hormonal disorders,2,3,0,0,2,1,646,0.00155
+T11970,Molecular Biology Techniques and Applications,2,0,2,0,0,1,435,0.0023
+T11978,Soil Mechanics and Vehicle Dynamics,1,0,0,0,0,1,487,0.00205
+T11982,Rhetoric and Communication Studies,2,0,1,0,0,1,277,0.00361
+T11983,"Identity, Memory, and Therapy",4,2,1,2,2,1,276,0.00362
+T11989,Oxidative Organic Chemistry Reactions,0,0,0,0,1,1,566,0.00177
+T11991,Soft tissue tumor case studies,4,0,1,0,1,1,654,0.00153
+T12008,Solar-Powered Water Purification Methods,0,1,3,3,8,1,2224,0.00045
+T12012,Diatoms and Algae Research,1,1,1,0,1,1,250,0.004
+T12014,"Fish biology, ecology, and behavior",2,2,0,0,1,1,164,0.0061
+T12018,Coronary Artery Anomalies,0,0,2,0,2,1,618,0.00162
+T12029,DNA and Biological Computing,0,1,3,0,2,1,227,0.00441
+T12030,S100 Proteins and Annexins,0,0,0,1,0,1,137,0.0073
+T12031,Speech and dialogue systems,1,0,0,1,0,1,469,0.00213
+T12032,Multisensory perception and integration,4,1,3,4,3,1,418,0.00239
+T12043,Insect behavior and control techniques,3,4,1,1,1,1,699,0.00143
+T12047,Viral Infections and Vectors,2,0,1,1,0,1,1189,0.00084
+T12048,Microencapsulation and Drying Processes,7,6,4,3,1,1,1333,0.00075
+T12063,Heat and Mass Transfer in Porous Media,3,3,0,1,1,1,981,0.00102
+T12066,Obesity and Health Practices,1,2,3,4,2,1,575,0.00174
+T12067,Renal and Vascular Pathologies,2,0,0,0,0,1,287,0.00348
+T12068,Neonatal Health and Biochemistry,0,1,1,0,0,1,470,0.00213
+T12069,Commutative Algebra and Its Applications,0,0,1,0,0,1,469,0.00213
+T12072,Machine Learning and Algorithms,1,1,2,0,0,1,173,0.00578
+T12090,Language and cultural evolution,4,3,1,2,0,1,272,0.00368
+T12100,Advanced Mathematical Modeling in Engineering,0,0,2,0,1,1,338,0.00296
+T12103,Cancer Risks and Factors,5,4,3,0,2,1,521,0.00192
+T12105,Hygrothermal properties of building materials,1,1,3,1,0,1,802,0.00125
+T12118,Forest Biomass Utilization and Management,9,5,14,3,8,1,297,0.00337
+T12134,Insect symbiosis and bacterial influences,1,3,0,5,2,1,630,0.00159
+T12142,Marine Invertebrate Physiology and Ecology,2,2,2,3,3,1,311,0.00322
+T12143,Place Attachment and Urban Studies,1,4,1,2,2,1,377,0.00265
+T12145,Dental Anxiety and Anesthesia Techniques,0,1,0,2,0,1,716,0.0014
+T12163,Aerosol Filtration and Electrostatic Precipitation,0,2,1,2,0,1,572,0.00175
+T12169,Non-Destructive Testing Techniques,1,3,1,4,2,1,1158,0.00086
+T12175,Social Representations and Identity,0,0,0,1,0,1,80,0.0125
+T12180,Polar Research and Ecology,3,1,2,3,1,1,363,0.00275
+T12183,Teratomas and Epidermoid Cysts,0,3,1,1,1,1,506,0.00198
+T12189,Sulfur-Based Synthesis Techniques,2,0,1,1,0,1,660,0.00152
+T12191,Physical Organic Chemistry and Reaction Kinetics,0,1,1,0,1,1,308,0.00325
+T12192,Polysaccharides Composition and Applications,4,1,2,2,3,1,1647,0.00061
+T12198,Oral health in cancer treatment,2,0,1,2,2,1,566,0.00177
+T12199,Vascular Anomalies and Treatments,1,1,0,1,0,1,323,0.0031
+T12208,Occupational exposure and asthma,0,0,1,1,0,1,128,0.00781
+T12223,Leptospirosis research and findings,2,0,0,0,0,1,387,0.00258
+T12225,Political Influence and Corporate Strategies,2,1,0,1,0,1,298,0.00336
+T12227,Environmental and Social Impact Assessments,6,10,4,5,3,1,254,0.00394
+T12233,Geotechnical Engineering and Underground Structures,2,2,2,3,1,1,1218,0.00082
+T12235,Child Abuse and Related Trauma,1,0,2,0,1,1,295,0.00339
+T12236,Photoreceptor and optogenetics research,0,0,0,0,0,1,208,0.00481
+T12238,Green IT and Sustainability,0,1,2,0,1,1,479,0.00209
+T12247,Microbial Applications in Construction Materials,1,5,1,4,1,1,1170,0.00085
+T12253,Urban Agriculture and Sustainability,1,2,2,0,2,1,494,0.00202
+T12264,Tissue Engineering and Regenerative Medicine,1,5,3,5,2,1,1361,0.00073
+T12270,Microwave-Assisted Synthesis and Applications,0,1,1,0,0,1,306,0.00327
+T12280,Magnesium in Health and Disease,0,1,4,1,0,1,300,0.00333
+T12286,Erythrocyte Function and Pathophysiology,0,0,1,1,1,1,149,0.00671
+T12288,Optimization and Search Problems,0,0,0,2,1,1,154,0.00649
+T12291,Pericarditis and Cardiac Tamponade,2,2,1,0,0,1,591,0.00169
+T12294,Agricultural Science and Fertilization,1,1,2,1,2,1,3644,0.00027
+T12295,"Foucault, Power, and Ethics",1,1,1,0,1,1,166,0.00602
+T12297,Otolaryngology and Infectious Diseases,1,0,4,3,1,1,721,0.00139
+T12301,Facial Nerve Paralysis Treatment and Research,0,1,1,0,0,1,454,0.0022
+T12315,Older Adults Driving Studies,0,0,2,2,0,1,155,0.00645
+T12322,Animal health and immunology,2,0,1,1,3,1,404,0.00248
+T12329,Hemiptera Insect Studies,4,1,2,2,6,1,774,0.00129
+T12331,Hereditary Neurological Disorders,0,1,1,2,0,1,541,0.00185
+T12332,Comparative constitutional jurisprudence studies,0,0,0,0,0,1,122,0.0082
+T12333,Abdominal Surgery and Complications,0,0,1,4,0,1,273,0.00366
+T12336,Insect Utilization and Effects,1,0,2,1,0,1,1080,0.00093
+T12342,Vascular anomalies and interventions,2,2,2,1,0,1,834,0.0012
+T12348,Rural Development and Agriculture,1,0,0,0,0,1,64,0.01562
+T12353,Lexicography and Language Studies,0,1,1,0,0,1,114,0.00877
+T12357,Digital Media Forensic Detection,3,0,0,0,1,1,1290,0.00078
+T12370,Advances in Cucurbitaceae Research,0,0,0,0,0,1,378,0.00265
+T12386,Advanced X-ray and CT Imaging,2,4,4,5,1,1,777,0.00129
+T12402,Travel-related health issues,2,0,1,1,3,1,177,0.00565
+T12407,Plant Growth Enhancement Techniques,0,2,0,0,0,1,1520,0.00066
+T12417,Morphological variations and asymmetry,2,1,1,1,5,1,512,0.00195
+T12429,Chemotherapy-induced organ toxicity mitigation,3,3,3,1,2,1,725,0.00138
+T12430,Academic and Historical Perspectives in Psychology,3,0,2,0,0,1,219,0.00457
+T12439,Dental Research and COVID-19,5,2,3,2,0,1,112,0.00893
+T12442,Thermal Radiation and Cooling Technologies,0,2,2,1,4,1,1592,0.00063
+T12448,Paranormal Experiences and Beliefs,1,2,2,1,1,1,221,0.00452
+T12461,Narrative Theory and Analysis,0,1,0,0,0,1,177,0.00565
+T12467,Rangeland Management and Livestock Ecology,0,0,1,2,0,1,492,0.00203
+T12476,Intraoperative Neuromonitoring and Anesthetic Effects,0,0,1,7,0,1,316,0.00316
+T12478,Wikis in Education and Collaboration,1,0,0,1,0,1,60,0.01667
+T12481,Digital Accessibility for Disabilities,0,0,0,1,4,1,350,0.00286
+T12485,"Optimism, Hope, and Well-being",4,1,3,2,4,1,276,0.00362
+T12489,Microbial Metabolites in Food Biotechnology,1,1,1,0,0,1,383,0.00261
+T12491,Superconductivity in MgB2 and Alloys,1,0,0,0,0,1,89,0.01124
+T12500,Reflective Practices in Education,0,1,1,1,2,1,412,0.00243
+T12514,Fashion and Cultural Textiles,0,1,3,0,0,1,489,0.00204
+T12532,Historical and Cultural Archaeology Studies,0,0,0,0,2,1,146,0.00685
+T12535,Machine Learning and Data Classification,0,2,1,1,1,1,597,0.00168
+T12542,Second Language Learning and Teaching,2,4,0,0,1,1,623,0.00161
+T12547,Pharmaceutical studies and practices,2,7,2,3,4,1,707,0.00141
+T12572,"Intelligence, Security, War Strategy",0,0,0,0,0,1,176,0.00568
+T12576,vaccines and immunoinformatics approaches,1,0,0,0,2,1,999,0.001
+T12579,Muon and positron interactions and applications,3,1,2,3,1,1,113,0.00885
+T12589,Differential Equations and Boundary Problems,0,1,0,0,0,1,416,0.0024
+T12610,RNA regulation and disease,0,0,0,1,0,1,182,0.00549
+T12611,Neural Networks and Reservoir Computing,2,3,4,1,2,1,957,0.00104
+T12619,Political Systems and Governance,0,0,0,1,1,1,150,0.00667
+T12624,Maritime and Coastal Archaeology,1,1,0,2,2,1,236,0.00424
+T12625,Sympathectomy and Hyperhidrosis Treatments,0,0,0,0,1,1,159,0.00629
+T12626,"Cancer, Stress, Anesthesia, and Immune Response",0,2,1,0,0,1,520,0.00192
+T12628,Polymer Foaming and Composites,1,2,5,2,2,1,432,0.00231
+T12650,Aesthetic Perception and Analysis,2,2,3,0,3,1,405,0.00247
+T12652,International Maritime Law Issues,3,1,4,1,2,1,270,0.0037
+T12668,Yeasts and Rust Fungi Studies,1,4,5,3,4,1,226,0.00442
+T12670,"Urbanism, Landscape, and Tourism Studies",0,1,0,0,0,1,274,0.00365
+T12671,Management and Marketing Education,2,1,0,1,0,1,448,0.00223
+T12692,Magnetic Field Sensors Techniques,3,1,6,4,0,1,454,0.0022
+T12694,"Categorization, perception, and language",2,1,0,5,0,1,311,0.00322
+T12697,Water Quality Monitoring Technologies,0,0,1,1,0,1,880,0.00114
+T12700,Doping in Sports,0,0,0,0,1,1,387,0.00258
+T12701,Biological Control of Invasive Species,0,0,2,0,1,1,219,0.00457
+T12702,Brain Tumor Detection and Classification,0,2,0,0,3,1,1422,0.0007
+T12712,Myofascial pain diagnosis and treatment,1,1,1,2,2,1,675,0.00148
+T12713,Forest Ecology and Biodiversity Studies,2,2,0,3,1,1,349,0.00287
+T12714,Youth Education and Societal Dynamics,1,3,0,2,0,1,230,0.00435
+T12717,Space exploration and regulation,0,2,4,2,1,1,414,0.00242
+T12724,Water-Energy-Food Nexus Studies,2,0,0,2,1,1,556,0.0018
+T12727,"Singular Perturbation, Asymptotics and Difference Schemes",1,0,1,1,0,1,316,0.00316
+T12737,Electrical Fault Detection and Protection,0,0,0,0,0,1,266,0.00376
+T12740,Gait Recognition and Analysis,0,1,2,0,2,1,347,0.00288
+T12744,Medical Device Sterilization and Disinfection,0,0,0,0,0,1,335,0.00299
+T12751,Leadership and Management in Organizations,0,0,1,0,0,1,329,0.00304
+T12772,Control and Stability of Dynamical Systems,0,0,0,0,0,1,240,0.00417
+T12790,Nursing Diagnosis and Documentation,0,0,1,0,1,1,347,0.00288
+T12796,Dermatological and COVID-19 studies,4,4,2,4,0,1,104,0.00962
+T12803,Cinema History and Criticism,0,2,6,0,0,1,421,0.00238
+T12805,Cognitive Science and Mapping,0,0,0,0,0,1,54,0.01852
+T12818,"Pneumothorax, Barotrauma, Emphysema",1,0,0,0,1,1,276,0.00362
+T12824,Infections and bacterial resistance,0,0,0,1,0,1,401,0.00249
+T12829,Advanced Breast Cancer Therapies,1,0,2,2,3,1,934,0.00107
+T12837,American Environmental and Regional History,0,0,2,0,0,1,79,0.01266
+T12864,Psychoanalysis and Social Critique,0,0,0,0,0,1,168,0.00595
+T12867,Advanced Biosensing Techniques and Applications,0,0,0,1,0,1,190,0.00526
+T12869,Occupational Health and Burnout,3,0,0,2,3,1,925,0.00108
+T12870,Seedling growth and survival studies,4,2,0,2,2,1,394,0.00254
+T12871,Healthcare Quality and Management,5,6,4,8,5,1,1113,0.0009
+T12874,Digital Imaging for Blood Diseases,0,3,0,1,0,1,424,0.00236
+T12878,Pharmaceutical Quality and Counterfeiting,0,0,1,1,1,1,267,0.00375
+T12887,Educational Strategies and Epistemologies,0,0,0,0,0,1,161,0.00621
+T12888,Military Command and Control and Network-Centric Warfare,0,0,0,0,0,1,165,0.00606
+T12892,Social Power and Status Dynamics,2,3,0,1,2,1,75,0.01333
+T12896,Sustainable Agricultural Systems Analysis,5,0,0,2,2,1,625,0.0016
+T12900,Organ and Tissue Transplantation Research,1,1,0,0,0,1,174,0.00575
+T12911,Water Resources and Sustainability,0,1,0,0,1,1,354,0.00282
+T12927,"Memory, History, Trauma, Identity",0,1,2,0,0,1,234,0.00427
+T12929,Animal Genetics and Reproduction,0,1,0,1,2,1,238,0.0042
+T12934,Plant and fungal interactions,0,1,0,1,1,1,264,0.00379
+T12947,"Health, psychology, and well-being",1,0,0,1,0,1,140,0.00714
+T12957,"War, Ethics, and Justification",0,0,0,0,0,1,96,0.01042
+T12963,Anesthesia and Neurotoxicity Research,1,0,1,1,0,1,378,0.00265
+T12964,"Diet, Metabolism, and Disease",2,0,2,0,2,1,236,0.00424
+T12971,Material Properties and Processing,6,1,3,6,5,1,222,0.0045
+T12992,Metastasis and carcinoma case studies,0,1,2,0,0,1,723,0.00138
+T12994,Infrared Thermography in Medicine,2,0,0,0,0,1,372,0.00269
+T13000,World Systems and Global Transformations,0,0,0,0,0,1,74,0.01351
+T13007,Economic Sanctions and International Relations,0,0,0,0,0,1,186,0.00538
+T13013,Free Radicals and Antioxidants,1,0,0,1,1,1,282,0.00355
+T13018,Seismology and Earthquake Studies,0,0,0,1,0,1,488,0.00205
+T13032,COVID-19 Prevention and Impact,6,3,3,1,1,1,122,0.0082
+T13040,"Gender, Education, and Development Issues",0,1,0,2,2,1,270,0.0037
+T13047,Pharmacological Receptor Mechanisms and Effects,2,0,0,0,2,1,81,0.01235
+T13055,Global Security and Public Health,1,0,1,1,2,1,255,0.00392
+T13059,"Religion, Ecology, and Ethics",0,0,1,2,3,1,256,0.00391
+T13068,Ancient Mediterranean Archaeology and History,0,1,2,0,0,1,95,0.01053
+T13099,"Health, Medicine and Society",1,2,0,0,0,1,79,0.01266
+T13100,Comparative Animal Anatomy Studies,0,3,0,3,1,1,726,0.00138
+T13113,Engineering Technology and Methodologies,0,0,0,0,1,1,89,0.01124
+T13143,Child Therapy and Development,1,0,0,0,0,1,132,0.00758
+T13156,Historical Linguistics and Language Studies,1,0,0,0,0,1,71,0.01408
+T13166,"Information Science, Archives and Information Policy",1,0,0,2,0,1,69,0.01449
+T13171,Polymer Science and PVC,0,0,0,0,0,1,285,0.00351
+T13176,Winter Sports Injuries and Performance,1,4,2,1,3,1,116,0.00862
+T13177,Geological and Geophysical Studies,3,4,3,2,1,1,867,0.00115
+T13201,Infectious Encephalopathies and Encephalitis,0,0,1,2,0,1,389,0.00257
+T13216,Artistic and Creative Research,4,2,1,5,2,1,241,0.00415
+T13220,Plant and Fungal Interactions Research,0,0,0,0,1,1,140,0.00714
+T13229,Gothic Literature and Media Analysis,0,0,0,0,0,1,63,0.01587
+T13253,Photolysis and Reactive Intermediates,4,1,2,0,2,1,182,0.00549
+T13263,Building energy efficiency and sustainability,2,1,1,0,0,1,439,0.00228
+T13266,Indigenous Studies in Latin America,0,0,0,0,0,1,123,0.00813
+T13268,Photographic and Visual Arts,0,0,0,0,0,1,59,0.01695
+T13270,QR Code Applications and Technologies,0,0,1,0,0,1,90,0.01111
+T13275,Medical and Health Sciences Research,0,0,1,0,0,1,161,0.00621
+T13276,University-Industry-Government Innovation Models,1,0,0,2,0,1,423,0.00236
+T13284,Psychology Research and Bibliometrics,5,2,1,4,1,1,153,0.00654
+T13294,Livestock and Poultry Management,0,0,0,0,0,1,218,0.00459
+T13295,Safety Systems Engineering in Autonomy,0,0,0,0,0,1,257,0.00389
+T13302,Amazonian Archaeology and Ethnohistory,0,0,0,0,0,1,53,0.01887
+T13328,Osteomyelitis and Bone Disorders Research,2,0,2,0,1,1,155,0.00645
+T13332,"Historical Studies on Reproduction, Gender, Health, and Societal Changes",1,0,1,0,0,1,97,0.01031
+T13335,Pharmacological Effects of Medicinal Plants,0,0,0,0,0,1,98,0.0102
+T13346,Digital Transformation in Financial Services,0,0,0,0,0,1,585,0.00171
+T13354,Genetics and Physical Performance,1,0,1,1,3,1,102,0.0098
+T13355,Marketing and Advertising Strategies,0,1,1,0,1,1,430,0.00233
+T13359,Sports Science and Education,0,0,0,0,0,1,52,0.01923
+T13369,European and Russian Geopolitical Military Strategies,0,1,0,0,0,1,208,0.00481
+T13380,Sound Studies and Aurality,0,3,2,0,1,1,156,0.00641
+T13388,Rangeland and Wildlife Management,0,0,2,2,1,1,214,0.00467
+T13393,Child Nutrition and Feeding Issues,2,1,0,1,2,1,376,0.00266
+T13404,Geological and Tectonic Studies in Latin America,2,3,1,0,1,1,156,0.00641
+T13408,Corporate Law and Human Rights,2,1,1,0,0,1,124,0.00806
+T13409,Paleopathology and ancient diseases,1,2,0,0,0,1,195,0.00513
+T13416,Educational Theory and Curriculum Studies,0,1,3,0,0,1,193,0.00518
+T13418,Photocathodes and Microchannel Plates,0,0,0,0,0,1,144,0.00694
+T13427,Latin American Literature Analysis,0,0,0,0,0,1,34,0.02941
+T13430,Lipid metabolism and disorders,2,2,3,5,5,1,354,0.00282
+T13457,"Dental Education, Practice, Research",1,0,2,1,2,1,454,0.0022
+T13471,Cognitive Functions and Memory,1,1,2,0,1,1,174,0.00575
+T13474,Autobiographical and Biographical Writing,1,0,0,1,0,1,143,0.00699
+T13483,Herbal Medicine Research Studies,0,2,0,1,1,1,34,0.02941
+T13494,Military History and Strategy,0,0,0,0,0,1,64,0.01562
+T13500,Probability and Statistical Research,1,2,0,2,4,1,633,0.00158
+T13504,African history and culture analysis,0,0,0,0,0,1,78,0.01282
+T13522,Cardiovascular Health and Risk Factors,3,4,3,3,4,1,640,0.00156
+T13527,Road Transport and Highway Systems,0,0,2,0,1,1,79,0.01266
+T13531,Surface and Thin Film Phenomena,0,1,0,1,0,1,179,0.00559
+T13532,Apprenticeships and Vocational Education Systems,0,0,0,0,1,1,258,0.00388
+T13534,"Migration, Identity, and Health",2,1,0,1,1,1,148,0.00676
+T13538,Linguistics and Language Analysis,0,0,0,0,0,1,153,0.00654
+T13540,Animal Diversity and Health Studies,0,0,0,0,0,1,232,0.00431
+T13546,Census and Population Estimation,1,1,1,2,1,1,88,0.01136
+T13558,Logic and Philosophy of Science,1,1,0,0,2,1,103,0.00971
+T13583,Jury Decision Making Processes,0,0,0,0,0,1,87,0.01149
+T13584,Coal Combustion and Slurry Processing,0,0,0,1,0,1,235,0.00426
+T13591,Pasture and Agricultural Systems,0,0,1,0,0,1,285,0.00351
+T13605,"Homicide, Infanticide, and Child Abuse",0,0,0,0,0,1,119,0.0084
+T13633,Public Health and Social Inequalities,3,3,2,3,2,1,284,0.00352
+T13641,Historical Studies and Socio-cultural Analysis,0,0,1,1,0,1,107,0.00935
+T13654,Urban Planning and Landscape Design,1,0,2,0,1,1,301,0.00332
+T13656,"Science, Research, and Medicine",0,1,0,0,0,1,83,0.01205
+T13664,Genome Rearrangement Algorithms,0,1,0,0,0,1,20,0.05
+T13673,Library Services and Librarianship,0,1,2,2,1,1,541,0.00185
+T13677,Magnolia and Illicium research,0,0,0,0,1,1,76,0.01316
+T13690,Quality and Safety in Healthcare,1,1,2,0,0,1,259,0.00386
+T13730,"Martial Arts: Techniques, Psychology, and Education",1,1,3,0,0,1,414,0.00242
+T13773,International Labor and Employment Law,0,0,0,0,1,1,75,0.01333
+T13805,Adolescent Health and Behaviors,1,2,1,3,2,1,86,0.01163
+T13814,Cultural and political discourse analysis,0,0,0,0,0,1,368,0.00272
+T13817,"Tannin, Tannase and Anticancer Activities",1,0,0,0,0,1,41,0.02439
+T13821,Coaching Methods and Impact,0,0,1,0,2,1,247,0.00405
+T13828,Natural Products and Biological Research,0,0,0,0,1,1,114,0.00877
+T13831,Archaeological and Geological Studies,0,1,0,0,0,1,207,0.00483
+T13833,Ferrocene Chemistry and Applications,0,0,0,0,0,1,92,0.01087
+T13844,Higher Education Learning Practices,0,0,0,0,0,1,155,0.00645
+T13851,"Law, AI, and Intellectual Property",0,0,0,0,0,1,280,0.00357
+T13866,Occupational health in dentistry,0,0,0,0,0,1,122,0.0082
+T13883,Child and Adolescent Health,4,4,0,4,1,1,338,0.00296
+T13888,Social Policies and Family,0,0,0,0,1,1,55,0.01818
+T13893,Sustainable Development and Policies,3,0,2,1,4,1,402,0.00249
+T13946,Musculoskeletal Disorders and Rehabilitation,4,0,1,1,2,1,175,0.00571
+T13947,Media Discourse and Social  Analysis,2,0,0,0,0,1,193,0.00518
+T13949,Belt and Road Initiative,2,0,0,2,0,1,273,0.00366
+T13956,Sociopolitical Dynamics in Nepal,0,0,1,1,0,1,20,0.05
+T13979,Communication and COVID-19 Impact,5,7,4,0,1,1,206,0.00485
+T13987,Child Development and Education,0,0,0,1,0,1,59,0.01695
+T13996,Diverse Musicological Studies,0,1,1,1,0,1,89,0.01124
+T14006,"Linguistics, Language Diversity, and Identity",0,0,1,1,1,1,116,0.00862
+T14047,Marine and environmental studies,1,1,0,0,1,1,76,0.01316
+T14049,Plant and Fungal Species Descriptions,0,1,0,0,1,1,1351,0.00074
+T14079,Mathematics Education and Programs,0,0,0,0,0,1,123,0.00813
+T14093,Global Health and Epidemiology,1,0,0,1,3,1,215,0.00465
+T14104,Developmental and Educational Neuropsychology,1,0,0,1,2,1,260,0.00385
+T14111,Diverse Research Studies Overview,0,0,0,0,0,1,43,0.02326
+T14114,Digital Media and Philosophy,0,0,0,0,0,1,132,0.00758
+T14130,"Healthcare, Law, Governance, and Management Studies",0,0,0,0,0,1,11,0.09091
+T14134,Classical Anatomy and Histology,0,1,0,0,0,1,188,0.00532
+T14142,Multicultural Socio-Legal Studies,0,0,0,0,1,1,19,0.05263
+T14147,Innovative Approaches in Technology and Social Development,1,0,1,0,1,1,227,0.00441
+T14152,Healthcare Facilities Design and Sustainability,1,3,1,0,5,1,234,0.00427
+T14186,Healthcare Systems and Practices,2,0,2,3,3,1,446,0.00224
+T14197,Historical Studies of Medieval Iberia,0,0,0,0,0,1,17,0.05882
+T14201,Data Analysis and Archiving,1,0,0,1,0,1,49,0.02041
+T14205,Education and Art Integration,0,0,0,0,0,1,16,0.0625
+T14206,Animal Law and Welfare,2,1,4,2,0,1,296,0.00338
+T14209,Public health and occupational medicine,1,0,0,0,1,1,95,0.01053
+T14240,E-Learning and COVID-19,0,0,1,0,1,1,58,0.01724
+T14245,Biomarkers in Disease Mechanisms,0,0,0,0,0,1,36,0.02778
+T14254,Digital Media and Visual Art,0,0,0,0,0,1,363,0.00275
+T14256,Wood Residue Utilization and Solid Biofuels,1,1,0,0,1,1,73,0.0137
+T14269,Food Security and Socioeconomic Dynamics,0,0,0,1,0,1,371,0.0027
+T14270,Simulation and Modeling Applications,0,0,1,0,0,1,111,0.00901
+T14290,Education Methods and Practices,0,0,0,0,0,1,42,0.02381
+T14296,Climate Change and Sustainable Development,0,0,1,0,0,1,181,0.00552
+T14302,European Politics and Security,0,0,0,0,0,1,214,0.00467
+T14307,Bioethics and Human Rights Issues,0,0,0,0,0,1,35,0.02857
+T14315,Feminist Theory and Gender Studies,1,0,1,0,1,1,155,0.00645
+T14316,"Nursing Education, Practice, and Leadership",4,3,4,1,2,1,585,0.00171
+T14324,Insects and Parasite Interactions,0,0,0,0,0,1,60,0.01667
+T14326,Ear and Head Tumors,0,0,0,0,2,1,188,0.00532
+T14359,Wetland Management and Conservation,1,0,1,1,0,1,212,0.00472
+T14380,Libraries and Information Services,1,0,0,1,2,1,84,0.0119
+T14382,Electrophoretic Deposition in Materials Science,0,0,1,0,0,1,72,0.01389
+T14384,Ophthalmology and Visual Health Research,4,1,1,2,0,1,275,0.00364
+T14396,Healthcare Regulation,0,0,0,0,0,1,702,0.00142
+T14399,Invertebrate Taxonomy and Ecology,5,4,1,1,1,1,428,0.00234
+T14410,Safety and Risk Management,0,0,0,0,0,1,173,0.00578
+T14421,Educational Philosophies and Pedagogies,1,2,1,1,1,1,114,0.00877
+T14454,Polymer Science and Applications,2,1,0,0,0,1,721,0.00139
+T14472,Environmental and Cultural Studies in Latin America and Beyond,1,2,1,5,4,1,190,0.00526
+T14479,Freezing and Crystallization Processes,1,0,0,0,0,1,164,0.0061
+T14514,Medical Research and Practices,0,0,1,0,0,1,32,0.03125
+T14516,English Language Learning and Teaching,0,0,0,1,0,1,513,0.00195

@@ -1,0 +1,402 @@
+share_of_home_papers,topic_id,topic,in_your_journals,all_home_papers
+1.0,T14150,Biochemical and biochemical processes,1,1
+0.57143,T12571,Soybean genetics and cultivation,8,14
+0.5,T13941,Geotechnical and Mining Engineering,1,2
+0.5,T13798,Hops Chemistry and Applications,1,2
+0.5,T13468,Educational Research and Science Teaching,1,2
+0.5,T11931,Organoselenium and organotellurium chemistry,1,2
+0.5,T11547,Sesquiterpenes and Asteraceae Studies,1,2
+0.45455,T12097,Aquatic Invertebrate Ecology and Behavior,5,11
+0.36364,T11546,Plant Physiology and Cultivation Studies,4,11
+0.33333,T13561,Chemical Reactions and Isotopes,1,3
+0.33333,T12891,Medicinal Plants and Neuroprotection,1,3
+0.33333,T12566,Nitrogen and Sulfur Effects on Brassica,1,3
+0.33333,T12234,Mollusks and Parasites Studies,1,3
+0.33333,T12033,Common Agricultural Policy and Farm Support,1,3
+0.33333,T11481,Sulfur Compounds in Biology,1,3
+0.33333,T10956,Fullerene Chemistry and Applications,1,3
+0.33333,T10559,Particle Accelerators and Free-Electron Lasers,1,3
+0.28571,T10774,Weed Control and Herbicide Applications,6,21
+0.26087,T11229,Genetics and Plant Breeding,6,23
+0.25926,T13084,Education during COVID-19 pandemic,7,27
+0.25,T14365,Leaf Properties and Growth Measurement,1,4
+0.25,T13791,Veterinary medicine and infectious diseases,1,4
+0.25,T12832,Biocrusts and Microbial Ecology,1,4
+0.25,T12754,Plant Growth and Agriculture Techniques,1,4
+0.25,T12533,Aldose Reductase and Taurine,1,4
+0.25,T12456,Geotourism and Geoheritage Conservation,1,4
+0.25,T12359,Fern and Epiphyte Biology,1,4
+0.25,T10913,Molecular Junctions and Nanostructures,1,4
+0.23077,T13591,Pasture and Agricultural Systems,3,13
+0.21053,T10431,Ethnobotanical and Medicinal Plants Studies,4,19
+0.20952,T10302,Fish Ecology and Management Studies,44,210
+0.20548,T12614,Indigenous Studies and Ecology,15,73
+0.2,T14456,Blasting Impact and Analysis,1,5
+0.2,T11913,Animal Ecology and Behavior Studies,3,15
+0.18182,T10733,Wheat and Barley Genetics and Pathology,8,44
+0.17647,T12293,Dam Engineering and Safety,3,17
+0.17143,T12792,Soil Management and Crop Yield,6,35
+0.16766,T10230,Marine and fisheries research,28,167
+0.16667,T14049,Plant and Fungal Species Descriptions,1,6
+0.16667,T12963,Anesthesia and Neurotoxicity Research,1,6
+0.16667,T12719,Aerospace Engineering and Energy Systems,1,6
+0.16667,T12161,Plant Surface Properties and Treatments,1,6
+0.15385,T10264,Asphalt Pavement Performance Evaluation,8,52
+0.14706,T10098,Ruminant Nutrition and Digestive Physiology,15,102
+0.14583,T12640,Environmental DNA in Biodiversity Studies,14,96
+0.14286,T12643,Sustainability and Ecological Systems Analysis,1,7
+0.14286,T12618,Botany and Plant Ecology Studies,3,21
+0.14286,T12568,Plant Taxonomy and Phylogenetics,1,7
+0.14286,T12383,Aeolian processes and effects,1,7
+0.14286,T12354,Innovations in Educational Methods,1,7
+0.14286,T12294,Agricultural Science and Fertilization,4,28
+0.14286,T11927,Plant Reproductive Biology,1,7
+0.14286,T11440,Click Chemistry and Applications,1,7
+0.13333,T13438,Environmental Conservation and Management,2,15
+0.13333,T11170,Biomimetic flight and propulsion mechanisms,2,15
+0.13333,T11057,Cardiac Ischemia and Reperfusion,2,15
+0.13043,T13967,"Conservation, Ecology, Wildlife Education",3,23
+0.12903,T12073,Isotope Analysis in Ecology,8,62
+0.12857,T11691,Forest Insect Ecology and Management,9,70
+0.125,T12773,Water Quality and Resources Studies,1,8
+0.125,T12467,Rangeland Management and Livestock Ecology,1,8
+0.125,T12308,Mental Health and Psychiatry,2,16
+0.125,T10787,Lightning and Electromagnetic Phenomena,1,8
+0.12121,T12436,Agronomic Practices and Intercropping Systems,4,33
+0.11765,T10908,Analytical Chemistry and Chromatography,2,17
+0.11111,T14472,Environmental and Cultural Studies in Latin America and Beyond,2,18
+0.11111,T11886,Agricultural risk and resilience,1,9
+0.11111,T11180,Pesticide and Herbicide Environmental Studies,2,18
+0.11111,T11129,Photochemistry and Electron Transfer Studies,3,27
+0.11111,T10487,Plant and animal studies,6,54
+0.10938,T11880,Forest ecology and management,7,64
+0.10526,T11204,Ion Channels and Receptors,2,19
+0.10345,T12644,Wildlife-Road Interactions and Conservation,3,29
+0.1,T14405,Fisheries and Aquaculture Studies,1,10
+0.1,T13009,Agroforestry and silvopastoral systems,1,10
+0.1,T12896,Sustainable Agricultural Systems Analysis,2,20
+0.1,T12713,Forest Ecology and Biodiversity Studies,2,20
+0.1,T12682,Smart Materials for Construction,1,10
+0.1,T12250,Experimental and Theoretical Physics Studies,1,10
+0.1,T12058,Allelopathy and phytotoxic interactions,1,10
+0.1,T11884,Redox biology and oxidative stress,1,10
+0.1,T11796,Horticultural and Viticultural Research,1,10
+0.1,T11774,Adsorption and Cooling Systems,1,10
+0.1,T10924,Cardiovascular Health and Disease Prevention,3,30
+0.09677,T10450,Aquaculture Nutrition and Growth,3,31
+0.09581,T10012,Genetic diversity and population structure,16,167
+0.09574,T10955,Paleontology and Evolutionary Biology,9,94
+0.09434,T10521,RNA and protein synthesis mechanisms,5,53
+0.09091,T14178,Environmental Science and Water Management,1,11
+0.09091,T12061,Axon Guidance and Neuronal Signaling,1,11
+0.09091,T11780,Rabies epidemiology and control,1,11
+0.09091,T10464,Crystal structures of chemical compounds,1,11
+0.08696,T13495,Biographical and Historical Analysis,2,23
+0.08475,T10965,Geological formations and processes,5,59
+0.08333,T12199,Vascular Anomalies and Treatments,1,12
+0.08333,T11786,Geomagnetism and Paleomagnetism Studies,1,12
+0.08333,T11263,Electromagnetic Simulation and Numerical Methods,1,12
+0.08333,T11004,Crustacean biology and ecology,2,24
+0.08333,T10885,Gene expression and cancer classification,1,12
+0.08264,T11333,Climate change and permafrost,10,121
+0.07692,T12668,Yeasts and Rust Fungi Studies,1,13
+0.07692,T12621,Hemispheric Asymmetry in Neuroscience,1,13
+0.07692,T12407,Plant Growth Enhancement Techniques,1,13
+0.07692,T12310,Crop Yield and Soil Fertility,1,13
+0.07692,T12185,Regulation and Compliance Studies,1,13
+0.07692,T12115,Genetic and Environmental Crop Studies,1,13
+0.07692,T11970,Molecular Biology Techniques and Applications,1,13
+0.07692,T11947,Molten salt chemistry and electrochemical processes,1,13
+0.07692,T11684,Vibrio bacteria research studies,1,13
+0.07692,T11436,Entomopathogenic Microorganisms in Pest Control,1,13
+0.07692,T10815,Parasite Biology and Host Interactions,3,39
+0.07692,T10700,Metal Forming Simulation Techniques,1,13
+0.07692,T10445,Antioxidant Activity and Oxidative Stress,1,13
+0.07609,T10152,Animal Nutrition and Physiology,7,92
+0.07407,T11528,Lichen and fungal ecology,2,27
+0.07143,T13979,Communication and COVID-19 Impact,1,14
+0.07143,T11771,Plant Pathogens and Resistance,1,14
+0.07143,T11618,Cholesterol and Lipid Metabolism,1,14
+0.07143,T11584,Biochemical Analysis and Sensing Techniques,1,14
+0.07143,T11394,Dynamics and Control of Mechanical Systems,1,14
+0.06977,T11585,Exercise and Physiological Responses,3,43
+0.06944,T10765,Marine Biology and Ecology Research,5,72
+0.06897,T12111,Industrial Vision Systems and Defect Detection,2,29
+0.06897,T10423,Neurobiology and Insect Physiology Research,2,29
+0.0678,T10716,Soil and Unsaturated Flow,4,59
+0.06711,T11056,Physiological and biochemical adaptations,10,149
+0.06667,T12319,Fish Biology and Ecology Studies,1,15
+0.06667,T12253,Urban Agriculture and Sustainability,2,30
+0.06667,T12022,Hydraulic flow and structures,1,15
+0.06667,T11850,Concrete Corrosion and Durability,2,30
+0.06667,T10869,Polysaccharides and Plant Cell Walls,1,15
+0.06667,T10807,Synthesis and characterization of novel inorganic/organometallic compounds,2,30
+0.06452,T12417,Morphological variations and asymmetry,2,31
+0.06452,T11493,Water Treatment and Disinfection,2,31
+0.06452,T10568,Thermodynamic and Exergetic Analyses of Power and Cooling Systems,2,31
+0.06383,T10014,Plant Stress Responses and Tolerance,3,47
+0.06349,T11311,Soil and Water Nutrient Dynamics,4,63
+0.0625,T13236,Geotechnical and construction materials studies,1,16
+0.0625,T11847,Recycled Aggregate Concrete Performance,1,16
+0.0625,T11844,Lipid metabolism and biosynthesis,1,16
+0.0625,T11434,Electrochemical Analysis and Applications,1,16
+0.0625,T11426,Genetically Modified Organisms Research,1,16
+0.0625,T11082,Spacecraft Dynamics and Control,1,16
+0.06154,T10506,Aquaculture disease management and microbiota,4,65
+0.06,T10434,Chromosomal and Genetic Variations,3,50
+0.05983,T10866,Nutritional Studies and Diet,7,117
+0.05917,T10555,Fire effects on ecosystems,10,169
+0.05882,T12841,Echinoderm biology and ecology,1,17
+0.05882,T12093,Greenhouse Technology and Climate Control,1,17
+0.05882,T11593,Carbon dioxide utilization in catalysis,1,17
+0.05882,T10419,Pharmaceutical and Antibiotic Environmental Impacts,4,68
+0.05797,T11109,Thermoregulation and physiological responses,4,69
+0.05769,T11753,Forest Management and Policy,3,52
+0.05714,T11046,Geotechnical Engineering and Analysis,2,35
+0.0566,T11099,Autonomous Vehicle Technology and Safety,3,53
+0.05607,T10233,Geotechnical Engineering and Soil Mechanics,6,107
+0.0557,T10001,Geological and Geochemical Analysis,21,377
+0.05556,T10683,Mass Spectrometry Techniques and Applications,4,72
+0.05556,T10074,Carbon Nanotubes in Composites,1,18
+0.05405,T12091,Peatlands and Wetlands Ecology,4,74
+0.05405,T11960,Relativity and Gravitational Theory,2,37
+0.05405,T10669,Freshwater macroinvertebrate diversity and ecology,2,37
+0.05405,T10486,Salmonella and Campylobacter epidemiology,2,37
+0.05405,T10089,Avian ecology and behavior,10,185
+0.05385,T10071,Bone health and osteoporosis research,7,130
+0.05263,T14399,Invertebrate Taxonomy and Ecology,1,19
+0.05263,T14186,Healthcare Systems and Practices,1,19
+0.05263,T11505,Reproductive biology and impacts on aquatic species,1,19
+0.05263,T10934,Heat shock proteins research,1,19
+0.05172,T11606,Infrastructure Maintenance and Monitoring,3,58
+0.05128,T12138,Occupational Health and Performance,2,39
+0.05128,T10809,Occupational Health and Safety Research,2,39
+0.05128,T10332,Amphibian and Reptile Biology,2,39
+0.05,T12365,Effects of Environmental Stressors on Livestock,1,20
+0.05,T12213,Marine Ecology and Invasive Species,1,20
+0.05,T12186,Phosphorus and nutrient management,1,20
+0.05,T11470,Legume Nitrogen Fixing Symbiosis,1,20
+0.05,T11423,Pesticide Residue Analysis and Safety,1,20
+0.05,T11179,Nematode management and characterization studies,1,20
+0.05,T10770,Soil Geostatistics and Mapping,2,40
+0.05,T10252,Microbial Natural Products and Biosynthesis,2,40
+0.04918,T11943,Pharmacovigilance and Adverse Drug Reactions,3,61
+0.04878,T10493,Ion channel regulation and function,2,41
+0.04878,T10117,Advanced Combustion Engine Technologies,2,41
+0.04839,T10174,Animal Behavior and Reproduction,6,124
+0.04819,T10004,Soil Carbon and Nitrogen Dynamics,12,249
+0.04762,T14127,Food Nutrient Composition and Product Development,1,21
+0.04762,T12870,Seedling growth and survival studies,1,21
+0.04762,T12700,Doping in Sports,1,21
+0.04762,T11634,Water Quality and Pollution Assessment,1,21
+0.04762,T10998,Heat Transfer and Optimization,1,21
+0.04762,T10647,Coastal and Marine Dynamics,3,63
+0.04651,T11375,Geotechnical Engineering and Soil Stabilization,2,43
+0.04651,T10489,Regulation of Appetite and Obesity,2,43
+0.04545,T14232,Water Resource Management and Quality,1,22
+0.04545,T13067,Geological Modeling and Analysis,1,22
+0.04545,T12819,Environmental Philosophy and Ethics,1,22
+0.04545,T12118,Forest Biomass Utilization and Management,1,22
+0.04545,T11088,Marine Bivalve and Aquaculture Studies,1,22
+0.04545,T10468,Photovoltaic System Optimization Techniques,1,22
+0.04369,T10199,Wildlife Ecology and Conservation,9,206
+0.04348,T12105,Hygrothermal properties of building materials,1,23
+0.04348,T11115,Topology Optimization in Engineering,1,23
+0.04348,T10514,Numerical methods in engineering,1,23
+0.04167,T12745,Dietary Effects on Health,1,24
+0.04167,T12526,Antimicrobial agents and applications,1,24
+0.04167,T11664,Fiber-reinforced polymer composites,1,24
+0.04167,T11404,Irrigation Practices and Water Management,1,24
+0.04167,T10889,Soil erosion and sediment transport,1,24
+0.04167,T10805,Vehicle Dynamics and Control Systems,1,24
+0.04167,T10798,Crystallography and molecular interactions,1,24
+0.04167,T10726,Career Development and Diversity,2,48
+0.04082,T13879,Indigenous Peoples' Rights and Law,2,49
+0.04082,T12865,Tailings Management and Properties,2,49
+0.04054,T10784,Muscle activation and electromyography studies,3,74
+0.04,T14185,"Research, Science, and Academia",2,50
+0.04,T12465,"Cancer, Lipids, and Metabolism",1,25
+0.04,T11923,Mine drainage and remediation techniques,1,25
+0.04,T11692,Noise Effects and Management,1,25
+0.04,T11495,Animal Virus Infections Studies,1,25
+0.04,T10659,Marine animal studies overview,6,150
+0.04,T10240,Plant tissue culture and regeneration,1,25
+0.03883,T10161,Rock Mechanics and Modeling,4,103
+0.03867,T11209,Cardiovascular and exercise physiology,7,181
+0.03846,T11781,Wastewater Treatment and Reuse,1,26
+0.03846,T11578,Plant Pathogenic Bacteria Studies,1,26
+0.03846,T11074,Helminth infection and control,1,26
+0.03846,T10407,Lipid Membrane Structure and Behavior,1,26
+0.03846,T10385,Plant Diversity and Evolution,1,26
+0.03846,T10321,Quantum Dots Synthesis And Properties,1,26
+0.03704,T11635,Poisoning and overdose treatments,1,27
+0.03704,T11457,Adipose Tissue and Metabolism,1,27
+0.03704,T11027,Metabolism and Genetic Disorders,2,54
+0.03704,T10721,Surfactants and Colloidal Systems,1,27
+0.0365,T10236,Aquatic Ecosystems and Phytoplankton Dynamics,5,137
+0.03571,T12858,Plant Disease Resistance and Genetics,1,28
+0.03571,T12102,Fire effects on concrete materials,1,28
+0.03571,T11649,Pharmaceutical industry and healthcare,1,28
+0.03571,T11641,Insect and Pesticide Research,1,28
+0.03571,T11441,Organoboron and organosilicon chemistry,1,28
+0.03571,T10887,Bioinformatics and Genomic Networks,1,28
+0.03488,T10226,Land Use and Ecosystem Services,3,86
+0.03448,T13283,Mental Health Research Topics,1,29
+0.03448,T13252,Sex and Gender in Healthcare,2,58
+0.03448,T12057,Consumer Attitudes and Food Labeling,2,58
+0.03448,T10751,Forensic and Genetic Research,1,29
+0.03448,T10660,Conducting polymers and applications,1,29
+0.03448,T10528,"Adipokines, Inflammation, and Metabolic Diseases",1,29
+0.03448,T10523,Atomic and Molecular Physics,1,29
+0.03409,T10783,Additive Manufacturing and 3D Printing Technologies,3,88
+0.0339,T10622,Quantum Mechanics and Applications,2,59
+0.03333,T10432,DNA and Nucleic Acid Chemistry,1,30
+0.03297,T10319,"Conservation, Biodiversity, and Resource Management",3,91
+0.03261,T11048,Bacteriophages and microbial interactions,3,92
+0.03226,T10932,Microbial Metabolic Engineering and Bioproduction,1,31
+0.03226,T10396,Fatigue and fracture mechanics,1,31
+0.03175,T10451,Mycorrhizal Fungi and Plant Interactions,2,63
+0.0315,T10076,Plant-Microbe Interactions and Immunity,4,127
+0.03125,T11952,Landfill Environmental Impact Studies,1,32
+0.03125,T10704,Advancements in Transdermal Drug Delivery,1,32
+0.03046,T10160,Seismic Performance and Analysis,6,197
+0.0303,T10895,Species Distribution and Climate Change,2,66
+0.0303,T10792,Matrix Theory and Algorithms,1,33
+0.0303,T10277,Vitamin D Research Studies,1,33
+0.0303,T10092,Organometallic Complex Synthesis and Catalysis,1,33
+0.02956,T10005,Ecology and Vegetation Dynamics Studies,6,203
+0.02941,T11937,Research Data Management Practices,2,68
+0.02899,T12414,Coastal and Marine Management,2,69
+0.02857,T13960,"Dietetics, Nutrition, and Education",1,35
+0.02857,T13607,Academic Publishing and Open Access,1,35
+0.02857,T12241,Children's Physical and Motor Development,1,35
+0.02857,T10222,Genomics and Chromatin Dynamics,2,70
+0.02857,T10188,Advanced machining processes and optimization,1,35
+0.02778,T12339,Medical Malpractice and Liability Issues,1,36
+0.02778,T10836,Metabolomics and Mass Spectrometry Studies,2,72
+0.02778,T10326,Indoor and Outdoor Localization Technologies,1,36
+0.02778,T10035,Phytochemicals and Antioxidant Activities,1,36
+0.02703,T11274,Botulinum Toxin and Related Neurological Disorders,1,37
+0.02703,T10534,Structural Health Monitoring Techniques,1,37
+0.02667,T11097,Cerebral Palsy and Movement Disorders,2,75
+0.02632,T12233,Geotechnical Engineering and Underground Structures,1,38
+0.02632,T11740,Geochemistry and Elemental Analysis,1,38
+0.02632,T10995,Methane Hydrates and Related Phenomena,1,38
+0.02564,T11415,Noncommutative and Quantum Gravity Theories,1,39
+0.02564,T10680,Wind Energy Research and Development,1,39
+0.02532,T11266,Neuroinflammation and Neurodegeneration Mechanisms,2,79
+0.025,T10516,Parathyroid Disorders and Treatments,1,40
+0.025,T10268,Developmental Biology and Gene Regulation,1,40
+0.02439,T11344,Traffic Prediction and Management Techniques,1,41
+0.024,T10447,Environmental Toxicology and Ecotoxicology,3,125
+0.02381,T11665,Animal Vocal Communication and Behavior,1,42
+0.02381,T11352,Masonry and Concrete Structural Analysis,1,42
+0.02381,T10184,Plant Molecular Biology Research,1,42
+0.02326,T11371,Wind and Air Flow Studies,1,43
+0.02273,T12246,Chronic Disease Management Strategies,1,44
+0.02222,T10834,Welding Techniques and Residual Stresses,1,45
+0.02174,T12873,"Nutrition, Health and Food Behavior",1,46
+0.02174,T10593,Bacterial biofilms and quorum sensing,1,46
+0.02174,T10301,Mitochondrial Function and Pathology,2,92
+0.02083,T10643,Marine and coastal plant biology,1,48
+0.02083,T10333,Meat and Animal Product Quality,1,48
+0.02083,T10299,Photonic and Optical Devices,1,48
+0.02083,T10139,Heavy metals in environment,1,48
+0.02041,T12264,Tissue Engineering and Regenerative Medicine,1,49
+0.02024,T10753,Microplastics and Plastic Pollution,5,247
+0.02,T11594,Tree-ring climate responses,1,50
+0.01961,T10979,Breastfeeding Practices and Influences,1,51
+0.01961,T10584,Reproductive Physiology in Livestock,1,51
+0.01961,T10147,Antibiotic Resistance in Bacteria,2,102
+0.01948,T10109,Paleontology and Stratigraphy of Fossils,3,154
+0.01935,T10157,Sports Performance and Training,3,155
+0.01923,T10410,COVID-19 epidemiological studies,1,52
+0.01905,T10102,scientometrics and bibliometrics research,2,105
+0.01852,T11006,BIM and Construction Integration,1,54
+0.01852,T10838,Animal Behavior and Welfare Studies,2,108
+0.01835,T10370,Traffic and Road Safety,2,109
+0.01818,T12492,Zoonotic diseases and public health,1,55
+0.01818,T10535,Landslides and related hazards,1,55
+0.01786,T10825,Plant Pathogens and Fungal Diseases,1,56
+0.01786,T10310,Corrosion Behavior and Inhibition,1,56
+0.01754,T12027,Social Media in Health Education,1,57
+0.01754,T10713,Structural Load-Bearing Analysis,1,57
+0.01754,T10505,Pluripotent Stem Cells Research,1,57
+0.01754,T10167,Influenza Virus Research Studies,2,114
+0.01724,T11399,Muscle metabolism and nutrition,1,58
+0.01724,T10705,Additive Manufacturing Materials and Processes,2,116
+0.01724,T10524,Traffic control and management,1,58
+0.01667,T10056,Neurotransmitter Receptor Influence on Behavior,1,60
+0.01639,T10819,Mercury impact and mitigation studies,1,61
+0.01639,T10745,Heart Rate Variability and Autonomic Control,1,61
+0.01639,T10640,Spectroscopy and Chemometric Analyses,1,61
+0.01613,T10878,CRISPR and Genetic Engineering,1,62
+0.01587,T11964,Pregnancy and Medication Impact,1,63
+0.01538,T10519,Advanced Proteomics Techniques and Applications,1,65
+0.01506,T10352,Physical Activity and Health,5,332
+0.01493,T11459,Arctic and Antarctic ice dynamics,1,67
+0.01493,T11023,Prosthetics and Rehabilitation Robotics,1,67
+0.01471,T12816,Global Public Health Policies and Epidemiology,1,68
+0.01471,T10525,Human-Automation Interaction and Safety,1,68
+0.01429,T10110,earthquake and tectonic studies,1,70
+0.01389,T10894,Groundwater flow and contamination studies,1,72
+0.01364,T10348,"Indigenous Health, Education, and Rights",6,440
+0.01351,T11764,Evolution and Genetic Dynamics,1,74
+0.01351,T11119,Urban Stormwater Management Solutions,1,74
+0.01333,T11190,3D Printing in Biomedical Research,1,75
+0.01316,T10375,Pharmacogenetics and Drug Metabolism,1,76
+0.01282,T10673,Gestational Diabetes Research and Management,1,78
+0.01282,T10471,Climate Change Policy and Economics,1,78
+0.0125,T10466,Meteorological Phenomena and Simulations,1,80
+0.0125,T10017,Geology and Paleoclimatology Research,1,80
+0.0125,T10010,"Obesity, Physical Activity, Diet",1,80
+0.01235,T10594,Genetic and phenotypic traits in livestock,1,81
+0.01205,T10119,Sustainability and Climate Change Governance,1,83
+0.0119,T11588,Atmospheric and Environmental Gas Dynamics,1,84
+0.01183,T10401,Diabetes Treatment and Management,2,169
+0.01149,T11164,Remote Sensing and LiDAR Applications,1,87
+0.01149,T10930,Flood Risk Assessment and Management,1,87
+0.01149,T10023,Schizophrenia research and treatment,3,261
+0.01124,T10663,Battery Modeling and Management,1,89
+0.01111,T10698,Transportation Planning and Optimization,1,90
+0.01111,T10343,"Hydrogels: synthesis, properties, applications",1,90
+0.01099,T10030,Electrocatalysts for Energy Conversion,2,182
+0.01031,T11395,Radiopharmaceutical Chemistry and Applications,1,97
+0.0101,T10479,Structural Behavior of Reinforced Concrete,1,99
+0.01,T11206,Model Reduction and Neural Networks,1,100
+0.0099,T10111,Remote Sensing in Agriculture,1,101
+0.0098,T10692,Urban Green Space and Health,1,102
+0.00952,T10263,Eating Disorders and Behaviors,2,210
+0.00943,T10773,Extracellular vesicles in disease,1,106
+0.00943,T10269,Epigenetics and DNA Methylation,1,106
+0.00909,T10644,Cryospheric studies and observations,1,110
+0.00901,T10747,Disaster Management and Resilience,1,111
+0.00877,T10048,Particle physics theoretical and experimental studies,1,114
+0.00862,T10118,SARS-CoV-2 and COVID-19 Research,1,116
+0.00826,T12553,Psychedelics and Drug Studies,1,121
+0.00826,T10919,Deep Brain Stimulation and Movement Disorders,1,121
+0.0082,T10242,Posttraumatic Stress Disorder Research,1,122
+0.00806,T10015,Genomics and Phylogenetic Studies,1,124
+0.008,T10616,Smart Agriculture and AI,1,125
+0.00794,T11519,Digital Mental Health Interventions,1,126
+0.00787,T11302,CO2 Sequestration and Geologic Interactions,1,127
+0.00781,T10290,Pregnancy and preeclampsia studies,1,128
+0.00769,T10211,Computational Drug Discovery Methods,1,130
+0.00763,T10435,Environmental Impact and Sustainability,1,131
+0.00752,T10330,Hydrology and Watershed Management Studies,1,133
+0.00741,T10018,Lithium- and Sodium-Ion Battery Electrodes,1,135
+0.0073,T10036,Advanced Neural Network Applications,1,137
+0.00704,T10854,Bipolar Disorder and Treatment,1,142
+0.00676,T10897,Antibiotic Use and Resistance,1,148
+0.00671,T10582,Ethics in Clinical Research,1,149
+0.00649,T10033,Concrete and Cement Materials Research,1,154
+0.00606,T10078,Advanced Photocatalysis Techniques,1,165
+0.00599,T10020,Quantum Information and Cryptography,1,167
+0.00526,T10114,"Balance, Gait, and Falls Prevention",1,190
+0.00524,T10300,Congenital Heart Disease Studies,1,191
+0.00508,T10414,Cannabis and Cannabinoid Research,1,197
+0.00424,T10043,Substance Abuse Treatment and Outcomes,1,236
+0.00397,T10576,Opioid Use Disorder Treatment,1,252
+0.0037,T10066,Gut microbiota and health,1,270
+0.00329,T10137,Multiple Sclerosis Research Studies,1,304
+0.00305,T11636,Artificial Intelligence in Healthcare and Education,2,655

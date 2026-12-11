@@ -1,0 +1,201 @@
+country_code,country,citing_works
+CN,China,11440
+US,United States,7772
+CA,Canada,6053
+IN,India,2645
+GB,United Kingdom,2443
+BR,Brazil,1830
+DE,Germany,1786
+AU,Australia,1764
+IT,Italy,1417
+ES,Spain,1362
+FR,France,1345
+JP,Japan,1008
+TR,Turkey,1001
+ID,Indonesia,849
+IR,Iran,814
+NO,Norway,805
+KR,South Korea,779
+PL,Poland,771
+SE,Sweden,738
+SA,Saudi Arabia,730
+NL,Netherlands,677
+RU,Russia,661
+PK,Pakistan,649
+MX,Mexico,578
+HK,Hong Kong,570
+CH,Switzerland,563
+FI,Finland,555
+PT,Portugal,515
+EG,Egypt,508
+DK,Denmark,494
+ZA,South Africa,449
+MY,Malaysia,424
+BE,Belgium,409
+CL,Chile,387
+AT,Austria,378
+CZ,Czechia,359
+AR,Argentina,338
+NG,Nigeria,337
+NZ,New Zealand,336
+TH,Thailand,332
+GR,Greece,315
+IQ,Iraq,276
+BD,Bangladesh,272
+TW,Taiwan,272
+SG,Singapore,254
+IE,Ireland,250
+UA,Ukraine,237
+CO,Colombia,222
+HU,Hungary,221
+VN,Vietnam,208
+RO,Romania,188
+MA,Morocco,183
+EC,Ecuador,173
+AE,United Arab Emirates,169
+DZ,Algeria,163
+PE,Peru,147
+JO,Jordan,142
+ET,Ethiopia,140
+KZ,Kazakhstan,134
+SI,Slovenia,132
+AZ,Azerbaijan,130
+IL,Israel,129
+PH,Philippines,127
+UZ,Uzbekistan,126
+SK,Slovakia,121
+RS,Serbia,117
+HR,Croatia,116
+KE,Kenya,112
+TN,Tunisia,103
+EE,Estonia,96
+CY,Cyprus,91
+LT,Lithuania,87
+GH,Ghana,80
+MO,Macao,78
+NP,Nepal,68
+IS,Iceland,67
+UY,Uruguay,66
+BG,Bulgaria,65
+OM,Oman,60
+UG,Uganda,60
+QA,Qatar,58
+LK,Sri Lanka,57
+LB,Lebanon,56
+TZ,Tanzania,49
+LV,Latvia,46
+CM,Cameroon,45
+KW,Kuwait,43
+SJ,Svalbard and Jan Mayen,41
+CR,Costa Rica,40
+PA,Panama,36
+BA,Bosnia & Herzegovina,34
+GL,Greenland,34
+AM,Armenia,29
+LU,Luxembourg,28
+AF,Afghanistan,26
+BJ,Benin,25
+LY,Libya,24
+MN,Mongolia,24
+SY,Syria,24
+BY,Belarus,23
+RE,Réunion,23
+BF,Burkina Faso,22
+CD,DR Congo,22
+PS,Palestine,22
+SN,Senegal,22
+YE,Yemen,22
+BW,Botswana,21
+CI,Ivory Coast,21
+NC,New Caledonia,19
+RW,Rwanda,19
+SD,Sudan,19
+NA,Namibia,18
+ZW,Zimbabwe,18
+KG,Kyrgyzstan,17
+MW,Malawi,17
+PY,Paraguay,16
+VE,Venezuela,16
+ZM,Zambia,16
+ME,Montenegro,15
+MG,Madagascar,15
+MK,North Macedonia,15
+PR,Puerto Rico,15
+BH,Bahrain,14
+CU,Cuba,14
+GE,Georgia,14
+MT,Malta,14
+MZ,Mozambique,14
+BS,Bahamas,13
+FJ,Fiji,13
+AL,Albania,12
+XK,Kosovo,11
+FO,Faroe Islands,10
+MD,Moldova,10
+MM,Myanmar,10
+GP,Guadeloupe,9
+SO,Somalia,9
+CG,Congo,8
+GF,French Guiana,8
+KH,Cambodia,8
+AD,Andorra,7
+BO,Bolivia,7
+GM,Gambia,7
+TT,Trinidad & Tobago,7
+BB,Barbados,6
+GA,Gabon,6
+GT,Guatemala,6
+ML,Mali,6
+TG,Togo,6
+BN,Brunei,5
+FK,Falkland Islands,5
+LA,Laos,5
+MU,Mauritius,5
+PF,French Polynesia,5
+PG,Papua New Guinea,5
+TJ,Tajikistan,5
+GY,Guyana,4
+HN,Honduras,4
+JM,Jamaica,4
+KN,St. Kitts & Nevis,4
+LR,Liberia,4
+MC,Monaco,4
+SL,Sierra Leone,4
+SV,El Salvador,4
+TL,Timor-Leste,4
+AO,Angola,3
+DO,Dominican Rep.,3
+GD,Grenada,3
+GI,Gibraltar,3
+GU,Guam,3
+SM,San Marino,3
+VI,US Virgin Islands,3
+WS,Samoa,3
+BI,Burundi,2
+CV,Cabo Verde,2
+DJ,Djibouti,2
+JE,Jersey,2
+LS,Lesotho,2
+NE,Niger,2
+PW,Palau,2
+SB,Solomon Islands,2
+SC,Seychelles,2
+ST,São Tomé & Príncipe,2
+SZ,Eswatini,2
+VC,St. Vincent & Grenadines,2
+VU,Vanuatu,2
+AG,Antigua and Barbuda,1
+AS,American Samoa,1
+BM,Bermuda,1
+BZ,Belize,1
+CF,Central African Republic,1
+CW,Curaçao,1
+DM,Dominica,1
+GN,Guinea,1
+LI,Liechtenstein,1
+MR,Mauritania,1
+MV,Maldives,1
+SR,Suriname,1
+SS,South Sudan,1
+SX,Sint Maarten,1
+TO,Tonga,1

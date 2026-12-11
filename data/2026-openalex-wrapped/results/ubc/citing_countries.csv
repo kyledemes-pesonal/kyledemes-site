@@ -1,0 +1,233 @@
+country_code,country,citing_works
+CN,China,154437
+US,United States,136604
+GB,United Kingdom,50353
+CA,Canada,44947
+DE,Germany,39117
+IN,India,35686
+IT,Italy,28727
+AU,Australia,26196
+FR,France,23396
+ES,Spain,23376
+JP,Japan,19744
+BR,Brazil,18071
+NL,Netherlands,16428
+KR,South Korea,16224
+ID,Indonesia,15118
+TR,Turkey,14938
+CH,Switzerland,14585
+SE,Sweden,11468
+HK,Hong Kong,9618
+PL,Poland,9515
+BE,Belgium,8753
+SA,Saudi Arabia,8649
+IR,Iran,8215
+DK,Denmark,8170
+NO,Norway,7315
+AT,Austria,7262
+RU,Russia,7253
+ZA,South Africa,6951
+FI,Finland,6839
+PT,Portugal,6827
+SG,Singapore,6815
+PK,Pakistan,6465
+MX,Mexico,6224
+MY,Malaysia,6173
+TW,Taiwan,6132
+GR,Greece,5377
+CL,Chile,5369
+IE,Ireland,4864
+EG,Egypt,4860
+TH,Thailand,4808
+IL,Israel,4646
+CZ,Czechia,4508
+NG,Nigeria,4160
+NZ,New Zealand,3900
+CO,Colombia,3846
+AE,United Arab Emirates,3707
+RO,Romania,3542
+BD,Bangladesh,3376
+VN,Vietnam,3104
+HU,Hungary,3009
+AR,Argentina,2945
+UA,Ukraine,2899
+IQ,Iraq,2644
+EC,Ecuador,2431
+PH,Philippines,2171
+SI,Slovenia,2043
+PE,Peru,1953
+MA,Morocco,1940
+ET,Ethiopia,1804
+JO,Jordan,1776
+KE,Kenya,1754
+MO,Macao,1696
+GH,Ghana,1623
+HR,Croatia,1553
+CY,Cyprus,1550
+KZ,Kazakhstan,1528
+RS,Serbia,1507
+UZ,Uzbekistan,1492
+QA,Qatar,1270
+UG,Uganda,1266
+LT,Lithuania,1134
+SK,Slovakia,1111
+BG,Bulgaria,1110
+EE,Estonia,1104
+LB,Lebanon,1069
+TN,Tunisia,1033
+TZ,Tanzania,993
+NP,Nepal,936
+DZ,Algeria,913
+LK,Sri Lanka,868
+AZ,Azerbaijan,864
+OM,Oman,829
+LU,Luxembourg,711
+KW,Kuwait,694
+CM,Cameroon,588
+GE,Georgia,562
+LV,Latvia,543
+IS,Iceland,526
+CR,Costa Rica,517
+AM,Armenia,473
+PR,Puerto Rico,472
+UY,Uruguay,467
+VE,Venezuela,460
+PS,Palestine,456
+SD,Sudan,428
+RW,Rwanda,426
+ZW,Zimbabwe,420
+ZM,Zambia,383
+CD,DR Congo,375
+MW,Malawi,364
+PA,Panama,355
+LY,Libya,338
+BH,Bahrain,331
+BA,Bosnia & Herzegovina,308
+AF,Afghanistan,299
+MT,Malta,298
+SN,Senegal,290
+MN,Mongolia,288
+CU,Cuba,287
+YE,Yemen,282
+BY,Belarus,274
+SO,Somalia,261
+KG,Kyrgyzstan,256
+MK,North Macedonia,253
+SY,Syria,245
+MZ,Mozambique,234
+BF,Burkina Faso,227
+AL,Albania,217
+BO,Bolivia,214
+BJ,Benin,207
+BW,Botswana,197
+PY,Paraguay,196
+ME,Montenegro,182
+GM,Gambia,180
+MG,Madagascar,179
+CI,Ivory Coast,178
+BN,Brunei,172
+NA,Namibia,169
+RE,Réunion,166
+GT,Guatemala,162
+KH,Cambodia,160
+DO,Dominican Rep.,152
+XK,Kosovo,145
+HN,Honduras,130
+MD,Moldova,129
+CG,Congo,127
+SL,Sierra Leone,121
+TT,Trinidad & Tobago,113
+GD,Grenada,105
+JM,Jamaica,100
+NC,New Caledonia,94
+GP,Guadeloupe,93
+TG,Togo,93
+FJ,Fiji,85
+TJ,Tajikistan,84
+SV,El Salvador,82
+GA,Gabon,76
+GL,Greenland,74
+MU,Mauritius,72
+MM,Myanmar,68
+PF,French Polynesia,68
+BB,Barbados,66
+AO,Angola,63
+MC,Monaco,63
+LA,Laos,59
+ML,Mali,58
+MV,Maldives,58
+GY,Guyana,56
+GF,French Guiana,55
+GN,Guinea,55
+BI,Burundi,54
+NI,Nicaragua,54
+PG,Papua New Guinea,54
+NE,Niger,50
+BT,Bhutan,45
+LR,Liberia,44
+SJ,Svalbard and Jan Mayen,39
+CW,Curaçao,38
+TL,Timor-Leste,38
+FO,Faroe Islands,36
+MR,Mauritania,36
+AD,Andorra,33
+LI,Liechtenstein,33
+MQ,Martinique,32
+BZ,Belize,30
+GI,Gibraltar,30
+SC,Seychelles,28
+KN,St. Kitts & Nevis,27
+SR,Suriname,27
+AG,Antigua and Barbuda,25
+BS,Bahamas,25
+HT,Haiti,25
+VC,St. Vincent & Grenadines,25
+SS,South Sudan,24
+KP,North Korea,23
+SX,Sint Maarten,22
+SZ,Eswatini,22
+TD,Chad,22
+CV,Cabo Verde,21
+GU,Guam,21
+GW,Guinea-Bissau,21
+CF,Central African Republic,20
+JE,Jersey,20
+WS,Samoa,20
+BM,Bermuda,19
+LS,Lesotho,19
+ER,Eritrea,17
+PW,Palau,17
+SB,Solomon Islands,16
+VI,US Virgin Islands,14
+KY,Cayman Islands,12
+FK,Falkland Islands,9
+KM,Comoros,9
+CK,Cook Islands,8
+TM,Turkmenistan,8
+VU,Vanuatu,8
+AW,Aruba,7
+AS,American Samoa,6
+DJ,Djibouti,6
+DM,Dominica,6
+MH,Marshall Islands,6
+TO,Tonga,6
+YT,Mayotte,6
+KI,Kiribati,5
+LC,Saint Lucia,5
+ST,São Tomé & Príncipe,5
+FM,Micronesia,4
+GQ,Equatorial Guinea,4
+SM,San Marino,4
+TC,Turks & Caicos Islands,4
+IM,Isle of Man,3
+NR,Nauru,3
+NU,Niue,3
+BQ,Caribbean Netherlands,2
+MP,Northern Mariana Is.,2
+TV,Tuvalu,2
+VA,Vatican City,2
+AX,Åland Islands,1
+MF,Saint Martin,1
+MS,Montserrat,1
+VG,British Virgin Islands,1
+WF,Wallis & Futuna,1

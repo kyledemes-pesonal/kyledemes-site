@@ -1,0 +1,470 @@
+[
+ {
+  "card": "01-cover",
+  "kind": "cover",
+  "kicker": "Your 2026 in research",
+  "name": "University of British Columbia",
+  "hook": "11,471 journal papers this year. A new one every 43 minutes.",
+  "spec_caption": "Your research spectrum · 252 subfields, one line each",
+  "cap_label": "5% of your papers",
+  "src": "summary.json: papers, minutes_per_paper, twin.subfields"
+ },
+ {
+  "card": "02-signature",
+  "kind": "bars",
+  "kicker": "Your signature",
+  "hero": "5.7%",
+  "lead": "of the world’s papers on HIV, drug use and sexual risk were yours this year: 38 of 669. That is 18 times your usual share.",
+  "label": "Share of the world’s 2026 papers, by topic",
+  "note": "Your share of all papers: 0.31%.",
+  "rows": [
+   [
+    "HIV, drug use, sexual risk",
+    5.680119581464873,
+    "5.7% · 38 of 669"
+   ],
+   [
+    "Management of metastatic bone disease",
+    3.776978417266187,
+    "3.8% · 21 of 556"
+   ],
+   [
+    "Indigenous health, education, and rights",
+    3.685897435897436,
+    "3.7% · 46 of 1,248"
+   ],
+   [
+    "Protist diversity and phylogeny",
+    3.0627871362940278,
+    "3.1% · 20 of 653"
+   ],
+   [
+    "Spinal cord injury research",
+    2.8970512157268495,
+    "2.9% · 56 of 1,933"
+   ],
+   [
+    "Bipolar disorder and treatment",
+    2.83960092095165,
+    "2.8% · 37 of 1,303"
+   ]
+  ],
+  "src": "summary.json: signature (every topic is in topics.csv)"
+ },
+ {
+  "card": "03-rising",
+  "kind": "cols",
+  "kicker": "Breakout topic",
+  "hero": "82",
+  "lead": "papers on artificial intelligence in healthcare and education. Last year: 45. In 2021: 14.",
+  "note": "That is 0.7% of your papers this year, up from 0.2% across 2021–25. The world’s papers on the topic: 1,390 in 2021, 14,268 this year.",
+  "items": [
+   [
+    "2021",
+    14,
+    "14"
+   ],
+   [
+    "2022",
+    9,
+    "9"
+   ],
+   [
+    "2023",
+    17,
+    "17"
+   ],
+   [
+    "2024",
+    32,
+    "32"
+   ],
+   [
+    "2025",
+    45,
+    "45"
+   ],
+   [
+    "2026",
+    82,
+    "82"
+   ]
+  ],
+  "src": "summary.json: rising.top (every topic is in topics.csv)"
+ },
+ {
+  "card": "04-open",
+  "kind": "cols",
+  "kicker": "Open access",
+  "hero": "74%",
+  "lead": "of your 2026 papers are open access so far. Of your 2014 papers, 51% are.",
+  "note": "Gold, hybrid or diamond: 65.2%. Green, a repository copy only: 7.6%. Bronze, free to read with no open licence: 1.7%. Each paper is counted as it stands today.",
+  "items": [
+   [
+    "2014",
+    50.822,
+    "51%"
+   ],
+   [
+    "",
+    53.410000000000004,
+    ""
+   ],
+   [
+    "",
+    56.403000000000006,
+    ""
+   ],
+   [
+    "",
+    55.825,
+    ""
+   ],
+   [
+    "",
+    57.303000000000004,
+    ""
+   ],
+   [
+    "",
+    57.694,
+    ""
+   ],
+   [
+    "2020",
+    62.705999999999996,
+    ""
+   ],
+   [
+    "",
+    66.591,
+    ""
+   ],
+   [
+    "",
+    69.985,
+    ""
+   ],
+   [
+    "",
+    74.154,
+    ""
+   ],
+   [
+    "",
+    77.591,
+    ""
+   ],
+   [
+    "",
+    76.754,
+    ""
+   ],
+   [
+    "2026",
+    74.47500000000001,
+    "74%"
+   ]
+  ],
+  "src": "summary.json: open (counts by status are in open_access.csv)"
+ },
+ {
+  "card": "05-friendship",
+  "kind": "stairs",
+  "kicker": "Longest friendship",
+  "hero": "61",
+  "unit": "years",
+  "lead": "You and the University of Alberta have published together every year since 1966. This year: 584 joint articles.",
+  "label": "Unbroken runs of joint articles, by first year",
+  "note": "Longest abroad: the University of Washington, since 1970.",
+  "rows": [
+   [
+    1966,
+    "University of Alberta",
+    ""
+   ],
+   [
+    1969,
+    "McGill University",
+    ""
+   ],
+   [
+    1970,
+    "University of Toronto",
+    ""
+   ],
+   [
+    1970,
+    "University of Washington",
+    ""
+   ],
+   [
+    1971,
+    "Queen's University",
+    ""
+   ],
+   [
+    1971,
+    "Stanford University",
+    ""
+   ],
+   [
+    1972,
+    "University of Minnesota",
+    ""
+   ],
+   [
+    1973,
+    "Simon Fraser University",
+    ""
+   ],
+   [
+    1973,
+    "University of Victoria",
+    ""
+   ],
+   [
+    1975,
+    "University of California, Los Angeles",
+    ""
+   ],
+   [
+    1975,
+    "University of Wisconsin–Madison",
+    ""
+   ],
+   [
+    1977,
+    "McMaster University",
+    ""
+   ]
+  ],
+  "src": "summary.json: friendship (also friendships.csv)"
+ },
+ {
+  "card": "06-travelled",
+  "kind": "bars",
+  "kicker": "Where it travelled",
+  "hero": "232",
+  "lead": "countries and territories. That is where the authors of the 645,657 works that cited UBC research this year are based.",
+  "label": "Citing works, by country of their authors",
+  "note": "All the way to Greenland (74 works) and Bhutan (45). Counting citations to research published since 2016; 36,037 of the citing works list no country.",
+  "rows": [
+   [
+    "China",
+    154437,
+    "154,437"
+   ],
+   [
+    "United States",
+    136604,
+    "136,604"
+   ],
+   [
+    "United Kingdom",
+    50353,
+    "50,353"
+   ],
+   [
+    "Canada",
+    44947,
+    "44,947"
+   ],
+   [
+    "Germany",
+    39117,
+    "39,117"
+   ],
+   [
+    "India",
+    35686,
+    "35,686"
+   ]
+  ],
+  "src": "summary.json: travelled; map from citing_countries.csv"
+ },
+ {
+  "card": "07-fan",
+  "kind": "groups",
+  "kicker": "Biggest fan",
+  "hero": "20%",
+  "lead": "of this year’s papers from Harbin Sport University in China cite UBC research, joint work aside: 31 of 153. Your biggest fan outside Canada.",
+  "aside": [
+   "Secret admirer.",
+   "The Józef Piłsudski University of Physical Education in Warsaw: 15.2% of its papers cite UBC (23 of 151), and there is no joint work on record."
+  ],
+  "groups": [
+   [
+    "Biggest fans abroad",
+    [
+     [
+      "Harbin Sport University",
+      20.26143790849673,
+      "20.3% · 31 of 153"
+     ],
+     [
+      "Shahroud University of Medical Sciences",
+      16.16766467065868,
+      "16.2% · 27 of 167"
+     ],
+     [
+      "Józef Piłsudski University of Physical Education in Warsaw",
+      15.2317880794702,
+      "15.2% · 23 of 151"
+     ]
+    ]
+   ],
+   [
+    "Biggest fans in Canada",
+    [
+     [
+      "University of Northern British Columbia",
+      24.71590909090909,
+      "24.7% · 87 of 352"
+     ],
+     [
+      "MacEwan University",
+      20.625,
+      "20.6% · 33 of 160"
+     ],
+     [
+      "Université du Québec en Abitibi-Témiscamingue",
+      19.230769230769234,
+      "19.2% · 45 of 234"
+     ]
+    ]
+   ]
+  ],
+  "src": "summary.json: fans (every university is in fans.csv)"
+ },
+ {
+  "card": "08-twin",
+  "kind": "mirror",
+  "kicker": "Your research twin",
+  "hero": "83.5%",
+  "lead": "of your papers and Melbourne’s fall in the same subfields. No closer match among the other 2,370 universities.",
+  "who": "University of Melbourne",
+  "cap_label": "5% of papers per subfield",
+  "then": "Next: Monash 83.5% (a photo finish), McGill 82.8%, Toronto 82.7%, Washington 81.7%. Mutual: you are Melbourne’s closest match too.",
+  "src": "summary.json: twin (the full ranking is in twins.csv)"
+ },
+ {
+  "card": "09-deep-cuts",
+  "kind": "list",
+  "kicker": "Deep cuts",
+  "hero": "1619",
+  "lead": "Harmonices Mundi, the book that set out the third law of planetary motion, turned up in one of your reference lists this year.",
+  "label": "More of the oldest works you cited",
+  "note": "Left out: one record dated 1400 with no title.",
+  "rows": [
+   [
+    1665,
+    "Epistle Dedicatory",
+    "Philosophical Transactions, volume 1"
+   ],
+   [
+    1763,
+    "An Essay towards Solving a Problem in the Doctrine of Chances",
+    "Philosophical Transactions"
+   ],
+   [
+    1823,
+    "On Fluid Chlorine",
+    "Philosophical Transactions"
+   ],
+   [
+    1885,
+    "Notiz über die Spectrallinien des Wasserstoffs",
+    "Annalen der Physik"
+   ],
+   [
+    1908,
+    "Nereocystis and Pelagophycus",
+    "Botanical Gazette"
+   ]
+  ],
+  "src": "summary.json: deep_cuts (also oldest_cited.csv)"
+ },
+ {
+  "card": "10-recap",
+  "kind": "recap",
+  "kicker": "Your 2026, wrapped",
+  "name": "University of British Columbia",
+  "stats": [
+   [
+    "Papers",
+    "11,471",
+    "one every 43 minutes"
+   ],
+   [
+    "Open access",
+    "74%",
+    "so far, against 51% of your 2014 papers"
+   ],
+   [
+    "Signature",
+    "5.7%",
+    "of the world’s papers on HIV, drug use and sexual risk"
+   ],
+   [
+    "Breakout topic",
+    "82",
+    "papers on artificial intelligence in healthcare and education"
+   ],
+   [
+    "Research twin",
+    "83.5%",
+    "University of Melbourne"
+   ],
+   [
+    "Cited from",
+    "232",
+    "countries and territories"
+   ]
+  ],
+  "foot": "Every number here is an OpenAlex query that anyone can open, check and rerun: kyledemes.com/notes/2026/openalex-wrapped",
+  "src": "the cards before this one"
+ },
+ {
+  "card": "11-how",
+  "kind": "method",
+  "headline": "Every number here is an OpenAlex query you can rerun.",
+  "intro": "“Papers” are 2026 articles and reviews in journals on the CWTS core list (the journals behind the core counts of the Leiden Ranking Open Edition), with at least one UBC author.",
+  "steps": [
+   [
+    "Signature",
+    "Your papers on a topic ÷ the world’s, 2026. Topics with 20+ of your papers, at least half from small teams (15 or fewer institutions)."
+   ],
+   [
+    "Breakout topic",
+    "Share of your papers, 2026 against 2021–25. 50+ papers, up in at least 4 of the last 5 years and not down this year, mostly from small teams."
+   ],
+   [
+    "Open access",
+    "Open access status gold, hybrid, diamond, green or bronze as it stands today, by publication year."
+   ],
+   [
+    "Longest friendship",
+    "A joint article from a small team every calendar year, counting back from 2026."
+   ],
+   [
+    "Where it travelled",
+    "Every 2026 work that cites a UBC work published since 2016, by country of its authors."
+   ],
+   [
+    "Biggest fan",
+    "Share of a university’s 2026 small-team papers that cite UBC work from 2021 on. Left out: papers with a UBC author, and UBC work the university helped write. 150+ papers, 20+ citing you."
+   ],
+   [
+    "Research twin",
+    "For each of 252 subfields, the smaller of the two shares of 2026 papers, added up. 2,371 universities with 500+ papers."
+   ],
+   [
+    "Deep cuts",
+    "The works your 2026 papers cite, oldest first."
+   ]
+  ],
+  "repo": "kyledemes.com/notes/2026/openalex-wrapped",
+  "src": "settings.py: the thresholds"
+ }
+]

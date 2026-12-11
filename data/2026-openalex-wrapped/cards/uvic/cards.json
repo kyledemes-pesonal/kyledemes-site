@@ -1,0 +1,466 @@
+[
+ {
+  "card": "01-cover",
+  "kind": "cover",
+  "kicker": "Your 2026 in research",
+  "name": "University of Victoria",
+  "hook": "1,904 journal papers this year. A new one every 4 hours 20 minutes.",
+  "spec_caption": "Your research spectrum · 252 subfields, one line each",
+  "cap_label": "7.5% of your papers",
+  "src": "summary.json: papers, minutes_per_paper, twin.subfields"
+ },
+ {
+  "card": "02-signature",
+  "kind": "bars",
+  "kicker": "Your signature",
+  "hero": "5.5%",
+  "lead": "of the world’s papers on Indigenous studies and ecology were yours this year: 10 of 182. That is about 106 times your usual share.",
+  "label": "Share of the world’s 2026 papers, by topic",
+  "note": "Your share of all papers: 0.052%.",
+  "rows": [
+   [
+    "Indigenous studies and ecology",
+    5.4945054945054945,
+    "5.5% · 10 of 182"
+   ],
+   [
+    "Astrophysics and star formation studies",
+    1.855072463768116,
+    "1.9% · 32 of 1,725"
+   ],
+   [
+    "Indigenous health, education, and rights",
+    1.6826923076923077,
+    "1.7% · 21 of 1,248"
+   ],
+   [
+    "HIV, drug use, sexual risk",
+    1.6442451420029895,
+    "1.6% · 11 of 669"
+   ],
+   [
+    "Marine animal studies overview",
+    1.263157894736842,
+    "1.3% · 18 of 1,425"
+   ],
+   [
+    "Marine and coastal plant biology",
+    1.2248468941382327,
+    "1.2% · 14 of 1,143"
+   ]
+  ],
+  "src": "summary.json: signature (every topic is in topics.csv)"
+ },
+ {
+  "card": "03-rising",
+  "kind": "cols",
+  "kicker": "Rising topic",
+  "hero": "11",
+  "lead": "papers on environmental DNA in biodiversity studies, for the second year running. In 2021 there were 3.",
+  "note": "That is 0.6% of your papers this year, up from 0.3% across 2021–25. The world’s papers on the topic: 644 in 2021, 1,127 this year.",
+  "items": [
+   [
+    "2021",
+    3,
+    "3"
+   ],
+   [
+    "2022",
+    4,
+    "4"
+   ],
+   [
+    "2023",
+    5,
+    "5"
+   ],
+   [
+    "2024",
+    7,
+    "7"
+   ],
+   [
+    "2025",
+    11,
+    "11"
+   ],
+   [
+    "2026",
+    11,
+    "11"
+   ]
+  ],
+  "src": "summary.json: rising.top (every topic is in topics.csv)"
+ },
+ {
+  "card": "04-open",
+  "kind": "cols",
+  "kicker": "Open access",
+  "hero": "79%",
+  "lead": "of your 2026 papers are open access so far. Of your 2014 papers, 51% are.",
+  "note": "Gold, hybrid or diamond: 72.5%. Green, a repository copy only: 5.7%. Bronze, free to read with no open licence: 1.1%. Each paper is counted as it stands today.",
+  "items": [
+   [
+    "2014",
+    51.257,
+    "51%"
+   ],
+   [
+    "",
+    53.769999999999996,
+    ""
+   ],
+   [
+    "",
+    58.30499999999999,
+    ""
+   ],
+   [
+    "",
+    59.739,
+    ""
+   ],
+   [
+    "",
+    61.41,
+    ""
+   ],
+   [
+    "",
+    61.565999999999995,
+    ""
+   ],
+   [
+    "2020",
+    66.02799999999999,
+    ""
+   ],
+   [
+    "",
+    68.878,
+    ""
+   ],
+   [
+    "",
+    72.803,
+    ""
+   ],
+   [
+    "",
+    76.29,
+    ""
+   ],
+   [
+    "",
+    79.908,
+    ""
+   ],
+   [
+    "",
+    81.499,
+    ""
+   ],
+   [
+    "2026",
+    79.202,
+    "79%"
+   ]
+  ],
+  "src": "summary.json: open (counts by status are in open_access.csv)"
+ },
+ {
+  "card": "05-friendship",
+  "kind": "stairs",
+  "kicker": "Longest friendship",
+  "hero": "54",
+  "unit": "years",
+  "lead": "You and the University of British Columbia have published together every year since 1973. This year: 294 joint articles.",
+  "label": "Unbroken runs of joint articles, by first year",
+  "note": "Longest abroad: the University of Washington, since 1985.",
+  "rows": [
+   [
+    1973,
+    "University of British Columbia",
+    ""
+   ],
+   [
+    1979,
+    "Western University",
+    ""
+   ],
+   [
+    1985,
+    "University of Washington",
+    ""
+   ],
+   [
+    1986,
+    "University of Toronto",
+    ""
+   ],
+   [
+    1986,
+    "University of Waterloo",
+    ""
+   ],
+   [
+    1988,
+    "University of Alberta",
+    ""
+   ],
+   [
+    1988,
+    "Simon Fraser University",
+    ""
+   ],
+   [
+    1991,
+    "McGill University",
+    ""
+   ],
+   [
+    1991,
+    "University of Ottawa",
+    ""
+   ],
+   [
+    1992,
+    "University of Calgary",
+    ""
+   ],
+   [
+    1994,
+    "University of Saskatchewan",
+    ""
+   ],
+   [
+    1994,
+    "Queen's University",
+    ""
+   ]
+  ],
+  "src": "summary.json: friendship (also friendships.csv)"
+ },
+ {
+  "card": "06-travelled",
+  "kind": "bars",
+  "kicker": "Where it travelled",
+  "hero": "218",
+  "lead": "countries and territories. That is where the authors of the 125,391 works that cited UVic research this year are based.",
+  "label": "Citing works, by country of their authors",
+  "note": "All the way to Svalbard (26 works) and Palau (12). Counting citations to research published since 2016; 7,522 of the citing works list no country.",
+  "rows": [
+   [
+    "China",
+    28863,
+    "28,863"
+   ],
+   [
+    "United States",
+    26514,
+    "26,514"
+   ],
+   [
+    "United Kingdom",
+    11668,
+    "11,668"
+   ],
+   [
+    "Canada",
+    11229,
+    "11,229"
+   ],
+   [
+    "Germany",
+    9599,
+    "9,599"
+   ],
+   [
+    "India",
+    7187,
+    "7,187"
+   ]
+  ],
+  "src": "summary.json: travelled; map from citing_countries.csv"
+ },
+ {
+  "card": "07-fan",
+  "kind": "groups",
+  "kicker": "Biggest fan",
+  "hero": "7.9%",
+  "lead": "of this year’s papers from the University of Alaska Fairbanks in the United States cite UVic research, joint work aside: 47 of 598. Your biggest fan outside Canada.",
+  "groups": [
+   [
+    "Biggest fans abroad",
+    [
+     [
+      "University of Alaska Fairbanks",
+      7.859531772575251,
+      "7.9% · 47 of 598"
+     ],
+     [
+      "Copenhagen Business School",
+      5.465587044534413,
+      "5.5% · 27 of 494"
+     ],
+     [
+      "Universidad de La Serena",
+      5.25164113785558,
+      "5.3% · 24 of 457"
+     ]
+    ]
+   ],
+   [
+    "Biggest fans in Canada",
+    [
+     [
+      "University of Northern British Columbia",
+      10.511363636363637,
+      "10.5% · 37 of 352"
+     ],
+     [
+      "Université du Québec à Rimouski",
+      7.958477508650519,
+      "8.0% · 23 of 289"
+     ],
+     [
+      "Trent University",
+      7.368421052631578,
+      "7.4% · 28 of 380"
+     ]
+    ]
+   ]
+  ],
+  "src": "summary.json: fans (every university is in fans.csv)"
+ },
+ {
+  "card": "08-twin",
+  "kind": "mirror",
+  "kicker": "Your research twin",
+  "hero": "71.6%",
+  "lead": "of your papers and Simon Fraser’s fall in the same subfields. No closer match among the other 2,370 universities.",
+  "who": "Simon Fraser University",
+  "cap_label": "7.5% of papers per subfield",
+  "then": "Next: Lancaster 71.5% (a photo finish, closest abroad), Australian National University 69.3%, Maryland 69.0%, Bristol 69.0%. Not mutual: Simon Fraser’s own closest match is Lancaster University, 71.7%.",
+  "src": "summary.json: twin (the full ranking is in twins.csv)"
+ },
+ {
+  "card": "09-deep-cuts",
+  "kind": "list",
+  "kicker": "Deep cuts",
+  "hero": "1776",
+  "lead": "The Wealth of Nations, 250 years old this year, turned up in one of your reference lists.",
+  "label": "More of the oldest works you cited",
+  "note": "Left out: one record dated 1400 with no title.",
+  "rows": [
+   [
+    1838,
+    "Die Infusionsthierchen als vollkommene Organismen",
+    ""
+   ],
+   [
+    1859,
+    "On the Origin of Species by Means of Natural Selection",
+    ""
+   ],
+   [
+    1866,
+    "The Naturalist in Vancouver Island and British Columbia",
+    ""
+   ],
+   [
+    1878,
+    "On the Equilibrium of Heterogeneous Substances",
+    "American Journal of Science"
+   ],
+   [
+    1880,
+    "Statistics of Mental Imagery",
+    "Mind"
+   ]
+  ],
+  "src": "summary.json: deep_cuts (also oldest_cited.csv)"
+ },
+ {
+  "card": "10-recap",
+  "kind": "recap",
+  "kicker": "Your 2026, wrapped",
+  "name": "University of Victoria",
+  "stats": [
+   [
+    "Papers",
+    "1,904",
+    "one every 4 hours 20 minutes"
+   ],
+   [
+    "Open access",
+    "79%",
+    "so far, against 51% of your 2014 papers"
+   ],
+   [
+    "Signature",
+    "5.5%",
+    "of the world’s papers on Indigenous studies and ecology"
+   ],
+   [
+    "Rising topic",
+    "11",
+    "papers on environmental DNA in biodiversity studies"
+   ],
+   [
+    "Research twin",
+    "71.6%",
+    "Simon Fraser University"
+   ],
+   [
+    "Cited from",
+    "218",
+    "countries and territories"
+   ]
+  ],
+  "foot": "Every number here is an OpenAlex query that anyone can open, check and rerun: kyledemes.com/notes/2026/openalex-wrapped",
+  "src": "the cards before this one"
+ },
+ {
+  "card": "11-how",
+  "kind": "method",
+  "headline": "Every number here is an OpenAlex query you can rerun.",
+  "intro": "“Papers” are 2026 articles and reviews in journals on the CWTS core list (the journals behind the core counts of the Leiden Ranking Open Edition), with at least one UVic author.",
+  "steps": [
+   [
+    "Signature",
+    "Your papers on a topic ÷ the world’s, 2026. Topics with 10+ of your papers, at least half from small teams (15 or fewer institutions)."
+   ],
+   [
+    "Rising topic",
+    "Share of your papers, 2026 against 2021–25. 10+ papers, up in at least 4 of the last 5 years and not down this year, mostly from small teams."
+   ],
+   [
+    "Open access",
+    "Open access status gold, hybrid, diamond, green or bronze as it stands today, by publication year."
+   ],
+   [
+    "Longest friendship",
+    "A joint article from a small team every calendar year, counting back from 2026."
+   ],
+   [
+    "Where it travelled",
+    "Every 2026 work that cites a UVic work published since 2016, by country of its authors."
+   ],
+   [
+    "Biggest fan",
+    "Share of a university’s 2026 small-team papers that cite UVic work from 2021 on. Left out: papers with a UVic author, and UVic work the university helped write. 150+ papers, 20+ citing you."
+   ],
+   [
+    "Research twin",
+    "For each of 252 subfields, the smaller of the two shares of 2026 papers, added up. 2,371 universities with 500+ papers."
+   ],
+   [
+    "Deep cuts",
+    "The works your 2026 papers cite, oldest first."
+   ]
+  ],
+  "repo": "kyledemes.com/notes/2026/openalex-wrapped",
+  "src": "settings.py: the thresholds"
+ }
+]

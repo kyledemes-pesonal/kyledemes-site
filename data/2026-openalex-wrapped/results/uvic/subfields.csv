@@ -1,0 +1,194 @@
+subfield_id,subfield,papers_2026
+1100,General Agricultural and Biological Sciences,1
+1103,Animal Science and Zoology,1
+1104,Aquatic Science,16
+1105,"Ecology, Evolution, Behavior and Systematics",11
+1106,Food Science,1
+1107,Forestry,1
+1109,Insect Science,2
+1110,Plant Science,12
+1111,Soil Science,5
+1202,History,1
+1203,Language and Linguistics,3
+1204,Archeology (arts and humanities),2
+1206,Conservation,1
+1207,History and Philosophy of Science,2
+1208,Literature and Literary Theory,4
+1209,Museology,2
+1210,Music,1
+1211,Philosophy,5
+1212,Religious studies,1
+1213,Visual Arts and Performing Arts,5
+1302,Aging,1
+1303,Biochemistry,1
+1304,Biophysics,3
+1305,Biotechnology,1
+1306,Cancer Research,1
+1307,Cell Biology,5
+1308,Clinical Biochemistry,1
+1311,Genetics,14
+1312,Molecular Biology,33
+1315,Structural Biology,1
+1402,Accounting,1
+1403,Business and International Management,2
+1404,Management Information Systems,2
+1405,Management of Technology and Innovation,5
+1406,Marketing,7
+1407,Organizational Behavior and Human Resource Management,8
+1408,Strategy and Management,12
+1409,"Tourism, Leisure and Hospitality Management",3
+1410,Industrial relations,2
+1503,Catalysis,1
+1507,Fluid Flow and Transfer Processes,1
+1602,Analytical Chemistry,4
+1604,Inorganic Chemistry,3
+1605,Organic Chemistry,14
+1606,Physical and Theoretical Chemistry,3
+1607,Spectroscopy,10
+1702,Artificial Intelligence,22
+1703,Computational Theory and Mathematics,8
+1704,Computer Graphics and Computer-Aided Design,6
+1705,Computer Networks and Communications,15
+1706,Computer Science Applications,2
+1707,Computer Vision and Pattern Recognition,10
+1708,Hardware and Architecture,1
+1709,Human-Computer Interaction,3
+1710,Information Systems,25
+1711,Signal Processing,1
+1712,Software,1
+1803,Management Science and Operations Research,7
+1804,"Statistics, Probability and Uncertainty",3
+1902,Atmospheric Science,27
+1904,Earth-Surface Processes,4
+1906,Geochemistry and Petrology,7
+1907,Geology,1
+1908,Geophysics,18
+1910,Oceanography,47
+1911,Paleontology,11
+1912,Space and Planetary Science,9
+2000,"General Economics, Econometrics and Finance",1
+2002,Economics and Econometrics,15
+2003,Finance,8
+2102,Energy Engineering and Power Technology,4
+2103,Fuel Technology,3
+2105,"Renewable Energy, Sustainability and the Environment",8
+2202,Aerospace Engineering,10
+2203,Automotive Engineering,1
+2204,Biomedical Engineering,25
+2205,Civil and Structural Engineering,21
+2206,Computational Mechanics,5
+2207,Control and Systems Engineering,31
+2208,Electrical and Electronic Engineering,41
+2209,Industrial and Manufacturing Engineering,2
+2210,Mechanical Engineering,8
+2211,Mechanics of Materials,4
+2212,Ocean Engineering,10
+2213,"Safety, Risk, Reliability and Quality",1
+2215,Building and Construction,10
+2302,Ecological Modeling,2
+2303,Ecology,81
+2304,Environmental Chemistry,3
+2305,Environmental Engineering,11
+2306,Global and Planetary Change,43
+2307,"Health, Toxicology and Mutagenesis",7
+2308,"Management, Monitoring, Policy and Law",22
+2309,Nature and Landscape Conservation,20
+2310,Pollution,1
+2311,Waste Management and Disposal,5
+2312,Water Science and Technology,10
+2403,Immunology,3
+2404,Microbiology,2
+2405,Parasitology,5
+2406,Virology,2
+2502,Biomaterials,9
+2504,"Electronic, Optical and Magnetic Materials",4
+2505,Materials Chemistry,6
+2507,Polymers and Plastics,2
+2602,Algebra and Number Theory,2
+2604,Applied Mathematics,16
+2607,Discrete Mathematics and Combinatorics,11
+2608,Geometry and Topology,9
+2610,Mathematical Physics,9
+2611,Modeling and Simulation,7
+2612,Numerical Analysis,1
+2613,Statistics and Probability,25
+2614,Theoretical Computer Science,1
+2705,Cardiology and Cardiovascular Medicine,10
+2706,Critical Care and Intensive Care Medicine,1
+2707,Complementary and alternative medicine,3
+2708,Dermatology,1
+2711,Emergency Medicine,2
+2712,"Endocrinology, Diabetes and Metabolism",4
+2713,Epidemiology,30
+2714,Family Practice,1
+2716,Genetics (clinical),2
+2717,Geriatrics and Gerontology,7
+2718,Health Informatics,4
+2720,Hematology,1
+2721,Hepatology,1
+2724,Internal Medicine,1
+2725,Infectious Diseases,18
+2728,Clinical Neurology,17
+2730,Oncology,18
+2731,Ophthalmology,1
+2732,Orthopedics and Sports Medicine,17
+2734,Pathology and Forensic Medicine,4
+2735,"Pediatrics, Perinatology and Child Health",5
+2736,Pharmacology (medical),6
+2737,Physiology (medical),9
+2738,Psychiatry and Mental health,9
+2739,"Public Health, Environmental and Occupational Health",70
+2741,"Radiology, Nuclear Medicine and Imaging",2
+2742,Rehabilitation,3
+2743,Reproductive Medicine,4
+2745,Rheumatology,1
+2746,Surgery,9
+2748,Urology,4
+2802,Behavioral Neuroscience,2
+2803,Biological Psychiatry,1
+2804,Cellular and Molecular Neuroscience,6
+2805,Cognitive Neuroscience,17
+2806,Developmental Neuroscience,1
+2808,Neurology,10
+2809,Sensory Systems,3
+2910,"Issues, ethics and legal aspects",2
+2916,Nutrition and Dietetics,4
+2922,Research and Theory,1
+3002,Drug Discovery,1
+3003,Pharmaceutical Science,2
+3004,Pharmacology,3
+3005,Toxicology,7
+3103,Astronomy and Astrophysics,111
+3104,Condensed Matter Physics,6
+3106,Nuclear and High Energy Physics,92
+3107,"Atomic and Molecular Physics, and Optics",19
+3108,Radiation,11
+3109,Statistical and Nonlinear Physics,3
+3202,Applied Psychology,11
+3203,Clinical Psychology,42
+3204,Developmental and Educational Psychology,14
+3205,Experimental and Cognitive Psychology,4
+3206,Neuropsychology and Physiological Psychology,2
+3207,Social Psychology,21
+3302,Archeology,2
+3303,Development,2
+3304,Education,36
+3305,"Geography, Planning and Development",6
+3306,Health,31
+3308,Law,7
+3309,Library and Information Sciences,10
+3310,Linguistics and Language,2
+3311,Safety Research,3
+3312,Sociology and Political Science,66
+3314,Anthropology,17
+3315,Communication,6
+3316,Cultural Studies,2
+3317,Demography,7
+3318,Gender Studies,11
+3319,Life-span and Life-course Studies,1
+3320,Political Science and International Relations,14
+3321,Public Administration,10
+3322,Urban Studies,1
+3600,General Health Professions,25
+3605,Health Information Management,8
+3612,"Physical Therapy, Sports Therapy and Rehabilitation",2

@@ -1,0 +1,786 @@
+{
+ "id": "P4310312929",
+ "name": "Canadian Science Publishing",
+ "year": 2026,
+ "pulled": "2026-12-10",
+ "papers": 1994,
+ "papers_last_year": 2124,
+ "journals": 23,
+ "days_so_far": 344,
+ "minutes_per_paper": 248.42527582748244,
+ "home_turf": {
+  "country": "CA",
+  "min_papers": 10,
+  "all_home_papers": 112347,
+  "in_your_journals": 915,
+  "topics": [
+   {
+    "id": "T10302",
+    "name": "Fish Ecology and Management Studies",
+    "papers": 44,
+    "all": 210,
+    "share": 0.20952
+   },
+   {
+    "id": "T12614",
+    "name": "Indigenous Studies and Ecology",
+    "papers": 15,
+    "all": 73,
+    "share": 0.20548
+   },
+   {
+    "id": "T10230",
+    "name": "Marine and fisheries research",
+    "papers": 28,
+    "all": 167,
+    "share": 0.16766
+   },
+   {
+    "id": "T10098",
+    "name": "Ruminant Nutrition and Digestive Physiology",
+    "papers": 15,
+    "all": 102,
+    "share": 0.14706
+   },
+   {
+    "id": "T12640",
+    "name": "Environmental DNA in Biodiversity Studies",
+    "papers": 14,
+    "all": 96,
+    "share": 0.14583
+   },
+   {
+    "id": "T10012",
+    "name": "Genetic diversity and population structure",
+    "papers": 16,
+    "all": 167,
+    "share": 0.09581
+   }
+  ],
+  "subfields": [
+   {
+    "id": "1104",
+    "name": "Aquatic Science",
+    "papers": 34,
+    "all": 287,
+    "share": 0.11847
+   },
+   {
+    "id": "2309",
+    "name": "Nature and Landscape Conservation",
+    "papers": 51,
+    "all": 527,
+    "share": 0.09677
+   },
+   {
+    "id": "1102",
+    "name": "Agronomy and Crop Science",
+    "papers": 11,
+    "all": 172,
+    "share": 0.06395
+   },
+   {
+    "id": "1111",
+    "name": "Soil Science",
+    "papers": 27,
+    "all": 428,
+    "share": 0.06308
+   },
+   {
+    "id": "2303",
+    "name": "Ecology",
+    "papers": 88,
+    "all": 1416,
+    "share": 0.06215
+   },
+   {
+    "id": "1110",
+    "name": "Plant Science",
+    "papers": 66,
+    "all": 1183,
+    "share": 0.05579
+   }
+  ]
+ },
+ "world_stage": {
+  "min_papers": 15,
+  "usual_share": 0.0003027479922068962,
+  "rows": [
+   {
+    "topic_id": "T12614",
+    "topic": "Indigenous Studies and Ecology",
+    "papers": 19,
+    "world": 304,
+    "share": 0.0625,
+    "times_usual": 206.44232698094285
+   },
+   {
+    "topic_id": "T10302",
+    "topic": "Fish Ecology and Management Studies",
+    "papers": 81,
+    "world": 2164,
+    "share": 0.03743,
+    "times_usual": 123.63418078234704
+   },
+   {
+    "topic_id": "T10233",
+    "topic": "Geotechnical Engineering and Soil Mechanics",
+    "papers": 95,
+    "world": 4213,
+    "share": 0.02255,
+    "times_usual": 74.48439157472419
+   },
+   {
+    "topic_id": "T10230",
+    "topic": "Marine and fisheries research",
+    "papers": 59,
+    "world": 2806,
+    "share": 0.02103,
+    "times_usual": 69.46371418254765
+   },
+   {
+    "topic_id": "T11333",
+    "topic": "Climate change and permafrost",
+    "papers": 19,
+    "world": 947,
+    "share": 0.02006,
+    "times_usual": 66.25972926780342
+   },
+   {
+    "topic_id": "T10716",
+    "topic": "Soil and Unsaturated Flow",
+    "papers": 34,
+    "world": 1819,
+    "share": 0.01869,
+    "times_usual": 61.734513460381145
+   },
+   {
+    "topic_id": "T10955",
+    "topic": "Paleontology and Evolutionary Biology",
+    "papers": 22,
+    "world": 1207,
+    "share": 0.01823,
+    "times_usual": 60.21509793380141
+   },
+   {
+    "topic_id": "T12640",
+    "topic": "Environmental DNA in Biodiversity Studies",
+    "papers": 21,
+    "world": 1254,
+    "share": 0.01675,
+    "times_usual": 55.32654363089269
+   }
+  ]
+ },
+ "open": {
+  "open_access": {
+   "2014": 0.20537,
+   "2015": 0.38742,
+   "2016": 0.63493,
+   "2017": 0.68142,
+   "2018": 0.67341,
+   "2019": 0.72928,
+   "2020": 0.75139,
+   "2021": 0.76132,
+   "2022": 0.68351,
+   "2023": 0.64878,
+   "2024": 0.59819,
+   "2025": 0.52778,
+   "2026": 0.45085
+  },
+  "this_year": {
+   "diamond": 0.01204,
+   "gold": 0.09027,
+   "hybrid": 0.22467,
+   "green": 0.11886,
+   "bronze": 0.00502,
+   "closed": 0.54915
+  },
+  "first_year": 2014
+ },
+ "authors": {
+  "countries": 100,
+  "home_share": 0.4633901705115346,
+  "no_country": 5,
+  "top": [
+   {
+    "code": "CA",
+    "country": "Canada",
+    "papers": 924,
+    "share": 0.4633901705115346
+   },
+   {
+    "code": "CN",
+    "country": "China",
+    "papers": 399,
+    "share": 0.2001003009027081
+   },
+   {
+    "code": "US",
+    "country": "United States",
+    "papers": 390,
+    "share": 0.19558676028084251
+   },
+   {
+    "code": "GB",
+    "country": "United Kingdom",
+    "papers": 81,
+    "share": 0.040621865596790374
+   },
+   {
+    "code": "IN",
+    "country": "India",
+    "papers": 71,
+    "share": 0.03560682046138415
+   },
+   {
+    "code": "BR",
+    "country": "Brazil",
+    "papers": 63,
+    "share": 0.03159478435305918
+   }
+  ]
+ },
+ "contributors": {
+  "checked": 45,
+  "rows": [
+   {
+    "since": 1951,
+    "name": "University of British Columbia",
+    "type": "education",
+    "country": "CA",
+    "papers": 101,
+    "id": "I141945490"
+   },
+   {
+    "since": 1953,
+    "name": "University of Toronto",
+    "type": "education",
+    "country": "CA",
+    "papers": 70,
+    "id": "I185261750"
+   },
+   {
+    "since": 1953,
+    "name": "University of Saskatchewan",
+    "type": "education",
+    "country": "CA",
+    "papers": 68,
+    "id": "I32625721"
+   },
+   {
+    "since": 1954,
+    "name": "Government of Canada",
+    "type": "government",
+    "country": "CA",
+    "papers": 207,
+    "id": "I2802286613"
+   },
+   {
+    "since": 1954,
+    "name": "University of Alberta",
+    "type": "education",
+    "country": "CA",
+    "papers": 60,
+    "id": "I154425047"
+   },
+   {
+    "since": 1954,
+    "name": "University of Ottawa",
+    "type": "education",
+    "country": "CA",
+    "papers": 52,
+    "id": "I153718931"
+   },
+   {
+    "since": 1954,
+    "name": "McGill University",
+    "type": "education",
+    "country": "CA",
+    "papers": 50,
+    "id": "I5023651"
+   },
+   {
+    "since": 1954,
+    "name": "Western University",
+    "type": "education",
+    "country": "CA",
+    "papers": 28,
+    "id": "I125749732"
+   },
+   {
+    "since": 1954,
+    "name": "Queen's University",
+    "type": "education",
+    "country": "CA",
+    "papers": 27,
+    "id": "I204722609"
+   },
+   {
+    "since": 1962,
+    "name": "University of Guelph",
+    "type": "education",
+    "country": "CA",
+    "papers": 64,
+    "id": "I79817857"
+   },
+   {
+    "since": 1962,
+    "name": "University of Manitoba",
+    "type": "education",
+    "country": "CA",
+    "papers": 51,
+    "id": "I46247651"
+   },
+   {
+    "since": 1962,
+    "name": "University of Calgary",
+    "type": "education",
+    "country": "CA",
+    "papers": 34,
+    "id": "I168635309"
+   }
+  ],
+  "most_this_year": {
+   "name": "Government of Canada",
+   "papers": 207,
+   "id": "I2802286613"
+  },
+  "addresses": {
+   "half_from": 2006,
+   "first_decade": "1951-1960",
+   "first_decade_papers": 7532,
+   "first_decade_with_address": 1155
+  }
+ },
+ "twin": {
+  "pool": 883,
+  "others": 882,
+  "twin": {
+   "overlap": 0.5106969379494262,
+   "name": "CSIRO Publishing",
+   "papers": 1786,
+   "id": "P4310320302"
+  },
+  "next": [
+   {
+    "overlap": 0.5088565249372018,
+    "name": "Multidisciplinary Digital Publishing Institute",
+    "papers": 262446,
+    "id": "P4310310987"
+   },
+   {
+    "overlap": 0.4863513275953047,
+    "name": "Nature Portfolio",
+    "papers": 83864,
+    "id": "P4310319908"
+   },
+   {
+    "overlap": 0.48394884534640825,
+    "name": "Springer Science+Business Media",
+    "papers": 323761,
+    "id": "P4310319900"
+   },
+   {
+    "overlap": 0.4726766133267602,
+    "name": "Elsevier BV",
+    "papers": 886084,
+    "id": "P4310320990"
+   },
+   {
+    "overlap": 0.46920098110172803,
+    "name": "Springer Nature",
+    "papers": 606015,
+    "id": "P4310319965"
+   }
+  ],
+  "subfields": {
+   "1100": 3,
+   "1102": 15,
+   "1103": 45,
+   "1104": 72,
+   "1105": 47,
+   "1106": 9,
+   "1107": 57,
+   "1109": 8,
+   "1110": 97,
+   "1111": 45,
+   "1202": 3,
+   "1211": 2,
+   "1303": 4,
+   "1304": 1,
+   "1305": 1,
+   "1306": 2,
+   "1307": 2,
+   "1308": 2,
+   "1311": 47,
+   "1312": 54,
+   "1314": 3,
+   "1405": 3,
+   "1408": 3,
+   "1503": 1,
+   "1507": 7,
+   "1508": 1,
+   "1602": 8,
+   "1603": 2,
+   "1604": 5,
+   "1605": 13,
+   "1606": 7,
+   "1607": 8,
+   "1702": 1,
+   "1703": 1,
+   "1704": 1,
+   "1707": 3,
+   "1710": 2,
+   "1803": 2,
+   "1902": 26,
+   "1904": 11,
+   "1906": 29,
+   "1907": 4,
+   "1908": 5,
+   "1910": 9,
+   "1911": 27,
+   "2002": 3,
+   "2103": 4,
+   "2105": 16,
+   "2202": 8,
+   "2203": 7,
+   "2204": 9,
+   "2205": 287,
+   "2206": 4,
+   "2207": 15,
+   "2208": 13,
+   "2209": 6,
+   "2210": 34,
+   "2211": 38,
+   "2212": 1,
+   "2213": 10,
+   "2215": 14,
+   "2302": 3,
+   "2303": 126,
+   "2304": 21,
+   "2305": 23,
+   "2306": 36,
+   "2307": 16,
+   "2308": 17,
+   "2309": 96,
+   "2310": 30,
+   "2311": 7,
+   "2312": 14,
+   "2402": 3,
+   "2403": 6,
+   "2404": 2,
+   "2405": 4,
+   "2406": 6,
+   "2502": 2,
+   "2504": 1,
+   "2505": 17,
+   "2506": 2,
+   "2507": 4,
+   "2508": 1,
+   "2610": 1,
+   "2611": 1,
+   "2613": 2,
+   "2704": 2,
+   "2705": 18,
+   "2707": 1,
+   "2708": 1,
+   "2711": 1,
+   "2712": 10,
+   "2713": 12,
+   "2715": 2,
+   "2716": 2,
+   "2718": 2,
+   "2720": 2,
+   "2721": 3,
+   "2725": 8,
+   "2726": 3,
+   "2727": 3,
+   "2728": 4,
+   "2729": 3,
+   "2730": 4,
+   "2732": 18,
+   "2735": 1,
+   "2736": 5,
+   "2737": 40,
+   "2738": 9,
+   "2739": 31,
+   "2741": 1,
+   "2742": 2,
+   "2743": 3,
+   "2746": 3,
+   "2748": 1,
+   "2804": 5,
+   "2805": 3,
+   "2806": 1,
+   "2807": 6,
+   "2808": 5,
+   "2809": 3,
+   "2910": 1,
+   "2916": 11,
+   "3002": 4,
+   "3003": 2,
+   "3004": 3,
+   "3005": 4,
+   "3102": 1,
+   "3103": 17,
+   "3106": 8,
+   "3107": 26,
+   "3109": 8,
+   "3202": 3,
+   "3203": 8,
+   "3204": 1,
+   "3205": 1,
+   "3304": 13,
+   "3306": 8,
+   "3307": 1,
+   "3308": 4,
+   "3309": 3,
+   "3311": 3,
+   "3312": 3,
+   "3313": 4,
+   "3314": 19,
+   "3315": 1,
+   "3318": 1,
+   "3321": 1,
+   "3322": 3,
+   "3404": 2,
+   "3600": 1,
+   "3612": 1
+  },
+  "twin_subfields": {
+   "1100": 1,
+   "1102": 14,
+   "1103": 149,
+   "1104": 15,
+   "1105": 65,
+   "1106": 10,
+   "1107": 7,
+   "1109": 7,
+   "1110": 100,
+   "1111": 50,
+   "1202": 6,
+   "1207": 3,
+   "1208": 1,
+   "1305": 3,
+   "1306": 1,
+   "1307": 3,
+   "1310": 1,
+   "1311": 38,
+   "1312": 36,
+   "1314": 3,
+   "1404": 2,
+   "1405": 3,
+   "1407": 2,
+   "1409": 1,
+   "1506": 5,
+   "1507": 1,
+   "1602": 7,
+   "1605": 12,
+   "1607": 3,
+   "1702": 2,
+   "1707": 1,
+   "1710": 1,
+   "1803": 5,
+   "1902": 11,
+   "1904": 1,
+   "1906": 1,
+   "1907": 18,
+   "1908": 3,
+   "1910": 30,
+   "1911": 4,
+   "2002": 3,
+   "2003": 2,
+   "2100": 32,
+   "2102": 3,
+   "2103": 17,
+   "2105": 11,
+   "2202": 2,
+   "2205": 5,
+   "2207": 3,
+   "2208": 2,
+   "2209": 8,
+   "2210": 3,
+   "2212": 14,
+   "2213": 17,
+   "2302": 7,
+   "2303": 145,
+   "2304": 9,
+   "2305": 25,
+   "2306": 140,
+   "2307": 12,
+   "2308": 26,
+   "2309": 46,
+   "2310": 23,
+   "2311": 2,
+   "2312": 6,
+   "2403": 3,
+   "2404": 19,
+   "2405": 2,
+   "2406": 3,
+   "2502": 2,
+   "2505": 2,
+   "2508": 1,
+   "2613": 1,
+   "2702": 1,
+   "2704": 1,
+   "2705": 3,
+   "2707": 2,
+   "2711": 5,
+   "2712": 9,
+   "2713": 14,
+   "2714": 3,
+   "2717": 5,
+   "2718": 7,
+   "2721": 3,
+   "2725": 52,
+   "2726": 2,
+   "2728": 3,
+   "2729": 4,
+   "2730": 5,
+   "2731": 2,
+   "2732": 1,
+   "2735": 3,
+   "2736": 3,
+   "2737": 1,
+   "2738": 17,
+   "2739": 69,
+   "2740": 2,
+   "2743": 154,
+   "2745": 2,
+   "2746": 4,
+   "2807": 3,
+   "2808": 1,
+   "2809": 1,
+   "2916": 3,
+   "2922": 2,
+   "3002": 2,
+   "3004": 1,
+   "3005": 4,
+   "3102": 2,
+   "3103": 1,
+   "3107": 1,
+   "3109": 1,
+   "3202": 2,
+   "3203": 8,
+   "3204": 2,
+   "3205": 2,
+   "3207": 7,
+   "3303": 1,
+   "3304": 11,
+   "3305": 1,
+   "3306": 20,
+   "3308": 5,
+   "3309": 4,
+   "3311": 8,
+   "3312": 40,
+   "3318": 1,
+   "3320": 3,
+   "3402": 1,
+   "3404": 1,
+   "3500": 2,
+   "3600": 20,
+   "3604": 2,
+   "3605": 1,
+   "3611": 2,
+   "3612": 5,
+   "3616": 1
+  }
+ },
+ "travelled": {
+  "query": "get the count of works from 2026 where it cites a work in the set (works where publisher is [Canadian Science Publishing](P4310312929) and published since 2016) by country",
+  "cited_since": 2016,
+  "citing_works": 45527,
+  "no_country": 1969,
+  "countries": 200,
+  "top": [
+   {
+    "code": "CN",
+    "country": "China",
+    "works": 11440
+   },
+   {
+    "code": "US",
+    "country": "United States",
+    "works": 7772
+   },
+   {
+    "code": "CA",
+    "country": "Canada",
+    "works": 6053
+   },
+   {
+    "code": "IN",
+    "country": "India",
+    "works": 2645
+   },
+   {
+    "code": "GB",
+    "country": "United Kingdom",
+    "works": 2443
+   },
+   {
+    "code": "BR",
+    "country": "Brazil",
+    "works": 1830
+   }
+  ],
+  "far_away": [
+   {
+    "code": "FO",
+    "country": "Faroe Islands",
+    "works": 10
+   },
+   {
+    "code": "FK",
+    "country": "Falkland Islands",
+    "works": 5
+   }
+  ]
+ },
+ "archive": {
+  "looked_at": 400,
+  "oldest": {
+   "year": 1912,
+   "title": "IX.: PARASITIC COPEPODS FROM NANAIMO, BRITISH COLUMBIA, INCLUDING EIGHT SPECIES NEW TO SCIENCE.: (WITH SEVEN PLATES)—PLATES III-IX.",
+   "source": "Contributions to Canadian Biology and Fisheries",
+   "cited_this_year": 1,
+   "id": "W2071637388",
+   "doi": "https://doi.org/10.1139/f06-009b"
+  },
+  "more": [
+   {
+    "year": 1916,
+    "title": "III.: THE COMMERCIAL VALUE OF THE KELP-BEDS OF THE CANADIAN PACIFIC COAST.—A PRELIMINARY REPORT AND SURVEY OF THE BEDS.",
+    "source": "Contributions to Canadian Biology and Fisheries",
+    "cited_this_year": 2,
+    "id": "W2740230148",
+    "doi": "https://doi.org/10.1139/f14-003"
+   },
+   {
+    "year": 1922,
+    "title": "No. 1: A STUDY OF THE LUMPFISH (CYCLOPTERUS LUMPUS L.)",
+    "source": "Contributions to Canadian Biology and Fisheries",
+    "cited_this_year": 2,
+    "id": "W2229439431",
+    "doi": "https://doi.org/10.1139/f22-001"
+   },
+   {
+    "year": 1924,
+    "title": "No. 11: THE LIFE HISTORY OF THE SHAD (ALOSA SAPIDISSIMA (WILSON)) WITH SPECIAL REFERENCE TO THE FACTORS LIMITING ITS ABUNDANCE",
+    "source": "Contributions to Canadian Biology and Fisheries",
+    "cited_this_year": 1,
+    "id": "W2228554559",
+    "doi": "https://doi.org/10.1139/f24-011"
+   },
+   {
+    "year": 1929,
+    "title": "THE DISCOLORATION OF HALIBUT",
+    "source": "Canadian Journal of Research",
+    "cited_this_year": 1,
+    "id": "W2074566370",
+    "doi": "https://doi.org/10.1139/cjr29-013"
+   }
+  ]
+ }
+}
