@@ -1,0 +1,872 @@
+{
+ "chart1": [
+  {
+   "region": "United States",
+   "slug": "us",
+   "exports": 72.5,
+   "research": 42.456,
+   "papers": 26582
+  },
+  {
+   "region": "Europe and Central Asia",
+   "slug": "europe",
+   "exports": 12.4,
+   "research": 45.142,
+   "papers": 28264
+  },
+  {
+   "region": "Indo-Pacific",
+   "slug": "indopac",
+   "exports": 10.7,
+   "research": 38.158,
+   "papers": 23891
+  },
+  {
+   "region": "Latin America and Caribbean",
+   "slug": "latam",
+   "exports": 2.7,
+   "research": 9.407,
+   "papers": 5890
+  },
+  {
+   "region": "Africa",
+   "slug": "africa",
+   "exports": 0.9,
+   "research": 8.078,
+   "papers": 5058
+  },
+  {
+   "region": "Middle East",
+   "slug": "mideast",
+   "exports": 0.8,
+   "research": 9.962,
+   "papers": 6237
+  }
+ ],
+ "chart2": [
+  {
+   "year": 2010,
+   "label": "United States",
+   "slug": "us",
+   "share": 45.974,
+   "papers": 13498
+  },
+  {
+   "year": 2011,
+   "label": "United States",
+   "slug": "us",
+   "share": 45.297,
+   "papers": 14259
+  },
+  {
+   "year": 2012,
+   "label": "United States",
+   "slug": "us",
+   "share": 44.422,
+   "papers": 14892
+  },
+  {
+   "year": 2013,
+   "label": "United States",
+   "slug": "us",
+   "share": 44.691,
+   "papers": 16058
+  },
+  {
+   "year": 2014,
+   "label": "United States",
+   "slug": "us",
+   "share": 43.385,
+   "papers": 16906
+  },
+  {
+   "year": 2015,
+   "label": "United States",
+   "slug": "us",
+   "share": 43.258,
+   "papers": 17689
+  },
+  {
+   "year": 2016,
+   "label": "United States",
+   "slug": "us",
+   "share": 42.783,
+   "papers": 18506
+  },
+  {
+   "year": 2017,
+   "label": "United States",
+   "slug": "us",
+   "share": 42.484,
+   "papers": 19280
+  },
+  {
+   "year": 2018,
+   "label": "United States",
+   "slug": "us",
+   "share": 41.638,
+   "papers": 20065
+  },
+  {
+   "year": 2019,
+   "label": "United States",
+   "slug": "us",
+   "share": 41.74,
+   "papers": 21605
+  },
+  {
+   "year": 2020,
+   "label": "United States",
+   "slug": "us",
+   "share": 40.859,
+   "papers": 23844
+  },
+  {
+   "year": 2021,
+   "label": "United States",
+   "slug": "us",
+   "share": 41.534,
+   "papers": 24898
+  },
+  {
+   "year": 2022,
+   "label": "United States",
+   "slug": "us",
+   "share": 41.063,
+   "papers": 23960
+  },
+  {
+   "year": 2023,
+   "label": "United States",
+   "slug": "us",
+   "share": 42.032,
+   "papers": 24080
+  },
+  {
+   "year": 2024,
+   "label": "United States",
+   "slug": "us",
+   "share": 41.824,
+   "papers": 24461
+  },
+  {
+   "year": 2025,
+   "label": "United States",
+   "slug": "us",
+   "share": 42.456,
+   "papers": 26582
+  },
+  {
+   "year": 2010,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 42.851,
+   "papers": 12581
+  },
+  {
+   "year": 2011,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 43.489,
+   "papers": 13690
+  },
+  {
+   "year": 2012,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 43.658,
+   "papers": 14636
+  },
+  {
+   "year": 2013,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 43.756,
+   "papers": 15722
+  },
+  {
+   "year": 2014,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 43.077,
+   "papers": 16786
+  },
+  {
+   "year": 2015,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 43.033,
+   "papers": 17597
+  },
+  {
+   "year": 2016,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 43.649,
+   "papers": 18881
+  },
+  {
+   "year": 2017,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 43.01,
+   "papers": 19519
+  },
+  {
+   "year": 2018,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 42.661,
+   "papers": 20558
+  },
+  {
+   "year": 2019,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 42.518,
+   "papers": 22008
+  },
+  {
+   "year": 2020,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 43.083,
+   "papers": 25142
+  },
+  {
+   "year": 2021,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 43.417,
+   "papers": 26027
+  },
+  {
+   "year": 2022,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 42.713,
+   "papers": 24923
+  },
+  {
+   "year": 2023,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 43.924,
+   "papers": 25164
+  },
+  {
+   "year": 2024,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 44.095,
+   "papers": 25789
+  },
+  {
+   "year": 2025,
+   "label": "Europe and Central Asia",
+   "slug": "europe",
+   "share": 45.142,
+   "papers": 28264
+  },
+  {
+   "year": 2010,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 26.178,
+   "papers": 7686
+  },
+  {
+   "year": 2011,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 27.542,
+   "papers": 8670
+  },
+  {
+   "year": 2012,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 27.738,
+   "papers": 9299
+  },
+  {
+   "year": 2013,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 28.758,
+   "papers": 10333
+  },
+  {
+   "year": 2014,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 29.753,
+   "papers": 11594
+  },
+  {
+   "year": 2015,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 30.813,
+   "papers": 12600
+  },
+  {
+   "year": 2016,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 31.66,
+   "papers": 13695
+  },
+  {
+   "year": 2017,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 33.013,
+   "papers": 14982
+  },
+  {
+   "year": 2018,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 34.566,
+   "papers": 16657
+  },
+  {
+   "year": 2019,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 35.9,
+   "papers": 18582
+  },
+  {
+   "year": 2020,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 36.914,
+   "papers": 21542
+  },
+  {
+   "year": 2021,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 36.841,
+   "papers": 22085
+  },
+  {
+   "year": 2022,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 37.75,
+   "papers": 22027
+  },
+  {
+   "year": 2023,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 37.406,
+   "papers": 21430
+  },
+  {
+   "year": 2024,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 37.981,
+   "papers": 22213
+  },
+  {
+   "year": 2025,
+   "label": "Indo-Pacific",
+   "slug": "indopac",
+   "share": 38.158,
+   "papers": 23891
+  },
+  {
+   "year": 2010,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 5.613,
+   "papers": 1648
+  },
+  {
+   "year": 2011,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 6.055,
+   "papers": 1906
+  },
+  {
+   "year": 2012,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 6.527,
+   "papers": 2188
+  },
+  {
+   "year": 2013,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 6.276,
+   "papers": 2255
+  },
+  {
+   "year": 2014,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 6.939,
+   "papers": 2704
+  },
+  {
+   "year": 2015,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 7.065,
+   "papers": 2889
+  },
+  {
+   "year": 2016,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 7.923,
+   "papers": 3427
+  },
+  {
+   "year": 2017,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 8.232,
+   "papers": 3736
+  },
+  {
+   "year": 2018,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 7.879,
+   "papers": 3797
+  },
+  {
+   "year": 2019,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 8.423,
+   "papers": 4360
+  },
+  {
+   "year": 2020,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 8.89,
+   "papers": 5188
+  },
+  {
+   "year": 2021,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 8.991,
+   "papers": 5390
+  },
+  {
+   "year": 2022,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 8.939,
+   "papers": 5216
+  },
+  {
+   "year": 2023,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 8.949,
+   "papers": 5127
+  },
+  {
+   "year": 2024,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 9.298,
+   "papers": 5438
+  },
+  {
+   "year": 2025,
+   "label": "Latin America and Caribbean",
+   "slug": "latam",
+   "share": 9.407,
+   "papers": 5890
+  },
+  {
+   "year": 2010,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 2.793,
+   "papers": 820
+  },
+  {
+   "year": 2011,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 3.336,
+   "papers": 1050
+  },
+  {
+   "year": 2012,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 3.66,
+   "papers": 1227
+  },
+  {
+   "year": 2013,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 4.016,
+   "papers": 1443
+  },
+  {
+   "year": 2014,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 4.334,
+   "papers": 1689
+  },
+  {
+   "year": 2015,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 5.021,
+   "papers": 2053
+  },
+  {
+   "year": 2016,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 5.567,
+   "papers": 2408
+  },
+  {
+   "year": 2017,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 5.35,
+   "papers": 2428
+  },
+  {
+   "year": 2018,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 5.36,
+   "papers": 2583
+  },
+  {
+   "year": 2019,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 5.541,
+   "papers": 2868
+  },
+  {
+   "year": 2020,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 5.854,
+   "papers": 3416
+  },
+  {
+   "year": 2021,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 6.286,
+   "papers": 3768
+  },
+  {
+   "year": 2022,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 7.188,
+   "papers": 4194
+  },
+  {
+   "year": 2023,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 7.134,
+   "papers": 4087
+  },
+  {
+   "year": 2024,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 7.821,
+   "papers": 4574
+  },
+  {
+   "year": 2025,
+   "label": "Africa",
+   "slug": "africa",
+   "share": 8.078,
+   "papers": 5058
+  },
+  {
+   "year": 2010,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 4.877,
+   "papers": 1432
+  },
+  {
+   "year": 2011,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 5.518,
+   "papers": 1737
+  },
+  {
+   "year": 2012,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 5.826,
+   "papers": 1953
+  },
+  {
+   "year": 2013,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 6.165,
+   "papers": 2215
+  },
+  {
+   "year": 2014,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 6.647,
+   "papers": 2590
+  },
+  {
+   "year": 2015,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 7.111,
+   "papers": 2908
+  },
+  {
+   "year": 2016,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 7.107,
+   "papers": 3074
+  },
+  {
+   "year": 2017,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 7.461,
+   "papers": 3386
+  },
+  {
+   "year": 2018,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 7.954,
+   "papers": 3833
+  },
+  {
+   "year": 2019,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 8.18,
+   "papers": 4234
+  },
+  {
+   "year": 2020,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 9.348,
+   "papers": 5455
+  },
+  {
+   "year": 2021,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 9.897,
+   "papers": 5933
+  },
+  {
+   "year": 2022,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 10.605,
+   "papers": 6188
+  },
+  {
+   "year": 2023,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 10.667,
+   "papers": 6111
+  },
+  {
+   "year": 2024,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 10.451,
+   "papers": 6112
+  },
+  {
+   "year": 2025,
+   "label": "Middle East",
+   "slug": "mideast",
+   "share": 9.962,
+   "papers": 6237
+  }
+ ],
+ "chart3": [
+  {
+   "area": "All research",
+   "slug": "all",
+   "papers": 296682,
+   "us": 123981,
+   "china": 53479,
+   "others": 208455,
+   "neither": 130884,
+   "neither_cnhk": 129179
+  },
+  {
+   "area": "AI (incl. computer vision)",
+   "slug": "ai",
+   "papers": 6627,
+   "us": 1785,
+   "china": 2571,
+   "others": 4107,
+   "neither": 2531,
+   "neither_cnhk": 2478
+  },
+  {
+   "area": "Quantum",
+   "slug": "quantum",
+   "papers": 968,
+   "us": 431,
+   "china": 140,
+   "others": 667,
+   "neither": 429,
+   "neither_cnhk": 408
+  },
+  {
+   "area": "Telecom and networks",
+   "slug": "telecom",
+   "papers": 2066,
+   "us": 378,
+   "china": 1009,
+   "others": 1294,
+   "neither": 784,
+   "neither_cnhk": 772
+  },
+  {
+   "area": "Space and satellite navigation",
+   "slug": "space",
+   "papers": 441,
+   "us": 61,
+   "china": 289,
+   "others": 190,
+   "neither": 101,
+   "neither_cnhk": 98
+  },
+  {
+   "area": "Critical minerals",
+   "slug": "minerals",
+   "papers": 876,
+   "us": 143,
+   "china": 297,
+   "others": 585,
+   "neither": 454,
+   "neither_cnhk": 448
+  },
+  {
+   "area": "Batteries",
+   "slug": "batteries",
+   "papers": 1177,
+   "us": 244,
+   "china": 685,
+   "others": 538,
+   "neither": 331,
+   "neither_cnhk": 330
+  },
+  {
+   "area": "Energy",
+   "slug": "energy",
+   "papers": 4725,
+   "us": 623,
+   "china": 2144,
+   "others": 2793,
+   "neither": 2117,
+   "neither_cnhk": 2093
+  },
+  {
+   "area": "Transportation",
+   "slug": "transport",
+   "papers": 1602,
+   "us": 399,
+   "china": 582,
+   "others": 990,
+   "neither": 684,
+   "neither_cnhk": 674
+  },
+  {
+   "area": "Food and agriculture",
+   "slug": "food",
+   "papers": 1915,
+   "us": 446,
+   "china": 506,
+   "others": 1344,
+   "neither": 1029,
+   "neither_cnhk": 1026
+  },
+  {
+   "area": "Pharmaceuticals",
+   "slug": "pharma",
+   "papers": 1232,
+   "us": 489,
+   "china": 169,
+   "others": 911,
+   "neither": 611,
+   "neither_cnhk": 607
+  },
+  {
+   "area": "Semiconductors",
+   "slug": "semis",
+   "papers": 223,
+   "us": 55,
+   "china": 46,
+   "others": 155,
+   "neither": 125,
+   "neither_cnhk": 125
+  },
+  {
+   "area": "Biotech",
+   "slug": "biotech",
+   "papers": 178,
+   "us": 32,
+   "china": 49,
+   "others": 128,
+   "neither": 99,
+   "neither_cnhk": 99
+  },
+  {
+   "area": "Payments and fintech",
+   "slug": "fintech",
+   "papers": 586,
+   "us": 142,
+   "china": 208,
+   "others": 408,
+   "neither": 263,
+   "neither_cnhk": 256
+  },
+  {
+   "area": "Defence studies",
+   "slug": "defence",
+   "papers": 50,
+   "us": 17,
+   "china": null,
+   "others": 38,
+   "neither": 32,
+   "neither_cnhk": 32
+  }
+ ]
+}

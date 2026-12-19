@@ -1,0 +1,274 @@
+{
+ "ai": {
+  "label": "AI (incl. computer vision)",
+  "filter": "primary_topic.subfield.id:1702|1707",
+  "entities": [
+   [
+    "1702",
+    "Artificial Intelligence"
+   ],
+   [
+    "1707",
+    "Computer Vision and Pattern Recognition"
+   ]
+  ]
+ },
+ "quantum": {
+  "label": "Quantum",
+  "filter": "primary_topic.id:T10020|T10682|T11414",
+  "entities": [
+   [
+    "T10020",
+    "Quantum Information and Cryptography"
+   ],
+   [
+    "T10682",
+    "Quantum Computing Algorithms and Architecture"
+   ],
+   [
+    "T11414",
+    "Quantum optics and atomic interactions"
+   ]
+  ]
+ },
+ "semis": {
+  "label": "Semiconductors",
+  "filter": "primary_topic.id:T11853|T10472|T10099|T10361|T11637|T10022",
+  "entities": [
+   [
+    "T11853",
+    "Semiconductor materials and interfaces"
+   ],
+   [
+    "T10472",
+    "Semiconductor materials and devices"
+   ],
+   [
+    "T10099",
+    "GaN-based semiconductor devices and materials"
+   ],
+   [
+    "T10361",
+    "Silicon Carbide Semiconductor Technologies"
+   ],
+   [
+    "T11637",
+    "Advanced Semiconductor Detectors and Materials"
+   ],
+   [
+    "T10022",
+    "Semiconductor Quantum Structures and Devices"
+   ]
+  ]
+ },
+ "telecom": {
+  "label": "Telecom & networks",
+  "filter": "primary_topic.subfield.id:1705",
+  "entities": [
+   [
+    "1705",
+    "Computer Networks and Communications"
+   ]
+  ]
+ },
+ "space": {
+  "label": "Space & satellite navigation",
+  "filter": "primary_topic.id:T12042|T11701|T11082|T12449|T14214|T10655",
+  "entities": [
+   [
+    "T12042",
+    "Satellite Communication Systems"
+   ],
+   [
+    "T11701",
+    "Space Satellite Systems and Control"
+   ],
+   [
+    "T11082",
+    "Spacecraft Dynamics and Control"
+   ],
+   [
+    "T12449",
+    "Spacecraft Design and Technology"
+   ],
+   [
+    "T14214",
+    "Space Exploration and Technology"
+   ],
+   [
+    "T10655",
+    "GNSS positioning and interference"
+   ]
+  ]
+ },
+ "minerals": {
+  "label": "Critical minerals (mining, processing, geochemistry)",
+  "filter": "primary_topic.id:T11091|T11401|T12282|T11933|T13065|T13772|T12157|T11740",
+  "entities": [
+   [
+    "T11091",
+    "Extraction and Separation Processes"
+   ],
+   [
+    "T11401",
+    "Minerals Flotation and Separation Techniques"
+   ],
+   [
+    "T12282",
+    "Mineral Processing and Grinding"
+   ],
+   [
+    "T11933",
+    "Mining and Resource Management"
+   ],
+   [
+    "T13065",
+    "Mining Techniques and Economics"
+   ],
+   [
+    "T13772",
+    "Geomechanics and Mining Engineering"
+   ],
+   [
+    "T12157",
+    "Geochemistry and Geologic Mapping"
+   ],
+   [
+    "T11740",
+    "Geochemistry and Elemental Analysis"
+   ]
+  ]
+ },
+ "batteries": {
+  "label": "Batteries",
+  "filter": "primary_topic.id:T10018|T10281|T10663",
+  "entities": [
+   [
+    "T10018",
+    "Lithium- and Sodium-Ion Battery Electrodes"
+   ],
+   [
+    "T10281",
+    "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries"
+   ],
+   [
+    "T10663",
+    "Battery Modeling and Management"
+   ]
+  ]
+ },
+ "defence": {
+  "label": "Defence & security studies",
+  "filter": "primary_topic.id:T14086|T12825|T13369|T13120|T14423|T12888",
+  "entities": [
+   [
+    "T14086",
+    "Military and Defense Studies"
+   ],
+   [
+    "T12825",
+    "Defense, Military, and Policy Studies"
+   ],
+   [
+    "T13369",
+    "European and Russian Geopolitical Military Strategies"
+   ],
+   [
+    "T13120",
+    "Nuclear Issues and Defense"
+   ],
+   [
+    "T14423",
+    "Military Weapons and Equipment"
+   ],
+   [
+    "T12888",
+    "Military Command and Control and Network-Centric Warfare"
+   ]
+  ]
+ },
+ "energy": {
+  "label": "Energy (conventional, nuclear, renewable)",
+  "filter": "primary_topic.subfield.id:2102|2103|2104|2105",
+  "entities": [
+   [
+    "2102",
+    "Energy Engineering and Power Technology"
+   ],
+   [
+    "2103",
+    "Fuel Technology"
+   ],
+   [
+    "2104",
+    "Nuclear Energy and Engineering"
+   ],
+   [
+    "2105",
+    "Renewable Energy, Sustainability and the Environment"
+   ]
+  ]
+ },
+ "transport": {
+  "label": "Transportation",
+  "filter": "primary_topic.subfield.id:3313|2203",
+  "entities": [
+   [
+    "3313",
+    "Transportation"
+   ],
+   [
+    "2203",
+    "Automotive Engineering"
+   ]
+  ]
+ },
+ "pharma": {
+  "label": "Pharmacology & pharmaceutics",
+  "filter": "primary_topic.field.id:30",
+  "entities": [
+   [
+    "30",
+    "Pharmacology, Toxicology and Pharmaceutics"
+   ]
+  ]
+ },
+ "biotech": {
+  "label": "Biotechnology",
+  "filter": "primary_topic.subfield.id:1305",
+  "entities": [
+   [
+    "1305",
+    "Biotechnology"
+   ]
+  ]
+ },
+ "food": {
+  "label": "Food security & agri-food",
+  "filter": "primary_topic.subfield.id:1102|1106",
+  "entities": [
+   [
+    "1102",
+    "Agronomy and Crop Science"
+   ],
+   [
+    "1106",
+    "Food Science"
+   ]
+  ]
+ },
+ "fintech": {
+  "label": "Payments & fintech",
+  "filter": "primary_topic.id:T11995|T10270",
+  "entities": [
+   [
+    "T11995",
+    "FinTech, Crowdfunding, Digital Finance"
+   ],
+   [
+    "T10270",
+    "Blockchain Technology Applications and Security"
+   ]
+  ]
+ }
+}

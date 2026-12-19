@@ -1,0 +1,312 @@
+{
+ "diversifying": {
+  "intl_share_2010": 41.3,
+  "intl_share_2025": 57.3,
+  "articles_2025": 109228,
+  "intl_articles_2025": 62611,
+  "us_share_of_intl": {
+   "2010": 46.0,
+   "2020": 40.9,
+   "2025": 42.5
+  },
+  "europe_share_of_intl": {
+   "2010": 42.9,
+   "2016": 43.6,
+   "2025": 45.1
+  },
+  "europe_ahead_of_us_every_year_from": 2016,
+  "indopac_share_of_intl": {
+   "2010": 26.2,
+   "2025": 38.2
+  },
+  "eu27_share_of_all": {
+   "2010": 13.0,
+   "2025": 19.8
+  },
+  "china_share_of_all": {
+   "2010": 3.5,
+   "2025": 10.4
+  },
+  "growth_2010_to_2025_x": {
+   "AFRICA": 4.2,
+   "GULF": 5.0,
+   "ASEAN": 3.2
+  },
+  "india_share_of_all": {
+   "2010": 0.8,
+   "2023": 2.2,
+   "2024": 2.4,
+   "2025": 2.3
+  },
+  "gulf_share_of_all": {
+   "2023": 2.6,
+   "2024": 2.6,
+   "2025": 2.5
+  },
+  "fractional_2025": {
+   "US": 26.1,
+   "Europe & Central Asia": 32.6
+  }
+ },
+ "autonomy": {
+  "CA": 57.3,
+  "DE": 58.2,
+  "FR": 55.2,
+  "US": 38.7
+ },
+ "capabilities": {
+  "all": {
+   "papers": 296682,
+   "us": 41.8,
+   "china": 18.0,
+   "others": 70.3,
+   "neither": 44.1,
+   "neither_cnhk": 43.5,
+   "neither_drop_cnhk": 0.6,
+   "china_papers": 53479
+  },
+  "areas": {
+   "all": {
+    "papers": 296682,
+    "us": 41.8,
+    "china": 18.0,
+    "others": 70.3,
+    "neither": 44.1,
+    "neither_cnhk": 43.5,
+    "neither_drop_cnhk": 0.6,
+    "china_papers": 53479
+   },
+   "ai": {
+    "papers": 6627,
+    "us": 26.9,
+    "china": 38.8,
+    "others": 62.0,
+    "neither": 38.2,
+    "neither_cnhk": 37.4,
+    "neither_drop_cnhk": 0.8,
+    "china_papers": 2571
+   },
+   "quantum": {
+    "papers": 968,
+    "us": 44.5,
+    "china": 14.5,
+    "others": 68.9,
+    "neither": 44.3,
+    "neither_cnhk": 42.1,
+    "neither_drop_cnhk": 2.2,
+    "china_papers": 140
+   },
+   "semis": {
+    "papers": 223,
+    "us": 24.7,
+    "china": 20.6,
+    "others": 69.5,
+    "neither": 56.1,
+    "neither_cnhk": 56.1,
+    "neither_drop_cnhk": 0.0,
+    "china_papers": 46
+   },
+   "telecom": {
+    "papers": 2066,
+    "us": 18.3,
+    "china": 48.8,
+    "others": 62.6,
+    "neither": 37.9,
+    "neither_cnhk": 37.4,
+    "neither_drop_cnhk": 0.5,
+    "china_papers": 1009
+   },
+   "space": {
+    "papers": 441,
+    "us": 13.8,
+    "china": 65.5,
+    "others": 43.1,
+    "neither": 22.9,
+    "neither_cnhk": 22.2,
+    "neither_drop_cnhk": 0.7,
+    "china_papers": 289
+   },
+   "minerals": {
+    "papers": 876,
+    "us": 16.3,
+    "china": 33.9,
+    "others": 66.8,
+    "neither": 51.8,
+    "neither_cnhk": 51.1,
+    "neither_drop_cnhk": 0.7,
+    "china_papers": 297
+   },
+   "batteries": {
+    "papers": 1177,
+    "us": 20.7,
+    "china": 58.2,
+    "others": 45.7,
+    "neither": 28.1,
+    "neither_cnhk": 28.0,
+    "neither_drop_cnhk": 0.1,
+    "china_papers": 685
+   },
+   "defence": {
+    "papers": 50,
+    "us": 34.0,
+    "china": 2.0,
+    "others": 76.0,
+    "neither": 64.0,
+    "neither_cnhk": 64.0,
+    "neither_drop_cnhk": 0.0,
+    "china_papers": 1
+   },
+   "energy": {
+    "papers": 4725,
+    "us": 13.2,
+    "china": 45.4,
+    "others": 59.1,
+    "neither": 44.8,
+    "neither_cnhk": 44.3,
+    "neither_drop_cnhk": 0.5,
+    "china_papers": 2144
+   },
+   "transport": {
+    "papers": 1602,
+    "us": 24.9,
+    "china": 36.3,
+    "others": 61.8,
+    "neither": 42.7,
+    "neither_cnhk": 42.1,
+    "neither_drop_cnhk": 0.6,
+    "china_papers": 582
+   },
+   "pharma": {
+    "papers": 1232,
+    "us": 39.7,
+    "china": 13.7,
+    "others": 73.9,
+    "neither": 49.6,
+    "neither_cnhk": 49.3,
+    "neither_drop_cnhk": 0.3,
+    "china_papers": 169
+   },
+   "biotech": {
+    "papers": 178,
+    "us": 18.0,
+    "china": 27.5,
+    "others": 71.9,
+    "neither": 55.6,
+    "neither_cnhk": 55.6,
+    "neither_drop_cnhk": 0.0,
+    "china_papers": 49
+   },
+   "food": {
+    "papers": 1915,
+    "us": 23.3,
+    "china": 26.4,
+    "others": 70.2,
+    "neither": 53.7,
+    "neither_cnhk": 53.6,
+    "neither_drop_cnhk": 0.1,
+    "china_papers": 506
+   },
+   "fintech": {
+    "papers": 586,
+    "us": 24.2,
+    "china": 35.5,
+    "others": 69.6,
+    "neither": 44.9,
+    "neither_cnhk": 43.7,
+    "neither_drop_cnhk": 1.2,
+    "china_papers": 208
+   }
+  },
+  "others_ahead_of_both": [
+   "ai",
+   "biotech",
+   "defence",
+   "energy",
+   "fintech",
+   "food",
+   "minerals",
+   "pharma",
+   "quantum",
+   "semis",
+   "telecom",
+   "transport"
+  ],
+  "one_partner_ahead": [
+   "batteries",
+   "space"
+  ],
+  "neither_over_50": [
+   "biotech",
+   "food",
+   "minerals",
+   "semis"
+  ],
+  "top5_others": [
+   "defence",
+   "pharma",
+   "biotech",
+   "food",
+   "fintech",
+   "semis"
+  ],
+  "max_neither_drop_cnhk": [
+   2.2,
+   "quantum"
+  ],
+  "defence_papers": 50,
+  "world_china_share": {
+   "batteries": 58.5,
+   "energy": 35.9
+  },
+  "batteries_and_transport_overlap": {
+   "all": 425,
+   "intl": 261
+  }
+ },
+ "reach": {
+  "europe_share_of_intl_2025": 45.1,
+  "horizon_europe_on_ca": {
+   "2021": 33,
+   "2025": 1041
+  },
+  "horizon_europe_per_1000": {
+   "CA_2021": 0.3,
+   "CA_2025": 9.53,
+   "US_2021": 0.2,
+   "US_2025": 7.3
+  },
+  "india_share_of_all": {
+   "2010": 0.8,
+   "2023": 2.2,
+   "2024": 2.4,
+   "2025": 2.3
+  },
+  "africa_share_of_all": {
+   "2010": 1.1,
+   "2025": 4.6
+  },
+  "gac": {
+   "articles_2016_2025": 1496,
+   "min_max_2017_2025": [
+    116,
+    197
+   ],
+   "in_2025": 141,
+   "pct_oa": 85.2,
+   "pct_africa": 38.8,
+   "pct_no_canadian": 55.5,
+   "top_topics": [
+    "Global Maternal and Child Health",
+    "Child Nutrition and Water Access",
+    "Tuberculosis Research and Epidemiology"
+   ]
+  },
+  "idrc": {
+   "articles_2016_2025": 6143,
+   "mean_per_year": 614,
+   "in_2025": 606,
+   "pct_africa": 43.8
+  },
+  "gcc_articles_2016_2025": 1418
+ }
+}

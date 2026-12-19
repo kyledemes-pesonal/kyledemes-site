@@ -1,0 +1,82 @@
+{
+ "CA": {
+  "articles": 109228,
+  "intl": 62611,
+  "share": 57.3
+ },
+ "US": {
+  "articles": 611367,
+  "intl": 236382,
+  "share": 38.7
+ },
+ "CN": {
+  "articles": 1070886,
+  "intl": 201446,
+  "share": 18.8
+ },
+ "GB": {
+  "articles": 202236,
+  "intl": 131769,
+  "share": 65.2
+ },
+ "DE": {
+  "articles": 162566,
+  "intl": 94694,
+  "share": 58.2
+ },
+ "FR": {
+  "articles": 121058,
+  "intl": 66821,
+  "share": 55.2
+ },
+ "JP": {
+  "articles": 146538,
+  "intl": 41762,
+  "share": 28.5
+ },
+ "IT": {
+  "articles": 128168,
+  "intl": 65155,
+  "share": 50.8
+ },
+ "ES": {
+  "articles": 121966,
+  "intl": 58026,
+  "share": 47.6
+ },
+ "AU": {
+  "articles": 99065,
+  "intl": 62101,
+  "share": 62.7
+ },
+ "IN": {
+  "articles": 333573,
+  "intl": 61231,
+  "share": 18.4
+ },
+ "KR": {
+  "articles": 150655,
+  "intl": 36846,
+  "share": 24.5
+ },
+ "BR": {
+  "articles": 207247,
+  "intl": 36413,
+  "share": 17.6
+ },
+ "NL": {
+  "articles": 61970,
+  "intl": 40936,
+  "share": 66.1
+ },
+ "CH": {
+  "articles": 48265,
+  "intl": 35816,
+  "share": 74.2
+ },
+ "SE": {
+  "articles": 42930,
+  "intl": 29671,
+  "share": 69.1
+ }
+}

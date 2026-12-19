@@ -1,0 +1,795 @@
+{
+ "GAC": {
+  "by_year": {
+   "2022": 197,
+   "2019": 188,
+   "2021": 186,
+   "2026": 177,
+   "2020": 174,
+   "2023": 164,
+   "2018": 144,
+   "2024": 142,
+   "2025": 141,
+   "2017": 116,
+   "2016": 44,
+   "1999": 1,
+   "2005": 1,
+   "2009": 1,
+   "2014": 1,
+   "2015": 1
+  },
+  "n_2016_2025": 1496,
+  "with_ca": 665,
+  "africa": 581,
+  "latam": 226,
+  "oa": 1274,
+  "countries": [
+   [
+    "Canada",
+    665
+   ],
+   [
+    "United States",
+    470
+   ],
+   [
+    "Bangladesh",
+    224
+   ],
+   [
+    "United Kingdom",
+    161
+   ],
+   [
+    "Kenya",
+    110
+   ],
+   [
+    "Nigeria",
+    96
+   ],
+   [
+    "Brazil",
+    83
+   ],
+   [
+    "Switzerland",
+    82
+   ],
+   [
+    "Tanzania",
+    82
+   ],
+   [
+    "France",
+    80
+   ],
+   [
+    "Ethiopia",
+    78
+   ],
+   [
+    "Australia",
+    64
+   ],
+   [
+    "South Africa",
+    58
+   ],
+   [
+    "Netherlands",
+    55
+   ],
+   [
+    "Colombia",
+    51
+   ]
+  ],
+  "fields": [
+   [
+    "Medicine",
+    539
+   ],
+   [
+    "Agricultural and Biological Sciences",
+    205
+   ],
+   [
+    "Social Sciences",
+    195
+   ],
+   [
+    "Nursing",
+    147
+   ],
+   [
+    "Environmental Science",
+    107
+   ],
+   [
+    "Immunology and Microbiology",
+    52
+   ],
+   [
+    "Health Professions",
+    45
+   ],
+   [
+    "Economics, Econometrics and Finance",
+    29
+   ]
+  ],
+  "topics": [
+   [
+    "Global Maternal and Child Health",
+    161
+   ],
+   [
+    "Child Nutrition and Water Access",
+    125
+   ],
+   [
+    "Tuberculosis Research and Epidemiology",
+    69
+   ],
+   [
+    "Agricultural Innovations and Practices",
+    28
+   ],
+   [
+    "HIV/AIDS Research and Interventions",
+    26
+   ],
+   [
+    "Reproductive Health and Contraception",
+    25
+   ],
+   [
+    "Postharvest Quality and Shelf Life Management",
+    23
+   ],
+   [
+    "Vibrio bacteria research studies",
+    20
+   ],
+   [
+    "Health Policy Implementation Science",
+    18
+   ],
+   [
+    "Phytochemicals and Antioxidant Activities",
+    15
+   ],
+   [
+    "Climate change impacts on agriculture",
+    15
+   ],
+   [
+    "Global Health Workforce Issues",
+    13
+   ]
+  ]
+ },
+ "IDRC": {
+  "by_year": {
+   "2021": 718,
+   "2022": 679,
+   "2026": 669,
+   "2018": 667,
+   "2023": 637,
+   "2025": 606,
+   "2020": 599,
+   "2024": 586,
+   "2019": 585,
+   "2017": 573,
+   "2015": 515,
+   "2016": 493,
+   "2014": 469,
+   "2013": 347,
+   "2012": 287,
+   "2011": 227,
+   "2010": 206,
+   "2009": 169,
+   "2008": 124,
+   "2006": 97,
+   "2007": 94,
+   "2005": 76,
+   "2004": 70,
+   "1989": 67,
+   "2003": 66,
+   "1998": 65,
+   "1993": 62,
+   "1997": 62,
+   "1999": 62,
+   "1990": 61,
+   "2000": 61,
+   "2001": 61,
+   "1994": 60,
+   "1992": 55,
+   "1996": 54,
+   "1986": 52,
+   "2002": 47,
+   "1991": 45,
+   "1995": 44,
+   "1988": 39,
+   "1982": 35,
+   "1987": 31,
+   "1983": 27,
+   "1985": 25,
+   "1984": 24,
+   "1981": 22,
+   "1980": 18,
+   "1976": 16,
+   "1978": 15,
+   "1979": 15,
+   "1977": 10,
+   "1974": 7,
+   "1975": 5,
+   "1973": 3
+  },
+  "n_2016_2025": 6143,
+  "with_ca": 2034,
+  "africa": 2688,
+  "latam": 1181,
+  "oa": 4946,
+  "countries": [
+   [
+    "Canada",
+    2034
+   ],
+   [
+    "United States",
+    1212
+   ],
+   [
+    "South Africa",
+    767
+   ],
+   [
+    "United Kingdom",
+    757
+   ],
+   [
+    "Kenya",
+    551
+   ],
+   [
+    "Brazil",
+    353
+   ],
+   [
+    "India",
+    325
+   ],
+   [
+    "Nigeria",
+    321
+   ],
+   [
+    "Ghana",
+    306
+   ],
+   [
+    "Uganda",
+    295
+   ],
+   [
+    "Australia",
+    271
+   ],
+   [
+    "France",
+    260
+   ],
+   [
+    "Colombia",
+    213
+   ],
+   [
+    "Netherlands",
+    192
+   ],
+   [
+    "Germany",
+    184
+   ]
+  ],
+  "fields": [
+   [
+    "Medicine",
+    1640
+   ],
+   [
+    "Social Sciences",
+    1190
+   ],
+   [
+    "Agricultural and Biological Sciences",
+    824
+   ],
+   [
+    "Environmental Science",
+    809
+   ],
+   [
+    "Economics, Econometrics and Finance",
+    247
+   ],
+   [
+    "Immunology and Microbiology",
+    178
+   ],
+   [
+    "Health Professions",
+    164
+   ],
+   [
+    "Nursing",
+    161
+   ]
+  ],
+  "topics": [
+   [
+    "Climate change impacts on agriculture",
+    150
+   ],
+   [
+    "Global Maternal and Child Health",
+    141
+   ],
+   [
+    "Global Public Health Policies and Epidemiology",
+    122
+   ],
+   [
+    "Sustainability and Climate Change Governance",
+    97
+   ],
+   [
+    "Smoking Behavior and Cessation",
+    92
+   ],
+   [
+    "Malaria Research and Control",
+    88
+   ],
+   [
+    "Agricultural Innovations and Practices",
+    85
+   ],
+   [
+    "Adolescent Sexual and Reproductive Health",
+    81
+   ],
+   [
+    "Consumer Attitudes and Food Labeling",
+    77
+   ],
+   [
+    "Child Nutrition and Water Access",
+    75
+   ],
+   [
+    "Healthcare Systems and Reforms",
+    72
+   ],
+   [
+    "Disaster Management and Resilience",
+    70
+   ]
+  ]
+ },
+ "GCC": {
+  "by_year": {
+   "2016": 175,
+   "2017": 175,
+   "2019": 161,
+   "2021": 161,
+   "2018": 155,
+   "2020": 137,
+   "2023": 127,
+   "2024": 124,
+   "2015": 118,
+   "2022": 112,
+   "2026": 97,
+   "2025": 91,
+   "2014": 82,
+   "2013": 28,
+   "2012": 8,
+   "2005": 1,
+   "2010": 1
+  },
+  "n_2016_2025": 1418,
+  "with_ca": 512,
+  "africa": 596,
+  "latam": 200,
+  "oa": 1192,
+  "countries": [
+   [
+    "United States",
+    637
+   ],
+   [
+    "Canada",
+    512
+   ],
+   [
+    "United Kingdom",
+    334
+   ],
+   [
+    "Uganda",
+    137
+   ],
+   [
+    "South Africa",
+    126
+   ],
+   [
+    "Australia",
+    125
+   ],
+   [
+    "Kenya",
+    117
+   ],
+   [
+    "India",
+    98
+   ],
+   [
+    "Switzerland",
+    97
+   ],
+   [
+    "Peru",
+    92
+   ],
+   [
+    "Tanzania",
+    77
+   ],
+   [
+    "Pakistan",
+    74
+   ],
+   [
+    "Netherlands",
+    69
+   ],
+   [
+    "Bangladesh",
+    63
+   ],
+   [
+    "Sweden",
+    51
+   ]
+  ],
+  "fields": [
+   [
+    "Medicine",
+    693
+   ],
+   [
+    "Nursing",
+    128
+   ],
+   [
+    "Health Professions",
+    108
+   ],
+   [
+    "Social Sciences",
+    103
+   ],
+   [
+    "Psychology",
+    96
+   ],
+   [
+    "Engineering",
+    44
+   ],
+   [
+    "Agricultural and Biological Sciences",
+    42
+   ],
+   [
+    "Environmental Science",
+    35
+   ]
+  ],
+  "topics": [
+   [
+    "Child Nutrition and Water Access",
+    116
+   ],
+   [
+    "Mental Health Treatment and Access",
+    78
+   ],
+   [
+    "Global Maternal and Child Health",
+    65
+   ],
+   [
+    "Mobile Health and mHealth Applications",
+    55
+   ],
+   [
+    "Malaria Research and Control",
+    45
+   ],
+   [
+    "HIV/AIDS Research and Interventions",
+    36
+   ],
+   [
+    "Health Policy Implementation Science",
+    36
+   ],
+   [
+    "Reproductive Health and Contraception",
+    31
+   ],
+   [
+    "Infant Development and Preterm Care",
+    29
+   ],
+   [
+    "Maternal Mental Health During Pregnancy and Postpartum",
+    26
+   ],
+   [
+    "Tuberculosis Research and Epidemiology",
+    18
+   ],
+   [
+    "Biosensors and Analytical Detection",
+    18
+   ]
+  ]
+ },
+ "CIDA": {
+  "by_year": {
+   "2014": 27,
+   "2021": 21,
+   "2012": 20,
+   "2013": 20,
+   "2011": 16,
+   "2006": 15,
+   "2010": 15,
+   "2015": 15,
+   "2017": 14,
+   "2019": 13,
+   "2016": 12,
+   "2020": 11,
+   "2018": 10,
+   "2009": 9,
+   "2007": 8,
+   "2022": 7,
+   "1992": 6,
+   "1998": 6,
+   "2000": 6,
+   "2001": 6,
+   "2003": 6,
+   "2005": 6,
+   "2008": 6,
+   "2023": 6,
+   "2002": 5,
+   "1987": 4,
+   "1995": 4,
+   "2004": 4,
+   "2024": 4,
+   "1975": 3,
+   "1976": 3,
+   "1993": 3,
+   "1997": 3,
+   "1973": 2,
+   "1983": 2,
+   "1985": 2,
+   "1988": 2,
+   "1991": 2,
+   "1994": 2,
+   "1996": 2,
+   "1999": 2,
+   "2026": 2,
+   "1970": 1,
+   "1971": 1,
+   "1974": 1,
+   "1977": 1,
+   "1986": 1,
+   "1989": 1,
+   "2025": 1
+  },
+  "n_2016_2025": 99,
+  "with_ca": 25,
+  "africa": 40,
+  "latam": 15,
+  "oa": 68,
+  "countries": [
+   [
+    "United States",
+    32
+   ],
+   [
+    "Canada",
+    25
+   ],
+   [
+    "United Kingdom",
+    13
+   ],
+   [
+    "Ghana",
+    8
+   ],
+   [
+    "Kenya",
+    8
+   ],
+   [
+    "South Africa",
+    8
+   ],
+   [
+    "India",
+    5
+   ],
+   [
+    "Nigeria",
+    5
+   ],
+   [
+    "Brazil",
+    4
+   ],
+   [
+    "France",
+    4
+   ],
+   [
+    "Italy",
+    4
+   ],
+   [
+    "Bangladesh",
+    3
+   ],
+   [
+    "Mexico",
+    3
+   ],
+   [
+    "Netherlands",
+    3
+   ],
+   [
+    "Australia",
+    2
+   ]
+  ],
+  "fields": [
+   [
+    "Medicine",
+    22
+   ],
+   [
+    "Agricultural and Biological Sciences",
+    17
+   ],
+   [
+    "Environmental Science",
+    14
+   ],
+   [
+    "Social Sciences",
+    14
+   ],
+   [
+    "Nursing",
+    8
+   ],
+   [
+    "Economics, Econometrics and Finance",
+    3
+   ],
+   [
+    "Earth and Planetary Sciences",
+    2
+   ],
+   [
+    "Biochemistry, Genetics and Molecular Biology",
+    1
+   ]
+  ],
+  "topics": [
+   [
+    "Child Nutrition and Water Access",
+    7
+   ],
+   [
+    "HIV/AIDS Research and Interventions",
+    5
+   ],
+   [
+    "Agricultural Innovations and Practices",
+    5
+   ],
+   [
+    "Tuberculosis Research and Epidemiology",
+    4
+   ],
+   [
+    "Hydrology and Watershed Management Studies",
+    3
+   ],
+   [
+    "HIV, Drug Use, Sexual Risk",
+    3
+   ],
+   [
+    "Food Drying and Modeling",
+    2
+   ],
+   [
+    "Sex work and related issues",
+    2
+   ],
+   [
+    "Poverty, Education, and Child Welfare",
+    2
+   ],
+   [
+    "Economics of Agriculture and Food Markets",
+    2
+   ],
+   [
+    "African Botany and Ecology Studies",
+    2
+   ],
+   [
+    "African Studies and Ethnography",
+    2
+   ]
+  ]
+ },
+ "horizon_europe_on_ca": {
+  "2019": {
+   "horizon_europe": 9,
+   "eu_any_EC": 1589,
+   "ca": 96847
+  },
+  "2020": {
+   "horizon_europe": 12,
+   "eu_any_EC": 1907,
+   "ca": 106161
+  },
+  "2021": {
+   "horizon_europe": 33,
+   "eu_any_EC": 2164,
+   "ca": 109278
+  },
+  "2022": {
+   "horizon_europe": 112,
+   "eu_any_EC": 2138,
+   "ca": 103042
+  },
+  "2023": {
+   "horizon_europe": 316,
+   "eu_any_EC": 2331,
+   "ca": 101378
+  },
+  "2024": {
+   "horizon_europe": 621,
+   "eu_any_EC": 2428,
+   "ca": 102848
+  },
+  "2025": {
+   "horizon_europe": 1041,
+   "eu_any_EC": 2782,
+   "ca": 109228
+  }
+ }
+}

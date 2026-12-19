@@ -1,0 +1,16 @@
+{
+ "world_batteries": {
+  "articles": 96040,
+  "with_cn": 56195,
+  "pct_cn": 58.5
+ },
+ "world_energy": {
+  "articles": 401770,
+  "with_cn": 144381,
+  "pct_cn": 35.9
+ },
+ "ca_batteries_and_transport": {
+  "all": 425,
+  "intl": 261
+ }
+}
