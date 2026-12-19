@@ -1,0 +1,53 @@
+{
+ "journals_added": 33,
+ "names": {
+  "S71588376": "Canadian Public Administration",
+  "S4210229212": "Canadian Review of Sociology/Revue canadienne de sociologie",
+  "S4210205933": "Canadian Journal of Pain",
+  "S86954274": "International Journal: Canada's Journal of Global Policy Analysis",
+  "S2754793730": "Canadian Association of Radiologists Journal",
+  "S195680251": "Canadian Journal of Political Science",
+  "S4210230908": "Canadian Journal on Aging / La Revue canadienne du vieillissement",
+  "S179966576": "Canadian Journal of School Psychology",
+  "S2764509245": "Canadian Journal of Kidney Health and Disease",
+  "S163089634": "Canadian Journal of Law and Society / Revue Canadienne Droit et Société",
+  "S99068972": "Canadian Journal of Emergency Medicine",
+  "S2764647375": "Canadian Journal of Law & Jurisprudence",
+  "S201291533": "The Canadian Journal of Linguistics / La revue canadienne de linguistique",
+  "S4210190764": "Journal of the Canadian Association of Gastroenterology",
+  "S4210186964": "Canadian Journal of Anesthesia/Journal canadien d'anesthésie",
+  "S41191225": "Canadian Journal of Philosophy",
+  "S197406704": "The Canadian Entomologist",
+  "S131268793": "Canadian Journal of Mathematics"
+ },
+ "by_field": {
+  "SSH": {
+   "total_cad": 26517093,
+   "ca_based_cad": 1086259,
+   "ca_based_pct": 4.1,
+   "listed_elsewhere_cad": 769057,
+   "with_them_pct": 7.0
+  },
+  "STEM": {
+   "total_cad": 77321777,
+   "ca_based_cad": 1759289,
+   "ca_based_pct": 2.28,
+   "listed_elsewhere_cad": 218683,
+   "with_them_pct": 2.56
+  },
+  "Health": {
+   "total_cad": 50602284,
+   "ca_based_cad": 2797937,
+   "ca_based_pct": 5.53,
+   "listed_elsewhere_cad": 825509,
+   "with_them_pct": 7.16
+  },
+  "All": {
+   "total_cad": 154464297,
+   "ca_based_cad": 5643485,
+   "ca_based_pct": 3.65,
+   "listed_elsewhere_cad": 1813250,
+   "with_them_pct": 4.83
+  }
+ }
+}

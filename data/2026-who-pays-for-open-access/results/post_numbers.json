@@ -1,0 +1,299 @@
+{
+ "all": {
+  "works_2024": 116750,
+  "canadian_corresponding": 70960,
+  "apc_population_gold_hybrid": 39130,
+  "field_share_of_canadian_authored_pct": {
+   "SSH": 22.5,
+   "STEM": 46.2,
+   "Health": 31.1
+  },
+  "canadian_based_share_pct": {
+   "SSH": 16.9,
+   "STEM": 3.1,
+   "Health": 7.7
+  },
+  "outside_canadian_based_pct": {
+   "SSH": 83.1,
+   "STEM": 96.9,
+   "Health": 92.3
+  },
+  "apc": {
+   "gold_hybrid_articles": 39130,
+   "apc_cad_m": 154.46,
+   "hybrid_share_pct": 54.2,
+   "hybrid_no_list_price_pct": 16.3,
+   "in_canadian_based_journals_cad_m": 5.64,
+   "in_canadian_based_journals_pct": 3.7
+  },
+  "destination": {
+   "total_cad_m": 154.46,
+   "pct_by_country": {
+    "US": 30.6,
+    "NL": 29.2,
+    "CH": 13.8,
+    "DE": 12.8,
+    "GB": 11.5,
+    "CA": 1.5
+   },
+   "canada_cad_m": 2.28,
+   "canada_pct": 1.48,
+   "europe_pct": 67.5,
+   "canadian_publishers_cad_m": {
+    "Canadian Science Publishing": 1.1,
+    "JMIR Publications": 0.83,
+    "Canadian Medical Association": 0.12
+   },
+   "top_publishers_cad_m": {
+    "Elsevier BV (NL)": 44.32,
+    "Wiley (US)": 27.4,
+    "Springer Nature (DE)": 19.19,
+    "Multidisciplinary Digital Publishing Institute (CH)": 15.49,
+    "SAGE Publishing (US)": 10.31,
+    "University of Oxford (GB)": 7.41
+   }
+  },
+  "canadian_based_journals_international_publisher_cad_m": 3.59,
+  "canadian_based_journals_cad_m": 5.64,
+  "with_society_journals_listed_elsewhere_pct": 4.83,
+  "price_adjustments_cc": {
+   "CAD list price used": [
+    210,
+    375600.0
+   ],
+   "CMAJ: not a research paper, or a French translation": [
+    251,
+    0.0
+   ],
+   "CSP hybrid priced at CSP 2026 APC": [
+    309,
+    928700.0
+   ]
+  },
+  "max_field_canadian_publisher_pct": 1.73
+ },
+ "ssh": {
+  "sshrc_journals": 177,
+  "sshrc_per_year_cad_m": 7.6,
+  "sshrc_health_adjacent": 9,
+  "sshrc_health_adjacent_per_year_cad_m": 0.4,
+  "chart1": {
+   "articles": 4449,
+   "rows": {
+    "Universities, societies and other Canadian hosts": 2057,
+    "Érudit (DOI 10.7202)": 1141,
+    "Large international publishers": 410,
+    "Other or no publisher recorded": 312,
+    "University of Toronto Press": 265,
+    "JMIR Publications (Toronto, commercial OA)": 78,
+    "Canadian Science Publishing": 62,
+    "CMA (CMAJ group)": 62,
+    "Federal government": 62
+   },
+   "canadian_publishers_pct": 83.8,
+   "pct": {
+    "Érudit (DOI 10.7202)": 25.6,
+    "Canadian Science Publishing": 1.4,
+    "CMA (CMAJ group)": 1.4,
+    "University of Toronto Press": 6.0,
+    "Federal government": 1.4,
+    "JMIR Publications (Toronto, commercial OA)": 1.8,
+    "Large international publishers": 9.2,
+    "Canada-registered hosts with mostly foreign authors": 1.1,
+    "No publisher recorded in OpenAlex": 5.9,
+    "Universities, societies and other Canadian hosts": 46.2
+   }
+  },
+  "universities_societies_erudit_pct": 71.9,
+  "universities_societies_on_ojs_pct": 83.5,
+  "journals_25pct_canadian": 230,
+  "of_them_oa_journals_with_apc": 0,
+  "of_them_with_hybrid_articles": 36,
+  "hybrid_with_international_publishers": 13,
+  "international_publishers": {
+   "Taylor & Francis": 5,
+   "Wiley": 5,
+   "Springer Science+Business Media": 1,
+   "SAGE Publishing": 1,
+   "Cambridge University Press": 1
+  },
+  "apc": {
+   "gold_hybrid_articles": 7572,
+   "apc_cad_m": 26.52,
+   "hybrid_share_pct": 68.3,
+   "hybrid_no_list_price_pct": 21.5,
+   "in_canadian_based_journals_cad_m": 1.09,
+   "in_canadian_based_journals_pct": 4.1
+  },
+  "destination": {
+   "total_cad_m": 26.52,
+   "pct_by_country": {
+    "US": 41.2,
+    "NL": 23.3,
+    "GB": 14.0,
+    "CH": 10.4,
+    "DE": 9.2,
+    "CA": 1.4
+   },
+   "canada_cad_m": 0.37,
+   "canada_pct": 1.41,
+   "europe_pct": 57.0,
+   "canadian_publishers_cad_m": {
+    "JMIR Publications": 0.24,
+    "Canadian Science Publishing": 0.09,
+    "Canadian Medical Association": 0.04
+   },
+   "top_publishers_cad_m": {
+    "Elsevier BV (NL)": 6.11,
+    "SAGE Publishing (US)": 4.94,
+    "Wiley (US)": 4.92,
+    "Springer Nature (DE)": 2.36,
+    "University of Cambridge (GB)": 1.88,
+    "Multidisciplinary Digital Publishing Institute (CH)": 1.57
+   }
+  }
+ },
+ "stem": {
+  "chart2": {
+   "articles": 1658,
+   "rows": {
+    "Canadian Science Publishing": 703,
+    "Large international publishers": 336,
+    "Universities, societies and other Canadian hosts": 314,
+    "Other or no publisher recorded": 184,
+    "JMIR Publications (Toronto, commercial OA)": 33,
+    "Érudit (DOI 10.7202)": 31,
+    "CMA (CMAJ group)": 25,
+    "Federal government": 21,
+    "University of Toronto Press": 11
+   },
+   "canadian_publishers_pct": 68.6,
+   "pct": {
+    "Érudit (DOI 10.7202)": 1.9,
+    "Canadian Science Publishing": 42.4,
+    "CMA (CMAJ group)": 1.5,
+    "University of Toronto Press": 0.7,
+    "Federal government": 1.3,
+    "JMIR Publications (Toronto, commercial OA)": 2.0,
+    "Large international publishers": 20.3,
+    "Canada-registered hosts with mostly foreign authors": 3.9,
+    "No publisher recorded in OpenAlex": 7.2,
+    "Universities, societies and other Canadian hosts": 18.9
+   }
+  },
+  "apc": {
+   "gold_hybrid_articles": 18626,
+   "apc_cad_m": 77.32,
+   "hybrid_share_pct": 53.4,
+   "hybrid_no_list_price_pct": 13.0,
+   "in_canadian_based_journals_cad_m": 1.76,
+   "in_canadian_based_journals_pct": 2.3
+  },
+  "destination": {
+   "total_cad_m": 77.32,
+   "pct_by_country": {
+    "NL": 32.1,
+    "US": 27.3,
+    "CH": 15.6,
+    "DE": 12.3,
+    "GB": 10.9,
+    "CA": 1.3
+   },
+   "canada_cad_m": 1.03,
+   "canada_pct": 1.33,
+   "europe_pct": 71.0,
+   "canadian_publishers_cad_m": {
+    "Canadian Science Publishing": 0.87
+   },
+   "top_publishers_cad_m": {
+    "Elsevier BV (NL)": 24.75,
+    "Wiley (US)": 13.85,
+    "Multidisciplinary Digital Publishing Institute (CH)": 9.58,
+    "Springer Nature (DE)": 9.15,
+    "University of Oxford (GB)": 3.43,
+    "Frontiers Media (CH)": 2.43
+   }
+  }
+ },
+ "health": {
+  "chart3": {
+   "articles": 2794,
+   "rows": {
+    "Large international publishers": 889,
+    "Universities, societies and other Canadian hosts": 787,
+    "CMA (CMAJ group)": 257,
+    "JMIR Publications (Toronto, commercial OA)": 208,
+    "Other or no publisher recorded": 199,
+    "University of Toronto Press": 129,
+    "Canadian Science Publishing": 115,
+    "Federal government": 106,
+    "Érudit (DOI 10.7202)": 104
+   },
+   "canadian_publishers_pct": 61.1,
+   "pct": {
+    "Érudit (DOI 10.7202)": 3.7,
+    "Canadian Science Publishing": 4.1,
+    "CMA (CMAJ group)": 9.2,
+    "University of Toronto Press": 4.6,
+    "Federal government": 3.8,
+    "JMIR Publications (Toronto, commercial OA)": 7.4,
+    "Large international publishers": 31.8,
+    "Canada-registered hosts with mostly foreign authors": 1.5,
+    "No publisher recorded in OpenAlex": 5.7,
+    "Universities, societies and other Canadian hosts": 28.2
+   }
+  },
+  "apc": {
+   "gold_hybrid_articles": 12921,
+   "apc_cad_m": 50.6,
+   "hybrid_share_pct": 47.9,
+   "hybrid_no_list_price_pct": 17.0,
+   "in_canadian_based_journals_cad_m": 2.8,
+   "in_canadian_based_journals_pct": 5.5
+  },
+  "destination": {
+   "total_cad_m": 50.6,
+   "pct_by_country": {
+    "US": 30.1,
+    "NL": 27.9,
+    "DE": 15.3,
+    "CH": 13.0,
+    "GB": 11.1,
+    "CA": 1.7
+   },
+   "canada_cad_m": 0.88,
+   "canada_pct": 1.73,
+   "europe_pct": 67.5,
+   "canadian_publishers_cad_m": {
+    "JMIR Publications": 0.59,
+    "Canadian Science Publishing": 0.15,
+    "Canadian Medical Association": 0.08
+   },
+   "top_publishers_cad_m": {
+    "Elsevier BV (NL)": 13.45,
+    "Wiley (US)": 8.63,
+    "Springer Nature (DE)": 7.68,
+    "Multidisciplinary Digital Publishing Institute (CH)": 4.33,
+    "SAGE Publishing (US)": 4.1,
+    "University of Oxford (GB)": 2.7
+   }
+  }
+ },
+ "csp_options": {
+  "csp_articles_2025": 2096,
+  "journals": 22,
+  "cost_per_article": 3600,
+  "all_22_cost_cad_m": 7.55,
+  "three_oa_journals_diamond_cad_m": 0.78,
+  "tri_agency_apcs_cad_m": 0.85,
+  "tri_agency_paid_articles": 281,
+  "sshrc_sized_grant_cad_m": 1.14,
+  "sshrc_sized_grant_share_of_cost_pct": 15.2,
+  "mostly_canadian_journals": 13,
+  "mostly_canadian_cost_cad_m": 4.72,
+  "mostly_canadian_under_55pct": {
+   "Canadian Journal of Civil Engineering": 50.7,
+   "Canadian Journal of Fisheries and Aquatic Sciences": 51.3
+  }
+ }
+}

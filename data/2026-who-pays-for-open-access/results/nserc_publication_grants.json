@@ -1,0 +1,46 @@
+{
+ "FY1991": {
+  "awards_in_file": 18458,
+  "programs": {
+   "Scientific Publication Grants (H)": {
+    "n": 24,
+    "amount_cad": 246313
+   }
+  }
+ },
+ "FY1992": {
+  "awards_in_file": 19154,
+  "programs": {
+   "Scientific Publication Grants (H)": {
+    "n": 24,
+    "amount_cad": 226040
+   }
+  }
+ },
+ "FY1993": {
+  "awards_in_file": 17993,
+  "programs": {
+   "Scientific Publication Grants (H)": {
+    "n": 17,
+    "amount_cad": 137180
+   }
+  }
+ },
+ "FY1994": {
+  "awards_in_file": 17400,
+  "programs": {
+   "Scientific Publication Grants (H)": {
+    "n": 25,
+    "amount_cad": 235996
+   }
+  }
+ },
+ "FY1995": {
+  "awards_in_file": 15862,
+  "programs": {}
+ },
+ "FY1996": {
+  "awards_in_file": 14295,
+  "programs": {}
+ }
+}

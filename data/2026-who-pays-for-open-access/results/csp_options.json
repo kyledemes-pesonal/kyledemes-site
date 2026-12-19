@@ -1,0 +1,151 @@
+{
+ "pulled_by": "csp_options.py",
+ "check_url": "https://api.openalex.org/works?filter=primary_location.source.id:S4210213787|S57183551|S9189650|S146329739|S4210197217|S115310785|S159551863|S182870142|S173941543|S82722058|S118554560|S4305354|S170991295|S105963835|S34720450|S79420083|S204002359|S173335977|S3690700|S54036783|S10380613|S4220651326,publication_year:2025,type:article|review|letter,is_paratext:false",
+ "n": 2096,
+ "n_journals": 22,
+ "cost_per_article": 3600,
+ "tri": 517,
+ "covered": 738,
+ "n_paid_tri": 281,
+ "paid_tri_cad": 849150,
+ "covered_paid_list_apc_cad": 1267450,
+ "journals_without_apc": [],
+ "oa3": {
+  "FACETS": 113,
+  "Arctic Science": 78,
+  "Drone Systems and Applications": 26
+ },
+ "oa3_n": 217,
+ "oa3_cost": 781200,
+ "mostly_ca_journals": [
+  "Applied Physiology, Nutrition, and Metabolism",
+  "Arctic Science",
+  "Botany",
+  "Canadian Journal of Animal Science",
+  "Canadian Journal of Chemistry",
+  "Canadian Journal of Civil Engineering",
+  "Canadian Journal of Earth Sciences",
+  "Canadian Journal of Fisheries and Aquatic Sciences",
+  "Canadian Journal of Microbiology",
+  "Canadian Journal of Plant Science",
+  "Canadian Journal of Soil Science",
+  "Canadian Journal of Zoology",
+  "FACETS"
+ ],
+ "mostly_ca_n": 1312,
+ "mostly_ca_cost": 4723200,
+ "all_cost": 7545600,
+ "sshrc_style_grant": 1144000,
+ "by_journal": {
+  "Canadian Geotechnical Journal": {
+   "n": 271,
+   "ca": 31,
+   "ca_pct": 11.4
+  },
+  "Canadian Journal of Fisheries and Aquatic Sciences": {
+   "n": 199,
+   "ca": 102,
+   "ca_pct": 51.3
+  },
+  "Canadian Journal of Civil Engineering": {
+   "n": 138,
+   "ca": 70,
+   "ca_pct": 50.7
+  },
+  "Applied Physiology, Nutrition, and Metabolism": {
+   "n": 136,
+   "ca": 80,
+   "ca_pct": 58.8
+  },
+  "Canadian Journal of Forest Research": {
+   "n": 135,
+   "ca": 50,
+   "ca_pct": 37.0
+  },
+  "Canadian Journal of Chemistry": {
+   "n": 127,
+   "ca": 90,
+   "ca_pct": 70.9
+  },
+  "Canadian Journal of Zoology": {
+   "n": 122,
+   "ca": 71,
+   "ca_pct": 58.2
+  },
+  "FACETS": {
+   "n": 113,
+   "ca": 102,
+   "ca_pct": 90.3
+  },
+  "Canadian Journal of Plant Science": {
+   "n": 102,
+   "ca": 93,
+   "ca_pct": 91.2
+  },
+  "Canadian Journal of Physics": {
+   "n": 83,
+   "ca": 19,
+   "ca_pct": 22.9
+  },
+  "Arctic Science": {
+   "n": 78,
+   "ca": 57,
+   "ca_pct": 73.1
+  },
+  "Canadian Journal of Microbiology": {
+   "n": 78,
+   "ca": 49,
+   "ca_pct": 62.8
+  },
+  "Canadian Journal of Animal Science": {
+   "n": 71,
+   "ca": 47,
+   "ca_pct": 66.2
+  },
+  "Canadian Journal of Earth Sciences": {
+   "n": 61,
+   "ca": 48,
+   "ca_pct": 78.7
+  },
+  "Environmental Reviews": {
+   "n": 59,
+   "ca": 22,
+   "ca_pct": 37.3
+  },
+  "Biochemistry and Cell Biology": {
+   "n": 57,
+   "ca": 24,
+   "ca_pct": 42.1
+  },
+  "Genome": {
+   "n": 57,
+   "ca": 18,
+   "ca_pct": 31.6
+  },
+  "Canadian Journal of Physiology and Pharmacology": {
+   "n": 52,
+   "ca": 23,
+   "ca_pct": 44.2
+  },
+  "Botany": {
+   "n": 51,
+   "ca": 33,
+   "ca_pct": 64.7
+  },
+  "Transactions of the Canadian Society for Mechanical Engineering": {
+   "n": 44,
+   "ca": 8,
+   "ca_pct": 18.2
+  },
+  "Canadian Journal of Soil Science": {
+   "n": 36,
+   "ca": 22,
+   "ca_pct": 61.1
+  },
+  "Drone Systems and Applications": {
+   "n": 26,
+   "ca": 5,
+   "ca_pct": 19.2
+  }
+ }
+}

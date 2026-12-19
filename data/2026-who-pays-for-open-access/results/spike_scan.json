@@ -1,0 +1,223 @@
+[
+ {
+  "src": "S7407053022",
+  "name": "Natual Products Magnetic Resonance Database",
+  "n2024": 4471,
+  "n2025": 0,
+  "ca_authored_2024": 0,
+  "by_year_2019_2025": {
+   "2024": 4471
+  },
+  "url": "https://api.openalex.org/works?filter=primary_location.source.id:S7407053022,type:article|review&group_by=publication_year"
+ },
+ {
+  "src": "S2764616245",
+  "name": "Uncertain Supply Chain Management",
+  "n2024": 245,
+  "n2025": 61,
+  "ca_authored_2024": 2,
+  "by_year_2019_2025": {
+   "2024": 245,
+   "2023": 189,
+   "2022": 150,
+   "2021": 106,
+   "2020": 79,
+   "2025": 61,
+   "2019": 57
+  },
+  "url": "https://api.openalex.org/works?filter=primary_location.source.id:S2764616245,type:article|review&group_by=publication_year"
+ },
+ {
+  "src": "S4390296837",
+  "name": "Canadian Journal of Midwifery Research and Practice",
+  "n2024": 158,
+  "n2025": 3,
+  "ca_authored_2024": 9,
+  "by_year_2019_2025": {
+   "2024": 158,
+   "2023": 14,
+   "2025": 3
+  },
+  "url": "https://api.openalex.org/works?filter=primary_location.source.id:S4390296837,type:article|review&group_by=publication_year"
+ },
+ {
+  "src": "S4210205895",
+  "name": "Revue d intelligence artificielle",
+  "n2024": 142,
+  "n2025": 3,
+  "ca_authored_2024": 0,
+  "by_year_2019_2025": {
+   "2023": 180,
+   "2024": 142,
+   "2022": 119,
+   "2020": 89,
+   "2019": 64,
+   "2021": 62,
+   "2025": 3
+  },
+  "url": "https://api.openalex.org/works?filter=primary_location.source.id:S4210205895,type:article|review&group_by=publication_year"
+ },
+ {
+  "src": "S4210229634",
+  "name": "Journal of Survey in Fisheries Sciences",
+  "n2024": 127,
+  "n2025": 33,
+  "ca_authored_2024": 0,
+  "by_year_2019_2025": {
+   "2023": 1674,
+   "2022": 382,
+   "2024": 127,
+   "2021": 76,
+   "2020": 39,
+   "2025": 33,
+   "2019": 31
+  },
+  "url": "https://api.openalex.org/works?filter=primary_location.source.id:S4210229634,type:article|review&group_by=publication_year"
+ },
+ {
+  "src": "S111371982",
+  "name": "Control and Intelligent Systems",
+  "n2024": 90,
+  "n2025": 12,
+  "ca_authored_2024": 0,
+  "by_year_2019_2025": {
+   "2024": 90,
+   "2019": 39,
+   "2022": 34,
+   "2023": 33,
+   "2020": 32,
+   "2021": 25,
+   "2025": 12
+  },
+  "url": "https://api.openalex.org/works?filter=primary_location.source.id:S111371982,type:article|review&group_by=publication_year"
+ },
+ {
+  "src": "S4210211338",
+  "name": "Lex Electronica",
+  "n2024": 78,
+  "n2025": 3,
+  "ca_authored_2024": 44,
+  "by_year_2019_2025": {
+   "2024": 78,
+   "2020": 68,
+   "2023": 18,
+   "2021": 16,
+   "2019": 3,
+   "2025": 3
+  },
+  "url": "https://api.openalex.org/works?filter=primary_location.source.id:S4210211338,type:article|review&group_by=publication_year"
+ },
+ {
+  "src": "S7407064434",
+  "name": "StFX Scholar",
+  "n2024": 63,
+  "n2025": 3,
+  "ca_authored_2024": 4,
+  "by_year_2019_2025": {
+   "2024": 63,
+   "2019": 4,
+   "2020": 4,
+   "2021": 3,
+   "2023": 3,
+   "2025": 3,
+   "2022": 2
+  },
+  "url": "https://api.openalex.org/works?filter=primary_location.source.id:S7407064434,type:article|review&group_by=publication_year"
+ },
+ {
+  "src": "S4210234353",
+  "name": "The Canadian Journal for the Scholarship of Teaching and Learning",
+  "n2024": 58,
+  "n2025": 9,
+  "ca_authored_2024": 57,
+  "by_year_2019_2025": {
+   "2024": 58,
+   "2020": 34,
+   "2023": 34,
+   "2019": 29,
+   "2022": 14,
+   "2021": 11,
+   "2025": 9
+  },
+  "url": "https://api.openalex.org/works?filter=primary_location.source.id:S4210234353,type:article|review&group_by=publication_year"
+ },
+ {
+  "src": "S118067106",
+  "name": "Canadian Military Journal",
+  "n2024": 53,
+  "n2025": 12,
+  "ca_authored_2024": 11,
+  "by_year_2019_2025": {
+   "2024": 53,
+   "2023": 18,
+   "2025": 12
+  },
+  "url": "https://api.openalex.org/works?filter=primary_location.source.id:S118067106,type:article|review&group_by=publication_year"
+ },
+ {
+  "src": "S4210174818",
+  "name": "Borders in Globalization Review",
+  "n2024": 53,
+  "n2025": 15,
+  "ca_authored_2024": 7,
+  "by_year_2019_2025": {
+   "2024": 53,
+   "2020": 47,
+   "2021": 31,
+   "2022": 29,
+   "2023": 18,
+   "2019": 17,
+   "2025": 15
+  },
+  "url": "https://api.openalex.org/works?filter=primary_location.source.id:S4210174818,type:article|review&group_by=publication_year"
+ },
+ {
+  "src": "S4306400902",
+  "name": "uO Research (University of Ottawa)",
+  "n2024": 48,
+  "n2025": 7,
+  "ca_authored_2024": 12,
+  "by_year_2019_2025": {
+   "2020": 115,
+   "2019": 113,
+   "2024": 48,
+   "2021": 36,
+   "2023": 10,
+   "2025": 7,
+   "2022": 3
+  },
+  "url": "https://api.openalex.org/works?filter=primary_location.source.id:S4306400902,type:article|review&group_by=publication_year"
+ },
+ {
+  "src": "S1031945455",
+  "name": "Studies in Canadian Literature",
+  "n2024": 43,
+  "n2025": 11,
+  "ca_authored_2024": 32,
+  "by_year_2019_2025": {
+   "2019": 60,
+   "2024": 43,
+   "2022": 40,
+   "2023": 29,
+   "2021": 23,
+   "2020": 18,
+   "2025": 11
+  },
+  "url": "https://api.openalex.org/works?filter=primary_location.source.id:S1031945455,type:article|review&group_by=publication_year"
+ },
+ {
+  "src": "S4210172853",
+  "name": "Animal Molecular Breeding",
+  "n2024": 40,
+  "n2025": 8,
+  "ca_authored_2024": 1,
+  "by_year_2019_2025": {
+   "2024": 40,
+   "2025": 8,
+   "2021": 2,
+   "2023": 2,
+   "2020": 1
+  },
+  "url": "https://api.openalex.org/works?filter=primary_location.source.id:S4210172853,type:article|review&group_by=publication_year"
+ }
+]

@@ -1,0 +1,6102 @@
+{
+ "run_at": "2026-12-18T20:10:29",
+ "checks": {
+  "Q1_2024_total": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024",
+   "count": 116750,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024"
+  },
+  "Q1_2024_by_domain": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024",
+   "group_by": "primary_topic.domain.id",
+   "groups": [
+    [
+     "3",
+     "Physical Sciences",
+     38687
+    ],
+    [
+     "4",
+     "Health Sciences",
+     36363
+    ],
+    [
+     "2",
+     "Social Sciences",
+     26279
+    ],
+    [
+     "1",
+     "Life Sciences",
+     15239
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024&group_by=primary_topic.domain.id",
+   "meta_count": 116750,
+   "groups_count": 4
+  },
+  "Q1_2024_no_domain": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:null",
+   "count": 182,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:null"
+  },
+  "Q1_2024_with_corresponding_flag": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,authorships.is_corresponding:true",
+   "count": 102741,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,authorships.is_corresponding:true"
+  },
+  "Q2_2024_oa_status_all": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "gold",
+     "gold",
+     32006
+    ],
+    [
+     "closed",
+     "closed",
+     28954
+    ],
+    [
+     "hybrid",
+     "hybrid",
+     27848
+    ],
+    [
+     "green",
+     "green",
+     11482
+    ],
+    [
+     "diamond",
+     "diamond",
+     10686
+    ],
+    [
+     "bronze",
+     "bronze",
+     5774
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024&group_by=open_access.oa_status",
+   "meta_count": 116750,
+   "groups_count": 6
+  },
+  "Q2_2024_oa_status_domain_1": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:1",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "gold",
+     "gold",
+     6186
+    ],
+    [
+     "hybrid",
+     "hybrid",
+     3918
+    ],
+    [
+     "closed",
+     "closed",
+     2522
+    ],
+    [
+     "green",
+     "green",
+     1279
+    ],
+    [
+     "bronze",
+     "bronze",
+     766
+    ],
+    [
+     "diamond",
+     "diamond",
+     568
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:1&group_by=open_access.oa_status",
+   "meta_count": 15239,
+   "groups_count": 6
+  },
+  "Q2_2024_oa_status_domain_2": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:2",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "hybrid",
+     "hybrid",
+     6629
+    ],
+    [
+     "closed",
+     "closed",
+     6613
+    ],
+    [
+     "diamond",
+     "diamond",
+     5497
+    ],
+    [
+     "gold",
+     "gold",
+     4086
+    ],
+    [
+     "green",
+     "green",
+     2118
+    ],
+    [
+     "bronze",
+     "bronze",
+     1336
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:2&group_by=open_access.oa_status",
+   "meta_count": 26279,
+   "groups_count": 6
+  },
+  "Q2_2024_oa_status_domain_3": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:3",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "closed",
+     "closed",
+     11611
+    ],
+    [
+     "gold",
+     "gold",
+     9834
+    ],
+    [
+     "hybrid",
+     "hybrid",
+     8764
+    ],
+    [
+     "green",
+     "green",
+     5003
+    ],
+    [
+     "diamond",
+     "diamond",
+     2178
+    ],
+    [
+     "bronze",
+     "bronze",
+     1297
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:3&group_by=open_access.oa_status",
+   "meta_count": 38687,
+   "groups_count": 6
+  },
+  "Q2_2024_oa_status_domain_4": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:4",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "gold",
+     "gold",
+     11889
+    ],
+    [
+     "hybrid",
+     "hybrid",
+     8526
+    ],
+    [
+     "closed",
+     "closed",
+     8152
+    ],
+    [
+     "green",
+     "green",
+     3069
+    ],
+    [
+     "diamond",
+     "diamond",
+     2379
+    ],
+    [
+     "bronze",
+     "bronze",
+     2348
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:4&group_by=open_access.oa_status",
+   "meta_count": 36363,
+   "groups_count": 6
+  },
+  "Q2_2024_oa_status_domain_null": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:null",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "diamond",
+     "diamond",
+     64
+    ],
+    [
+     "closed",
+     "closed",
+     56
+    ],
+    [
+     "bronze",
+     "bronze",
+     27
+    ],
+    [
+     "green",
+     "green",
+     13
+    ],
+    [
+     "gold",
+     "gold",
+     11
+    ],
+    [
+     "hybrid",
+     "hybrid",
+     11
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:null&group_by=open_access.oa_status",
+   "meta_count": 182,
+   "groups_count": 6
+  },
+  "Q2_2024_diamond_in_doaj_domain_1": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:1,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true",
+   "count": 211,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:1,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true"
+  },
+  "Q2_2024_diamond_in_doaj_domain_2": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:2,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true",
+   "count": 2559,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:2,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true"
+  },
+  "Q2_2024_diamond_in_doaj_domain_3": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:3,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true",
+   "count": 1150,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:3,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true"
+  },
+  "Q2_2024_diamond_in_doaj_domain_4": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:4,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true",
+   "count": 893,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:4,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true"
+  },
+  "Q2_2024_diamond_in_doaj_domain_null": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:null,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true",
+   "count": 15,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:null,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true"
+  },
+  "Q3_2024_gold_hybrid_domain_1": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:1,open_access.oa_status:gold|hybrid",
+   "count": 10104,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:1,open_access.oa_status:gold|hybrid"
+  },
+  "Q3_2024_gold_hybrid_with_apc_list_domain_1": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:1,open_access.oa_status:gold|hybrid,apc_list.value:>0",
+   "count": 9145,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:1,open_access.oa_status:gold|hybrid,apc_list.value:>0"
+  },
+  "Q3_2024_gold_hybrid_domain_2": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:2,open_access.oa_status:gold|hybrid",
+   "count": 10715,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:2,open_access.oa_status:gold|hybrid"
+  },
+  "Q3_2024_gold_hybrid_with_apc_list_domain_2": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:2,open_access.oa_status:gold|hybrid,apc_list.value:>0",
+   "count": 8935,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:2,open_access.oa_status:gold|hybrid,apc_list.value:>0"
+  },
+  "Q3_2024_gold_hybrid_domain_3": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:3,open_access.oa_status:gold|hybrid",
+   "count": 18598,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:3,open_access.oa_status:gold|hybrid"
+  },
+  "Q3_2024_gold_hybrid_with_apc_list_domain_3": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:3,open_access.oa_status:gold|hybrid,apc_list.value:>0",
+   "count": 17043,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:3,open_access.oa_status:gold|hybrid,apc_list.value:>0"
+  },
+  "Q3_2024_gold_hybrid_domain_4": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:4,open_access.oa_status:gold|hybrid",
+   "count": 20415,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:4,open_access.oa_status:gold|hybrid"
+  },
+  "Q3_2024_gold_hybrid_with_apc_list_domain_4": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:4,open_access.oa_status:gold|hybrid,apc_list.value:>0",
+   "count": 18684,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:4,open_access.oa_status:gold|hybrid,apc_list.value:>0"
+  },
+  "Q3_2024_gold_hybrid_domain_null": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:null,open_access.oa_status:gold|hybrid",
+   "count": 22,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:null,open_access.oa_status:gold|hybrid"
+  },
+  "Q3_2024_gold_hybrid_with_apc_list_domain_null": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:null,open_access.oa_status:gold|hybrid,apc_list.value:>0",
+   "count": 15,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_topic.domain.id:null,open_access.oa_status:gold|hybrid,apc_list.value:>0"
+  },
+  "Q3_2024_any_with_apc_list": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,apc_list.value:>0",
+   "count": 81568,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,apc_list.value:>0"
+  },
+  "Q3_2024_any_with_apc_paid": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,apc_paid.value:>0",
+   "count": 53850,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,apc_paid.value:>0"
+  },
+  "Q4_2024_in_CA_sources": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA",
+   "count": 9514,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA"
+  },
+  "Q4_2024_in_CA_journals": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_location.source.type:journal",
+   "count": 8993,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_location.source.type:journal"
+  },
+  "Q4_2024_in_CA_journals_by_domain": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_location.source.type:journal",
+   "group_by": "primary_topic.domain.id",
+   "groups": [
+    [
+     "2",
+     "Social Sciences",
+     4450
+    ],
+    [
+     "4",
+     "Health Sciences",
+     2807
+    ],
+    [
+     "3",
+     "Physical Sciences",
+     1021
+    ],
+    [
+     "1",
+     "Life Sciences",
+     637
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_location.source.type:journal&group_by=primary_topic.domain.id",
+   "meta_count": 8993,
+   "groups_count": 4
+  },
+  "Q4_2024_in_CA_sources_by_source_type": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA",
+   "group_by": "primary_location.source.type",
+   "groups": [
+    [
+     "journal",
+     "journal",
+     8993
+    ],
+    [
+     "repository",
+     "repository",
+     283
+    ],
+    [
+     "conference",
+     "conference",
+     238
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA&group_by=primary_location.source.type",
+   "meta_count": 9514,
+   "groups_count": 3
+  },
+  "Q4_2024_in_CA_sources_by_domain": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA",
+   "group_by": "primary_topic.domain.id",
+   "groups": [
+    [
+     "2",
+     "Social Sciences",
+     4814
+    ],
+    [
+     "4",
+     "Health Sciences",
+     2836
+    ],
+    [
+     "3",
+     "Physical Sciences",
+     1119
+    ],
+    [
+     "1",
+     "Life Sciences",
+     659
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA&group_by=primary_topic.domain.id",
+   "meta_count": 9514,
+   "groups_count": 4
+  },
+  "Q4_2024_in_CA_sources_oa_status": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "diamond",
+     "diamond",
+     4138
+    ],
+    [
+     "hybrid",
+     "hybrid",
+     1464
+    ],
+    [
+     "closed",
+     "closed",
+     1193
+    ],
+    [
+     "gold",
+     "gold",
+     1107
+    ],
+    [
+     "bronze",
+     "bronze",
+     857
+    ],
+    [
+     "green",
+     "green",
+     755
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA&group_by=open_access.oa_status",
+   "meta_count": 9514,
+   "groups_count": 6
+  },
+  "Q4_2024_in_CA_sources_domain_1_by_publisher_lineage": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:1",
+   "group_by": "primary_location.source.publisher_lineage",
+   "groups": [
+    [
+     "P4310312929",
+     "Canadian Science Publishing",
+     281
+    ],
+    [
+     "P4310320449",
+     "Informa",
+     35
+    ],
+    [
+     "P4310320547",
+     "Taylor & Francis",
+     35
+    ],
+    [
+     "P4310310987",
+     "Multidisciplinary Digital Publishing Institute",
+     27
+    ],
+    [
+     "P4310320072",
+     "Canadian Medical Association",
+     21
+    ],
+    [
+     "P4320800640",
+     "Canadian Institute of Forestry",
+     16
+    ],
+    [
+     "P4310311702",
+     "University of Cambridge",
+     15
+    ],
+    [
+     "P4310311721",
+     "Cambridge University Press",
+     15
+    ],
+    [
+     "P4310322531",
+     "Canadian Center of Science and Education",
+     15
+    ],
+    [
+     "P4310320990",
+     "Elsevier BV",
+     14
+    ],
+    [
+     "P4324263201",
+     "Ottawa Field-Naturalists' Club",
+     14
+    ],
+    [
+     "P4310312968",
+     "Health Canada",
+     13
+    ],
+    [
+     "P4310319965",
+     "Springer Nature",
+     8
+    ],
+    [
+     "P4310312987",
+     "Public Health Agency of Canada",
+     7
+    ],
+    [
+     "P4310313000",
+     "University of Toronto",
+     7
+    ],
+    [
+     "P4310313034",
+     "Queen's University",
+     7
+    ],
+    [
+     "P4310320517",
+     "University of Toronto Press",
+     7
+    ],
+    [
+     "P4310320017",
+     "SAGE Publishing",
+     6
+    ],
+    [
+     "P4404685336",
+     "Sophia Publishing Group, Inc.",
+     6
+    ],
+    [
+     "P4310312901",
+     "The Partnership",
+     4
+    ],
+    [
+     "P4310312927",
+     "University of Waterloo",
+     4
+    ],
+    [
+     "P4310313061",
+     "Carleton University",
+     4
+    ],
+    [
+     "P4310313082",
+     "University of Alberta",
+     4
+    ],
+    [
+     "P4310319900",
+     "Springer Science+Business Media",
+     4
+    ],
+    [
+     "P4310320256",
+     "BioMed Central",
+     4
+    ],
+    [
+     "P4310320379",
+     "University of Alberta Library",
+     4
+    ],
+    [
+     "P4310320595",
+     "Wiley",
+     4
+    ],
+    [
+     "P4310312946",
+     "McGill University",
+     3
+    ],
+    [
+     "P4310312953",
+     "\u00c9ditions en environnement VertigO",
+     3
+    ],
+    [
+     "P4310313003",
+     "Canadian Society for Pharmaceutical Sciences",
+     3
+    ],
+    [
+     "P4310313010",
+     "Resilience Alliance",
+     3
+    ],
+    [
+     "P4310313019",
+     "McMaster University Library Press",
+     3
+    ],
+    [
+     "P4310320417",
+     "The Journal of Rheumatology Publishing Company Limited",
+     3
+    ],
+    [
+     "P4404678098",
+     "Dietitians of Canada",
+     3
+    ],
+    [
+     "P4404678311",
+     "Canadian Society for Agricultural and Biosystems Engineering",
+     3
+    ],
+    [
+     "P4310312897",
+     "College of Family Physicians Canada",
+     2
+    ],
+    [
+     "P4310312943",
+     "Rural Development Institute",
+     2
+    ],
+    [
+     "P4310312965",
+     "Comparative Cognition Society",
+     2
+    ],
+    [
+     "P4310313070",
+     "Enviroquest Ltd.",
+     2
+    ],
+    [
+     "P4310318547",
+     "Wolters Kluwer",
+     2
+    ],
+    [
+     "P4310320608",
+     "JMIR Publications",
+     2
+    ],
+    [
+     "P4310312896",
+     "University of Calgary Press",
+     1
+    ],
+    [
+     "P4310312916",
+     "Universit\u00e9 de Sherbrooke",
+     1
+    ],
+    [
+     "P4310312920",
+     "Institut de recherche Robert-Sauv\u00e9 en sant\u00e9 et en s\u00e9curit\u00e9 du travail",
+     1
+    ],
+    [
+     "P4310312982",
+     "International Information and Engineering Technology Association",
+     1
+    ],
+    [
+     "P4310313039",
+     "University of Ottawa",
+     1
+    ],
+    [
+     "P4310313052",
+     "Language and Literacy Researchers of Canada",
+     1
+    ],
+    [
+     "P4310315671",
+     "Lippincott Williams & Wilkins",
+     1
+    ],
+    [
+     "P4310320448",
+     "Medknow",
+     1
+    ],
+    [
+     "P4310320841",
+     "Longwoods Publishing",
+     1
+    ],
+    [
+     "P4310320842",
+     "Sciedu Press",
+     1
+    ],
+    [
+     "P4324035611",
+     "Erudit Consortium",
+     1
+    ],
+    [
+     "P4324167063",
+     "Canadian Society of Hospital Pharmacists",
+     1
+    ],
+    [
+     "P4328135221",
+     "Elmer Press Inc.",
+     1
+    ],
+    [
+     "P4404673802",
+     "University of Science and Arts (Yazd)",
+     1
+    ],
+    [
+     "P4404678625",
+     "STEM Fellowship",
+     1
+    ],
+    [
+     "P4404680394",
+     "Catalytic Health",
+     1
+    ],
+    [
+     "P4404683325",
+     "Canadian Association of Naturopathic Doctors",
+     1
+    ],
+    [
+     "P4404683975",
+     "Cosmointel",
+     1
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:1&group_by=primary_location.source.publisher_lineage",
+   "meta_count": 659,
+   "groups_count": 59
+  },
+  "Q4_2024_in_CA_sources_domain_1_erudit_doi": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:1,doi_starts_with:10.7202",
+   "count": 8,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:1,doi_starts_with:10.7202"
+  },
+  "Q4_2024_in_CA_sources_domain_2_by_publisher_lineage": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:2",
+   "group_by": "primary_location.source.publisher_lineage",
+   "groups": [
+    [
+     "P4310313000",
+     "University of Toronto",
+     286
+    ],
+    [
+     "P4310320517",
+     "University of Toronto Press",
+     265
+    ],
+    [
+     "P4310312949",
+     "Surveillance Studies Network",
+     216
+    ],
+    [
+     "P4310313082",
+     "University of Alberta",
+     187
+    ],
+    [
+     "P4324035611",
+     "Erudit Consortium",
+     149
+    ],
+    [
+     "P4310320379",
+     "University of Alberta Library",
+     136
+    ],
+    [
+     "P4310320378",
+     "University of Western Ontario Libraries",
+     133
+    ],
+    [
+     "P4310312995",
+     "Laval University",
+     115
+    ],
+    [
+     "P4310320595",
+     "Wiley",
+     93
+    ],
+    [
+     "P4310312905",
+     "University of Windsor",
+     92
+    ],
+    [
+     "P4310320449",
+     "Informa",
+     88
+    ],
+    [
+     "P4310320547",
+     "Taylor & Francis",
+     88
+    ],
+    [
+     "P4310313029",
+     "Brock University",
+     78
+    ],
+    [
+     "P4310320608",
+     "JMIR Publications",
+     78
+    ],
+    [
+     "P4310313033",
+     "University of Victoria",
+     76
+    ],
+    [
+     "P4310312917",
+     "Canadian Medical Education Journal",
+     73
+    ],
+    [
+     "P4310320017",
+     "SAGE Publishing",
+     73
+    ],
+    [
+     "P4310313007",
+     "Universit\u00e9 de Montr\u00e9al",
+     71
+    ],
+    [
+     "P4310312946",
+     "McGill University",
+     65
+    ],
+    [
+     "P4310312929",
+     "Canadian Science Publishing",
+     62
+    ],
+    [
+     "P4310320072",
+     "Canadian Medical Association",
+     62
+    ],
+    [
+     "P4310313061",
+     "Carleton University",
+     59
+    ],
+    [
+     "P4310319965",
+     "Springer Nature",
+     55
+    ],
+    [
+     "P4310312968",
+     "Health Canada",
+     53
+    ],
+    [
+     "P4310313076",
+     "\u00c9rudit",
+     52
+    ],
+    [
+     "P4310312987",
+     "Public Health Agency of Canada",
+     51
+    ],
+    [
+     "P4310313002",
+     "York University",
+     50
+    ],
+    [
+     "P4310319900",
+     "Springer Science+Business Media",
+     50
+    ],
+    [
+     "P4323369816",
+     "Laval University Press",
+     49
+    ],
+    [
+     "P4310313039",
+     "University of Ottawa",
+     47
+    ],
+    [
+     "P4310320990",
+     "Elsevier BV",
+     47
+    ],
+    [
+     "P4310312927",
+     "University of Waterloo",
+     46
+    ],
+    [
+     "P4310312888",
+     "University of New Brunswick",
+     43
+    ],
+    [
+     "P4310312913",
+     "Universit\u00e9 du Qu\u00e9bec",
+     41
+    ],
+    [
+     "P4310310973",
+     "University of Calgary",
+     37
+    ],
+    [
+     "P4310312896",
+     "University of Calgary Press",
+     37
+    ],
+    [
+     "P4310313075",
+     "Centre de recherche interuniversitaire sur la formation et la profession enseignante",
+     37
+    ],
+    [
+     "P4310312975",
+     "Western University",
+     34
+    ],
+    [
+     "P4327986823",
+     "Canadian Society for the Study of Education",
+     34
+    ],
+    [
+     "P4310312919",
+     "Universit\u00e9 du Qu\u00e9bec \u00e0 Montr\u00e9al",
+     33
+    ],
+    [
+     "P4310313019",
+     "McMaster University Library Press",
+     32
+    ],
+    [
+     "P4310320841",
+     "Longwoods Publishing",
+     32
+    ],
+    [
+     "P4310312951",
+     "University of Saskatchewan",
+     31
+    ],
+    [
+     "P4310310987",
+     "Multidisciplinary Digital Publishing Institute",
+     29
+    ],
+    [
+     "P4310312916",
+     "Universit\u00e9 de Sherbrooke",
+     29
+    ],
+    [
+     "P4310312978",
+     "Athabasca University Press",
+     29
+    ],
+    [
+     "P4310313043",
+     "Association francophone pour le savoir",
+     29
+    ],
+    [
+     "P4310312901",
+     "The Partnership",
+     26
+    ],
+    [
+     "P4310312904",
+     "Presses de l'Universit\u00e9 de Montr\u00e9al",
+     26
+    ],
+    [
+     "P4310313034",
+     "Queen's University",
+     23
+    ],
+    [
+     "P4310312897",
+     "College of Family Physicians Canada",
+     22
+    ],
+    [
+     "P4310312930",
+     "Centre interuniversitaire d\u2019\u00e9tudes et de recherches autochtones",
+     22
+    ],
+    [
+     "P4310311702",
+     "University of Cambridge",
+     21
+    ],
+    [
+     "P4310311721",
+     "Cambridge University Press",
+     21
+    ],
+    [
+     "P4310322531",
+     "Canadian Center of Science and Education",
+     21
+    ],
+    [
+     "P4310313023",
+     "Facult\u00e9 de droit de l'universit\u00e9 Laval",
+     20
+    ],
+    [
+     "P4324113769",
+     "Iter Press",
+     20
+    ],
+    [
+     "P4310320262",
+     "American Psychological Association",
+     19
+    ],
+    [
+     "P4322696733",
+     "Chinese Academy of Agricultural Sciences",
+     19
+    ],
+    [
+     "P4324096563",
+     "Jilin Academy of Agricultural Sciences",
+     19
+    ],
+    [
+     "P4310312908",
+     "Memorial University of Newfoundland",
+     18
+    ],
+    [
+     "P4310312925",
+     "INRS - Centre Urbanisation Culture Soci\u00e9t\u00e9",
+     17
+    ],
+    [
+     "P4310312983",
+     "Wilfrid Laurier University Press",
+     17
+    ],
+    [
+     "P4310319847",
+     "Routledge",
+     17
+    ],
+    [
+     "P4310312884",
+     "University of Regina",
+     16
+    ],
+    [
+     "P4310312950",
+     "Canadian Philosophy of Education Society",
+     16
+    ],
+    [
+     "P4310313052",
+     "Language and Literacy Researchers of Canada",
+     16
+    ],
+    [
+     "P4310313080",
+     "Association qu\u00e9b\u00e9coise d'histoire politique",
+     16
+    ],
+    [
+     "P4310312894",
+     "Association d'Economie Politique",
+     15
+    ],
+    [
+     "P4310312986",
+     "Canadian Network for Innovation in Education",
+     15
+    ],
+    [
+     "P4310313005",
+     "Canadian Institute for Studies in Publishing",
+     15
+    ],
+    [
+     "P4310313035",
+     "University of Winnipeg",
+     15
+    ],
+    [
+     "P4310313074",
+     "Soci\u00e9t\u00e9 qu\u00e9b\u00e9coise de science politique",
+     15
+    ],
+    [
+     "P4310312961",
+     "Canadian Society for the Study of Higher Education",
+     14
+    ],
+    [
+     "P4310313069",
+     "Dalhousie University Libraries",
+     14
+    ],
+    [
+     "P4310321314",
+     "Centre Urbanisation Culture Soci\u00e9t\u00e9 (UCS) de l'INRS",
+     13
+    ],
+    [
+     "P4310312918",
+     "Toronto School of Theology",
+     12
+    ],
+    [
+     "P4310313014",
+     "Association des Professeur-e-s de Fran\u00e7ais des Universit\u00e9s et Coll\u00e8ges Canadiens (APFUCC)",
+     12
+    ],
+    [
+     "P4310313032",
+     "University of Alberta Press",
+     12
+    ],
+    [
+     "P4376633854",
+     "University of Quebec in Montreal",
+     12
+    ],
+    [
+     "P4310312926",
+     "Canadian Association for Information Science",
+     11
+    ],
+    [
+     "P4310313057",
+     "Association of Canadian Archivists",
+     11
+    ],
+    [
+     "P4310312943",
+     "Rural Development Institute",
+     10
+    ],
+    [
+     "P4310312977",
+     "University of Ottawa Press",
+     10
+    ],
+    [
+     "P4310313024",
+     "Association of Canadian Map Libraries and Archives",
+     10
+    ],
+    [
+     "P4310312953",
+     "\u00c9ditions en environnement VertigO",
+     9
+    ],
+    [
+     "P4310312999",
+     "Canadian Defence Academy",
+     9
+    ],
+    [
+     "P4310322303",
+     "Comparative and International Education Society of Canada",
+     9
+    ],
+    [
+     "P4310312941",
+     "National Institute of Scientific Research",
+     8
+    ],
+    [
+     "P4310313042",
+     "Asociaci\u00f3n Canadiense de Hispanistas",
+     8
+    ],
+    [
+     "P4310321522",
+     "\u00c9ditions ASTED",
+     8
+    ],
+    [
+     "P4310312960",
+     "Arctic Institute of North America",
+     7
+    ],
+    [
+     "P4310313009",
+     "Lakehead University",
+     7
+    ],
+    [
+     "P4310313049",
+     "Institute for Advanced International Studies",
+     6
+    ],
+    [
+     "P4310313051",
+     "University of British Columbia",
+     6
+    ],
+    [
+     "P4310313067",
+     "University of Guelph Library",
+     6
+    ],
+    [
+     "P4310312893",
+     "Groupe de recherches et d'\u00e9tudes sur le livre au Qu\u00e9bec",
+     5
+    ],
+    [
+     "P4310312912",
+     "Imaginations is simultaneously published via the University of Alberta's (UofA) Open Journal Systems (OJS) and via WordPress, ho",
+     5
+    ],
+    [
+     "P4310312972",
+     "HEC Montr\u00e9al",
+     5
+    ],
+    [
+     "P4310312984",
+     "Growing Science",
+     5
+    ],
+    [
+     "P4310312988",
+     "Facult\u00e9 de droit de l'Universit\u00e9 de Sherbrooke",
+     5
+    ],
+    [
+     "P4310312932",
+     "Pappin Communications",
+     4
+    ],
+    [
+     "P4310313010",
+     "Resilience Alliance",
+     4
+    ],
+    [
+     "P4310313020",
+     "Canadian Counselling and Psychotherapy Association",
+     4
+    ],
+    [
+     "P4310313026",
+     "Canadian History of Education Association",
+     4
+    ],
+    [
+     "P4310313041",
+     "The Journal for Undergraduate Ethnography",
+     4
+    ],
+    [
+     "P4310313085",
+     "The Electronic Text Centre",
+     4
+    ],
+    [
+     "P4310319895",
+     "Open Library of Humanities",
+     4
+    ],
+    [
+     "P4310322100",
+     "North American Business Press",
+     4
+    ],
+    [
+     "P4324167063",
+     "Canadian Society of Hospital Pharmacists",
+     4
+    ],
+    [
+     "P4362561670",
+     "Geological Association of Canada",
+     4
+    ],
+    [
+     "P4404678098",
+     "Dietitians of Canada",
+     4
+    ],
+    [
+     "P4310312891",
+     "Okanagan University College",
+     3
+    ],
+    [
+     "P4310312920",
+     "Institut de recherche Robert-Sauv\u00e9 en sant\u00e9 et en s\u00e9curit\u00e9 du travail",
+     3
+    ],
+    [
+     "P4310312990",
+     "Institut d'histoire de l'Am\u00e9rique fran\u00e7aise",
+     3
+    ],
+    [
+     "P4310313021",
+     "Journal of Community Informatics",
+     3
+    ],
+    [
+     "P4310316253",
+     "Simon Fraser University; George Mason University",
+     3
+    ],
+    [
+     "P4362643771",
+     "The Bibliographical Society of Canada",
+     3
+    ],
+    [
+     "P4404685393",
+     "Canadian Institute for Knowledge Development",
+     3
+    ],
+    [
+     "P4310312883",
+     "Institute for Critical Education Studies",
+     2
+    ],
+    [
+     "P4310312936",
+     "Institut d'\u00e9thique appliqu\u00e9e",
+     2
+    ],
+    [
+     "P4310312948",
+     "Dalhousie University",
+     2
+    ],
+    [
+     "P4310312962",
+     "Don Wright Faculty of Music",
+     2
+    ],
+    [
+     "P4310312996",
+     "University of Prince Edward Island",
+     2
+    ],
+    [
+     "P4310313990",
+     "De Gruyter",
+     2
+    ],
+    [
+     "P4310318547",
+     "Wolters Kluwer",
+     2
+    ],
+    [
+     "P4310320448",
+     "Medknow",
+     2
+    ],
+    [
+     "P4310320470",
+     "Penn State University Press",
+     2
+    ],
+    [
+     "P4310320561",
+     "Brill",
+     2
+    ],
+    [
+     "P4310321339",
+     "Martinus Nijhoff Publishers",
+     2
+    ],
+    [
+     "P4310322644",
+     "Soci\u00e9t\u00e9 d'analyse de la topique romanesque",
+     2
+    ],
+    [
+     "P4310322766",
+     "Centre de recherche et d'intervention sur la r\u00e9ussite scolaire",
+     2
+    ],
+    [
+     "P4404673802",
+     "University of Science and Arts (Yazd)",
+     2
+    ],
+    [
+     "P4404680064",
+     "Canadian Health Policy Institute Inc.",
+     2
+    ],
+    [
+     "P4404682411",
+     "Geo Publishing",
+     2
+    ],
+    [
+     "P4310312915",
+     "Scottish Studies Foundation",
+     1
+    ],
+    [
+     "P4310312958",
+     "Rimini Centre for Economic Analysis",
+     1
+    ],
+    [
+     "P4310312965",
+     "Comparative Cognition Society",
+     1
+    ],
+    [
+     "P4310313054",
+     "Ontario Historical Society",
+     1
+    ],
+    [
+     "P4310316011",
+     "International Association of Genocide Scholars",
+     1
+    ],
+    [
+     "P4310319869",
+     "Hindawi Publishing Corporation",
+     1
+    ],
+    [
+     "P4310320417",
+     "The Journal of Rheumatology Publishing Company Limited",
+     1
+    ],
+    [
+     "P4310320842",
+     "Sciedu Press",
+     1
+    ],
+    [
+     "P4320800640",
+     "Canadian Institute of Forestry",
+     1
+    ],
+    [
+     "P4320800667",
+     "University of Michigan Library",
+     1
+    ],
+    [
+     "P4324263201",
+     "Ottawa Field-Naturalists' Club",
+     1
+    ],
+    [
+     "P4328135221",
+     "Elmer Press Inc.",
+     1
+    ],
+    [
+     "P4363603814",
+     "Canadian Academy of Oriental and Occidental Culture (CAOOC)",
+     1
+    ],
+    [
+     "P4404678277",
+     "Lifescience Global",
+     1
+    ],
+    [
+     "P4404678311",
+     "Canadian Society for Agricultural and Biosystems Engineering",
+     1
+    ],
+    [
+     "P4404682602",
+     "Dougmar Publishing Group, Inc.",
+     1
+    ],
+    [
+     "P4404683325",
+     "Canadian Association of Naturopathic Doctors",
+     1
+    ],
+    [
+     "P4404683708",
+     "KarmaQuest International",
+     1
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:2&group_by=primary_location.source.publisher_lineage",
+   "meta_count": 4814,
+   "groups_count": 153
+  },
+  "Q4_2024_in_CA_sources_domain_2_erudit_doi": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:2,doi_starts_with:10.7202",
+   "count": 1142,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:2,doi_starts_with:10.7202"
+  },
+  "Q4_2024_in_CA_sources_domain_3_by_publisher_lineage": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:3",
+   "group_by": "primary_location.source.publisher_lineage",
+   "groups": [
+    [
+     "P4310312929",
+     "Canadian Science Publishing",
+     422
+    ],
+    [
+     "P4310320595",
+     "Wiley",
+     90
+    ],
+    [
+     "P4310320990",
+     "Elsevier BV",
+     61
+    ],
+    [
+     "P4310320449",
+     "Informa",
+     48
+    ],
+    [
+     "P4310320547",
+     "Taylor & Francis",
+     48
+    ],
+    [
+     "P4310320608",
+     "JMIR Publications",
+     31
+    ],
+    [
+     "P4310312949",
+     "Surveillance Studies Network",
+     27
+    ],
+    [
+     "P4310313010",
+     "Resilience Alliance",
+     18
+    ],
+    [
+     "P4310313082",
+     "University of Alberta",
+     17
+    ],
+    [
+     "P4310312946",
+     "McGill University",
+     15
+    ],
+    [
+     "P4310320378",
+     "University of Western Ontario Libraries",
+     13
+    ],
+    [
+     "P4310320379",
+     "University of Alberta Library",
+     13
+    ],
+    [
+     "P4324263201",
+     "Ottawa Field-Naturalists' Club",
+     12
+    ],
+    [
+     "P4310312916",
+     "Universit\u00e9 de Sherbrooke",
+     11
+    ],
+    [
+     "P4310319900",
+     "Springer Science+Business Media",
+     10
+    ],
+    [
+     "P4310319965",
+     "Springer Nature",
+     10
+    ],
+    [
+     "P4310311702",
+     "University of Cambridge",
+     9
+    ],
+    [
+     "P4310311721",
+     "Cambridge University Press",
+     9
+    ],
+    [
+     "P4310322531",
+     "Canadian Center of Science and Education",
+     9
+    ],
+    [
+     "P4362561670",
+     "Geological Association of Canada",
+     8
+    ],
+    [
+     "P4404678364",
+     "Avestia Publishing",
+     8
+    ],
+    [
+     "P4310312896",
+     "University of Calgary Press",
+     7
+    ],
+    [
+     "P4310312953",
+     "\u00c9ditions en environnement VertigO",
+     7
+    ],
+    [
+     "P4310312968",
+     "Health Canada",
+     6
+    ],
+    [
+     "P4310312897",
+     "College of Family Physicians Canada",
+     5
+    ],
+    [
+     "P4310319808",
+     "Institute of Electrical and Electronics Engineers",
+     5
+    ],
+    [
+     "P4310320017",
+     "SAGE Publishing",
+     5
+    ],
+    [
+     "P4320800640",
+     "Canadian Institute of Forestry",
+     5
+    ],
+    [
+     "P4324035611",
+     "Erudit Consortium",
+     5
+    ],
+    [
+     "P4310312960",
+     "Arctic Institute of North America",
+     4
+    ],
+    [
+     "P4310313000",
+     "University of Toronto",
+     4
+    ],
+    [
+     "P4310313034",
+     "Queen's University",
+     4
+    ],
+    [
+     "P4310313052",
+     "Language and Literacy Researchers of Canada",
+     4
+    ],
+    [
+     "P4310314295",
+     "Masaryk University",
+     4
+    ],
+    [
+     "P4310320072",
+     "Canadian Medical Association",
+     4
+    ],
+    [
+     "P4310320517",
+     "University of Toronto Press",
+     4
+    ],
+    [
+     "P4404678625",
+     "STEM Fellowship",
+     4
+    ],
+    [
+     "P4310312982",
+     "International Information and Engineering Technology Association",
+     3
+    ],
+    [
+     "P4310312984",
+     "Growing Science",
+     3
+    ],
+    [
+     "P4310312987",
+     "Public Health Agency of Canada",
+     3
+    ],
+    [
+     "P4310313003",
+     "Canadian Society for Pharmaceutical Sciences",
+     3
+    ],
+    [
+     "P4310313033",
+     "University of Victoria",
+     3
+    ],
+    [
+     "P4310313035",
+     "University of Winnipeg",
+     3
+    ],
+    [
+     "P4323439501",
+     "Charles Babbage Research Centre",
+     3
+    ],
+    [
+     "P4310310987",
+     "Multidisciplinary Digital Publishing Institute",
+     2
+    ],
+    [
+     "P4310312894",
+     "Association d'Economie Politique",
+     2
+    ],
+    [
+     "P4310312942",
+     "International Information and Engineering Association",
+     2
+    ],
+    [
+     "P4310312995",
+     "Laval University",
+     2
+    ],
+    [
+     "P4310312999",
+     "Canadian Defence Academy",
+     2
+    ],
+    [
+     "P4310313007",
+     "Universit\u00e9 de Montr\u00e9al",
+     2
+    ],
+    [
+     "P4310313075",
+     "Centre de recherche interuniversitaire sur la formation et la profession enseignante",
+     2
+    ],
+    [
+     "P4310319895",
+     "Open Library of Humanities",
+     2
+    ],
+    [
+     "P4310320842",
+     "Sciedu Press",
+     2
+    ],
+    [
+     "P4322696733",
+     "Chinese Academy of Agricultural Sciences",
+     2
+    ],
+    [
+     "P4323369816",
+     "Laval University Press",
+     2
+    ],
+    [
+     "P4324096563",
+     "Jilin Academy of Agricultural Sciences",
+     2
+    ],
+    [
+     "P4404678277",
+     "Lifescience Global",
+     2
+    ],
+    [
+     "P4404682411",
+     "Geo Publishing",
+     2
+    ],
+    [
+     "P4404683325",
+     "Canadian Association of Naturopathic Doctors",
+     2
+    ],
+    [
+     "P4404685368",
+     "Clausius Scientific Press, Inc.",
+     2
+    ],
+    [
+     "P4404685544",
+     "Canadian Institute for International Law Expertise (CIFILE)",
+     2
+    ],
+    [
+     "P4310312901",
+     "The Partnership",
+     1
+    ],
+    [
+     "P4310312907",
+     "Etamaths Publishing",
+     1
+    ],
+    [
+     "P4310312913",
+     "Universit\u00e9 du Qu\u00e9bec",
+     1
+    ],
+    [
+     "P4310312917",
+     "Canadian Medical Education Journal",
+     1
+    ],
+    [
+     "P4310312919",
+     "Universit\u00e9 du Qu\u00e9bec \u00e0 Montr\u00e9al",
+     1
+    ],
+    [
+     "P4310312930",
+     "Centre interuniversitaire d\u2019\u00e9tudes et de recherches autochtones",
+     1
+    ],
+    [
+     "P4310312943",
+     "Rural Development Institute",
+     1
+    ],
+    [
+     "P4310312951",
+     "University of Saskatchewan",
+     1
+    ],
+    [
+     "P4310312975",
+     "Western University",
+     1
+    ],
+    [
+     "P4310312978",
+     "Athabasca University Press",
+     1
+    ],
+    [
+     "P4310312986",
+     "Canadian Network for Innovation in Education",
+     1
+    ],
+    [
+     "P4310313002",
+     "York University",
+     1
+    ],
+    [
+     "P4310313021",
+     "Journal of Community Informatics",
+     1
+    ],
+    [
+     "P4310313039",
+     "University of Ottawa",
+     1
+    ],
+    [
+     "P4310313061",
+     "Carleton University",
+     1
+    ],
+    [
+     "P4310313062",
+     "Polytechnique Montr\u00e9al",
+     1
+    ],
+    [
+     "P4310313069",
+     "Dalhousie University Libraries",
+     1
+    ],
+    [
+     "P4310313076",
+     "\u00c9rudit",
+     1
+    ],
+    [
+     "P4310319869",
+     "Hindawi Publishing Corporation",
+     1
+    ],
+    [
+     "P4324167063",
+     "Canadian Society of Hospital Pharmacists",
+     1
+    ],
+    [
+     "P4404678098",
+     "Dietitians of Canada",
+     1
+    ],
+    [
+     "P4404678311",
+     "Canadian Society for Agricultural and Biosystems Engineering",
+     1
+    ],
+    [
+     "P4404682593",
+     "Rilem Publications SARL",
+     1
+    ],
+    [
+     "P4404685336",
+     "Sophia Publishing Group, Inc.",
+     1
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:3&group_by=primary_location.source.publisher_lineage",
+   "meta_count": 1119,
+   "groups_count": 85
+  },
+  "Q4_2024_in_CA_sources_domain_3_erudit_doi": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:3,doi_starts_with:10.7202",
+   "count": 23,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:3,doi_starts_with:10.7202"
+  },
+  "Q4_2024_in_CA_sources_domain_4_by_publisher_lineage": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:4",
+   "group_by": "primary_location.source.publisher_lineage",
+   "groups": [
+    [
+     "P4310320990",
+     "Elsevier BV",
+     374
+    ],
+    [
+     "P4310320072",
+     "Canadian Medical Association",
+     257
+    ],
+    [
+     "P4310320608",
+     "JMIR Publications",
+     208
+    ],
+    [
+     "P4310310987",
+     "Multidisciplinary Digital Publishing Institute",
+     151
+    ],
+    [
+     "P4310313000",
+     "University of Toronto",
+     130
+    ],
+    [
+     "P4310320517",
+     "University of Toronto Press",
+     129
+    ],
+    [
+     "P4310312897",
+     "College of Family Physicians Canada",
+     125
+    ],
+    [
+     "P4310312929",
+     "Canadian Science Publishing",
+     115
+    ],
+    [
+     "P4310311702",
+     "University of Cambridge",
+     107
+    ],
+    [
+     "P4310311721",
+     "Cambridge University Press",
+     107
+    ],
+    [
+     "P4310312968",
+     "Health Canada",
+     106
+    ],
+    [
+     "P4310319965",
+     "Springer Nature",
+     105
+    ],
+    [
+     "P4310320017",
+     "SAGE Publishing",
+     99
+    ],
+    [
+     "P4310320841",
+     "Longwoods Publishing",
+     88
+    ],
+    [
+     "P4310312987",
+     "Public Health Agency of Canada",
+     69
+    ],
+    [
+     "P4310319900",
+     "Springer Science+Business Media",
+     69
+    ],
+    [
+     "P4310313007",
+     "Universit\u00e9 de Montr\u00e9al",
+     56
+    ],
+    [
+     "P4310320417",
+     "The Journal of Rheumatology Publishing Company Limited",
+     56
+    ],
+    [
+     "P4324167063",
+     "Canadian Society of Hospital Pharmacists",
+     51
+    ],
+    [
+     "P4310318547",
+     "Wolters Kluwer",
+     43
+    ],
+    [
+     "P4310320256",
+     "BioMed Central",
+     35
+    ],
+    [
+     "P4310312932",
+     "Pappin Communications",
+     34
+    ],
+    [
+     "P4324035611",
+     "Erudit Consortium",
+     28
+    ],
+    [
+     "P4310313082",
+     "University of Alberta",
+     26
+    ],
+    [
+     "P4310320379",
+     "University of Alberta Library",
+     24
+    ],
+    [
+     "P4404680394",
+     "Catalytic Health",
+     23
+    ],
+    [
+     "P4310312917",
+     "Canadian Medical Education Journal",
+     22
+    ],
+    [
+     "P4310315671",
+     "Lippincott Williams & Wilkins",
+     22
+    ],
+    [
+     "P4310320448",
+     "Medknow",
+     21
+    ],
+    [
+     "P4404678098",
+     "Dietitians of Canada",
+     20
+    ],
+    [
+     "P4310312927",
+     "University of Waterloo",
+     19
+    ],
+    [
+     "P4310313034",
+     "Queen's University",
+     15
+    ],
+    [
+     "P4310312946",
+     "McGill University",
+     12
+    ],
+    [
+     "P4310313061",
+     "Carleton University",
+     12
+    ],
+    [
+     "P4310313039",
+     "University of Ottawa",
+     10
+    ],
+    [
+     "P4310320842",
+     "Sciedu Press",
+     10
+    ],
+    [
+     "P4310313019",
+     "McMaster University Library Press",
+     9
+    ],
+    [
+     "P4328135221",
+     "Elmer Press Inc.",
+     9
+    ],
+    [
+     "P4404682602",
+     "Dougmar Publishing Group, Inc.",
+     9
+    ],
+    [
+     "P4310313003",
+     "Canadian Society for Pharmaceutical Sciences",
+     8
+    ],
+    [
+     "P4310322531",
+     "Canadian Center of Science and Education",
+     8
+    ],
+    [
+     "P4324392715",
+     "The Canadian Society for Clinical Investigation",
+     8
+    ],
+    [
+     "P4310312983",
+     "Wilfrid Laurier University Press",
+     7
+    ],
+    [
+     "P4404683325",
+     "Canadian Association of Naturopathic Doctors",
+     7
+    ],
+    [
+     "P4310310973",
+     "University of Calgary",
+     6
+    ],
+    [
+     "P4310312992",
+     "Canadian Society of Respiratory Therapists",
+     6
+    ],
+    [
+     "P4310313069",
+     "Dalhousie University Libraries",
+     6
+    ],
+    [
+     "P4310320595",
+     "Wiley",
+     6
+    ],
+    [
+     "P4376633854",
+     "University of Quebec in Montreal",
+     6
+    ],
+    [
+     "P4310320378",
+     "University of Western Ontario Libraries",
+     5
+    ],
+    [
+     "P4310312896",
+     "University of Calgary Press",
+     4
+    ],
+    [
+     "P4310312920",
+     "Institut de recherche Robert-Sauv\u00e9 en sant\u00e9 et en s\u00e9curit\u00e9 du travail",
+     4
+    ],
+    [
+     "P4310313033",
+     "University of Victoria",
+     4
+    ],
+    [
+     "P4310320449",
+     "Informa",
+     4
+    ],
+    [
+     "P4310320547",
+     "Taylor & Francis",
+     4
+    ],
+    [
+     "P4310312975",
+     "Western University",
+     3
+    ],
+    [
+     "P4310313002",
+     "York University",
+     3
+    ],
+    [
+     "P4310313076",
+     "\u00c9rudit",
+     3
+    ],
+    [
+     "P4404685336",
+     "Sophia Publishing Group, Inc.",
+     3
+    ],
+    [
+     "P4310312901",
+     "The Partnership",
+     2
+    ],
+    [
+     "P4310312911",
+     "Kettil Bruun Society for Social and Epidemiological Research on Alcohol",
+     2
+    ],
+    [
+     "P4310312916",
+     "Universit\u00e9 de Sherbrooke",
+     2
+    ],
+    [
+     "P4310312951",
+     "University of Saskatchewan",
+     2
+    ],
+    [
+     "P4310313029",
+     "Brock University",
+     2
+    ],
+    [
+     "P4310320262",
+     "American Psychological Association",
+     2
+    ],
+    [
+     "P4404678625",
+     "STEM Fellowship",
+     2
+    ],
+    [
+     "P4404680064",
+     "Canadian Health Policy Institute Inc.",
+     2
+    ],
+    [
+     "P4404685393",
+     "Canadian Institute for Knowledge Development",
+     2
+    ],
+    [
+     "P4310312884",
+     "University of Regina",
+     1
+    ],
+    [
+     "P4310312905",
+     "University of Windsor",
+     1
+    ],
+    [
+     "P4310312925",
+     "INRS - Centre Urbanisation Culture Soci\u00e9t\u00e9",
+     1
+    ],
+    [
+     "P4310312943",
+     "Rural Development Institute",
+     1
+    ],
+    [
+     "P4310312978",
+     "Athabasca University Press",
+     1
+    ],
+    [
+     "P4310313035",
+     "University of Winnipeg",
+     1
+    ],
+    [
+     "P4310313043",
+     "Association francophone pour le savoir",
+     1
+    ],
+    [
+     "P4310316064",
+     "Massage Therapy Foundation",
+     1
+    ],
+    [
+     "P4310318016",
+     "Codon Publications",
+     1
+    ],
+    [
+     "P4310321314",
+     "Centre Urbanisation Culture Soci\u00e9t\u00e9 (UCS) de l'INRS",
+     1
+    ],
+    [
+     "P4310322766",
+     "Centre de recherche et d'intervention sur la r\u00e9ussite scolaire",
+     1
+    ],
+    [
+     "P4327986823",
+     "Canadian Society for the Study of Education",
+     1
+    ],
+    [
+     "P4404678277",
+     "Lifescience Global",
+     1
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:4&group_by=primary_location.source.publisher_lineage",
+   "meta_count": 2836,
+   "groups_count": 81
+  },
+  "Q4_2024_in_CA_sources_domain_4_erudit_doi": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:4,doi_starts_with:10.7202",
+   "count": 117,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:4,doi_starts_with:10.7202"
+  },
+  "Q4_2024_in_CA_sources_domain_null_by_publisher_lineage": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:null",
+   "group_by": "primary_location.source.publisher_lineage",
+   "groups": [
+    [
+     "P4310313082",
+     "University of Alberta",
+     11
+    ],
+    [
+     "P4310320379",
+     "University of Alberta Library",
+     9
+    ],
+    [
+     "P4310313024",
+     "Association of Canadian Map Libraries and Archives",
+     4
+    ],
+    [
+     "P4310313033",
+     "University of Victoria",
+     4
+    ],
+    [
+     "P4324035611",
+     "Erudit Consortium",
+     4
+    ],
+    [
+     "P4310312913",
+     "Universit\u00e9 du Qu\u00e9bec",
+     3
+    ],
+    [
+     "P4310312946",
+     "McGill University",
+     3
+    ],
+    [
+     "P4310312995",
+     "Laval University",
+     3
+    ],
+    [
+     "P4310312941",
+     "National Institute of Scientific Research",
+     2
+    ],
+    [
+     "P4310312975",
+     "Western University",
+     2
+    ],
+    [
+     "P4310313000",
+     "University of Toronto",
+     2
+    ],
+    [
+     "P4310313080",
+     "Association qu\u00e9b\u00e9coise d'histoire politique",
+     2
+    ],
+    [
+     "P4310320072",
+     "Canadian Medical Association",
+     2
+    ],
+    [
+     "P4310320517",
+     "University of Toronto Press",
+     2
+    ],
+    [
+     "P4310320595",
+     "Wiley",
+     2
+    ],
+    [
+     "P4310311702",
+     "University of Cambridge",
+     1
+    ],
+    [
+     "P4310311721",
+     "Cambridge University Press",
+     1
+    ],
+    [
+     "P4310312904",
+     "Presses de l'Universit\u00e9 de Montr\u00e9al",
+     1
+    ],
+    [
+     "P4310312916",
+     "Universit\u00e9 de Sherbrooke",
+     1
+    ],
+    [
+     "P4310312919",
+     "Universit\u00e9 du Qu\u00e9bec \u00e0 Montr\u00e9al",
+     1
+    ],
+    [
+     "P4310312929",
+     "Canadian Science Publishing",
+     1
+    ],
+    [
+     "P4310313007",
+     "Universit\u00e9 de Montr\u00e9al",
+     1
+    ],
+    [
+     "P4310313026",
+     "Canadian History of Education Association",
+     1
+    ],
+    [
+     "P4310313052",
+     "Language and Literacy Researchers of Canada",
+     1
+    ],
+    [
+     "P4310313069",
+     "Dalhousie University Libraries",
+     1
+    ],
+    [
+     "P4310313076",
+     "\u00c9rudit",
+     1
+    ],
+    [
+     "P4376633854",
+     "University of Quebec in Montreal",
+     1
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:null&group_by=primary_location.source.publisher_lineage",
+   "meta_count": 86,
+   "groups_count": 27
+  },
+  "Q4_2024_in_CA_sources_domain_null_erudit_doi": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:null,doi_starts_with:10.7202",
+   "count": 31,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,primary_location.source.country_code:CA,primary_topic.domain.id:null,doi_starts_with:10.7202"
+  },
+  "Q4_2024_erudit_doi_all_CA_authored": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,doi_starts_with:10.7202",
+   "count": 1323,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,doi_starts_with:10.7202"
+  },
+  "Q4_2024_erudit_doi_CA_authored_in_CA_sources": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2024,doi_starts_with:10.7202,primary_location.source.country_code:CA",
+   "count": 1321,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2024,doi_starts_with:10.7202,primary_location.source.country_code:CA"
+  },
+  "Q5_2024_all_works_in_CA_sources": {
+   "filter": "type:article|review,publication_year:2024,primary_location.source.country_code:CA",
+   "count": 40780,
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2024,primary_location.source.country_code:CA"
+  },
+  "Q5_2024_all_works_in_CA_sources_by_domain": {
+   "filter": "type:article|review,publication_year:2024,primary_location.source.country_code:CA",
+   "group_by": "primary_topic.domain.id",
+   "groups": [
+    [
+     "2",
+     "Social Sciences",
+     16122
+    ],
+    [
+     "4",
+     "Health Sciences",
+     9568
+    ],
+    [
+     "3",
+     "Physical Sciences",
+     7728
+    ],
+    [
+     "1",
+     "Life Sciences",
+     6747
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2024,primary_location.source.country_code:CA&group_by=primary_topic.domain.id",
+   "meta_count": 40780,
+   "groups_count": 4
+  },
+  "Q5_2024_all_works_in_CA_sources_oa_status": {
+   "filter": "type:article|review,publication_year:2024,primary_location.source.country_code:CA",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "diamond",
+     "diamond",
+     15179
+    ],
+    [
+     "green",
+     "green",
+     6606
+    ],
+    [
+     "hybrid",
+     "hybrid",
+     6019
+    ],
+    [
+     "gold",
+     "gold",
+     5906
+    ],
+    [
+     "closed",
+     "closed",
+     4749
+    ],
+    [
+     "bronze",
+     "bronze",
+     2321
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2024,primary_location.source.country_code:CA&group_by=open_access.oa_status",
+   "meta_count": 40780,
+   "groups_count": 6
+  },
+  "Q1_2025_total": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025",
+   "count": 123730,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025"
+  },
+  "Q1_2025_by_domain": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025",
+   "group_by": "primary_topic.domain.id",
+   "groups": [
+    [
+     "4",
+     "Health Sciences",
+     40552
+    ],
+    [
+     "3",
+     "Physical Sciences",
+     39271
+    ],
+    [
+     "2",
+     "Social Sciences",
+     27578
+    ],
+    [
+     "1",
+     "Life Sciences",
+     16110
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025&group_by=primary_topic.domain.id",
+   "meta_count": 123730,
+   "groups_count": 4
+  },
+  "Q1_2025_no_domain": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:null",
+   "count": 219,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:null"
+  },
+  "Q1_2025_with_corresponding_flag": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,authorships.is_corresponding:true",
+   "count": 107327,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,authorships.is_corresponding:true"
+  },
+  "Q2_2025_oa_status_all": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "gold",
+     "gold",
+     34055
+    ],
+    [
+     "hybrid",
+     "hybrid",
+     33138
+    ],
+    [
+     "closed",
+     "closed",
+     30506
+    ],
+    [
+     "green",
+     "green",
+     11517
+    ],
+    [
+     "diamond",
+     "diamond",
+     10760
+    ],
+    [
+     "bronze",
+     "bronze",
+     3754
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025&group_by=open_access.oa_status",
+   "meta_count": 123730,
+   "groups_count": 6
+  },
+  "Q2_2025_oa_status_domain_1": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:1",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "gold",
+     "gold",
+     6489
+    ],
+    [
+     "hybrid",
+     "hybrid",
+     4517
+    ],
+    [
+     "closed",
+     "closed",
+     2701
+    ],
+    [
+     "green",
+     "green",
+     1335
+    ],
+    [
+     "diamond",
+     "diamond",
+     672
+    ],
+    [
+     "bronze",
+     "bronze",
+     396
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:1&group_by=open_access.oa_status",
+   "meta_count": 16110,
+   "groups_count": 6
+  },
+  "Q2_2025_oa_status_domain_2": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:2",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "hybrid",
+     "hybrid",
+     7609
+    ],
+    [
+     "closed",
+     "closed",
+     7031
+    ],
+    [
+     "diamond",
+     "diamond",
+     5313
+    ],
+    [
+     "gold",
+     "gold",
+     4320
+    ],
+    [
+     "green",
+     "green",
+     2198
+    ],
+    [
+     "bronze",
+     "bronze",
+     1107
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:2&group_by=open_access.oa_status",
+   "meta_count": 27578,
+   "groups_count": 6
+  },
+  "Q2_2025_oa_status_domain_3": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:3",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "closed",
+     "closed",
+     11184
+    ],
+    [
+     "hybrid",
+     "hybrid",
+     10449
+    ],
+    [
+     "gold",
+     "gold",
+     10024
+    ],
+    [
+     "green",
+     "green",
+     4757
+    ],
+    [
+     "diamond",
+     "diamond",
+     2173
+    ],
+    [
+     "bronze",
+     "bronze",
+     684
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:3&group_by=open_access.oa_status",
+   "meta_count": 39271,
+   "groups_count": 6
+  },
+  "Q2_2025_oa_status_domain_4": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:4",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "gold",
+     "gold",
+     13212
+    ],
+    [
+     "hybrid",
+     "hybrid",
+     10552
+    ],
+    [
+     "closed",
+     "closed",
+     9497
+    ],
+    [
+     "green",
+     "green",
+     3211
+    ],
+    [
+     "diamond",
+     "diamond",
+     2536
+    ],
+    [
+     "bronze",
+     "bronze",
+     1544
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:4&group_by=open_access.oa_status",
+   "meta_count": 40552,
+   "groups_count": 6
+  },
+  "Q2_2025_oa_status_domain_null": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:null",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "closed",
+     "closed",
+     93
+    ],
+    [
+     "diamond",
+     "diamond",
+     66
+    ],
+    [
+     "bronze",
+     "bronze",
+     23
+    ],
+    [
+     "green",
+     "green",
+     16
+    ],
+    [
+     "hybrid",
+     "hybrid",
+     11
+    ],
+    [
+     "gold",
+     "gold",
+     10
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:null&group_by=open_access.oa_status",
+   "meta_count": 219,
+   "groups_count": 6
+  },
+  "Q2_2025_diamond_in_doaj_domain_1": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:1,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true",
+   "count": 304,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:1,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true"
+  },
+  "Q2_2025_diamond_in_doaj_domain_2": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:2,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true",
+   "count": 2529,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:2,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true"
+  },
+  "Q2_2025_diamond_in_doaj_domain_3": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:3,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true",
+   "count": 1239,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:3,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true"
+  },
+  "Q2_2025_diamond_in_doaj_domain_4": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:4,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true",
+   "count": 1056,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:4,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true"
+  },
+  "Q2_2025_diamond_in_doaj_domain_null": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:null,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true",
+   "count": 23,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:null,open_access.oa_status:diamond,primary_location.source.is_in_doaj:true"
+  },
+  "Q3_2025_gold_hybrid_domain_1": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:1,open_access.oa_status:gold|hybrid",
+   "count": 11006,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:1,open_access.oa_status:gold|hybrid"
+  },
+  "Q3_2025_gold_hybrid_with_apc_list_domain_1": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:1,open_access.oa_status:gold|hybrid,apc_list.value:>0",
+   "count": 9994,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:1,open_access.oa_status:gold|hybrid,apc_list.value:>0"
+  },
+  "Q3_2025_gold_hybrid_domain_2": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:2,open_access.oa_status:gold|hybrid",
+   "count": 11929,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:2,open_access.oa_status:gold|hybrid"
+  },
+  "Q3_2025_gold_hybrid_with_apc_list_domain_2": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:2,open_access.oa_status:gold|hybrid,apc_list.value:>0",
+   "count": 9837,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:2,open_access.oa_status:gold|hybrid,apc_list.value:>0"
+  },
+  "Q3_2025_gold_hybrid_domain_3": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:3,open_access.oa_status:gold|hybrid",
+   "count": 20473,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:3,open_access.oa_status:gold|hybrid"
+  },
+  "Q3_2025_gold_hybrid_with_apc_list_domain_3": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:3,open_access.oa_status:gold|hybrid,apc_list.value:>0",
+   "count": 18418,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:3,open_access.oa_status:gold|hybrid,apc_list.value:>0"
+  },
+  "Q3_2025_gold_hybrid_domain_4": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:4,open_access.oa_status:gold|hybrid",
+   "count": 23764,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:4,open_access.oa_status:gold|hybrid"
+  },
+  "Q3_2025_gold_hybrid_with_apc_list_domain_4": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:4,open_access.oa_status:gold|hybrid,apc_list.value:>0",
+   "count": 21716,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:4,open_access.oa_status:gold|hybrid,apc_list.value:>0"
+  },
+  "Q3_2025_gold_hybrid_domain_null": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:null,open_access.oa_status:gold|hybrid",
+   "count": 21,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:null,open_access.oa_status:gold|hybrid"
+  },
+  "Q3_2025_gold_hybrid_with_apc_list_domain_null": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:null,open_access.oa_status:gold|hybrid,apc_list.value:>0",
+   "count": 9,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_topic.domain.id:null,open_access.oa_status:gold|hybrid,apc_list.value:>0"
+  },
+  "Q3_2025_any_with_apc_list": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,apc_list.value:>0",
+   "count": 86967,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,apc_list.value:>0"
+  },
+  "Q3_2025_any_with_apc_paid": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,apc_paid.value:>0",
+   "count": 59997,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,apc_paid.value:>0"
+  },
+  "Q4_2025_in_CA_sources": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA",
+   "count": 10510,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA"
+  },
+  "Q4_2025_in_CA_journals": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_location.source.type:journal",
+   "count": 9841,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_location.source.type:journal"
+  },
+  "Q4_2025_in_CA_journals_by_domain": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_location.source.type:journal",
+   "group_by": "primary_topic.domain.id",
+   "groups": [
+    [
+     "2",
+     "Social Sciences",
+     4427
+    ],
+    [
+     "4",
+     "Health Sciences",
+     3490
+    ],
+    [
+     "3",
+     "Physical Sciences",
+     1134
+    ],
+    [
+     "1",
+     "Life Sciences",
+     712
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_location.source.type:journal&group_by=primary_topic.domain.id",
+   "meta_count": 9841,
+   "groups_count": 4
+  },
+  "Q4_2025_in_CA_sources_by_source_type": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA",
+   "group_by": "primary_location.source.type",
+   "groups": [
+    [
+     "journal",
+     "journal",
+     9841
+    ],
+    [
+     "repository",
+     "repository",
+     545
+    ],
+    [
+     "conference",
+     "conference",
+     124
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA&group_by=primary_location.source.type",
+   "meta_count": 10510,
+   "groups_count": 3
+  },
+  "Q4_2025_in_CA_sources_by_domain": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA",
+   "group_by": "primary_topic.domain.id",
+   "groups": [
+    [
+     "2",
+     "Social Sciences",
+     4779
+    ],
+    [
+     "4",
+     "Health Sciences",
+     3592
+    ],
+    [
+     "3",
+     "Physical Sciences",
+     1289
+    ],
+    [
+     "1",
+     "Life Sciences",
+     770
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA&group_by=primary_topic.domain.id",
+   "meta_count": 10510,
+   "groups_count": 4
+  },
+  "Q4_2025_in_CA_sources_oa_status": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "diamond",
+     "diamond",
+     3869
+    ],
+    [
+     "hybrid",
+     "hybrid",
+     1916
+    ],
+    [
+     "closed",
+     "closed",
+     1883
+    ],
+    [
+     "gold",
+     "gold",
+     1184
+    ],
+    [
+     "green",
+     "green",
+     962
+    ],
+    [
+     "bronze",
+     "bronze",
+     696
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA&group_by=open_access.oa_status",
+   "meta_count": 10510,
+   "groups_count": 6
+  },
+  "Q4_2025_in_CA_sources_domain_1_by_publisher_lineage": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:1",
+   "group_by": "primary_location.source.publisher_lineage",
+   "groups": [
+    [
+     "P4310312929",
+     "Canadian Science Publishing",
+     351
+    ],
+    [
+     "P4310320449",
+     "Informa",
+     39
+    ],
+    [
+     "P4310320547",
+     "Taylor & Francis",
+     39
+    ],
+    [
+     "P4310320072",
+     "Canadian Medical Association",
+     21
+    ],
+    [
+     "P4310311702",
+     "University of Cambridge",
+     19
+    ],
+    [
+     "P4310311721",
+     "Cambridge University Press",
+     19
+    ],
+    [
+     "P4310320990",
+     "Elsevier BV",
+     18
+    ],
+    [
+     "P4310320417",
+     "The Journal of Rheumatology Publishing Company Limited",
+     15
+    ],
+    [
+     "P4310310987",
+     "Multidisciplinary Digital Publishing Institute",
+     14
+    ],
+    [
+     "P4310312968",
+     "Health Canada",
+     13
+    ],
+    [
+     "P4310312946",
+     "McGill University",
+     12
+    ],
+    [
+     "P4310313061",
+     "Carleton University",
+     12
+    ],
+    [
+     "P4320800640",
+     "Canadian Institute of Forestry",
+     10
+    ],
+    [
+     "P4310322531",
+     "Canadian Center of Science and Education",
+     9
+    ],
+    [
+     "P4324263201",
+     "Ottawa Field-Naturalists' Club",
+     8
+    ],
+    [
+     "P4310312901",
+     "The Partnership",
+     7
+    ],
+    [
+     "P4310313000",
+     "University of Toronto",
+     7
+    ],
+    [
+     "P4310319965",
+     "Springer Nature",
+     7
+    ],
+    [
+     "P4310320517",
+     "University of Toronto Press",
+     7
+    ],
+    [
+     "P4310312987",
+     "Public Health Agency of Canada",
+     6
+    ],
+    [
+     "P4310313039",
+     "University of Ottawa",
+     6
+    ],
+    [
+     "P4310320608",
+     "JMIR Publications",
+     6
+    ],
+    [
+     "P4310313019",
+     "McMaster University Library Press",
+     5
+    ],
+    [
+     "P4310320017",
+     "SAGE Publishing",
+     5
+    ],
+    [
+     "P4310320256",
+     "BioMed Central",
+     5
+    ],
+    [
+     "P4310320378",
+     "University of Western Ontario Libraries",
+     4
+    ],
+    [
+     "P4310312897",
+     "College of Family Physicians Canada",
+     3
+    ],
+    [
+     "P4310312927",
+     "University of Waterloo",
+     3
+    ],
+    [
+     "P4310312940",
+     "Entomological Society of British Columbia",
+     3
+    ],
+    [
+     "P4310313070",
+     "Enviroquest Ltd.",
+     3
+    ],
+    [
+     "P4310320595",
+     "Wiley",
+     3
+    ],
+    [
+     "P4310312916",
+     "Universit\u00e9 de Sherbrooke",
+     2
+    ],
+    [
+     "P4310312951",
+     "University of Saskatchewan",
+     2
+    ],
+    [
+     "P4310313010",
+     "Resilience Alliance",
+     2
+    ],
+    [
+     "P4310313082",
+     "University of Alberta",
+     2
+    ],
+    [
+     "P4310319900",
+     "Springer Science+Business Media",
+     2
+    ],
+    [
+     "P4404678625",
+     "STEM Fellowship",
+     2
+    ],
+    [
+     "P4404680394",
+     "Catalytic Health",
+     2
+    ],
+    [
+     "P4310312932",
+     "Pappin Communications",
+     1
+    ],
+    [
+     "P4310312960",
+     "Arctic Institute of North America",
+     1
+    ],
+    [
+     "P4310313002",
+     "York University",
+     1
+    ],
+    [
+     "P4310313003",
+     "Canadian Society for Pharmaceutical Sciences",
+     1
+    ],
+    [
+     "P4310313009",
+     "Lakehead University",
+     1
+    ],
+    [
+     "P4310313034",
+     "Queen's University",
+     1
+    ],
+    [
+     "P4310313069",
+     "Dalhousie University Libraries",
+     1
+    ],
+    [
+     "P4310320379",
+     "University of Alberta Library",
+     1
+    ],
+    [
+     "P4324035611",
+     "Erudit Consortium",
+     1
+    ],
+    [
+     "P4328135221",
+     "Elmer Press Inc.",
+     1
+    ],
+    [
+     "P4404678311",
+     "Canadian Society for Agricultural and Biosystems Engineering",
+     1
+    ],
+    [
+     "P4404685393",
+     "Canadian Institute for Knowledge Development",
+     1
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:1&group_by=primary_location.source.publisher_lineage",
+   "meta_count": 770,
+   "groups_count": 50
+  },
+  "Q4_2025_in_CA_sources_domain_1_erudit_doi": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:1,doi_starts_with:10.7202",
+   "count": 3,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:1,doi_starts_with:10.7202"
+  },
+  "Q4_2025_in_CA_sources_domain_2_by_publisher_lineage": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:2",
+   "group_by": "primary_location.source.publisher_lineage",
+   "groups": [
+    [
+     "P4310313000",
+     "University of Toronto",
+     328
+    ],
+    [
+     "P4310320517",
+     "University of Toronto Press",
+     297
+    ],
+    [
+     "P4310313082",
+     "University of Alberta",
+     219
+    ],
+    [
+     "P4310320379",
+     "University of Alberta Library",
+     174
+    ],
+    [
+     "P4324035611",
+     "Erudit Consortium",
+     132
+    ],
+    [
+     "P4310312949",
+     "Surveillance Studies Network",
+     121
+    ],
+    [
+     "P4310320449",
+     "Informa",
+     111
+    ],
+    [
+     "P4310320547",
+     "Taylor & Francis",
+     111
+    ],
+    [
+     "P4310320595",
+     "Wiley",
+     98
+    ],
+    [
+     "P4310320608",
+     "JMIR Publications",
+     91
+    ],
+    [
+     "P4310312929",
+     "Canadian Science Publishing",
+     87
+    ],
+    [
+     "P4310313061",
+     "Carleton University",
+     85
+    ],
+    [
+     "P4310319965",
+     "Springer Nature",
+     79
+    ],
+    [
+     "P4310312995",
+     "Laval University",
+     77
+    ],
+    [
+     "P4310312917",
+     "Canadian Medical Education Journal",
+     76
+    ],
+    [
+     "P4310319900",
+     "Springer Science+Business Media",
+     75
+    ],
+    [
+     "P4310313076",
+     "\u00c9rudit",
+     72
+    ],
+    [
+     "P4310313033",
+     "University of Victoria",
+     70
+    ],
+    [
+     "P4310320378",
+     "University of Western Ontario Libraries",
+     65
+    ],
+    [
+     "P4327986823",
+     "Canadian Society for the Study of Education",
+     64
+    ],
+    [
+     "P4310320017",
+     "SAGE Publishing",
+     62
+    ],
+    [
+     "P4310313039",
+     "University of Ottawa",
+     57
+    ],
+    [
+     "P4310312927",
+     "University of Waterloo",
+     56
+    ],
+    [
+     "P4310320990",
+     "Elsevier BV",
+     55
+    ],
+    [
+     "P4310312896",
+     "University of Calgary Press",
+     51
+    ],
+    [
+     "P4310313007",
+     "Universit\u00e9 de Montr\u00e9al",
+     50
+    ],
+    [
+     "P4310313002",
+     "York University",
+     48
+    ],
+    [
+     "P4310312946",
+     "McGill University",
+     47
+    ],
+    [
+     "P4310312951",
+     "University of Saskatchewan",
+     45
+    ],
+    [
+     "P4310313075",
+     "Centre de recherche interuniversitaire sur la formation et la profession enseignante",
+     45
+    ],
+    [
+     "P4310313029",
+     "Brock University",
+     44
+    ],
+    [
+     "P4310312905",
+     "University of Windsor",
+     40
+    ],
+    [
+     "P4310312968",
+     "Health Canada",
+     40
+    ],
+    [
+     "P4310312987",
+     "Public Health Agency of Canada",
+     37
+    ],
+    [
+     "P4310320072",
+     "Canadian Medical Association",
+     36
+    ],
+    [
+     "P4310312913",
+     "Universit\u00e9 du Qu\u00e9bec",
+     35
+    ],
+    [
+     "P4323369816",
+     "Laval University Press",
+     35
+    ],
+    [
+     "P4310312901",
+     "The Partnership",
+     34
+    ],
+    [
+     "P4310312978",
+     "Athabasca University Press",
+     34
+    ],
+    [
+     "P4310313035",
+     "University of Winnipeg",
+     33
+    ],
+    [
+     "P4310320841",
+     "Longwoods Publishing",
+     33
+    ],
+    [
+     "P4310312888",
+     "University of New Brunswick",
+     30
+    ],
+    [
+     "P4310312916",
+     "Universit\u00e9 de Sherbrooke",
+     30
+    ],
+    [
+     "P4310313034",
+     "Queen's University",
+     30
+    ],
+    [
+     "P4310310973",
+     "University of Calgary",
+     29
+    ],
+    [
+     "P4310310987",
+     "Multidisciplinary Digital Publishing Institute",
+     29
+    ],
+    [
+     "P4310312919",
+     "Universit\u00e9 du Qu\u00e9bec \u00e0 Montr\u00e9al",
+     29
+    ],
+    [
+     "P4310312904",
+     "Presses de l'Universit\u00e9 de Montr\u00e9al",
+     27
+    ],
+    [
+     "P4322696733",
+     "Chinese Academy of Agricultural Sciences",
+     27
+    ],
+    [
+     "P4324096563",
+     "Jilin Academy of Agricultural Sciences",
+     27
+    ],
+    [
+     "P4310313019",
+     "McMaster University Library Press",
+     26
+    ],
+    [
+     "P4310312930",
+     "Centre interuniversitaire d\u2019\u00e9tudes et de recherches autochtones",
+     24
+    ],
+    [
+     "P4310312961",
+     "Canadian Society for the Study of Higher Education",
+     24
+    ],
+    [
+     "P4376633854",
+     "University of Quebec in Montreal",
+     24
+    ],
+    [
+     "P4310311702",
+     "University of Cambridge",
+     23
+    ],
+    [
+     "P4310311721",
+     "Cambridge University Press",
+     23
+    ],
+    [
+     "P4310312897",
+     "College of Family Physicians Canada",
+     22
+    ],
+    [
+     "P4310312983",
+     "Wilfrid Laurier University Press",
+     22
+    ],
+    [
+     "P4310313043",
+     "Association francophone pour le savoir",
+     22
+    ],
+    [
+     "P4310312975",
+     "Western University",
+     21
+    ],
+    [
+     "P4310312912",
+     "Imaginations is simultaneously published via the University of Alberta's (UofA) Open Journal Systems (OJS) and via WordPress, ho",
+     20
+    ],
+    [
+     "P4310313080",
+     "Association qu\u00e9b\u00e9coise d'histoire politique",
+     20
+    ],
+    [
+     "P4310313052",
+     "Language and Literacy Researchers of Canada",
+     19
+    ],
+    [
+     "P4310322531",
+     "Canadian Center of Science and Education",
+     19
+    ],
+    [
+     "P4310312990",
+     "Institut d'histoire de l'Am\u00e9rique fran\u00e7aise",
+     17
+    ],
+    [
+     "P4310319847",
+     "Routledge",
+     17
+    ],
+    [
+     "P4310313051",
+     "University of British Columbia",
+     16
+    ],
+    [
+     "P4310312893",
+     "Groupe de recherches et d'\u00e9tudes sur le livre au Qu\u00e9bec",
+     14
+    ],
+    [
+     "P4310312950",
+     "Canadian Philosophy of Education Society",
+     14
+    ],
+    [
+     "P4310313023",
+     "Facult\u00e9 de droit de l'universit\u00e9 Laval",
+     14
+    ],
+    [
+     "P4310318547",
+     "Wolters Kluwer",
+     14
+    ],
+    [
+     "P4310312926",
+     "Canadian Association for Information Science",
+     13
+    ],
+    [
+     "P4310321314",
+     "Centre Urbanisation Culture Soci\u00e9t\u00e9 (UCS) de l'INRS",
+     13
+    ],
+    [
+     "P4310312986",
+     "Canadian Network for Innovation in Education",
+     12
+    ],
+    [
+     "P4310313074",
+     "Soci\u00e9t\u00e9 qu\u00e9b\u00e9coise de science politique",
+     12
+    ],
+    [
+     "P4310320448",
+     "Medknow",
+     12
+    ],
+    [
+     "P4310312884",
+     "University of Regina",
+     11
+    ],
+    [
+     "P4310313010",
+     "Resilience Alliance",
+     11
+    ],
+    [
+     "P4310316253",
+     "Simon Fraser University; George Mason University",
+     11
+    ],
+    [
+     "P4310320842",
+     "Sciedu Press",
+     11
+    ],
+    [
+     "P4310313005",
+     "Canadian Institute for Studies in Publishing",
+     10
+    ],
+    [
+     "P4310313024",
+     "Association of Canadian Map Libraries and Archives",
+     10
+    ],
+    [
+     "P4310320262",
+     "American Psychological Association",
+     10
+    ],
+    [
+     "P4310320417",
+     "The Journal of Rheumatology Publishing Company Limited",
+     10
+    ],
+    [
+     "P4310322303",
+     "Comparative and International Education Society of Canada",
+     10
+    ],
+    [
+     "P4310312977",
+     "University of Ottawa Press",
+     9
+    ],
+    [
+     "P4310313069",
+     "Dalhousie University Libraries",
+     9
+    ],
+    [
+     "P4310321522",
+     "\u00c9ditions ASTED",
+     9
+    ],
+    [
+     "P4310312908",
+     "Memorial University of Newfoundland",
+     8
+    ],
+    [
+     "P4310313014",
+     "Association des Professeur-e-s de Fran\u00e7ais des Universit\u00e9s et Coll\u00e8ges Canadiens (APFUCC)",
+     8
+    ],
+    [
+     "P4310313025",
+     "Institute for the History and Philosophy of Science and Technology, University of Toronto",
+     7
+    ],
+    [
+     "P4310319895",
+     "Open Library of Humanities",
+     7
+    ],
+    [
+     "P4310322766",
+     "Centre de recherche et d'intervention sur la r\u00e9ussite scolaire",
+     7
+    ],
+    [
+     "P4324113769",
+     "Iter Press",
+     7
+    ],
+    [
+     "P4310312894",
+     "Association d'Economie Politique",
+     6
+    ],
+    [
+     "P4310312925",
+     "INRS - Centre Urbanisation Culture Soci\u00e9t\u00e9",
+     6
+    ],
+    [
+     "P4310312941",
+     "National Institute of Scientific Research",
+     6
+    ],
+    [
+     "P4310312943",
+     "Rural Development Institute",
+     6
+    ],
+    [
+     "P4310312953",
+     "\u00c9ditions en environnement VertigO",
+     6
+    ],
+    [
+     "P4310312984",
+     "Growing Science",
+     6
+    ],
+    [
+     "P4404678098",
+     "Dietitians of Canada",
+     6
+    ],
+    [
+     "P4310312883",
+     "Institute for Critical Education Studies",
+     4
+    ],
+    [
+     "P4310312918",
+     "Toronto School of Theology",
+     4
+    ],
+    [
+     "P4310312948",
+     "Dalhousie University",
+     4
+    ],
+    [
+     "P4310313026",
+     "Canadian History of Education Association",
+     4
+    ],
+    [
+     "P4310313042",
+     "Asociaci\u00f3n Canadiense de Hispanistas",
+     4
+    ],
+    [
+     "P4362643771",
+     "The Bibliographical Society of Canada",
+     4
+    ],
+    [
+     "P4310312915",
+     "Scottish Studies Foundation",
+     3
+    ],
+    [
+     "P4310312920",
+     "Institut de recherche Robert-Sauv\u00e9 en sant\u00e9 et en s\u00e9curit\u00e9 du travail",
+     3
+    ],
+    [
+     "P4310313020",
+     "Canadian Counselling and Psychotherapy Association",
+     3
+    ],
+    [
+     "P4310313021",
+     "Journal of Community Informatics",
+     3
+    ],
+    [
+     "P4310312886",
+     "University of Alberta, Canadian Institute of Ukrainian Studies",
+     2
+    ],
+    [
+     "P4310312923",
+     "Society for Socialist Studies",
+     2
+    ],
+    [
+     "P4310312962",
+     "Don Wright Faculty of Music",
+     2
+    ],
+    [
+     "P4310312992",
+     "Canadian Society of Respiratory Therapists",
+     2
+    ],
+    [
+     "P4310313009",
+     "Lakehead University",
+     2
+    ],
+    [
+     "P4310313057",
+     "Association of Canadian Archivists",
+     2
+    ],
+    [
+     "P4310315671",
+     "Lippincott Williams & Wilkins",
+     2
+    ],
+    [
+     "P4310319869",
+     "Hindawi Publishing Corporation",
+     2
+    ],
+    [
+     "P4310321323",
+     "University of Washington",
+     2
+    ],
+    [
+     "P4310321745",
+     "International Association for the Study of Popular Music",
+     2
+    ],
+    [
+     "P4320800640",
+     "Canadian Institute of Forestry",
+     2
+    ],
+    [
+     "P4324167063",
+     "Canadian Society of Hospital Pharmacists",
+     2
+    ],
+    [
+     "P4310312911",
+     "Kettil Bruun Society for Social and Epidemiological Research on Alcohol",
+     1
+    ],
+    [
+     "P4310312960",
+     "Arctic Institute of North America",
+     1
+    ],
+    [
+     "P4310312982",
+     "International Information and Engineering Technology Association",
+     1
+    ],
+    [
+     "P4310312988",
+     "Facult\u00e9 de droit de l'Universit\u00e9 de Sherbrooke",
+     1
+    ],
+    [
+     "P4310313003",
+     "Canadian Society for Pharmaceutical Sciences",
+     1
+    ],
+    [
+     "P4310313041",
+     "The Journal for Undergraduate Ethnography",
+     1
+    ],
+    [
+     "P4310313085",
+     "The Electronic Text Centre",
+     1
+    ],
+    [
+     "P4310316011",
+     "International Association of Genocide Scholars",
+     1
+    ],
+    [
+     "P4310320511",
+     "Ubiquity Press",
+     1
+    ],
+    [
+     "P4310320516",
+     "University of Toronto Libraries",
+     1
+    ],
+    [
+     "P4310322100",
+     "North American Business Press",
+     1
+    ],
+    [
+     "P4362561670",
+     "Geological Association of Canada",
+     1
+    ],
+    [
+     "P4404678277",
+     "Lifescience Global",
+     1
+    ],
+    [
+     "P4404678311",
+     "Canadian Society for Agricultural and Biosystems Engineering",
+     1
+    ],
+    [
+     "P4404678364",
+     "Avestia Publishing",
+     1
+    ],
+    [
+     "P4404678625",
+     "STEM Fellowship",
+     1
+    ],
+    [
+     "P4404683325",
+     "Canadian Association of Naturopathic Doctors",
+     1
+    ],
+    [
+     "P4404685544",
+     "Canadian Institute for International Law Expertise (CIFILE)",
+     1
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:2&group_by=primary_location.source.publisher_lineage",
+   "meta_count": 4779,
+   "groups_count": 141
+  },
+  "Q4_2025_in_CA_sources_domain_2_erudit_doi": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:2,doi_starts_with:10.7202",
+   "count": 896,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:2,doi_starts_with:10.7202"
+  },
+  "Q4_2025_in_CA_sources_domain_3_by_publisher_lineage": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:3",
+   "group_by": "primary_location.source.publisher_lineage",
+   "groups": [
+    [
+     "P4310312929",
+     "Canadian Science Publishing",
+     514
+    ],
+    [
+     "P4310320595",
+     "Wiley",
+     93
+    ],
+    [
+     "P4310320449",
+     "Informa",
+     71
+    ],
+    [
+     "P4310320547",
+     "Taylor & Francis",
+     71
+    ],
+    [
+     "P4310320990",
+     "Elsevier BV",
+     48
+    ],
+    [
+     "P4310313010",
+     "Resilience Alliance",
+     26
+    ],
+    [
+     "P4310320608",
+     "JMIR Publications",
+     20
+    ],
+    [
+     "P4310311702",
+     "University of Cambridge",
+     18
+    ],
+    [
+     "P4310311721",
+     "Cambridge University Press",
+     18
+    ],
+    [
+     "P4310313082",
+     "University of Alberta",
+     17
+    ],
+    [
+     "P4310313061",
+     "Carleton University",
+     14
+    ],
+    [
+     "P4310312946",
+     "McGill University",
+     13
+    ],
+    [
+     "P4310320379",
+     "University of Alberta Library",
+     13
+    ],
+    [
+     "P4310312916",
+     "Universit\u00e9 de Sherbrooke",
+     12
+    ],
+    [
+     "P4310320378",
+     "University of Western Ontario Libraries",
+     12
+    ],
+    [
+     "P4324263201",
+     "Ottawa Field-Naturalists' Club",
+     10
+    ],
+    [
+     "P4404683905",
+     "Combinatorial Press",
+     9
+    ],
+    [
+     "P4310312949",
+     "Surveillance Studies Network",
+     8
+    ],
+    [
+     "P4310319808",
+     "Institute of Electrical and Electronics Engineers",
+     8
+    ],
+    [
+     "P4310312896",
+     "University of Calgary Press",
+     7
+    ],
+    [
+     "P4320800640",
+     "Canadian Institute of Forestry",
+     7
+    ],
+    [
+     "P4310312901",
+     "The Partnership",
+     6
+    ],
+    [
+     "P4310320072",
+     "Canadian Medical Association",
+     6
+    ],
+    [
+     "P4310312995",
+     "Laval University",
+     5
+    ],
+    [
+     "P4310319900",
+     "Springer Science+Business Media",
+     5
+    ],
+    [
+     "P4310319965",
+     "Springer Nature",
+     5
+    ],
+    [
+     "P4362561670",
+     "Geological Association of Canada",
+     5
+    ],
+    [
+     "P4404682593",
+     "Rilem Publications SARL",
+     5
+    ],
+    [
+     "P4310312951",
+     "University of Saskatchewan",
+     4
+    ],
+    [
+     "P4310322531",
+     "Canadian Center of Science and Education",
+     4
+    ],
+    [
+     "P4404678311",
+     "Canadian Society for Agricultural and Biosystems Engineering",
+     4
+    ],
+    [
+     "P4404678364",
+     "Avestia Publishing",
+     4
+    ],
+    [
+     "P4310310987",
+     "Multidisciplinary Digital Publishing Institute",
+     3
+    ],
+    [
+     "P4310312897",
+     "College of Family Physicians Canada",
+     3
+    ],
+    [
+     "P4310312940",
+     "Entomological Society of British Columbia",
+     3
+    ],
+    [
+     "P4310312960",
+     "Arctic Institute of North America",
+     3
+    ],
+    [
+     "P4310312968",
+     "Health Canada",
+     3
+    ],
+    [
+     "P4310313000",
+     "University of Toronto",
+     3
+    ],
+    [
+     "P4310313019",
+     "McMaster University Library Press",
+     3
+    ],
+    [
+     "P4310313039",
+     "University of Ottawa",
+     3
+    ],
+    [
+     "P4310320417",
+     "The Journal of Rheumatology Publishing Company Limited",
+     3
+    ],
+    [
+     "P4310320517",
+     "University of Toronto Press",
+     3
+    ],
+    [
+     "P4322696733",
+     "Chinese Academy of Agricultural Sciences",
+     3
+    ],
+    [
+     "P4324096563",
+     "Jilin Academy of Agricultural Sciences",
+     3
+    ],
+    [
+     "P4404678460",
+     "Computational Hydraulics International",
+     3
+    ],
+    [
+     "P4310312888",
+     "University of New Brunswick",
+     2
+    ],
+    [
+     "P4310312917",
+     "Canadian Medical Education Journal",
+     2
+    ],
+    [
+     "P4310312926",
+     "Canadian Association for Information Science",
+     2
+    ],
+    [
+     "P4310312927",
+     "University of Waterloo",
+     2
+    ],
+    [
+     "P4310312943",
+     "Rural Development Institute",
+     2
+    ],
+    [
+     "P4310312953",
+     "\u00c9ditions en environnement VertigO",
+     2
+    ],
+    [
+     "P4310312986",
+     "Canadian Network for Innovation in Education",
+     2
+    ],
+    [
+     "P4310313033",
+     "University of Victoria",
+     2
+    ],
+    [
+     "P4310313052",
+     "Language and Literacy Researchers of Canada",
+     2
+    ],
+    [
+     "P4310313075",
+     "Centre de recherche interuniversitaire sur la formation et la profession enseignante",
+     2
+    ],
+    [
+     "P4310321323",
+     "University of Washington",
+     2
+    ],
+    [
+     "P4323439501",
+     "Charles Babbage Research Centre",
+     2
+    ],
+    [
+     "P4324167063",
+     "Canadian Society of Hospital Pharmacists",
+     2
+    ],
+    [
+     "P4327986823",
+     "Canadian Society for the Study of Education",
+     2
+    ],
+    [
+     "P4404678625",
+     "STEM Fellowship",
+     2
+    ],
+    [
+     "P4310312904",
+     "Presses de l'Universit\u00e9 de Montr\u00e9al",
+     1
+    ],
+    [
+     "P4310312905",
+     "University of Windsor",
+     1
+    ],
+    [
+     "P4310312907",
+     "Etamaths Publishing",
+     1
+    ],
+    [
+     "P4310312908",
+     "Memorial University of Newfoundland",
+     1
+    ],
+    [
+     "P4310312959",
+     "Green Wave Publishing of Canada",
+     1
+    ],
+    [
+     "P4310312982",
+     "International Information and Engineering Technology Association",
+     1
+    ],
+    [
+     "P4310312987",
+     "Public Health Agency of Canada",
+     1
+    ],
+    [
+     "P4310313002",
+     "York University",
+     1
+    ],
+    [
+     "P4310313005",
+     "Canadian Institute for Studies in Publishing",
+     1
+    ],
+    [
+     "P4310313007",
+     "Universit\u00e9 de Montr\u00e9al",
+     1
+    ],
+    [
+     "P4310313034",
+     "Queen's University",
+     1
+    ],
+    [
+     "P4310314295",
+     "Masaryk University",
+     1
+    ],
+    [
+     "P4310315671",
+     "Lippincott Williams & Wilkins",
+     1
+    ],
+    [
+     "P4310318547",
+     "Wolters Kluwer",
+     1
+    ],
+    [
+     "P4310319798",
+     "Association for Computing Machinery",
+     1
+    ],
+    [
+     "P4310320017",
+     "SAGE Publishing",
+     1
+    ],
+    [
+     "P4322764898",
+     "Thomas Telford Ltd.",
+     1
+    ],
+    [
+     "P4324035611",
+     "Erudit Consortium",
+     1
+    ],
+    [
+     "P4404678277",
+     "Lifescience Global",
+     1
+    ],
+    [
+     "P4404682411",
+     "Geo Publishing",
+     1
+    ],
+    [
+     "P4404685368",
+     "Clausius Scientific Press, Inc.",
+     1
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:3&group_by=primary_location.source.publisher_lineage",
+   "meta_count": 1289,
+   "groups_count": 81
+  },
+  "Q4_2025_in_CA_sources_domain_3_erudit_doi": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:3,doi_starts_with:10.7202",
+   "count": 21,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:3,doi_starts_with:10.7202"
+  },
+  "Q4_2025_in_CA_sources_domain_4_by_publisher_lineage": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:4",
+   "group_by": "primary_location.source.publisher_lineage",
+   "groups": [
+    [
+     "P4310320990",
+     "Elsevier BV",
+     480
+    ],
+    [
+     "P4310320072",
+     "Canadian Medical Association",
+     299
+    ],
+    [
+     "P4310320417",
+     "The Journal of Rheumatology Publishing Company Limited",
+     282
+    ],
+    [
+     "P4310320608",
+     "JMIR Publications",
+     244
+    ],
+    [
+     "P4310311702",
+     "University of Cambridge",
+     173
+    ],
+    [
+     "P4310311721",
+     "Cambridge University Press",
+     173
+    ],
+    [
+     "P4310310987",
+     "Multidisciplinary Digital Publishing Institute",
+     168
+    ],
+    [
+     "P4310313000",
+     "University of Toronto",
+     168
+    ],
+    [
+     "P4310320517",
+     "University of Toronto Press",
+     165
+    ],
+    [
+     "P4310320017",
+     "SAGE Publishing",
+     128
+    ],
+    [
+     "P4310312897",
+     "College of Family Physicians Canada",
+     126
+    ],
+    [
+     "P4310312929",
+     "Canadian Science Publishing",
+     121
+    ],
+    [
+     "P4310320841",
+     "Longwoods Publishing",
+     118
+    ],
+    [
+     "P4310312968",
+     "Health Canada",
+     110
+    ],
+    [
+     "P4310319965",
+     "Springer Nature",
+     109
+    ],
+    [
+     "P4310319900",
+     "Springer Science+Business Media",
+     82
+    ],
+    [
+     "P4310312987",
+     "Public Health Agency of Canada",
+     77
+    ],
+    [
+     "P4310313007",
+     "Universit\u00e9 de Montr\u00e9al",
+     43
+    ],
+    [
+     "P4310318547",
+     "Wolters Kluwer",
+     40
+    ],
+    [
+     "P4324035611",
+     "Erudit Consortium",
+     37
+    ],
+    [
+     "P4324167063",
+     "Canadian Society of Hospital Pharmacists",
+     37
+    ],
+    [
+     "P4310312917",
+     "Canadian Medical Education Journal",
+     35
+    ],
+    [
+     "P4310313039",
+     "University of Ottawa",
+     33
+    ],
+    [
+     "P4310312946",
+     "McGill University",
+     31
+    ],
+    [
+     "P4310312932",
+     "Pappin Communications",
+     29
+    ],
+    [
+     "P4310320256",
+     "BioMed Central",
+     27
+    ],
+    [
+     "P4404680394",
+     "Catalytic Health",
+     23
+    ],
+    [
+     "P4404678098",
+     "Dietitians of Canada",
+     22
+    ],
+    [
+     "P4310313082",
+     "University of Alberta",
+     21
+    ],
+    [
+     "P4310315671",
+     "Lippincott Williams & Wilkins",
+     21
+    ],
+    [
+     "P4310320379",
+     "University of Alberta Library",
+     20
+    ],
+    [
+     "P4310313019",
+     "McMaster University Library Press",
+     19
+    ],
+    [
+     "P4310320448",
+     "Medknow",
+     19
+    ],
+    [
+     "P4310313061",
+     "Carleton University",
+     16
+    ],
+    [
+     "P4328135221",
+     "Elmer Press Inc.",
+     15
+    ],
+    [
+     "P4310313034",
+     "Queen's University",
+     13
+    ],
+    [
+     "P4310313069",
+     "Dalhousie University Libraries",
+     13
+    ],
+    [
+     "P4310312916",
+     "Universit\u00e9 de Sherbrooke",
+     12
+    ],
+    [
+     "P4404683325",
+     "Canadian Association of Naturopathic Doctors",
+     12
+    ],
+    [
+     "P4310312951",
+     "University of Saskatchewan",
+     9
+    ],
+    [
+     "P4310313002",
+     "York University",
+     8
+    ],
+    [
+     "P4310313033",
+     "University of Victoria",
+     7
+    ],
+    [
+     "P4310322531",
+     "Canadian Center of Science and Education",
+     7
+    ],
+    [
+     "P4310312943",
+     "Rural Development Institute",
+     6
+    ],
+    [
+     "P4310312992",
+     "Canadian Society of Respiratory Therapists",
+     6
+    ],
+    [
+     "P4310312995",
+     "Laval University",
+     6
+    ],
+    [
+     "P4310320842",
+     "Sciedu Press",
+     6
+    ],
+    [
+     "P4404685393",
+     "Canadian Institute for Knowledge Development",
+     6
+    ],
+    [
+     "P4310312927",
+     "University of Waterloo",
+     5
+    ],
+    [
+     "P4310320595",
+     "Wiley",
+     5
+    ],
+    [
+     "P4323369816",
+     "Laval University Press",
+     5
+    ],
+    [
+     "P4310312983",
+     "Wilfrid Laurier University Press",
+     3
+    ],
+    [
+     "P4310313087",
+     "British Columbia Medical Association",
+     3
+    ],
+    [
+     "P4310318016",
+     "Codon Publications",
+     3
+    ],
+    [
+     "P4310320262",
+     "American Psychological Association",
+     3
+    ],
+    [
+     "P4310320378",
+     "University of Western Ontario Libraries",
+     3
+    ],
+    [
+     "P4404678625",
+     "STEM Fellowship",
+     3
+    ],
+    [
+     "P4404682602",
+     "Dougmar Publishing Group, Inc.",
+     3
+    ],
+    [
+     "P4310310973",
+     "University of Calgary",
+     2
+    ],
+    [
+     "P4310312896",
+     "University of Calgary Press",
+     2
+    ],
+    [
+     "P4310312920",
+     "Institut de recherche Robert-Sauv\u00e9 en sant\u00e9 et en s\u00e9curit\u00e9 du travail",
+     2
+    ],
+    [
+     "P4310312961",
+     "Canadian Society for the Study of Higher Education",
+     2
+    ],
+    [
+     "P4310313003",
+     "Canadian Society for Pharmaceutical Sciences",
+     2
+    ],
+    [
+     "P4310316064",
+     "Massage Therapy Foundation",
+     2
+    ],
+    [
+     "P4310320449",
+     "Informa",
+     2
+    ],
+    [
+     "P4310320547",
+     "Taylor & Francis",
+     2
+    ],
+    [
+     "P4324392715",
+     "The Canadian Society for Clinical Investigation",
+     2
+    ],
+    [
+     "P4404684158",
+     "ELC Academy Ltd.",
+     2
+    ],
+    [
+     "P4310312901",
+     "The Partnership",
+     1
+    ],
+    [
+     "P4310312911",
+     "Kettil Bruun Society for Social and Epidemiological Research on Alcohol",
+     1
+    ],
+    [
+     "P4310312926",
+     "Canadian Association for Information Science",
+     1
+    ],
+    [
+     "P4310312940",
+     "Entomological Society of British Columbia",
+     1
+    ],
+    [
+     "P4310312975",
+     "Western University",
+     1
+    ],
+    [
+     "P4310312977",
+     "University of Ottawa Press",
+     1
+    ],
+    [
+     "P4310312984",
+     "Growing Science",
+     1
+    ],
+    [
+     "P4310313005",
+     "Canadian Institute for Studies in Publishing",
+     1
+    ],
+    [
+     "P4310313020",
+     "Canadian Counselling and Psychotherapy Association",
+     1
+    ],
+    [
+     "P4310313023",
+     "Facult\u00e9 de droit de l'universit\u00e9 Laval",
+     1
+    ],
+    [
+     "P4310313075",
+     "Centre de recherche interuniversitaire sur la formation et la profession enseignante",
+     1
+    ],
+    [
+     "P4310313076",
+     "\u00c9rudit",
+     1
+    ],
+    [
+     "P4310316253",
+     "Simon Fraser University; George Mason University",
+     1
+    ],
+    [
+     "P4310320516",
+     "University of Toronto Libraries",
+     1
+    ],
+    [
+     "P4310321314",
+     "Centre Urbanisation Culture Soci\u00e9t\u00e9 (UCS) de l'INRS",
+     1
+    ],
+    [
+     "P4327986823",
+     "Canadian Society for the Study of Education",
+     1
+    ],
+    [
+     "P4376633854",
+     "University of Quebec in Montreal",
+     1
+    ],
+    [
+     "P4404680064",
+     "Canadian Health Policy Institute Inc.",
+     1
+    ],
+    [
+     "P4404685368",
+     "Clausius Scientific Press, Inc.",
+     1
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:4&group_by=primary_location.source.publisher_lineage",
+   "meta_count": 3592,
+   "groups_count": 87
+  },
+  "Q4_2025_in_CA_sources_domain_4_erudit_doi": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:4,doi_starts_with:10.7202",
+   "count": 116,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:4,doi_starts_with:10.7202"
+  },
+  "Q4_2025_in_CA_sources_domain_null_by_publisher_lineage": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:null",
+   "group_by": "primary_location.source.publisher_lineage",
+   "groups": [
+    [
+     "P4310313082",
+     "University of Alberta",
+     10
+    ],
+    [
+     "P4310320379",
+     "University of Alberta Library",
+     7
+    ],
+    [
+     "P4310312929",
+     "Canadian Science Publishing",
+     3
+    ],
+    [
+     "P4310312946",
+     "McGill University",
+     3
+    ],
+    [
+     "P4310312978",
+     "Athabasca University Press",
+     3
+    ],
+    [
+     "P4310313000",
+     "University of Toronto",
+     3
+    ],
+    [
+     "P4310313026",
+     "Canadian History of Education Association",
+     3
+    ],
+    [
+     "P4310313076",
+     "\u00c9rudit",
+     3
+    ],
+    [
+     "P4310320517",
+     "University of Toronto Press",
+     3
+    ],
+    [
+     "P4310320595",
+     "Wiley",
+     3
+    ],
+    [
+     "P4310312951",
+     "University of Saskatchewan",
+     2
+    ],
+    [
+     "P4310312995",
+     "Laval University",
+     2
+    ],
+    [
+     "P4310313033",
+     "University of Victoria",
+     2
+    ],
+    [
+     "P4310313080",
+     "Association qu\u00e9b\u00e9coise d'histoire politique",
+     2
+    ],
+    [
+     "P4310318547",
+     "Wolters Kluwer",
+     2
+    ],
+    [
+     "P4310320448",
+     "Medknow",
+     2
+    ],
+    [
+     "P4324392715",
+     "The Canadian Society for Clinical Investigation",
+     2
+    ],
+    [
+     "P4310312904",
+     "Presses de l'Universit\u00e9 de Montr\u00e9al",
+     1
+    ],
+    [
+     "P4310312912",
+     "Imaginations is simultaneously published via the University of Alberta's (UofA) Open Journal Systems (OJS) and via WordPress, ho",
+     1
+    ],
+    [
+     "P4310312913",
+     "Universit\u00e9 du Qu\u00e9bec",
+     1
+    ],
+    [
+     "P4310312916",
+     "Universit\u00e9 de Sherbrooke",
+     1
+    ],
+    [
+     "P4310312941",
+     "National Institute of Scientific Research",
+     1
+    ],
+    [
+     "P4310312961",
+     "Canadian Society for the Study of Higher Education",
+     1
+    ],
+    [
+     "P4310313007",
+     "Universit\u00e9 de Montr\u00e9al",
+     1
+    ],
+    [
+     "P4310313019",
+     "McMaster University Library Press",
+     1
+    ],
+    [
+     "P4310313029",
+     "Brock University",
+     1
+    ],
+    [
+     "P4310313034",
+     "Queen's University",
+     1
+    ],
+    [
+     "P4310320072",
+     "Canadian Medical Association",
+     1
+    ],
+    [
+     "P4323369816",
+     "Laval University Press",
+     1
+    ],
+    [
+     "P4324139781",
+     "Canadian Acoustical Association",
+     1
+    ],
+    [
+     "P4324263201",
+     "Ottawa Field-Naturalists' Club",
+     1
+    ],
+    [
+     "P4376633854",
+     "University of Quebec in Montreal",
+     1
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:null&group_by=primary_location.source.publisher_lineage",
+   "meta_count": 80,
+   "groups_count": 32
+  },
+  "Q4_2025_in_CA_sources_domain_null_erudit_doi": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:null,doi_starts_with:10.7202",
+   "count": 19,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,primary_location.source.country_code:CA,primary_topic.domain.id:null,doi_starts_with:10.7202"
+  },
+  "Q4_2025_erudit_doi_all_CA_authored": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,doi_starts_with:10.7202",
+   "count": 1058,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,doi_starts_with:10.7202"
+  },
+  "Q4_2025_erudit_doi_CA_authored_in_CA_sources": {
+   "filter": "type:article|review,authorships.countries:CA,publication_year:2025,doi_starts_with:10.7202,primary_location.source.country_code:CA",
+   "count": 1055,
+   "url": "https://api.openalex.org/works?filter=type:article|review,authorships.countries:CA,publication_year:2025,doi_starts_with:10.7202,primary_location.source.country_code:CA"
+  },
+  "Q5_2025_all_works_in_CA_sources": {
+   "filter": "type:article|review,publication_year:2025,primary_location.source.country_code:CA",
+   "count": 41967,
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2025,primary_location.source.country_code:CA"
+  },
+  "Q5_2025_all_works_in_CA_sources_by_domain": {
+   "filter": "type:article|review,publication_year:2025,primary_location.source.country_code:CA",
+   "group_by": "primary_topic.domain.id",
+   "groups": [
+    [
+     "2",
+     "Social Sciences",
+     18124
+    ],
+    [
+     "4",
+     "Health Sciences",
+     11613
+    ],
+    [
+     "3",
+     "Physical Sciences",
+     8694
+    ],
+    [
+     "1",
+     "Life Sciences",
+     2899
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2025,primary_location.source.country_code:CA&group_by=primary_topic.domain.id",
+   "meta_count": 41967,
+   "groups_count": 4
+  },
+  "Q5_2025_all_works_in_CA_sources_oa_status": {
+   "filter": "type:article|review,publication_year:2025,primary_location.source.country_code:CA",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "diamond",
+     "diamond",
+     14408
+    ],
+    [
+     "hybrid",
+     "hybrid",
+     8187
+    ],
+    [
+     "closed",
+     "closed",
+     7578
+    ],
+    [
+     "gold",
+     "gold",
+     7048
+    ],
+    [
+     "green",
+     "green",
+     2678
+    ],
+    [
+     "bronze",
+     "bronze",
+     2068
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2025,primary_location.source.country_code:CA&group_by=open_access.oa_status",
+   "meta_count": 41967,
+   "groups_count": 6
+  },
+  "Q6_csp_2024_all": {
+   "filter": "type:article|review,publication_year:2024,primary_location.source.publisher_lineage:P4310312929",
+   "count": 1767,
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2024,primary_location.source.publisher_lineage:P4310312929"
+  },
+  "Q6_csp_2024_by_domain": {
+   "filter": "type:article|review,publication_year:2024,primary_location.source.publisher_lineage:P4310312929",
+   "group_by": "primary_topic.domain.id",
+   "groups": [
+    [
+     "3",
+     "Physical Sciences",
+     924
+    ],
+    [
+     "1",
+     "Life Sciences",
+     519
+    ],
+    [
+     "4",
+     "Health Sciences",
+     214
+    ],
+    [
+     "2",
+     "Social Sciences",
+     87
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2024,primary_location.source.publisher_lineage:P4310312929&group_by=primary_topic.domain.id",
+   "meta_count": 1767,
+   "groups_count": 4
+  },
+  "Q6_csp_2024_by_source": {
+   "filter": "type:article|review,publication_year:2024,primary_location.source.publisher_lineage:P4310312929",
+   "group_by": "primary_location.source.id",
+   "groups": [
+    [
+     "S105963835",
+     "Canadian Geotechnical Journal",
+     212
+    ],
+    [
+     "S173941543",
+     "Applied Physiology, Nutrition, and Metabolism",
+     154
+    ],
+    [
+     "S57183551",
+     "Canadian Journal of Fisheries and Aquatic Sciences",
+     131
+    ],
+    [
+     "S10380613",
+     "Canadian Journal of Civil Engineering",
+     121
+    ],
+    [
+     "S115310785",
+     "Canadian Journal of Forest Research",
+     108
+    ],
+    [
+     "S9189650",
+     "Canadian Journal of Chemistry",
+     93
+    ],
+    [
+     "S173335977",
+     "Canadian Journal of Physics",
+     83
+    ],
+    [
+     "S4210213787",
+     "FACETS",
+     83
+    ],
+    [
+     "S4305354",
+     "Canadian Journal of Earth Sciences",
+     77
+    ],
+    [
+     "S34720450",
+     "Canadian Journal of Plant Science",
+     69
+    ],
+    [
+     "S4210197217",
+     "Arctic Science",
+     68
+    ],
+    [
+     "S54036783",
+     "Canadian Journal of Animal Science",
+     62
+    ],
+    [
+     "S146329739",
+     "Canadian Journal of Zoology",
+     61
+    ],
+    [
+     "S3690700",
+     "Transactions of the Canadian Society for Mechanical Engineering",
+     57
+    ],
+    [
+     "S79420083",
+     "Environmental Reviews",
+     50
+    ],
+    [
+     "S182870142",
+     "Canadian Journal of Microbiology",
+     49
+    ],
+    [
+     "S159551863",
+     "Biochemistry and Cell Biology",
+     47
+    ],
+    [
+     "S82722058",
+     "Canadian Journal of Physiology and Pharmacology",
+     47
+    ],
+    [
+     "S170991295",
+     "Genome",
+     44
+    ],
+    [
+     "S204002359",
+     "Canadian Journal of Soil Science",
+     43
+    ],
+    [
+     "S118554560",
+     "Botany",
+     37
+    ],
+    [
+     "S4220651326",
+     "Drone Systems and Applications",
+     36
+    ],
+    [
+     "S141047287",
+     "Journal of Psychiatry and Neuroscience",
+     35
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2024,primary_location.source.publisher_lineage:P4310312929&group_by=primary_location.source.id",
+   "meta_count": 1767,
+   "groups_count": 23
+  },
+  "Q6_csp_2024_CA_authored": {
+   "filter": "type:article|review,publication_year:2024,primary_location.source.publisher_lineage:P4310312929,authorships.countries:CA",
+   "count": 881,
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2024,primary_location.source.publisher_lineage:P4310312929,authorships.countries:CA"
+  },
+  "Q6_csp_2024_CA_authored_by_domain": {
+   "filter": "type:article|review,publication_year:2024,primary_location.source.publisher_lineage:P4310312929,authorships.countries:CA",
+   "group_by": "primary_topic.domain.id",
+   "groups": [
+    [
+     "3",
+     "Physical Sciences",
+     422
+    ],
+    [
+     "1",
+     "Life Sciences",
+     281
+    ],
+    [
+     "4",
+     "Health Sciences",
+     115
+    ],
+    [
+     "2",
+     "Social Sciences",
+     62
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2024,primary_location.source.publisher_lineage:P4310312929,authorships.countries:CA&group_by=primary_topic.domain.id",
+   "meta_count": 881,
+   "groups_count": 4
+  },
+  "Q6_csp_2024_health_by_source": {
+   "filter": "type:article|review,publication_year:2024,primary_location.source.publisher_lineage:P4310312929,primary_topic.domain.id:4",
+   "group_by": "primary_location.source.id",
+   "groups": [
+    [
+     "S173941543",
+     "Applied Physiology, Nutrition, and Metabolism",
+     130
+    ],
+    [
+     "S82722058",
+     "Canadian Journal of Physiology and Pharmacology",
+     29
+    ],
+    [
+     "S159551863",
+     "Biochemistry and Cell Biology",
+     15
+    ],
+    [
+     "S141047287",
+     "Journal of Psychiatry and Neuroscience",
+     14
+    ],
+    [
+     "S182870142",
+     "Canadian Journal of Microbiology",
+     11
+    ],
+    [
+     "S4210213787",
+     "FACETS",
+     7
+    ],
+    [
+     "S54036783",
+     "Canadian Journal of Animal Science",
+     3
+    ],
+    [
+     "S146329739",
+     "Canadian Journal of Zoology",
+     2
+    ],
+    [
+     "S9189650",
+     "Canadian Journal of Chemistry",
+     2
+    ],
+    [
+     "S4220651326",
+     "Drone Systems and Applications",
+     1
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2024,primary_location.source.publisher_lineage:P4310312929,primary_topic.domain.id:4&group_by=primary_location.source.id",
+   "meta_count": 214,
+   "groups_count": 10
+  },
+  "Q6_csp_2025_all": {
+   "filter": "type:article|review,publication_year:2025,primary_location.source.publisher_lineage:P4310312929",
+   "count": 2125,
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2025,primary_location.source.publisher_lineage:P4310312929"
+  },
+  "Q6_csp_2025_by_domain": {
+   "filter": "type:article|review,publication_year:2025,primary_location.source.publisher_lineage:P4310312929",
+   "group_by": "primary_topic.domain.id",
+   "groups": [
+    [
+     "3",
+     "Physical Sciences",
+     1124
+    ],
+    [
+     "1",
+     "Life Sciences",
+     632
+    ],
+    [
+     "4",
+     "Health Sciences",
+     224
+    ],
+    [
+     "2",
+     "Social Sciences",
+     120
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2025,primary_location.source.publisher_lineage:P4310312929&group_by=primary_topic.domain.id",
+   "meta_count": 2125,
+   "groups_count": 4
+  },
+  "Q6_csp_2025_by_source": {
+   "filter": "type:article|review,publication_year:2025,primary_location.source.publisher_lineage:P4310312929",
+   "group_by": "primary_location.source.id",
+   "groups": [
+    [
+     "S105963835",
+     "Canadian Geotechnical Journal",
+     268
+    ],
+    [
+     "S57183551",
+     "Canadian Journal of Fisheries and Aquatic Sciences",
+     199
+    ],
+    [
+     "S10380613",
+     "Canadian Journal of Civil Engineering",
+     138
+    ],
+    [
+     "S173941543",
+     "Applied Physiology, Nutrition, and Metabolism",
+     135
+    ],
+    [
+     "S115310785",
+     "Canadian Journal of Forest Research",
+     134
+    ],
+    [
+     "S9189650",
+     "Canadian Journal of Chemistry",
+     127
+    ],
+    [
+     "S146329739",
+     "Canadian Journal of Zoology",
+     122
+    ],
+    [
+     "S4210213787",
+     "FACETS",
+     113
+    ],
+    [
+     "S34720450",
+     "Canadian Journal of Plant Science",
+     102
+    ],
+    [
+     "S173335977",
+     "Canadian Journal of Physics",
+     83
+    ],
+    [
+     "S182870142",
+     "Canadian Journal of Microbiology",
+     78
+    ],
+    [
+     "S4210197217",
+     "Arctic Science",
+     77
+    ],
+    [
+     "S54036783",
+     "Canadian Journal of Animal Science",
+     71
+    ],
+    [
+     "S4305354",
+     "Canadian Journal of Earth Sciences",
+     59
+    ],
+    [
+     "S79420083",
+     "Environmental Reviews",
+     59
+    ],
+    [
+     "S159551863",
+     "Biochemistry and Cell Biology",
+     57
+    ],
+    [
+     "S170991295",
+     "Genome",
+     57
+    ],
+    [
+     "S82722058",
+     "Canadian Journal of Physiology and Pharmacology",
+     52
+    ],
+    [
+     "S118554560",
+     "Botany",
+     51
+    ],
+    [
+     "S3690700",
+     "Transactions of the Canadian Society for Mechanical Engineering",
+     44
+    ],
+    [
+     "S141047287",
+     "Journal of Psychiatry and Neuroscience",
+     37
+    ],
+    [
+     "S204002359",
+     "Canadian Journal of Soil Science",
+     36
+    ],
+    [
+     "S4220651326",
+     "Drone Systems and Applications",
+     26
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2025,primary_location.source.publisher_lineage:P4310312929&group_by=primary_location.source.id",
+   "meta_count": 2125,
+   "groups_count": 23
+  },
+  "Q6_csp_2025_CA_authored": {
+   "filter": "type:article|review,publication_year:2025,primary_location.source.publisher_lineage:P4310312929,authorships.countries:CA",
+   "count": 1076,
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2025,primary_location.source.publisher_lineage:P4310312929,authorships.countries:CA"
+  },
+  "Q6_csp_2025_CA_authored_by_domain": {
+   "filter": "type:article|review,publication_year:2025,primary_location.source.publisher_lineage:P4310312929,authorships.countries:CA",
+   "group_by": "primary_topic.domain.id",
+   "groups": [
+    [
+     "3",
+     "Physical Sciences",
+     514
+    ],
+    [
+     "1",
+     "Life Sciences",
+     351
+    ],
+    [
+     "4",
+     "Health Sciences",
+     121
+    ],
+    [
+     "2",
+     "Social Sciences",
+     87
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2025,primary_location.source.publisher_lineage:P4310312929,authorships.countries:CA&group_by=primary_topic.domain.id",
+   "meta_count": 1076,
+   "groups_count": 4
+  },
+  "Q6_csp_2025_health_by_source": {
+   "filter": "type:article|review,publication_year:2025,primary_location.source.publisher_lineage:P4310312929,primary_topic.domain.id:4",
+   "group_by": "primary_location.source.id",
+   "groups": [
+    [
+     "S173941543",
+     "Applied Physiology, Nutrition, and Metabolism",
+     112
+    ],
+    [
+     "S82722058",
+     "Canadian Journal of Physiology and Pharmacology",
+     29
+    ],
+    [
+     "S159551863",
+     "Biochemistry and Cell Biology",
+     21
+    ],
+    [
+     "S182870142",
+     "Canadian Journal of Microbiology",
+     18
+    ],
+    [
+     "S141047287",
+     "Journal of Psychiatry and Neuroscience",
+     11
+    ],
+    [
+     "S4210213787",
+     "FACETS",
+     11
+    ],
+    [
+     "S54036783",
+     "Canadian Journal of Animal Science",
+     11
+    ],
+    [
+     "S9189650",
+     "Canadian Journal of Chemistry",
+     5
+    ],
+    [
+     "S146329739",
+     "Canadian Journal of Zoology",
+     2
+    ],
+    [
+     "S170991295",
+     "Genome",
+     2
+    ],
+    [
+     "S34720450",
+     "Canadian Journal of Plant Science",
+     1
+    ],
+    [
+     "S3690700",
+     "Transactions of the Canadian Society for Mechanical Engineering",
+     1
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2025,primary_location.source.publisher_lineage:P4310312929,primary_topic.domain.id:4&group_by=primary_location.source.id",
+   "meta_count": 224,
+   "groups_count": 12
+  },
+  "Q6_csp_2025_P4310313060_only": {
+   "filter": "type:article|review,publication_year:2025,primary_location.source.publisher_lineage:P4310313060",
+   "count": 2125,
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2025,primary_location.source.publisher_lineage:P4310313060"
+  },
+  "Q7_erudit_2024_all": {
+   "filter": "type:article|review,publication_year:2024,doi_starts_with:10.7202",
+   "count": 2991,
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2024,doi_starts_with:10.7202"
+  },
+  "Q7_erudit_2024_all_by_domain": {
+   "filter": "type:article|review,publication_year:2024,doi_starts_with:10.7202",
+   "group_by": "primary_topic.domain.id",
+   "groups": [
+    [
+     "2",
+     "Social Sciences",
+     2614
+    ],
+    [
+     "4",
+     "Health Sciences",
+     166
+    ],
+    [
+     "3",
+     "Physical Sciences",
+     71
+    ],
+    [
+     "1",
+     "Life Sciences",
+     20
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2024,doi_starts_with:10.7202&group_by=primary_topic.domain.id",
+   "meta_count": 2991,
+   "groups_count": 4
+  },
+  "Q7_erudit_2024_CA": {
+   "filter": "type:article|review,publication_year:2024,doi_starts_with:10.7202,authorships.countries:CA",
+   "count": 1323,
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2024,doi_starts_with:10.7202,authorships.countries:CA"
+  },
+  "Q7_erudit_2024_CA_by_domain": {
+   "filter": "type:article|review,publication_year:2024,doi_starts_with:10.7202,authorships.countries:CA",
+   "group_by": "primary_topic.domain.id",
+   "groups": [
+    [
+     "2",
+     "Social Sciences",
+     1144
+    ],
+    [
+     "4",
+     "Health Sciences",
+     117
+    ],
+    [
+     "3",
+     "Physical Sciences",
+     23
+    ],
+    [
+     "1",
+     "Life Sciences",
+     8
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2024,doi_starts_with:10.7202,authorships.countries:CA&group_by=primary_topic.domain.id",
+   "meta_count": 1323,
+   "groups_count": 4
+  },
+  "Q7_erudit_2024_CA_oa_status": {
+   "filter": "type:article|review,publication_year:2024,doi_starts_with:10.7202,authorships.countries:CA",
+   "group_by": "open_access.oa_status",
+   "groups": [
+    [
+     "diamond",
+     "diamond",
+     735
+    ],
+    [
+     "bronze",
+     "bronze",
+     487
+    ],
+    [
+     "closed",
+     "closed",
+     64
+    ],
+    [
+     "hybrid",
+     "hybrid",
+     31
+    ],
+    [
+     "green",
+     "green",
+     6
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2024,doi_starts_with:10.7202,authorships.countries:CA&group_by=open_access.oa_status",
+   "meta_count": 1323,
+   "groups_count": 5
+  },
+  "Q7_erudit_2024_all_by_publisher_lineage": {
+   "filter": "type:article|review,publication_year:2024,doi_starts_with:10.7202",
+   "group_by": "primary_location.source.publisher_lineage",
+   "groups": [
+    [
+     "P4324035611",
+     "Erudit Consortium",
+     356
+    ],
+    [
+     "P4310313007",
+     "Universit\u00e9 de Montr\u00e9al",
+     267
+    ],
+    [
+     "P4310312995",
+     "Laval University",
+     208
+    ],
+    [
+     "P4310312904",
+     "Presses de l'Universit\u00e9 de Montr\u00e9al",
+     165
+    ],
+    [
+     "P4310313076",
+     "\u00c9rudit",
+     127
+    ],
+    [
+     "P4310312916",
+     "Universit\u00e9 de Sherbrooke",
+     99
+    ],
+    [
+     "P4310313043",
+     "Association francophone pour le savoir",
+     46
+    ],
+    [
+     "P4310313039",
+     "University of Ottawa",
+     45
+    ],
+    [
+     "P4310312888",
+     "University of New Brunswick",
+     43
+    ],
+    [
+     "P4310312925",
+     "INRS - Centre Urbanisation Culture Soci\u00e9t\u00e9",
+     42
+    ],
+    [
+     "P4310313033",
+     "University of Victoria",
+     42
+    ],
+    [
+     "P4320800525",
+     "Chinese Medical Association",
+     42
+    ],
+    [
+     "P4323369816",
+     "Laval University Press",
+     41
+    ],
+    [
+     "P4310312893",
+     "Groupe de recherches et d'\u00e9tudes sur le livre au Qu\u00e9bec",
+     35
+    ],
+    [
+     "P4310312930",
+     "Centre interuniversitaire d\u2019\u00e9tudes et de recherches autochtones",
+     35
+    ],
+    [
+     "P4310313023",
+     "Facult\u00e9 de droit de l'universit\u00e9 Laval",
+     34
+    ],
+    [
+     "P4310313049",
+     "Institute for Advanced International Studies",
+     32
+    ],
+    [
+     "P4310321314",
+     "Centre Urbanisation Culture Soci\u00e9t\u00e9 (UCS) de l'INRS",
+     32
+    ],
+    [
+     "P4310312990",
+     "Institut d'histoire de l'Am\u00e9rique fran\u00e7aise",
+     30
+    ],
+    [
+     "P4310312913",
+     "Universit\u00e9 du Qu\u00e9bec",
+     28
+    ],
+    [
+     "P4310313085",
+     "The Electronic Text Centre",
+     25
+    ],
+    [
+     "P4310311082",
+     "Soci\u00e9t\u00e9 d'histoire de la Guadeloupe",
+     24
+    ],
+    [
+     "P4310312891",
+     "Okanagan University College",
+     23
+    ],
+    [
+     "P4310313080",
+     "Association qu\u00e9b\u00e9coise d'histoire politique",
+     23
+    ],
+    [
+     "P4310321522",
+     "\u00c9ditions ASTED",
+     23
+    ],
+    [
+     "P4310313081",
+     "Soci\u00e9t\u00e9 Provancher d'histoire naturelle du Canada",
+     22
+    ],
+    [
+     "P4310313074",
+     "Soci\u00e9t\u00e9 qu\u00e9b\u00e9coise de science politique",
+     20
+    ],
+    [
+     "P4310322644",
+     "Soci\u00e9t\u00e9 d'analyse de la topique romanesque",
+     20
+    ],
+    [
+     "P4376633854",
+     "University of Quebec in Montreal",
+     20
+    ],
+    [
+     "P4310312950",
+     "Canadian Philosophy of Education Society",
+     18
+    ],
+    [
+     "P4310313057",
+     "Association of Canadian Archivists",
+     17
+    ],
+    [
+     "P4310312919",
+     "Universit\u00e9 du Qu\u00e9bec \u00e0 Montr\u00e9al",
+     16
+    ],
+    [
+     "P4310312988",
+     "Facult\u00e9 de droit de l'Universit\u00e9 de Sherbrooke",
+     16
+    ],
+    [
+     "P4310312941",
+     "National Institute of Scientific Research",
+     12
+    ],
+    [
+     "P4310312977",
+     "University of Ottawa Press",
+     12
+    ],
+    [
+     "P4310313054",
+     "Ontario Historical Society",
+     11
+    ],
+    [
+     "P4310312951",
+     "University of Saskatchewan",
+     9
+    ],
+    [
+     "P4310312908",
+     "Memorial University of Newfoundland",
+     7
+    ],
+    [
+     "P4310312946",
+     "McGill University",
+     5
+    ]
+   ],
+   "url": "https://api.openalex.org/works?filter=type:article|review,publication_year:2024,doi_starts_with:10.7202&group_by=primary_location.source.publisher_lineage",
+   "meta_count": 2991,
+   "groups_count": 39
+  }
+ }
+}

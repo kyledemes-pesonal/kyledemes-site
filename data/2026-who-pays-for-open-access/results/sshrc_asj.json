@@ -1,0 +1,26 @@
+{
+ "source": "https://sshrc-crsh.canada.ca/en/competition-results/award-recipients/2025/aid-scholarly-journals.aspx",
+ "rows_in_table": 178,
+ "journals": 177,
+ "total_cad": 22797864,
+ "per_year_cad": 7599288,
+ "per_grant_years": {
+  "1": 1,
+  "3": 176
+ },
+ "health_adjacent": {
+  "journals": [
+   "Canadian Journal of Community Mental Health / Revue canadienne de santé mentale communautaire",
+   "Health Reform Observer / Observatoire des réformes de santé",
+   "Canadian Journal on Aging / Revue canadienne du vieillissement",
+   "Canadian Journal of Bioethics / Revue canadienne de bioéthique",
+   "Anthropologie & Santé",
+   "Perspectives interdisciplinaires sur le travail et la santé (PISTES)",
+   "Science of Nursing and Health Practices / Science infirmière et pratiques en santé",
+   "Revue québécoise de psychologie",
+   "Canadian Medical Education Journal / Revue canadienne de l'éducation médicale"
+  ],
+  "total_cad": 1206316,
+  "per_year_cad": 402105
+ }
+}
